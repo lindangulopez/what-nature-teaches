@@ -92,7 +92,7 @@
         <h1>Ground Truth</h1>
         <p class="question" style="font-style:italic;color:var(--muted);font-size:1.2rem">A mine has closed. How would nature heal this land, and who decides?</p>
         <p>You have twelve seasons to restore a landscape after mining. Your tools are strategies that living things already use: pioneer grasses, fungal networks, wetlands, seed-carrying birds. Your rule is <strong>Ubuntu</strong>: nothing about the land without the people who live on it.</p>
-        <p>And a second question: when the ore comes out of the ground, does it leave raw, or is it processed here, so that the jobs and the value stay at home?</p>
+        <p>And a second question: when the ore comes out of the ground, how do the people who live with the mine and the people who use the metal, near or far, both come out ahead?</p>
         <p>Start in South Africa, on the edge of a national park, then take what you learnt across Africa and the world.</p>
       </div>
       <h2>Choose a landscape</h2>
@@ -189,17 +189,17 @@ const CARDS = [
     what: "Elders' native species: two steps of growth at once.",
     lesson: "People who have lived with this land for generations know which native plants hold the soil, feed people and heal. Restoration that ignores them is slower." },
   { id: "export", name: "Export raw ore", cost: 1, on: ["P"],
-    what: "Sell the ore abroad, unprocessed: quick money.",
-    lesson: "Raw ore sold abroad earns once. The jobs, the skills and most of the value of processing go elsewhere. In an ecosystem nothing leaves without feeding the next link first." },
+    what: "Sell the ore unprocessed: quick money.",
+    lesson: "Raw ore earns once. Most of the jobs and skills of processing then grow somewhere else. In an ecosystem nothing leaves without feeding the next link first, and both ends of the chain are healthier for it." },
   { id: "plant", name: "Build local processing", cost: 2, on: ["B", "S"], nearVillage: true,
     what: "Next to a village: turn raw materials into products here.",
     lesson: "In nature, energy passes through many local links of a food web before it leaves. Processing at home (copper, cement, food) keeps jobs, skills and value nearby." },
   { id: "stake", name: "Community share", cost: 1, on: ["L"],
     what: "The community owns part of the plant and has a say.",
-    lesson: "Ubuntu in business: the people who live with a plant share its profits and decide with its owners how it runs. Then it lasts." },
+    lesson: "Ubuntu in business: the people who live with a plant share its profits and decide with its owners how it runs. Investors gain a stable partner, so it lasts." },
   { id: "trade", name: "Trade across Africa", cost: 1, on: "any", needsPlant: true,
-    what: "Sell local products on the African market.",
-    lesson: "Like seed swapped between neighbouring farms, regional trade lets each place specialise and still share. A continental market keeps value moving between Africans." }
+    what: "Sell local products across Africa and to the world.",
+    lesson: "Like seed swapped between neighbouring farms, trade lets each place specialise and still share. Buyers near and far get a steady partner; the region keeps the skills." }
 ];
 
 /* ---------- Landscapes ---------- */
@@ -209,7 +209,7 @@ const REGIONS = [
     map: ["KKKKFBBBVV","KKKFBTTBBV","KKFBTPPTBB","RRRBTPPTBB","BBRRRBTBFB","VBBFBRRRRR","VVBBFBFBBF"],
     events: ["drought","rain","offer","youth","lab","price","contract"] },
   { id: "copperbelt", where: "Zambia and DR Congo", name: "The Copperbelt",
-    blurb: "Copper and cobalt for the world's batteries. Several pits, wide tailings and towns that grew around the mines. Who benefits from the metal, and who lives with the ground?",
+    blurb: "Copper and cobalt for the world's batteries. Several pits, wide tailings and towns that grew around the mines. How can the people who live with the ground and the people who use the metal both benefit?",
     map: ["FBTTPBBVVB","BTTPPTBBVB","RRRTTTBRRR","BBRRRRRRBF","VBBTPPTBBF","VVBTTTBBFF","BBBBFBBFFF"],
     events: ["drought","rain","offer","youth","lab","price","contract"] },
   { id: "sahel", where: "Sahel", name: "Regreening the drylands",
@@ -378,31 +378,31 @@ const EVENTS = {
       if (count("T") > 0 && count("W") === 0) { S.water = clamp(S.water - 10); addLog("Heavy rain washes tailings into the river. A wetland would have caught it."); }
       else { S.water = clamp(S.water + 4); addLog("Heavy rain: the land soaks it up."); }
     } }] }),
-  offer: () => ({ title: "A fast fix from outside", body: "A company from far away offers to cover the worst ground with concrete and gravel. It is fast and pays for extra work, but no one here was asked.",
+  offer: () => ({ title: "A fast fix from a partner company", body: "An engineering company offers to cover the worst ground with concrete and gravel. It is fast and brings money for extra work, but no one here has been asked yet.",
     choices: [
-      { label: "Accept the fast fix", run: () => { S.bonusNext += 2; S.trust = clamp(S.trust - 12); addLog("You accept. Two extra actions next season, but the community feels ignored."); } },
-      { label: "Ask the community first", run: () => { S.trust = clamp(S.trust + 4); S.lastListen = S.season; addLog("The community says no: they want living land. Trust grows."); } }
+      { label: "Accept the fast fix as it is", run: () => { S.bonusNext += 2; S.trust = clamp(S.trust - 12); addLog("You accept. Two extra actions next season, but the community feels left out."); } },
+      { label: "Plan it together with the community", run: () => { S.bonusNext += 1; S.trust = clamp(S.trust + 5); S.lastListen = S.season; addLog("The company and the community plan it together: living land where people want it, a cap only on the worst tailings. One extra action next season, and trust grows."); } }
     ] }),
   youth: () => ({ title: "Young volunteers", body: "Students from the local school want to help plant.",
     choices: [{ label: "Welcome them", run: () => {
       if (S.trust >= 50) { S.bonusNext += 1; addLog("The volunteers come back next season: one extra action."); }
       else { addLog("Trust is too low: families keep the students at home."); }
     } }] }),
-  lab: () => ({ title: "A request for seed knowledge", body: "A foreign laboratory asks for the elders' knowledge of native seeds, for its own database.",
+  lab: () => ({ title: "A research partnership on seeds", body: "A research laboratory in another country would like to work with the elders' knowledge of native seeds.",
     choices: [
-      { label: "Hand it over freely", run: () => { S.know = clamp(S.know - 8); S.trust = clamp(S.trust - 10); addLog("The knowledge leaves with no credit and no return. Trust and shared knowledge fall."); } },
-      { label: "Share on the community's terms", run: () => { S.know = clamp(S.know + 8); S.trust = clamp(S.trust + 5); addLog("Shared with credit, consent and access for the community. Knowledge grows."); } }
+      { label: "Hand it over, with no agreement", run: () => { S.know = clamp(S.know - 8); S.trust = clamp(S.trust - 10); addLog("The knowledge leaves with no credit and no agreement. The elders feel used, and both sides lose a partner."); } },
+      { label: "Agree a partnership: consent, credit, shared benefits", run: () => { S.know = clamp(S.know + 8); S.trust = clamp(S.trust + 5); addLog("A fair agreement: the lab's research improves, the elders are credited and the community gets access to the results. Both sides gain."); } }
     ] }),
   price: () => ({ title: "Metal prices rise", body: "A company wants to reopen part of the old pit.",
     choices: [
-      { label: "Let them dig", run: () => { const sq = findTile(["S","Y","B"]); if (sq) sq.t = "P"; S.trust = clamp(S.trust - 8); S.wealth = clamp(S.wealth + 5); addLog("A restored square is dug up again. Some money, less land."); } },
-      { label: "Negotiate with the community at the table", run: () => { S.trust = clamp(S.trust + 6); S.know = clamp(S.know + 3); addLog("The community negotiates: restoration funds first, no new pit near the river."); } }
+      { label: "Let them dig, no conditions", run: () => { const sq = findTile(["S","Y","B"]); if (sq) sq.t = "P"; S.trust = clamp(S.trust - 8); S.wealth = clamp(S.wealth + 5); addLog("A restored square is dug up again. Some money, less land."); } },
+      { label: "Negotiate, with the community at the table", run: () => { S.trust = clamp(S.trust + 6); S.know = clamp(S.know + 3); S.wealth = clamp(S.wealth + 3); addLog("A deal for both sides: the company mines a smaller area, puts restoration funds first and keeps away from the river."); } }
     ] })
 };
-EVENTS.contract = () => ({ title: "A long export contract", body: "A foreign buyer offers to take all your raw ore for four seasons, at a fixed price, paid now. You could not build any processing at home while it runs.",
+EVENTS.contract = () => ({ title: "A long supply contract", body: "A buyer overseas needs a steady supply and offers to take all your raw ore for four seasons, at a fixed price, paid now. As offered, you could not build any processing at home while it runs.",
   choices: [
-    { label: "Sign the contract", run: () => { S.wealth = clamp(S.wealth + 10); S.trust = clamp(S.trust - 6); S.noBuildUntil = S.season + 4; addLog("Contract signed: money now, no local processing for four seasons."); } },
-    { label: "Decline and process at home", run: () => { S.trust = clamp(S.trust + 3); addLog("You decline. The ore stays for local plants."); } }
+    { label: "Sign as offered", run: () => { S.wealth = clamp(S.wealth + 10); S.trust = clamp(S.trust - 6); S.noBuildUntil = S.season + 4; addLog("Contract signed: money now, no local processing for four seasons."); } },
+    { label: "Negotiate: part raw, part processed here", run: () => { S.wealth = clamp(S.wealth + 5); S.trust = clamp(S.trust + 4); addLog("A deal both sides can live with: the buyer gets a steady supply, the region keeps the right to process part of the ore at home."); } }
   ] });
 function findTile(types) {
   const list = []; for (const row of S.grid) for (const x of row) if (types.includes(x.t)) list.push(x);
@@ -499,7 +499,7 @@ function openDialog(title, html, choices) {
   const box = $("dChoices"); box.innerHTML = "";
   choices.forEach((ch, i) => {
     const b = document.createElement("button");
-    b.className = "btn" + (i ? " secondary" : ""); b.textContent = ch.label;
+    b.className = "btn secondary"; b.textContent = ch.label;
     b.onclick = () => { d.close(); ch.run(); };
     box.appendChild(b);
   });
