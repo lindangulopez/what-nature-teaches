@@ -1,10 +1,10 @@
-# What nature teaches about innovation
+# Restoring land after mining
 
-A free series of three short talks on biomimicry for innovation, by Linda Angulo Lopez.
+Mine rehabilitation with nature and with the people who live on the land: Environmental Management Plans, talks, trainings and one-to-one support by Linda Angulo Lopez, functional ecologist.
 
 Static site for GitHub Pages: plain HTML and CSS, no build step.
 
-- `index.html`: the series, the three talks, about, sign-up
+- `index.html`: services and fees, the game, the free talks, summer camp, about, sign-up
 - `privacy.html`: privacy note for the sign-up form
 - `style.css`: styles (light and dark)
 - `game/index.html`: Ground Truth, a strategy game (restoration, consent, local value chains); plain JavaScript, no build
