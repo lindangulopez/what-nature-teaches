@@ -7,6 +7,7 @@ Static site for GitHub Pages: plain HTML and CSS, no build step.
 - `index.html`: the series, the three talks, about, sign-up
 - `privacy.html`: privacy note for the sign-up form
 - `style.css`: styles (light and dark)
+- `game/index.html`: Ground Truth, a strategy game (restoration, consent, local value chains); plain JavaScript, no build
 
 ## Publish
 

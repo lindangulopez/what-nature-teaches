@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ground Truth: a restoration game · What nature teaches</title>
+  <meta name="description" content="A free strategy game: restore land after mining with nature's strategies, and with the people who live there. Start in South Africa, then play across Africa and the world.">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    main.game { max-width: 72rem; }
+    .intro { max-width: 46rem; }
+    .regions { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .region { text-align: left; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 1rem 1.1rem; cursor: pointer; font: inherit; color: var(--text); }
+    .region:hover, .region:focus-visible { border-left-color: var(--gold); outline: none; box-shadow: 0 0 0 2px var(--gold); }
+    .region h3 { margin: 0.2rem 0 0.4rem; }
+    .region .where { font-family: system-ui, sans-serif; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+    .region .best { font-family: system-ui, sans-serif; font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; }
+
+    .board { display: grid; grid-template-columns: minmax(0, 1fr) 22rem; gap: 1.5rem; align-items: start; }
+    @media (max-width: 860px) { .board { grid-template-columns: 1fr; } }
+
+    .topline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.5rem; margin-bottom: 0.75rem; font-family: system-ui, sans-serif; }
+    .topline h2 { border: 0; margin: 0; padding: 0; font-family: Georgia, serif; font-size: 1.4rem; }
+    .season { font-size: 0.95rem; color: var(--muted); }
+
+    .map { display: grid; gap: 3px; background: var(--line); padding: 3px; border-radius: 8px; }
+    .tile { aspect-ratio: 1; border: 0; border-radius: 4px; font-size: clamp(0.9rem, 2.6vw, 1.6rem); cursor: pointer; display: flex; align-items: center; justify-content: center; position: relative; padding: 0; }
+    .tile:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+    .tile.target { box-shadow: inset 0 0 0 3px var(--gold); }
+    .tile.dim { opacity: 0.45; cursor: not-allowed; }
+    .tile .dot { position: absolute; right: 3px; bottom: 2px; font-size: 0.55em; }
+    .t-P { background: #8a8f98; } .t-T { background: #b9a06b; } .t-B { background: #c9ad87; }
+    .t-S { background: #c8d49a; } .t-Y { background: #8fbf6a; } .t-F { background: #4f8f45; }
+    .t-R { background: #6fa8d6; } .t-W { background: #5fb3a5; } .t-V { background: #e3c9a8; }
+    .t-C { background: #f0d9a0; } .t-K { background: #3d7a3a; } .t-L { background: #d9a36b; }
+    .bar.wealth span { background: #8a5fb8; }
+
+    .legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; font-family: system-ui, sans-serif; font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
+
+    .panel { display: grid; gap: 1rem; font-family: system-ui, sans-serif; font-size: 0.92rem; }
+    .meters { display: grid; gap: 0.5rem; }
+    .meter label { display: flex; justify-content: space-between; font-weight: 600; }
+    .bar { height: 0.6rem; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .bar span { display: block; height: 100%; background: var(--accent); transition: width 0.3s; }
+    .bar.trust span { background: #c0773a; } .bar.water span { background: #3f8fc9; } .bar.know span { background: var(--gold); }
+
+    .points { font-weight: 600; }
+    .cards { display: grid; gap: 0.5rem; }
+    .card { text-align: left; font: inherit; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 0.55rem 0.7rem; cursor: pointer; }
+    .card:hover:not(:disabled), .card:focus-visible { border-color: var(--accent); outline: none; }
+    .card.selected { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold); }
+    .card:disabled { opacity: 0.5; cursor: not-allowed; }
+    .card .name { font-weight: 700; }
+    .card .cost { float: right; color: var(--muted); }
+    .card .what { font-size: 0.85rem; color: var(--muted); }
+
+    .lesson { background: var(--accent-soft); border-radius: 6px; padding: 0.7rem 0.85rem; min-height: 3rem; }
+    .lesson strong { display: block; margin-bottom: 0.2rem; }
+
+    .actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .btn { font: inherit; font-weight: 600; border: 0; border-radius: 6px; padding: 0.55rem 1rem; cursor: pointer; background: var(--accent); color: var(--bg); }
+    .btn.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+    .btn:hover { background: var(--gold); color: var(--bg); }
+
+    .log { max-height: 12rem; overflow-y: auto; border-top: 1px solid var(--line); padding-top: 0.5rem; font-size: 0.85rem; color: var(--muted); }
+    .log p { margin: 0.25rem 0; }
+
+    dialog { max-width: 32rem; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--text); padding: 1.4rem 1.5rem; }
+    dialog::backdrop { background: rgba(0,0,0,0.45); }
+    dialog h3 { margin-top: 0; }
+    .choice { display: grid; gap: 0.5rem; margin-top: 1rem; }
+    .choice .btn { text-align: left; }
+    .note { font-size: 0.85rem; color: var(--muted); }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <nav aria-label="Main">
+      <a class="brand" href="../">What nature teaches</a>
+      <a href="../#talks">Talks</a>
+      <a href="./">Game</a>
+      <a href="../#summer-camp">Summer camp</a>
+      <a href="../#signup">Sign up</a>
+    </nav>
+  </header>
+
+  <main class="game">
+    <!-- Start screen -->
+    <section id="start">
+      <div class="intro">
+        <h1>Ground Truth</h1>
+        <p class="question" style="font-style:italic;color:var(--muted);font-size:1.2rem">A mine has closed. How would nature heal this land, and who decides?</p>
+        <p>You have twelve seasons to restore a landscape after mining. Your tools are strategies that living things already use: pioneer grasses, fungal networks, wetlands, seed-carrying birds. Your rule is <strong>Ubuntu</strong>: nothing about the land without the people who live on it.</p>
+        <p>And a second question: when the ore comes out of the ground, does it leave raw, or is it processed here, so that the jobs and the value stay at home?</p>
+        <p>Start in South Africa, on the edge of a national park, then take what you learnt across Africa and the world.</p>
+      </div>
+      <h2>Choose a landscape</h2>
+      <div class="regions" id="regions"></div>
+      <p class="note">The places inspire the maps. Maps, numbers and events are illustrative, for learning: they are not data about these places.</p>
+    </section>
+
+    <!-- Game screen -->
+    <section id="play" hidden>
+      <div class="board">
+        <div>
+          <div class="topline">
+            <h2 id="regionName"></h2>
+            <span class="season" id="seasonLabel"></span>
+          </div>
+          <div class="map" id="map" role="grid" aria-label="Landscape map"></div>
+          <div class="legend" id="legend"></div>
+        </div>
+
+        <aside class="panel" aria-label="Your resources and actions">
+          <div class="meters">
+            <div class="meter"><label><span>Land health</span><span id="vLand"></span></label><div class="bar"><span id="bLand"></span></div></div>
+            <div class="meter"><label><span>Clean water</span><span id="vWater"></span></label><div class="bar water"><span id="bWater"></span></div></div>
+            <div class="meter"><label><span>Community trust</span><span id="vTrust"></span></label><div class="bar trust"><span id="bTrust"></span></div></div>
+            <div class="meter"><label><span>Shared knowledge</span><span id="vKnow"></span></label><div class="bar know"><span id="bKnow"></span></div></div>
+            <div class="meter"><label><span>Local wealth</span><span id="vWealth"></span></label><div class="bar wealth"><span id="bWealth"></span></div></div>
+          </div>
+
+          <div class="points" id="points"></div>
+          <div class="cards" id="cards"></div>
+          <div class="lesson" id="lesson" aria-live="polite"><strong>How to play</strong>Pick a strategy, then a square on the map. When you have used your actions, end the season.</div>
+          <div class="actions">
+            <button class="btn" id="endSeason">End the season</button>
+            <button class="btn secondary" id="quit">Change landscape</button>
+          </div>
+          <div class="log" id="log" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+
+    <dialog id="dialog"><h3 id="dTitle"></h3><div id="dBody"></div><div class="choice" id="dChoices"></div></dialog>
+  </main>
+
+  <footer>
+    <p>Ground Truth is part of <a href="../">What nature teaches about innovation</a>, a personal project by Linda Angulo Lopez. Free to play. It runs in your browser; only your best score is saved, on your own device.</p>
+  </footer>
+
+<script>
+"use strict";
+
+/* ---------- Tiles ---------- */
+const TILES = {
+  P: { name: "Open pit", icon: "⛏️", score: 0 },
+  T: { name: "Tailings", icon: "🟫", score: 0 },
+  B: { name: "Bare ground", icon: "🟤", score: 1 },
+  S: { name: "Stabilised soil", icon: "🌱", score: 2 },
+  Y: { name: "Young bush", icon: "🌿", score: 3 },
+  F: { name: "Bushveld", icon: "🌳", score: 4 },
+  K: { name: "Protected park", icon: "🦒", score: 4 },
+  W: { name: "Wetland", icon: "🪷", score: 4 },
+  R: { name: "River", icon: "💧", score: null },
+  V: { name: "Village", icon: "🏘️", score: null },
+  C: { name: "Cool village", icon: "🏡", score: null },
+  L: { name: "Local processing plant", icon: "🏭", score: null }
+};
+
+/* ---------- Strategies (each one a lesson from nature) ---------- */
+const CARDS = [
+  { id: "listen", name: "Listen first", cost: 1, on: ["V", "C"],
+    what: "Hold a community meeting in a village.",
+    lesson: "Nature: a termite colony builds without a boss; each part responds to its neighbours. Ubuntu: I am because we are. Decisions about the land start with the people who live on it." },
+  { id: "pioneer", name: "Pioneer grasses", cost: 1, on: ["T", "B"],
+    what: "Tailings or bare ground becomes stabilised soil.",
+    lesson: "Nature: after a disturbance, hardy pioneer plants arrive first. Their roots hold the soil and build it up, so that other species can follow." },
+  { id: "nurse", name: "Nurse plants", cost: 1, on: ["S"],
+    what: "Stabilised soil becomes young bush.",
+    lesson: "Nature: in dry places, seedlings grow best in the shade of an older shrub, which keeps them cool and moist. Help comes before competition." },
+  { id: "fungi", name: "Fungal network", cost: 2, on: ["S", "Y", "B"],
+    what: "Grow this square and its neighbours by one step.",
+    lesson: "Nature: underground fungal networks link roots and share water and nutrients between plants. No single owner, many connections." },
+  { id: "birds", name: "Perches for birds", cost: 1, on: ["B", "S"],
+    what: "Birds drop seeds here and nearby over the next seasons.",
+    lesson: "Nature: birds carry seeds in their gut and drop them where they perch. A single perch can start an island of new plants." },
+  { id: "wetland", name: "Wetland filter", cost: 2, on: ["P", "R"],
+    what: "A pit or river square becomes a wetland that cleans water.",
+    lesson: "Nature: wetland plants and microbes slow water down and trap metals and sediment. A flooded pit can become a filter instead of a scar." },
+  { id: "mound", name: "Cool like a termite mound", cost: 2, on: ["V"],
+    what: "Village homes keep cool with airflow, not machines.",
+    lesson: "Nature: termite mounds stay cool through air channels that use the wind and the sun's heat. Buildings in Africa have used the same idea." },
+  { id: "archive", name: "Open the archive", cost: 1, on: "any",
+    what: "Record what works, openly, on the community's terms.",
+    lesson: "Knowledge that is kept open and credited to the people who made it can be reused by the next village, the next country, the next generation." },
+  { id: "local", name: "Local knowledge", cost: 1, on: ["T", "B", "S"], unlockKnow: 30,
+    what: "Elders' native species: two steps of growth at once.",
+    lesson: "People who have lived with this land for generations know which native plants hold the soil, feed people and heal. Restoration that ignores them is slower." },
+  { id: "export", name: "Export raw ore", cost: 1, on: ["P"],
+    what: "Sell the ore abroad, unprocessed: quick money.",
+    lesson: "Raw ore sold abroad earns once. The jobs, the skills and most of the value of processing go elsewhere. In an ecosystem nothing leaves without feeding the next link first." },
+  { id: "plant", name: "Build local processing", cost: 2, on: ["B", "S"], nearVillage: true,
+    what: "Next to a village: turn raw materials into products here.",
+    lesson: "In nature, energy passes through many local links of a food web before it leaves. Processing at home (copper, cement, food) keeps jobs, skills and value nearby." },
+  { id: "stake", name: "Community share", cost: 1, on: ["L"],
+    what: "The community owns part of the plant and has a say.",
+    lesson: "Ubuntu in business: the people who live with a plant share its profits and decide with its owners how it runs. Then it lasts." },
+  { id: "trade", name: "Trade across Africa", cost: 1, on: "any", needsPlant: true,
+    what: "Sell local products on the African market.",
+    lesson: "Like seed swapped between neighbouring farms, regional trade lets each place specialise and still share. A continental market keeps value moving between Africans." }
+];
+
+/* ---------- Landscapes ---------- */
+const REGIONS = [
+  { id: "palabora", where: "Limpopo, South Africa", name: "The copper mine by the park",
+    blurb: "A copper mine on the edge of a national park. Tailings, an open pit and a river that runs through it all. Inspired by the Palabora area, where the game's author oversaw mine environmental work from 1997 to 2002.",
+    map: ["KKKKFBBBVV","KKKFBTTBBV","KKFBTPPTBB","RRRBTPPTBB","BBRRRBTBFB","VBBFBRRRRR","VVBBFBFBBF"],
+    events: ["drought","rain","offer","youth","lab","price","contract"] },
+  { id: "copperbelt", where: "Zambia and DR Congo", name: "The Copperbelt",
+    blurb: "Copper and cobalt for the world's batteries. Several pits, wide tailings and towns that grew around the mines. Who benefits from the metal, and who lives with the ground?",
+    map: ["FBTTPBBVVB","BTTPPTBBVB","RRRTTTBRRR","BBRRRRRRBF","VBBTPPTBBF","VVBTTTBBFF","BBBBFBBFFF"],
+    events: ["drought","rain","offer","youth","lab","price","contract"] },
+  { id: "sahel", where: "Sahel", name: "Regreening the drylands",
+    blurb: "No mine here, but land worn bare by drought and overuse. Farmers across the Sahel have regreened land by protecting the trees that grow back on their own.",
+    map: ["BBBBVBBBBB","BBFBBBBSBB","BBBBRRRBBB","VBBRRBRRBV","BBSBBBBBFB","BBBBBBVBBB","BFBBBSBBBB"],
+    events: ["drought","drought","offer","youth","lab","rain"] },
+  { id: "world", where: "Anywhere in the world", name: "Your place: the old quarry",
+    blurb: "An abandoned quarry next to a town, the kind found on every continent. Use what you learnt in Africa at home.",
+    map: ["FFBBBBVVVV","FBBPPBBBVV","BBPPPPBBBB","RRBPPBBTTB","BRRRBBBTBB","BBBRRRRRRR","FFBBBFFBBV"],
+    events: ["drought","rain","offer","youth","lab","price","contract"] }
+];
+
+const SEASONS = ["Summer", "Autumn", "Winter", "Spring"];
+const MAX_SEASON = 12;
+
+/* ---------- State ---------- */
+let S = null;
+const $ = id => document.getElementById(id);
+const rnd = () => Math.random();
+
+function newGame(region) {
+  const grid = region.map.map(row => row.split("").map(t => ({ t, birds: 0, fungi: false })));
+  S = { region, grid, rows: grid.length, cols: grid[0].length, season: 1,
+        water: 55, trust: 50, know: 10, wealth: 20, points: 3, bonusNext: 0, noBuildUntil: 0,
+        lastListen: -99, villagesHeard: new Set(), selected: null, log: [] };
+  S.water = clamp(S.water - 3 * countTailingsByRiver());
+  $("start").hidden = true; $("play").hidden = false;
+  $("regionName").textContent = region.name;
+  addLog(`${region.name}: twelve seasons begin. Listen before you act.`);
+  render();
+}
+
+function clamp(v) { return Math.max(0, Math.min(100, Math.round(v))); }
+function tile(r, c) { return S.grid[r] && S.grid[r][c]; }
+function neighbours(r, c) {
+  const out = [];
+  for (const [dr, dc] of [[-1,0],[1,0],[0,-1],[0,1]]) { const n = tile(r+dr, c+dc); if (n) out.push([r+dr, c+dc, n]); }
+  return out;
+}
+function landHealth() {
+  let sum = 0, max = 0;
+  for (const row of S.grid) for (const x of row) { const sc = TILES[x.t].score; if (sc !== null) { sum += sc; max += 4; } }
+  return clamp(100 * sum / max);
+}
+function countTailingsByRiver() {
+  let n = 0;
+  S.grid.forEach((row, r) => row.forEach((x, c) => { if (x.t === "T" && neighbours(r, c).some(([,,y]) => y.t === "R")) n++; }));
+  return n;
+}
+function count(t) { let n = 0; for (const row of S.grid) for (const x of row) if (x.t === t) n++; return n; }
+function grow(x, steps = 1) {
+  const order = ["T", "B", "S", "Y", "F"];
+  for (let i = 0; i < steps; i++) { const k = order.indexOf(x.t); if (k >= 0 && k < order.length - 1) x.t = order[k + 1]; }
+}
+function consented() { return S.season - S.lastListen <= 2; }
+function cardUnlocked(card) {
+  if (card.unlockKnow && S.know < card.unlockKnow) return false;
+  if (card.needsPlant && count("L") === 0) return false;
+  if (card.id === "plant" && S.season < S.noBuildUntil) return false;
+  if (card.id === "trade" && S.traded === S.season) return false;
+  if (card.id === "archive" && S.archived === S.season) return false;
+  return true;
+}
+function lockReason(card) {
+  if (card.unlockKnow && S.know < card.unlockKnow) return `Unlocks at ${card.unlockKnow} shared knowledge.`;
+  if (card.needsPlant && count("L") === 0) return "Needs a local processing plant first.";
+  if (card.id === "trade" || card.id === "archive") return "Once a season.";
+  return `Blocked by the export contract until season ${S.noBuildUntil}.`;
+}
+function canApply(card, x, r, c) {
+  if (card.on !== "any" && !card.on.includes(x.t)) return false;
+  if (card.id === "stake" && x.stake) return false;
+  if (card.nearVillage && !neighbours(r, c).some(([,,n]) => n.t === "V" || n.t === "C")) return false;
+  return true;
+}
+
+/* ---------- Playing a card ---------- */
+function applyCard(card, r, c) {
+  const x = tile(r, c);
+  if (S.points < card.cost || !canApply(card, x, r, c)) return;
+  S.points -= card.cost;
+  const landMove = !["listen", "archive", "mound", "export", "stake", "trade"].includes(card.id);
+  if (landMove) {
+    if (consented()) { S.trust = clamp(S.trust + 1); }
+    else { S.trust = clamp(S.trust - 5); addLog("You acted on the land without asking. Trust falls."); }
+  }
+  switch (card.id) {
+    case "listen":
+      if (S.lastListen === S.season) { S.trust = clamp(S.trust + 1); S.know = clamp(S.know + 1); }
+      else { S.trust = clamp(S.trust + 5); S.know = clamp(S.know + 4); }
+      S.lastListen = S.season;
+      S.villagesHeard.add(r + "," + c);
+      addLog("The village meets. People share what they know about the land."); break;
+    case "pioneer": { const wasT = x.t === "T"; x.t = "S"; S.water = clamp(S.water + (wasT ? 2 : 1)); addLog("Pioneer grasses take hold."); break; }
+    case "nurse": x.t = "Y"; addLog("Seedlings grow in the shade of nurse plants."); break;
+    case "fungi":
+      x.fungi = true; grow(x);
+      for (const [,, n] of neighbours(r, c)) if (["B","S","Y"].includes(n.t)) { grow(n); n.fungi = true; }
+      addLog("A fungal network links the roots around this square."); break;
+    case "birds": x.birds = 3; addLog("Perches are up. Birds will bring seeds."); break;
+    case "wetland": {
+      const wasPit = x.t === "P"; x.t = "W"; S.water = clamp(S.water + (wasPit ? 10 : 6));
+      addLog(wasPit ? "The pit fills and becomes a wetland." : "A wetland now filters the river."); break; }
+    case "mound": x.t = "C"; S.trust = clamp(S.trust + 6); addLog("Homes stay cool with airflow, like a termite mound."); break;
+    case "archive": S.archived = S.season; S.know = clamp(S.know + 8); S.trust = clamp(S.trust + 2); addLog("What works is recorded openly, credited to the community."); break;
+    case "local": grow(x, 2); addLog("Elders' native species take root fast."); break;
+    case "export": S.wealth = clamp(S.wealth + 4); S.trust = clamp(S.trust - 2); addLog("Raw ore leaves on trucks. Quick money; the value is added elsewhere."); break;
+    case "plant": x.t = "L"; addLog("A local processing plant opens. Jobs stay here."); break;
+    case "stake": x.stake = true; S.trust = clamp(S.trust + 6); addLog("The community now owns a share of the plant."); break;
+    case "trade": S.traded = S.season; S.wealth = clamp(S.wealth + 5); S.know = clamp(S.know + 2); addLog("Local products sell across Africa."); break;
+  }
+  showLesson(card);
+  S.selected = null;
+  render();
+}
+
+/* ---------- End of season ---------- */
+function endSeason() {
+  // Nature works on its own
+  const changes = [];
+  S.grid.forEach((row, r) => row.forEach((x, c) => {
+    if (x.birds > 0) {
+      x.birds--;
+      if (x.t === "B") x.t = "S";
+      for (const [,, n] of neighbours(r, c)) if (n.t === "B" && rnd() < 0.5) n.t = "S";
+    }
+    if (x.t === "Y" && (x.fungi ? rnd() < 0.7 : rnd() < 0.35)) changes.push(x);
+    if (x.t === "S" && neighbours(r, c).some(([,,n]) => n.t === "F" || n.t === "K") && rnd() < 0.25) changes.push(x);
+  }));
+  for (const x of changes) grow(x);
+
+  // Water
+  S.water = clamp(S.water - 2 * countTailingsByRiver() + 2 * count("W"));
+  // Local value chain
+  const hasOre = count("P") > 0;
+  S.wealth = clamp(S.wealth - 3);
+  S.grid.forEach((row, r) => row.forEach((x, c) => {
+    if (x.t !== "L") return;
+    const nb = neighbours(r, c);
+    const green = nb.filter(([,,n]) => ["Y","F"].includes(n.t)).length;
+    S.wealth = clamp(S.wealth + (hasOre ? 3 : 1 + green));
+    if (nb.some(([,,n]) => n.t === "R") && !nb.some(([,,n]) => n.t === "W")) { S.water = clamp(S.water - 2); }
+    if (x.stake) S.trust = clamp(S.trust + 1);
+  }));
+  // Villages not heard
+  if (!consented() && S.season - S.lastListen > 3) { S.trust = clamp(S.trust - 4); addLog("No one has asked the villages for a long time. Trust falls."); }
+
+  if (S.season >= MAX_SEASON) { render(); return finish(); }
+  S.season++;
+  S.points = 3 + (S.know >= 60 ? 1 : 0) + S.bonusNext; S.bonusNext = 0;
+  render();
+  if (rnd() < 0.75) setTimeout(randomEvent, 250);
+}
+
+/* ---------- Events ---------- */
+const EVENTS = {
+  drought: () => ({ title: "Drought", body: "The rains fail this season.",
+    choices: [{ label: "Carry on", run: () => {
+      S.water = clamp(S.water - 6);
+      let lost = 0;
+      for (const row of S.grid) for (const x of row) if (x.t === "Y" && !x.fungi && rnd() < 0.3) { x.t = "S"; lost++; }
+      addLog(lost ? `Drought: ${lost} young bush squares die back. Fungal networks protect the others.` : "Drought: the young bush holds on.");
+    } }] }),
+  rain: () => ({ title: "Heavy rain", body: "A storm washes over the land.",
+    choices: [{ label: "Carry on", run: () => {
+      if (count("T") > 0 && count("W") === 0) { S.water = clamp(S.water - 10); addLog("Heavy rain washes tailings into the river. A wetland would have caught it."); }
+      else { S.water = clamp(S.water + 4); addLog("Heavy rain: the land soaks it up."); }
+    } }] }),
+  offer: () => ({ title: "A fast fix from outside", body: "A company from far away offers to cover the worst ground with concrete and gravel. It is fast and pays for extra work, but no one here was asked.",
+    choices: [
+      { label: "Accept the fast fix", run: () => { S.bonusNext += 2; S.trust = clamp(S.trust - 12); addLog("You accept. Two extra actions next season, but the community feels ignored."); } },
+      { label: "Ask the community first", run: () => { S.trust = clamp(S.trust + 4); S.lastListen = S.season; addLog("The community says no: they want living land. Trust grows."); } }
+    ] }),
+  youth: () => ({ title: "Young volunteers", body: "Students from the local school want to help plant.",
+    choices: [{ label: "Welcome them", run: () => {
+      if (S.trust >= 50) { S.bonusNext += 1; addLog("The volunteers come back next season: one extra action."); }
+      else { addLog("Trust is too low: families keep the students at home."); }
+    } }] }),
+  lab: () => ({ title: "A request for seed knowledge", body: "A foreign laboratory asks for the elders' knowledge of native seeds, for its own database.",
+    choices: [
+      { label: "Hand it over freely", run: () => { S.know = clamp(S.know - 8); S.trust = clamp(S.trust - 10); addLog("The knowledge leaves with no credit and no return. Trust and shared knowledge fall."); } },
+      { label: "Share on the community's terms", run: () => { S.know = clamp(S.know + 8); S.trust = clamp(S.trust + 5); addLog("Shared with credit, consent and access for the community. Knowledge grows."); } }
+    ] }),
+  price: () => ({ title: "Metal prices rise", body: "A company wants to reopen part of the old pit.",
+    choices: [
+      { label: "Let them dig", run: () => { const sq = findTile(["S","Y","B"]); if (sq) sq.t = "P"; S.trust = clamp(S.trust - 8); S.wealth = clamp(S.wealth + 5); addLog("A restored square is dug up again. Some money, less land."); } },
+      { label: "Negotiate with the community at the table", run: () => { S.trust = clamp(S.trust + 6); S.know = clamp(S.know + 3); addLog("The community negotiates: restoration funds first, no new pit near the river."); } }
+    ] })
+};
+EVENTS.contract = () => ({ title: "A long export contract", body: "A foreign buyer offers to take all your raw ore for four seasons, at a fixed price, paid now. You could not build any processing at home while it runs.",
+  choices: [
+    { label: "Sign the contract", run: () => { S.wealth = clamp(S.wealth + 10); S.trust = clamp(S.trust - 6); S.noBuildUntil = S.season + 4; addLog("Contract signed: money now, no local processing for four seasons."); } },
+    { label: "Decline and process at home", run: () => { S.trust = clamp(S.trust + 3); addLog("You decline. The ore stays for local plants."); } }
+  ] });
+function findTile(types) {
+  const list = []; for (const row of S.grid) for (const x of row) if (types.includes(x.t)) list.push(x);
+  return list.length ? list[Math.floor(rnd() * list.length)] : null;
+}
+function randomEvent() {
+  const key = S.region.events[Math.floor(rnd() * S.region.events.length)];
+  const ev = EVENTS[key]();
+  openDialog(ev.title, `<p>${ev.body}</p>`, ev.choices.map(ch => ({ label: ch.label, run: () => { ch.run(); render(); } })));
+}
+
+/* ---------- End of game ---------- */
+function finish() {
+  const land = landHealth();
+  const total = Math.round((land + S.water + S.trust + S.know + S.wealth) / 5);
+  const key = "groundtruth-best-" + S.region.id;
+  const best = Math.max(total, Number(localStorage.getItem(key) || 0));
+  localStorage.setItem(key, best);
+  let verdict;
+  const healed = land >= 55 && S.water >= 40;
+  if (healed && S.trust >= 60 && S.wealth >= 50) verdict = "Healed together, and richer. The land is alive, the water is clean, the value stays at home, and people trust what was done with them. This is Ubuntu at work.";
+  else if (healed && S.trust >= 60) verdict = "Healed together. The land is alive and the people trust what was done with them. Next time, keep more of the value at home.";
+  else if (S.water < 30) verdict = "The river paid the price. Tailings and plants next to the water need wetlands to clean it. Land, people and money all depend on clean water.";
+  else if (land >= 60 && S.trust < 40) verdict = "Green, but not shared. The land grew back, but people feel it was done to them, not with them. Will it last?";
+  else if (S.wealth >= 60 && S.trust < 40) verdict = "Rich, but for whom? Money came in, but people were not part of the decisions. Try community shares and listening first.";
+  else if (S.trust >= 60) verdict = "A strong community, a land still healing. The trust you built is the base for the next twelve seasons.";
+  else verdict = "Still a wounded place. Try listening first, and let nature's strategies work together.";
+  openDialog("Twelve seasons later", `
+    <p><strong>Score: ${total}</strong> (best here: ${best})</p>
+    <p>Land health ${land} · Clean water ${S.water} · Trust ${S.trust} · Shared knowledge ${S.know} · Local wealth ${S.wealth}</p>
+    <p>${verdict}</p>`,
+    [{ label: "Play this landscape again", run: () => newGame(S.region) },
+     { label: "Try another landscape", run: showStart }]);
+}
+
+/* ---------- Rendering ---------- */
+function render() {
+  const map = $("map");
+  map.style.gridTemplateColumns = `repeat(${S.cols}, 1fr)`;
+  map.innerHTML = "";
+  const card = S.selected ? CARDS.find(k => k.id === S.selected) : null;
+  S.grid.forEach((row, r) => row.forEach((x, c) => {
+    const b = document.createElement("button");
+    const info = TILES[x.t];
+    b.className = "tile t-" + x.t;
+    b.textContent = info.icon;
+    let label = info.name;
+    if (x.fungi) label += ", fungal network";
+    if (x.birds) label += ", bird perches";
+    if (x.stake) label += ", community-owned";
+    b.setAttribute("aria-label", label);
+    b.title = label;
+    if (x.fungi || x.birds || x.stake) { const d = document.createElement("span"); d.className = "dot"; d.textContent = x.stake ? "🤝" : x.birds ? "🐦" : "🍄"; b.appendChild(d); }
+    if (card) {
+      if (canApply(card, x, r, c) && S.points >= card.cost) b.classList.add("target"); else b.classList.add("dim");
+    }
+    b.onclick = () => {
+      if (!card) { showTile(x); return; }
+      if (canApply(card, x, r, c) && S.points >= card.cost) applyCard(card, r, c);
+    };
+    map.appendChild(b);
+  }));
+
+  $("legend").innerHTML = Object.values(TILES).map(t => `<span>${t.icon} ${t.name}</span>`).join("") + "<span>🍄 fungal network</span><span>🐦 bird perches</span><span>🤝 community-owned</span>";
+  const year = Math.ceil(S.season / 4);
+  $("seasonLabel").textContent = `Season ${S.season} of ${MAX_SEASON} · ${SEASONS[(S.season - 1) % 4]}, year ${year}`;
+  setMeter("Land", landHealth()); setMeter("Water", S.water); setMeter("Trust", S.trust); setMeter("Know", S.know); setMeter("Wealth", S.wealth);
+  $("points").textContent = `Actions left this season: ${S.points}` + (consented() ? " · community consent: yes" : " · community consent: not yet, listen first");
+
+  const cards = $("cards"); cards.innerHTML = "";
+  for (const k of CARDS) {
+    const b = document.createElement("button");
+    b.className = "card" + (S.selected === k.id ? " selected" : "");
+    const locked = !cardUnlocked(k);
+    b.disabled = locked || S.points < k.cost;
+    b.innerHTML = `<span class="cost">${k.cost} ${k.cost > 1 ? "actions" : "action"}</span><span class="name">${k.name}</span><div class="what">${locked ? lockReason(k) : k.what}</div>`;
+    b.onclick = () => {
+      if (k.on === "any") { applyCard(k, 0, 0); return; }
+      S.selected = S.selected === k.id ? null : k.id; showLesson(k); render();
+    };
+    cards.appendChild(b);
+  }
+  $("log").innerHTML = S.log.slice().reverse().map(l => `<p>${l}</p>`).join("");
+}
+function setMeter(k, v) { $("v" + k).textContent = v; $("b" + k).style.width = v + "%"; }
+function showLesson(k) { $("lesson").innerHTML = `<strong>${k.name}</strong>${k.lesson}`; }
+function showTile(x) { $("lesson").innerHTML = `<strong>${TILES[x.t].name}</strong>Pick a strategy first, then click a highlighted square.`; }
+function addLog(text) { S.log.push(`S${S.season}: ${text}`); }
+
+/* ---------- Dialog ---------- */
+function openDialog(title, html, choices) {
+  const d = $("dialog");
+  $("dTitle").textContent = title; $("dBody").innerHTML = html;
+  const box = $("dChoices"); box.innerHTML = "";
+  choices.forEach((ch, i) => {
+    const b = document.createElement("button");
+    b.className = "btn" + (i ? " secondary" : ""); b.textContent = ch.label;
+    b.onclick = () => { d.close(); ch.run(); };
+    box.appendChild(b);
+  });
+  d.showModal();
+}
+
+/* ---------- Start screen ---------- */
+function showStart() {
+  $("play").hidden = true; $("start").hidden = false;
+  const box = $("regions"); box.innerHTML = "";
+  for (const r of REGIONS) {
+    const b = document.createElement("button");
+    b.className = "region";
+    const best = localStorage.getItem("groundtruth-best-" + r.id);
+    b.innerHTML = `<div class="where">${r.where}</div><h3>${r.name}</h3><div>${r.blurb}</div>${best ? `<div class="best">Your best score: ${best}</div>` : ""}`;
+    b.onclick = () => newGame(r);
+    box.appendChild(b);
+  }
+}
+
+$("endSeason").onclick = endSeason;
+$("quit").onclick = showStart;
+showStart();
+</script>
+</body>
+</html>
