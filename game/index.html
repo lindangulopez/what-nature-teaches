@@ -89,6 +89,21 @@
     .rtable th[scope="row"], .rtable thead th:first-child { text-align: left; }
     .rtable .ok { color: var(--accent); font-weight: 600; } .rtable .miss { color: #b5532b; font-weight: 600; }
     ul.cols { columns: 2; }
+    .report-meta { color: var(--muted); margin-top: 0; }
+    .print-only { display: none; }
+    @media print {
+      body.printing-report > header, body.printing-report > footer, body.printing-report .to-top,
+      body.printing-report #start, body.printing-report #play { display: none !important; }
+      body.printing-report dialog.report { position: static; display: block; max-width: none; max-height: none; overflow: visible;
+        border: 0; padding: 0; margin: 0; color: #000; background: #fff; font-size: 11pt; }
+      body.printing-report dialog::backdrop { display: none; }
+      body.printing-report .report-tools, body.printing-report #dChoices { display: none !important; }
+      html:has(body.printing-report), body.printing-report, body.printing-report main { background: #fff !important; margin: 0; padding: 0; max-width: none; }
+      body.printing-report .print-only { display: block; }
+      body.printing-report .rtable th, body.printing-report .rtable td { border-bottom: 1px solid #bbb; }
+      body.printing-report h3 { break-after: avoid; }
+      @page { margin: 15mm; }
+    }
     .choice { display: grid; gap: 0.5rem; margin-top: 1rem; }
     .choice .btn { text-align: left; }
     .note { font-size: 0.85rem; color: var(--muted); }
@@ -483,6 +498,15 @@ function finish() {
      { label: "Try another landscape", run: showStart }]);
   $("dialog").classList.add("report");
   $("dialog").scrollTop = 0; $("dTitle").scrollIntoView({ block: "start" });
+  const pdf = $("pdfReport");
+  if (pdf) pdf.onclick = () => {
+    const title = document.title;
+    document.title = `Ground Truth report - ${S.region.name} - ${new Date().toISOString().slice(0, 10)}`;
+    document.body.classList.add("printing-report");
+    window.print();
+    document.body.classList.remove("printing-report");
+    document.title = title;
+  };
   const copy = $("copyReport");
   if (copy) copy.onclick = () => {
     const text = $("dBody").innerText;
@@ -519,14 +543,17 @@ function reportHtml(land, total, best, verdict) {
   if (S.wealth < 50) tips.push("Keep the value at home: build local processing next to a village, give the community a share, then trade across Africa.");
   if (S.know < 30) tips.push("Share knowledge: meetings and an open archive unlock the elders' local knowledge at 30.");
   const next = tips.length ? `<h3>Next time</h3><ul>${tips.map(t => `<li>${t}</li>`).join("")}</ul>` : "<h3>Next time</h3><p>You met every goal. Try another landscape and see if it still works there.</p>";
-  return `<p class="verdict">${verdict}</p>
+  const today = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  return `<p class="report-meta">${S.region.name} · ${S.region.where} · ${today}</p>
+    <p class="verdict">${verdict}</p>
     <p><strong>Score: ${total}</strong> out of 100, the average of the five measures (your best here: ${best}).</p>
     <h3>Where you started, and where you ended</h3>
     <table class="rtable"><thead><tr><th></th><th>Start</th><th>End</th><th>Change</th><th>Goal</th></tr></thead><tbody>${table}</tbody></table>
     <h3>The land</h3><ul>${landRows}</ul>
     <h3>What you did</h3><p>${consent}</p><ul class="cols">${plays}</ul>
     ${choices}${next}
-    <p><button type="button" class="btn secondary" id="copyReport">Copy the report</button></p>`;
+    <p class="print-only small">Ground Truth, a free game by Linda Angulo Lopez: https://lindangulopez.github.io/what-nature-teaches/game/</p>
+    <p class="report-tools"><button type="button" class="btn" id="pdfReport">Save as PDF</button> <button type="button" class="btn secondary" id="copyReport">Copy the report</button></p>`;
 }
 
 /* ---------- Rendering ---------- */
