@@ -15,11 +15,11 @@ In the repository settings, under Pages, choose "Deploy from a branch", branch `
 
 ## The form (sign-up and booking)
 
-One Survey123 form, https://arcg.is/bSPir, does both. Fields: name, email, "What would you like?" (news of the talks and summer camp / book a talk / book a training / a Ground Truth session), organisation, preferred dates, format (online or in person, language), message, and a consent line linking to the privacy note.
+One Survey123 form, https://arcg.is/ej8ba1, does both. Fields: what the person would like (news of the talks and summer camp, a talk, a training or workshop, a Ground Truth session), the offer requested (one-to-one scoping, one-to-one follow-up, Environmental Management Plan, a group session, a full-day workshop), organisation, format, language, group size, preferred dates, location, message, name, email and consent, linking to the privacy note.
 
 ## Before going live
 
-The sign-up button links to the Survey123 form at https://arcg.is/bSPir. Update the form so it matches the site: title, a short description of the free series, name and email fields only, and a consent line linking to the privacy note.
+Both buttons (sign-up and booking) link to the Survey123 form at https://arcg.is/ej8ba1.
 
 ## Later
 
