@@ -62,7 +62,19 @@
     .btn.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
     .btn:hover { background: var(--gold); color: var(--bg); }
 
-    .log { max-height: 12rem; overflow-y: auto; border-top: 1px solid var(--line); padding-top: 0.5rem; font-size: 0.85rem; color: var(--muted); }
+    .log { max-height: 12rem; overflow-y: auto; font-size: 0.85rem; color: var(--muted); }
+    .rules { margin-top: 1.25rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.8rem 1.1rem; font-family: system-ui, sans-serif; font-size: 0.92rem; }
+    .rules summary { font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+    .rules h3 { font-size: 0.98rem; margin: 0.9rem 0 0.2rem; }
+    .rules p, .rules ol { margin: 0.4rem 0; }
+    .rules ol { padding-left: 1.3rem; }
+    .rules li { margin: 0.2rem 0; }
+    .logbox h3 { font-size: 0.95rem; margin: 0 0 0.3rem; border-top: 1px solid var(--line); padding-top: 0.6rem; }
+    .logbox h3 span { font-weight: 400; color: var(--muted); }
+    .log .when { font-weight: 600; color: var(--text); margin-right: 0.3rem; }
+    .log .times { font-weight: 600; color: var(--gold); }
+    .lesson .next { display: block; font-weight: 600; color: var(--accent); margin-bottom: 0.25rem; }
+
     .log p { margin: 0.25rem 0; }
 
     dialog { max-width: 32rem; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--text); padding: 1.4rem 1.5rem; }
@@ -112,6 +124,23 @@
           </div>
           <div class="map" id="map" role="grid" aria-label="Landscape map"></div>
           <div class="legend" id="legend"></div>
+          <details class="rules" open>
+            <summary>How to play</summary>
+            <p><strong>Your goal.</strong> In twelve seasons, heal the land with the people who live on it. At the end, the land is healed if <em>land health</em> is at least 55 and <em>clean water</em> at least 40. Reach 60 <em>community trust</em> as well and you healed it together. Add 50 <em>local wealth</em> for the best ending.</p>
+            <ol>
+              <li><strong>Pick a strategy</strong> on the right. The squares where it can go are outlined in gold.</li>
+              <li><strong>Click a square.</strong> Each strategy costs 1 or 2 actions. You have 3 actions a season, 4 once shared knowledge reaches 60.</li>
+              <li><strong>End the season</strong> when your actions are used. Nature then keeps working on its own, and something may happen that asks you to choose.</li>
+            </ol>
+            <h3>Listen first</h3>
+            <p>Hold a meeting in a village (<em>Listen first</em>) before you change the land. Consent lasts this season and the next two. With consent, each change to the land adds trust; without it, each change costs 5 trust. If no village is heard for more than three seasons, trust falls every season.</p>
+            <h3>Heal the land, step by step</h3>
+            <p>Tailings or bare ground → <em>Pioneer grasses</em> → stabilised soil → <em>Nurse plants</em> → young bush → bushveld, which grows on its own. A <em>Fungal network</em> grows a square and its neighbours. <em>Perches for birds</em> seed the bare ground around them for three seasons. <em>Local knowledge</em> (from 30 shared knowledge) grows a square two steps at once.</p>
+            <h3>Keep the water clean</h3>
+            <p>Every season, tailings next to the river dirty the water and every wetland cleans it. Turn a pit or a river square into a <em>Wetland filter</em>. A processing plant next to the river needs a wetland nearby.</p>
+            <h3>Keep the value at home</h3>
+            <p>Local wealth falls a little every season. <em>Export raw ore</em> brings quick money once, and costs some trust. <em>Build local processing</em> next to a village earns every season. Then a <em>Community share</em> builds trust, and <em>Trade across Africa</em> (once a season) adds wealth and knowledge.</p>
+          </details>
         </div>
 
         <aside class="panel" aria-label="Your resources and actions">
@@ -130,7 +159,8 @@
             <button class="btn" id="endSeason">End the season</button>
             <button class="btn secondary" id="quit">Change landscape</button>
           </div>
-          <div class="log" id="log" aria-live="polite"></div>
+          <div class="logbox"><h3>What happened <span>(newest first)</span></h3>
+          <div class="log" id="log" aria-live="polite"></div></div>
         </aside>
       </div>
     </section>
@@ -483,16 +513,22 @@ function render() {
     b.innerHTML = `<span class="cost">${k.cost} ${k.cost > 1 ? "actions" : "action"}</span><span class="name">${k.name}</span><div class="what">${locked ? lockReason(k) : k.what}</div>`;
     b.onclick = () => {
       if (k.on === "any") { applyCard(k, 0, 0); return; }
-      S.selected = S.selected === k.id ? null : k.id; showLesson(k); render();
+      S.selected = S.selected === k.id ? null : k.id; showLesson(k, S.selected === k.id); render();
     };
     cards.appendChild(b);
   }
-  $("log").innerHTML = S.log.slice().reverse().map(l => `<p>${l}</p>`).join("");
+  const merged = [];
+  for (const l of S.log) {
+    const last = merged[merged.length - 1];
+    if (last && last.season === l.season && last.text === l.text) last.n++;
+    else merged.push({ ...l, n: 1 });
+  }
+  $("log").innerHTML = merged.reverse().map(l => `<p><span class="when">Season ${l.season}</span> ${l.text}${l.n > 1 ? ` <span class="times">×${l.n}</span>` : ""}</p>`).join("");
 }
 function setMeter(k, v) { $("v" + k).textContent = v; $("b" + k).style.width = v + "%"; }
-function showLesson(k) { $("lesson").innerHTML = `<strong>${k.name}</strong>${k.lesson}`; }
+function showLesson(k, picking) { $("lesson").innerHTML = `<strong>${k.name}</strong>${picking ? `<span class="next">Now click a square outlined in gold.</span> ` : ""}${k.lesson}`; }
 function showTile(x) { $("lesson").innerHTML = `<strong>${TILES[x.t].name}</strong>Pick a strategy first, then click a highlighted square.`; }
-function addLog(text) { S.log.push(`S${S.season}: ${text}`); }
+function addLog(text) { S.log.push({ season: S.season, text }); }
 
 /* ---------- Dialog ---------- */
 function openDialog(title, html, choices) {
