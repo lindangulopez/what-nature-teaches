@@ -1,0 +1,6 @@
+# Video sources, renders and recordings stay local
+video/
+*.mp4
+*.ogg
+*.wav
+*.m4a
