@@ -4,3 +4,5 @@ video/
 *.ogg
 *.wav
 *.m4a
+!media/
+!media/*.mp4
