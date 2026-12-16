@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ground Truth : un jeu de restauration · Restaurer les terres après la mine</title>
+  <meta name="description" content="Un jeu de stratégie gratuit : restaurer les terres après la mine avec les stratégies de la nature, et avec les personnes qui y vivent. Commencez en Afrique du Sud, puis jouez à travers l'Afrique et le monde.">
+  <link rel="alternate" hreflang="en" href="https://lindangulopez.github.io/what-nature-teaches/game/">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../game/game.css">
+</head>
+<body id="top">
+  <header class="site">
+    <nav aria-label="Menu principal">
+      <a class="brand" href="../">Restaurer les terres après la mine</a>
+      <a href="../#book">Travailler avec moi</a>
+      <a href="./">Jeu</a>
+      <a href="../#summer-camp">Stage d'été</a>
+      <a href="../#signup">S'inscrire</a>
+      <a class="lang" href="../../game/" hreflang="en" lang="en">EN</a>
+    </nav>
+  </header>
+
+  <main class="game">
+    <!-- Écran d'accueil -->
+    <section id="start">
+      <div class="intro">
+        <h1>Ground Truth</h1>
+        <p class="question" style="font-style:italic;color:var(--muted);font-size:1.2rem">Une mine a fermé. Comment la nature soignerait-elle cette terre, et qui décide ?</p>
+        <p>Vous avez douze saisons pour restaurer un paysage après la mine. Vos outils sont des stratégies que les êtres vivants utilisent déjà : herbes pionnières, réseaux de champignons, zones humides, oiseaux qui transportent des graines. Votre règle est <strong>Ubuntu</strong> : rien sur la terre sans les personnes qui y vivent.</p>
+        <p>Et une deuxième question : quand le minerai sort du sol, comment les personnes qui vivent avec la mine et celles qui utilisent le métal, proches ou lointaines, peuvent-elles y gagner toutes les deux ?</p>
+        <p>Commencez en Afrique du Sud, en bordure d'un parc national, puis emportez ce que vous avez appris à travers l'Afrique et le monde.</p>
+        <p><a href="../#video">Regardez d'abord la vidéo de 10 minutes</a> (en anglais), ou choisissez un paysage ci-dessous.</p>
+      </div>
+      <h2>Choisir un paysage</h2>
+      <div class="regions" id="regions"></div>
+      <p class="note">Les lieux inspirent les cartes. Les cartes, les chiffres et les événements sont illustratifs, pour apprendre : ce ne sont pas des données sur ces lieux.</p>
+    </section>
+
+    <!-- Écran de jeu -->
+    <section id="play" hidden>
+      <div class="board">
+        <div>
+          <div class="topline">
+            <h2 id="regionName"></h2>
+            <span class="season" id="seasonLabel"></span>
+          </div>
+          <div class="map" id="map" role="grid" aria-label="Carte du paysage"></div>
+          <div class="legend" id="legend"></div>
+          <details class="rules" open>
+            <summary>Comment jouer</summary>
+            <p><strong>Votre objectif.</strong> En douze saisons, soigner la terre avec les personnes qui y vivent. À la fin, la terre est guérie si la <em>santé de la terre</em> atteint au moins 55 et l'<em>eau propre</em> au moins 40. Atteignez aussi 60 de <em>confiance de la communauté</em> et vous l'avez guérie ensemble. Ajoutez 50 de <em>richesse locale</em> pour la meilleure fin.</p>
+            <ol>
+              <li><strong>Choisissez une stratégie</strong> à droite. Les cases où elle peut s'appliquer sont entourées d'or.</li>
+              <li><strong>Cliquez sur une case.</strong> Chaque stratégie coûte 1 ou 2 actions. Vous avez 3 actions par saison, 4 quand les savoirs partagés atteignent 60.</li>
+              <li><strong>Terminez la saison</strong> quand vos actions sont utilisées. La nature continue alors d'agir d'elle-même, et un événement peut vous demander de choisir.</li>
+            </ol>
+            <p class="report-cta">📄 Votre bilan : après la saison 12, cliquez sur <em>Terminer la partie et voir mon bilan</em>. Vous pouvez aussi cliquer sur <em>Mon bilan</em> à tout moment pour voir où vous en êtes. Le bilan montre la terre avant et après, et vous pouvez l'enregistrer en PDF.</p>
+            <h3>D'abord écouter</h3>
+            <p>Tenez une réunion dans un village (<em>D'abord écouter</em>) avant de modifier la terre. Le consentement vaut pour cette saison et les deux suivantes. Avec consentement, chaque changement sur la terre ajoute de la confiance ; sans consentement, chaque changement coûte 5 de confiance. Si aucun village n'est écouté pendant plus de trois saisons, la confiance baisse à chaque saison.</p>
+            <h3>Soigner la terre, étape par étape</h3>
+            <p>Résidus ou sol nu → <em>Herbes pionnières</em> → sol stabilisé → <em>Plantes nourrices</em> → jeune brousse → bushveld, qui pousse tout seul. Un <em>Réseau de champignons</em> fait avancer une case et ses voisines. Les <em>Perchoirs à oiseaux</em> ensemencent le sol nu autour d'eux pendant trois saisons. Les <em>Savoirs locaux</em> (à partir de 30 de savoirs partagés) font avancer une case de deux étapes d'un coup.</p>
+            <h3>Garder l'eau propre</h3>
+            <p>À chaque saison, les résidus au bord de la rivière salissent l'eau et chaque zone humide la nettoie. Transformez une case de fosse ou de rivière en <em>Filtre de zone humide</em>. Une usine au bord de la rivière a besoin d'une zone humide à proximité.</p>
+            <h3>Garder la valeur sur place</h3>
+            <p>La richesse locale baisse un peu à chaque saison. <em>Exporter le minerai brut</em> rapporte de l'argent rapide une fois, et coûte un peu de confiance. <em>Transformer sur place</em> à côté d'un village rapporte à chaque saison. Ensuite, une <em>Part communautaire</em> crée de la confiance, et <em>Commercer à travers l'Afrique</em> (une fois par saison) ajoute de la richesse et des savoirs.</p>
+          </details>
+        </div>
+
+        <aside class="panel" aria-label="Vos ressources et vos actions">
+          <div class="meters">
+            <div class="meter"><label><span>Santé de la terre</span><span id="vLand"></span></label><div class="bar"><span id="bLand"></span></div></div>
+            <div class="meter"><label><span>Eau propre</span><span id="vWater"></span></label><div class="bar water"><span id="bWater"></span></div></div>
+            <div class="meter"><label><span>Confiance de la communauté</span><span id="vTrust"></span></label><div class="bar trust"><span id="bTrust"></span></div></div>
+            <div class="meter"><label><span>Savoirs partagés</span><span id="vKnow"></span></label><div class="bar know"><span id="bKnow"></span></div></div>
+            <div class="meter"><label><span>Richesse locale</span><span id="vWealth"></span></label><div class="bar wealth"><span id="bWealth"></span></div></div>
+          </div>
+
+          <div class="points" id="points"></div>
+          <div class="cards" id="cards"></div>
+          <div class="lesson" id="lesson" aria-live="polite"><strong>Comment jouer</strong>Choisissez une stratégie, puis une case sur la carte. Quand vos actions sont utilisées, terminez la saison.</div>
+          <div class="actions">
+            <button class="btn" id="endSeason">Terminer la saison</button>
+            <button class="btn secondary" id="seeReport">📄 Mon bilan</button>
+            <button class="btn secondary" id="quit">Changer de paysage</button>
+          </div>
+          <div class="logbox"><h3>Ce qui s'est passé <span>(le plus récent en premier)</span></h3>
+          <div class="log" id="log" aria-live="polite"></div></div>
+        </aside>
+      </div>
+    </section>
+
+    <dialog id="dialog"><h3 id="dTitle"></h3><div id="dBody"></div><div class="choice" id="dChoices"></div></dialog>
+  </main>
+
+  <footer>
+    <p>Ground Truth fait partie de <a href="../">Restaurer les terres après la mine</a>, un projet personnel de Linda Angulo Lopez. Gratuit. Le jeu tourne dans votre navigateur ; seul votre meilleur score est enregistré, sur votre appareil.</p>
+  </footer>
+
+<script src="../../game/game.js"></script>
+  <a class="to-top" href="#top" aria-label="Retour en haut">↑ Haut</a>
+</body>
+</html>
