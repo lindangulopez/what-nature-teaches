@@ -80,6 +80,15 @@
     dialog { max-width: 32rem; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--text); padding: 1.4rem 1.5rem; }
     dialog::backdrop { background: rgba(0,0,0,0.45); }
     dialog h3 { margin-top: 0; }
+    dialog.report { max-width: 40rem; max-height: 90vh; overflow-y: auto; font-family: system-ui, sans-serif; font-size: 0.92rem; }
+    dialog.report #dBody h3 { margin: 1rem 0 0.3rem; font-size: 1rem; }
+    dialog.report ul { margin: 0.3rem 0; padding-left: 1.2rem; }
+    dialog.report .verdict { font-family: Georgia, serif; font-size: 1.1rem; }
+    .rtable { width: 100%; border-collapse: collapse; }
+    .rtable th, .rtable td { padding: 0.25rem 0.4rem; border-bottom: 1px solid var(--line); text-align: right; }
+    .rtable th[scope="row"], .rtable thead th:first-child { text-align: left; }
+    .rtable .ok { color: var(--accent); font-weight: 600; } .rtable .miss { color: #b5532b; font-weight: 600; }
+    ul.cols { columns: 2; }
     .choice { display: grid; gap: 0.5rem; margin-top: 1rem; }
     .choice .btn { text-align: left; }
     .note { font-size: 0.85rem; color: var(--muted); }
@@ -268,6 +277,8 @@ function newGame(region) {
         water: 55, trust: 50, know: 10, wealth: 20, points: 3, bonusNext: 0, noBuildUntil: 0,
         lastListen: -99, villagesHeard: new Set(), selected: null, log: [] };
   S.water = clamp(S.water - 3 * countTailingsByRiver());
+  S.played = {}; S.withConsent = 0; S.withoutConsent = 0; S.choices = [];
+  S.start = { land: landHealth(), water: S.water, trust: S.trust, know: S.know, wealth: S.wealth, tiles: tileCounts() };
   $("start").hidden = true; $("play").hidden = false;
   $("regionName").textContent = region.name;
   addLog(`${region.name}: twelve seasons begin. Listen before you act.`);
@@ -280,6 +291,9 @@ function neighbours(r, c) {
   const out = [];
   for (const [dr, dc] of [[-1,0],[1,0],[0,-1],[0,1]]) { const n = tile(r+dr, c+dc); if (n) out.push([r+dr, c+dc, n]); }
   return out;
+}
+function tileCounts() {
+  const n = {}; for (const row of S.grid) for (const x of row) n[x.t] = (n[x.t] || 0) + 1; return n;
 }
 function landHealth() {
   let sum = 0, max = 0;
@@ -324,6 +338,8 @@ function applyCard(card, r, c) {
   if (S.points < card.cost || !canApply(card, x, r, c)) return;
   S.points -= card.cost;
   const landMove = !["listen", "archive", "mound", "export", "stake", "trade"].includes(card.id);
+  S.played[card.id] = (S.played[card.id] || 0) + 1;
+  if (landMove) { if (consented()) S.withConsent++; else S.withoutConsent++; }
   if (landMove) {
     if (consented()) { S.trust = clamp(S.trust + 1); }
     else { S.trust = clamp(S.trust - 5); addLog("You acted on the land without asking. Trust falls."); }
@@ -443,7 +459,7 @@ function findTile(types) {
 function randomEvent() {
   const key = S.region.events[Math.floor(rnd() * S.region.events.length)];
   const ev = EVENTS[key]();
-  openDialog(ev.title, `<p>${ev.body}</p>`, ev.choices.map(ch => ({ label: ch.label, run: () => { ch.run(); render(); } })));
+  openDialog(ev.title, `<p>${ev.body}</p>`, ev.choices.map(ch => ({ label: ch.label, run: () => { S.choices.push({ season: S.season, title: ev.title, label: ch.label }); ch.run(); render(); } })));
 }
 
 /* ---------- End of game ---------- */
@@ -462,12 +478,55 @@ function finish() {
   else if (S.wealth >= 60 && S.trust < 40) verdict = "Rich, but for whom? Money came in, but people were not part of the decisions. Try community shares and listening first.";
   else if (S.trust >= 60) verdict = "A strong community, a land still healing. The trust you built is the base for the next twelve seasons.";
   else verdict = "Still a wounded place. Try listening first, and let nature's strategies work together.";
-  openDialog("Twelve seasons later", `
-    <p><strong>Score: ${total}</strong> (best here: ${best})</p>
-    <p>Land health ${land} · Clean water ${S.water} · Trust ${S.trust} · Shared knowledge ${S.know} · Local wealth ${S.wealth}</p>
-    <p>${verdict}</p>`,
+  openDialog("Twelve seasons later: your report", reportHtml(land, total, best, verdict),
     [{ label: "Play this landscape again", run: () => newGame(S.region) },
      { label: "Try another landscape", run: showStart }]);
+  $("dialog").classList.add("report");
+  $("dialog").scrollTop = 0; $("dTitle").scrollIntoView({ block: "start" });
+  const copy = $("copyReport");
+  if (copy) copy.onclick = () => {
+    const text = $("dBody").innerText;
+    (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(
+      () => { copy.textContent = "Copied"; }, () => { copy.textContent = "Select the text to copy it"; });
+  };
+}
+
+function reportHtml(land, total, best, verdict) {
+  const st = S.start, end = tileCounts();
+  const rows = [
+    ["Land health", st.land, land, 55], ["Clean water", st.water, S.water, 40],
+    ["Community trust", st.trust, S.trust, 60], ["Shared knowledge", st.know, S.know, null],
+    ["Local wealth", st.wealth, S.wealth, 50]];
+  const table = rows.map(([name, a, b, goal]) => {
+    const diff = b - a, sign = diff > 0 ? "+" : "";
+    const mark = goal === null ? "" : (b >= goal ? `<span class="ok">✓ ${goal}</span>` : `<span class="miss">✗ ${goal}</span>`);
+    return `<tr><th scope="row">${name}</th><td>${a}</td><td><strong>${b}</strong></td><td>${sign}${diff}</td><td>${mark}</td></tr>`;
+  }).join("");
+  const landRows = [["P", "Open pit"], ["T", "Tailings"], ["B", "Bare ground"], ["S", "Stabilised soil"], ["W", "Wetland"], ["L", "Local processing plant"]]
+    .map(([t, name]) => [name, st.tiles[t] || 0, end[t] || 0])
+    .concat([["Young bush and bushveld", (st.tiles.Y || 0) + (st.tiles.F || 0), (end.Y || 0) + (end.F || 0)]])
+    .filter(([, a, b]) => a || b)
+    .map(([name, a, b]) => `<li>${name}: ${a} → <strong>${b}</strong> ${b === 1 ? "square" : "squares"}</li>`).join("");
+  const plays = CARDS.filter(k => S.played[k.id]).sort((a, b) => S.played[b.id] - S.played[a.id])
+    .map(k => `<li>${k.name} ×${S.played[k.id]}</li>`).join("") || "<li>No strategies played.</li>";
+  const moves = S.withConsent + S.withoutConsent;
+  const consent = moves ? `${S.withConsent} of your ${moves} changes to the land had the community's consent.` : "You made no changes to the land.";
+  const choices = S.choices.length ? `<h3>Your choices</h3><ul>${S.choices.map(c => `<li>Season ${c.season}, ${c.title}: ${c.label}</li>`).join("")}</ul>` : "";
+  const tips = [];
+  if (land < 55) tips.push("Heal more land: pioneer grasses on tailings, then nurse plants, and a fungal network to spread growth.");
+  if (S.water < 40) tips.push("Clean the water: turn a pit or river square into a wetland, early, before the rains.");
+  if (S.trust < 60) tips.push("Listen first, and every other season: changes made with consent build trust, changes without it cost trust.");
+  if (S.wealth < 50) tips.push("Keep the value at home: build local processing next to a village, give the community a share, then trade across Africa.");
+  if (S.know < 30) tips.push("Share knowledge: meetings and an open archive unlock the elders' local knowledge at 30.");
+  const next = tips.length ? `<h3>Next time</h3><ul>${tips.map(t => `<li>${t}</li>`).join("")}</ul>` : "<h3>Next time</h3><p>You met every goal. Try another landscape and see if it still works there.</p>";
+  return `<p class="verdict">${verdict}</p>
+    <p><strong>Score: ${total}</strong> out of 100, the average of the five measures (your best here: ${best}).</p>
+    <h3>Where you started, and where you ended</h3>
+    <table class="rtable"><thead><tr><th></th><th>Start</th><th>End</th><th>Change</th><th>Goal</th></tr></thead><tbody>${table}</tbody></table>
+    <h3>The land</h3><ul>${landRows}</ul>
+    <h3>What you did</h3><p>${consent}</p><ul class="cols">${plays}</ul>
+    ${choices}${next}
+    <p><button type="button" class="btn secondary" id="copyReport">Copy the report</button></p>`;
 }
 
 /* ---------- Rendering ---------- */
@@ -533,6 +592,7 @@ function addLog(text) { S.log.push({ season: S.season, text }); }
 /* ---------- Dialog ---------- */
 function openDialog(title, html, choices) {
   const d = $("dialog");
+  d.classList.remove("report");
   $("dTitle").textContent = title; $("dBody").innerHTML = html;
   const box = $("dChoices"); box.innerHTML = "";
   choices.forEach((ch, i) => {
