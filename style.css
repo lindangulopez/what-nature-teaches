@@ -213,3 +213,16 @@ table.fees td:last-child { white-space: nowrap; font-weight: 600; }
 @media (max-width: 34rem) { table.fees td:last-child { white-space: normal; } }
 
 #offer h3#fees { margin-top: 2rem; }
+
+/* About page: place cards, as on the personal knowledge base home page */
+.tagline { font-size: 1.15rem; color: var(--accent); font-weight: 600; margin: 0 0 1rem; }
+.destinations { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; margin: 1.5rem 0 .4rem; }
+.destinations a.dest { position: relative; display: block; border-radius: 14px; overflow: hidden; aspect-ratio: 3 / 4; color: #fff; text-decoration: none; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+.destinations img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.destinations a.dest:hover img, .destinations a.dest:focus-visible img { transform: scale(1.06); }
+.destinations a.dest::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.72) 0%, rgba(0,0,0,.15) 45%, rgba(0,0,0,0) 70%); }
+.dest-label { position: absolute; left: 1rem; right: 1rem; bottom: .9rem; z-index: 1; font-size: 1.35rem; font-weight: 700; line-height: 1.15; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+.dest-label small { display: block; font-size: .62rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; opacity: .9; margin-bottom: .2rem; }
+p.credits { font-size: .75rem; color: var(--muted); margin: .2rem 0 1rem; }
+@media (max-width: 52em) { .destinations { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 36em) { .dest-label { font-size: 1.1rem; left: .7rem; bottom: .7rem; } }
