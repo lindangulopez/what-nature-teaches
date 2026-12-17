@@ -4,7 +4,9 @@ Mine rehabilitation with nature and with the people who live on the land: Enviro
 
 Static site for GitHub Pages: plain HTML and CSS, no build step.
 
-- `index.html`: services and fees, the game, the free talks, summer camp, about, sign-up
+- `index.html`: short home page: the offers (links to their pages), one-to-one fees, short notes on the talks, summer camp and about, sign-up
+- `talks/`, `fr/conferences/`: the three free talks, with two maps
+- `about/`, `fr/a-propos/`: the full biography
 - `privacy.html`: privacy note for the sign-up form
 - `style.css`: styles (light and dark)
 - `emp/index.html` and `fr/pge/index.html`: Environmental Management Plans with GeoAI, offers and fees (EN, FR)
