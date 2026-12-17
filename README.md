@@ -4,7 +4,7 @@ Mine rehabilitation with nature and with the people who live on the land: Enviro
 
 Static site for GitHub Pages: plain HTML and CSS, no build step.
 
-- `index.html`: short home page: the offers (links to their pages), a fees table (one-to-one fees and the main fees of each offer), short notes on the talks, summer camp and about, sign-up
+- `index.html`: short home page: the offers (links to their pages), a fees table (one-to-one fees and the main fees of each offer), a Special offers card (talks, summer camp), sign-up
 - `talks/`, `fr/conferences/`: the three free talks, with two maps
 - `summer-camp/`, `fr/stage-ete/`: the Fontainebleau summer camp, summer 2027
 - `about/`, `fr/a-propos/`: intro and place cards from the personal knowledge base home page (photos credited on the page), the full biography, links back to https://lindangulopez.github.io/personal_knowledge_base/
