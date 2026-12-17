@@ -8,6 +8,7 @@ Static site for GitHub Pages: plain HTML and CSS, no build step.
 - `privacy.html`: privacy note for the sign-up form
 - `style.css`: styles (light and dark)
 - `emp/index.html` and `fr/pge/index.html`: Environmental Management Plans with GeoAI, offers and fees (EN, FR)
+- `restoration/`, `value-chains/`, `ground-truth-session/`, `decolonising-technology/` and their French versions under `fr/` (`restauration/`, `chaines-de-valeur/`, `seance-ground-truth/`, `decoloniser-la-technologie/`): one page per offer, with fees
 - `game/index.html`: Ground Truth, a strategy game (restoration, consent, local value chains); plain JavaScript, no build
 
 ## Publish
