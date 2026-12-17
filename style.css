@@ -211,3 +211,5 @@ table.fees th, table.fees td { text-align: left; vertical-align: top; padding: 0
 table.fees th { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.85rem; color: var(--muted); }
 table.fees td:last-child { white-space: nowrap; font-weight: 600; }
 @media (max-width: 34rem) { table.fees td:last-child { white-space: normal; } }
+
+#offer h3#fees { margin-top: 2rem; }
