@@ -205,3 +205,9 @@ footer {
 footer p { max-width: var(--max); margin: 0.3rem auto; }
 
 .lang { font-weight: 600; border: 1px solid var(--line); border-radius: 4px; padding: 0 0.4rem; }
+
+table.fees { width: 100%; border-collapse: collapse; font-size: 0.95rem; margin: 1rem 0; }
+table.fees th, table.fees td { text-align: left; vertical-align: top; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); }
+table.fees th { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.85rem; color: var(--muted); }
+table.fees td:last-child { white-space: nowrap; font-weight: 600; }
+@media (max-width: 34rem) { table.fees td:last-child { white-space: normal; } }

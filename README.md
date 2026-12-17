@@ -7,6 +7,7 @@ Static site for GitHub Pages: plain HTML and CSS, no build step.
 - `index.html`: services and fees, the game, the free talks, summer camp, about, sign-up
 - `privacy.html`: privacy note for the sign-up form
 - `style.css`: styles (light and dark)
+- `emp/index.html` and `fr/pge/index.html`: Environmental Management Plans with GeoAI, offers and fees (EN, FR)
 - `game/index.html`: Ground Truth, a strategy game (restoration, consent, local value chains); plain JavaScript, no build
 
 ## Publish
