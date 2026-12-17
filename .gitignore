@@ -6,3 +6,6 @@ video/
 *.m4a
 !media/
 !media/*.mp4
+
+# Private business playbook, never published
+playbook/
