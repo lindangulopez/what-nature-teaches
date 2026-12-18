@@ -14,6 +14,7 @@
     <nav aria-label="Main">
       <a class="brand" href="../">Restoring land after mining</a>
       <a href="#offer">What you get</a>
+      <a href="#method">How I check</a>
       <a href="#pilot">Start small</a>
       <a href="#limits">Limits</a>
       <a href="#fees">Fees</a>
@@ -31,6 +32,16 @@
       <p class="small">One hour, €50, deducted from any package you book within three months.</p>
     </section>
 
+    <section id="who">
+      <h2>Who it is for</h2>
+      <p>Today the record is often a field walk once a year, or a drone survey that costs too much to repeat, and the closure file is pieced together from memory. Three groups have a stake in doing better:</p>
+      <ul>
+        <li><strong>Who uses it:</strong> the environment officer on site, or the consultant writing the plan.</li>
+        <li><strong>Who pays:</strong> the mining company, the quarry operator, or the consultancy that holds the contract.</li>
+        <li><strong>Who gains:</strong> the people who live next to the site and will live with the land after closure. They are consulted before a map of their land is used, and any map they draw stays theirs.</li>
+      </ul>
+    </section>
+
     <section id="offer">
       <h2>What you get</h2>
       <video id="video" class="promo" controls preload="metadata" poster="../media/emp-poster.jpg">
@@ -39,7 +50,7 @@
         Your browser cannot play this video. <a href="../media/emp.mp4">Download it</a>.
       </video>
       <p class="small">An Environmental Management Plan, checked from space: a demonstration on public data for a Bushveld open-pit mine next to Pilanesberg National Park, 2019 to 2026. Narration in Linda's voice, partly generated with AI. Contains modified Copernicus Sentinel-2 data (2019, 2026); © OpenStreetMap contributors, ODbL. Photo: zebras in Pilanesberg National Park, South African Tourism, CC BY 2.0.</p>
-      <p>You do not buy satellite images or vegetation indices. You get answers to the questions your plan, your auditor and your closure file ask, in a form your team can use on Monday morning: a short brief, a table and maps you can open without GIS software.</p>
+      <p>You do not buy satellite images or vegetation indices. You get answers to the questions your plan, your auditor and your closure file ask, in a form your team can use on Monday morning: a one-page PDF note, a spreadsheet, and map layers (KML and GeoPackage) that open in Google Earth or QGIS and work offline. Urgent flags can also come by phone or WhatsApp, if you prefer.</p>
       <div class="talks">
         <article class="talk">
           <div class="num">Before the land changes</div>
@@ -75,6 +86,17 @@
       </div>
     </section>
 
+    <section id="method">
+      <h2>How I check, and what GeoAI means here</h2>
+      <ul>
+        <li><strong>Data:</strong> free Copernicus Sentinel-2 images, and Sentinel-1 radar when cloud blocks them. No image licences to pay for.</li>
+        <li><strong>The GeoAI part:</strong> each 10 m pixel is classified automatically, image by image, as bare or disturbed ground, or as vegetation, and the change between dates is measured in hectares. I read every result before it leaves: the maps, the thresholds and each flag.</li>
+        <li><strong>Field checks:</strong> a sample of flags is checked on the ground, with geotagged photos collected offline (for example with QField). Each note says how many flags the field checks confirmed.</li>
+        <li><strong>How sure each flag is:</strong> "confirmed in two images", "likely", or "uncertain (cloud)".</li>
+        <li><strong>Timing:</strong> the Footprint Watch note arrives by the 10th working day of each month; urgent flags within 5 working days of a clear image; after the scoping call, I answer your questions within three days to two weeks.</li>
+      </ul>
+    </section>
+
     <section id="pilot">
       <h2>Start small: one site, eight weeks</h2>
       <p>Before any yearly contract, we test the work on one site. A pilot is an experiment with an end date.</p>
@@ -95,6 +117,7 @@
         <li>I cannot guarantee that an authority approves a plan or releases a guarantee.</li>
         <li>Ground-motion screening is not a safety assessment of a slope or a tailings dam. A flag is a reason for a geotechnical check, not a verdict.</li>
         <li>A note shows change against the boundary you give me. It is not a legal finding that a permit was breached.</li>
+        <li>A flag is a reason to look, not an accusation. I ask that no flag be used against a person or a community without a field check and a chance for them to answer.</li>
       </ul>
     </section>
 
@@ -119,9 +142,9 @@
 
     <section id="why">
       <h2>Why me</h2>
-      <p>From 1997 to 2002, at South Africa's Department of Minerals and Energy, I oversaw the environmental side of the Palabora copper mine and of mines in the Bushveld platinum complex, including post-mining land restoration and the tenders for rehabilitating derelict mines. I have read plans from the regulator's side of the table.</p>
-      <p>Since then I have worked as a research engineer in databases and web development, and in 2025 I mentored entrepreneurs in Nigeria and Jamaica as a satellite data expert in the Innovate with EU Space Data programme. My research is in functional ecology.</p>
-      <p>See also: <a href="../game/">Ground Truth, the game</a>, and the <a href="../#book">other ways to work with me</a>.</p>
+      <p>I am a functional ecologist. From 1997 to 2002, at South Africa's Department of Minerals and Energy, I oversaw the environmental side of the Palabora copper mine and of mines in the Bushveld platinum complex, including post-mining land restoration and the tenders for rehabilitating derelict mines. I have read plans from the regulator's side of the table.</p>
+      <p>Since then I have worked as a research engineer in databases and web development, and in 2025 I mentored entrepreneurs in Nigeria and Jamaica as a satellite data expert in the Innovate with EU Space Data programme.</p>
+      <p>See also: <a href="../game/">Ground Truth, the game</a>; a <a href="../ground-truth-session/">Ground Truth session</a>, where your team plays together and discusses the choices with me; <a href="../value-chains/">fair value chains</a>; and the <a href="../#book">other ways to work with me</a>.</p>
     </section>
   </main>
 

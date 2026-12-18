@@ -14,6 +14,7 @@
     <nav aria-label="Menu principal">
       <a class="brand" href="../">Restaurer les terres après la mine</a>
       <a href="#offer">Ce que vous recevez</a>
+      <a href="#method">Ma méthode</a>
       <a href="#pilot">Commencer petit</a>
       <a href="#limits">Limites</a>
       <a href="#fees">Tarifs</a>
@@ -31,6 +32,16 @@
       <p class="small">Une heure, 50 €, déduits de toute prestation réservée dans les trois mois.</p>
     </section>
 
+    <section id="who">
+      <h2>Pour qui</h2>
+      <p>Aujourd'hui, le suivi repose souvent sur une visite de terrain par an, ou sur un relevé par drone trop coûteux pour être renouvelé, et le dossier de fermeture se reconstitue de mémoire. Trois groupes ont intérêt à mieux faire :</p>
+      <ul>
+        <li><strong>Qui l'utilise :</strong> le responsable environnement du site, ou le bureau d'études qui rédige le plan.</li>
+        <li><strong>Qui paie :</strong> l'exploitant de la mine ou de la carrière, ou le bureau d'études qui porte le contrat.</li>
+        <li><strong>Qui en bénéficie :</strong> les habitants qui vivent à côté du site et vivront avec ces terres après la fermeture. Ils sont consultés avant qu'une carte de leurs terres soit utilisée, et toute carte qu'ils dessinent leur appartient.</li>
+      </ul>
+    </section>
+
     <section id="offer">
       <h2>Ce que vous recevez</h2>
       <video id="video" class="promo" controls preload="metadata" poster="../../media/emp-poster.jpg">
@@ -39,7 +50,7 @@
         Votre navigateur ne peut pas lire cette vidéo. <a href="../../media/emp.mp4">Téléchargez-la</a>.
       </video>
       <p class="small">En anglais, avec sous-titres anglais. Un plan de gestion environnementale vérifié depuis l'espace : une démonstration sur données publiques pour une mine à ciel ouvert du Bushveld, à côté du parc national de Pilanesberg, de 2019 à 2026. Narration avec la voix de Linda, en partie générée par IA. Contient des données Copernicus Sentinel-2 modifiées (2019, 2026) ; © les contributeurs d'OpenStreetMap, ODbL. Photo : zèbres du parc national de Pilanesberg, South African Tourism, CC BY 2.0.</p>
-      <p>Vous n'achetez pas des images satellitaires ni des indices de végétation. Vous recevez des réponses aux questions que posent votre plan, votre auditeur et votre dossier de fermeture, sous une forme que votre équipe peut utiliser dès le lundi matin : une note courte, un tableau et des cartes qui s'ouvrent sans logiciel SIG.</p>
+      <p>Vous n'achetez pas des images satellitaires ni des indices de végétation. Vous recevez des réponses aux questions que posent votre plan, votre auditeur et votre dossier de fermeture, sous une forme que votre équipe peut utiliser dès le lundi matin : une note PDF d'une page, un tableur, et des couches cartographiques (KML et GeoPackage) qui s'ouvrent dans Google Earth ou QGIS et fonctionnent hors ligne. Les alertes urgentes peuvent aussi arriver par téléphone ou par WhatsApp, si vous préférez.</p>
       <div class="talks">
         <article class="talk">
           <div class="num">Avant que le terrain change</div>
@@ -75,6 +86,17 @@
       </div>
     </section>
 
+    <section id="method">
+      <h2>Ma méthode, et ce que veut dire GeoAI ici</h2>
+      <ul>
+        <li><strong>Données :</strong> les images gratuites Copernicus Sentinel-2, et le radar Sentinel-1 quand les nuages les masquent. Aucune licence d'images à payer.</li>
+        <li><strong>La part de GeoAI :</strong> chaque pixel de 10 m est classé automatiquement, image par image, en sol nu ou perturbé, ou en végétation, et le changement entre deux dates est mesuré en hectares. Je relis chaque résultat avant qu'il parte : les cartes, les seuils et chaque alerte.</li>
+        <li><strong>Vérifications de terrain :</strong> un échantillon d'alertes est vérifié sur le terrain, avec des photos géolocalisées prises hors ligne (par exemple avec QField). Chaque note indique combien d'alertes les relevés de terrain ont confirmées.</li>
+        <li><strong>Degré de certitude de chaque alerte :</strong> « confirmée sur deux images », « probable » ou « incertaine (nuages) ».</li>
+        <li><strong>Délais :</strong> la note de veille d'emprise arrive au plus tard le 10e jour ouvré de chaque mois ; les alertes urgentes sous 5 jours ouvrés après une image nette ; après l'appel de cadrage, je réponds à vos questions sous trois jours à deux semaines.</li>
+      </ul>
+    </section>
+
     <section id="pilot">
       <h2>Commencer petit : un site, huit semaines</h2>
       <p>Avant tout contrat annuel, nous testons le travail sur un site. Un pilote est une expérience avec une date de fin.</p>
@@ -95,6 +117,7 @@
         <li>Je ne peux pas garantir qu'une autorité approuve un plan ou libère une garantie financière.</li>
         <li>Le repérage des mouvements de terrain n'est pas une évaluation de la sécurité d'un talus ou d'une digue à résidus. Une alerte justifie une vérification géotechnique, ce n'est pas un verdict.</li>
         <li>Une note montre les changements par rapport au périmètre que vous me fournissez. Ce n'est pas un constat juridique d'infraction à une autorisation.</li>
+        <li>Une alerte est une raison d'aller voir, pas une accusation. Je demande qu'aucune alerte ne soit utilisée contre une personne ou une communauté sans vérification de terrain et sans qu'elle puisse répondre.</li>
       </ul>
     </section>
 
@@ -119,9 +142,9 @@
 
     <section id="why">
       <h2>Pourquoi moi</h2>
-      <p>De 1997 à 2002, au ministère sud-africain des Minéraux et de l'Énergie, j'ai supervisé le volet environnemental de la mine de cuivre de Palabora et de mines du complexe platinifère du Bushveld, y compris la restauration des terres après exploitation et les appels d'offres pour réhabiliter des mines abandonnées. J'ai lu des plans du côté de l'autorité de contrôle.</p>
-      <p>Depuis, j'ai travaillé comme ingénieure de recherche en bases de données et en développement web, et en 2025 j'ai accompagné des entrepreneurs au Nigeria et en Jamaïque comme experte en données satellitaires dans le programme Innovate with EU Space Data. Mes recherches portent sur l'écologie fonctionnelle.</p>
-      <p>Voir aussi : <a href="../jeu/">Ground Truth, le jeu</a>, et les <a href="../#book">autres façons de travailler avec moi</a>.</p>
+      <p>Je suis écologue fonctionnelle. De 1997 à 2002, au ministère sud-africain des Minéraux et de l'Énergie, j'ai supervisé le volet environnemental de la mine de cuivre de Palabora et de mines du complexe platinifère du Bushveld, y compris la restauration des terres après exploitation et les appels d'offres pour réhabiliter des mines abandonnées. J'ai lu des plans du côté de l'autorité de contrôle.</p>
+      <p>Depuis, j'ai travaillé comme ingénieure de recherche en bases de données et en développement web, et en 2025 j'ai accompagné des entrepreneurs au Nigeria et en Jamaïque comme experte en données satellitaires dans le programme Innovate with EU Space Data.</p>
+      <p>Voir aussi : <a href="../jeu/">Ground Truth, le jeu</a> ; une <a href="../seance-ground-truth/">séance Ground Truth</a>, où votre équipe joue ensemble puis discute des choix avec moi ; les <a href="../chaines-de-valeur/">chaînes de valeur équitables</a> ; et les <a href="../#book">autres façons de travailler avec moi</a>.</p>
     </section>
   </main>
 

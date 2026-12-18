@@ -26,6 +26,14 @@ One Survey123 form, https://arcg.is/ej8ba1, does both. Fields: what the person w
 
 Both buttons (sign-up and booking) link to the Survey123 form at https://arcg.is/ej8ba1.
 
+## Shared links: do not change
+
+These addresses are in LinkedIn posts and other shared material. Do not rename, move or remove them, and do not reuse their anchors for something else:
+
+- `/ground-truth-session/` (the video stays at the top, `#video`), `/game/`, `/#book` (the "Work with me" section of the home page)
+- `/emp/`, `/fr/pge/` and their anchors (`#offer`, `#video`, `#pilot`, `#limits`, `#fees`, `#why`), and the other offer pages with their `fr/` twins
+- `media/emp.mp4`, the form https://arcg.is/ej8ba1, https://github.com/lindangulopez/footprint-watch-demo
+
 ## Later
 
 When a talk is out, change its status label to a link to the video.
