@@ -1,0 +1,6 @@
+Videos, captions and poster images in this folder, and the narration and voice in them:
+Copyright (c) 2026 Linda Angulo Lopez. All rights reserved. The MIT licence of the code does not cover this folder.
+
+You may link to them. Ask before you copy, edit or publish them elsewhere, or use the voice in any way, including to train or clone a voice.
+
+Photos, maps and satellite data by other people keep their own licences: see README.md.

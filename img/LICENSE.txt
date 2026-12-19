@@ -1,0 +1,9 @@
+By Linda Angulo Lopez, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/):
+fair-value-chains.jpg, ground-truth-game.jpg, reading-the-living-ground.jpg, sa-mines.png, who-reads-the-ground.jpg
+Map data in them by other people: see README.md.
+
+Photos by other people, under their own licences:
+paris.jpg: Yann Caradec, CC BY-SA 2.0
+fontainebleau-forest.jpg: Thesupermat, CC BY-SA 3.0
+south-coast-sea.jpg: Bernard Dupont, CC BY-SA 2.0
+savanna-zebras.jpg: South African Tourism, CC BY 2.0

@@ -51,7 +51,15 @@ When a talk is out, change its status label to a link to the video.
 
 ## Licence and metadata
 
-MIT, see `LICENSE`. `codemeta.json` describes the software (CodeMeta 4.0).
+Copyright (c) 2026 Linda Angulo Lopez. From 19 December 2026, three sets of terms apply:
+
+| What | Terms |
+|---|---|
+| Code: HTML, CSS, JavaScript and Python, including the game, the Tender Desk app and the translation scripts | [MIT](LICENSE) |
+| Texts in all languages, the maps and game board in `img/`, and `tender-desk/example-tender.pdf` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Linda Angulo Lopez and a link to the site |
+| Videos, their captions and poster images in `media/`, and the narration and voice in them | All rights reserved. You may link to them. Ask before you copy, edit or publish them elsewhere, or use the voice in any way, including to train or clone a voice |
+
+`codemeta.json` describes the software (CodeMeta 4.0).
 
 These parts are by other people and keep their own licences:
 
