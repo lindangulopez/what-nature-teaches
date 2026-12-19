@@ -84,6 +84,7 @@
 ["Communities and land", "Communautés et foncier", "Jamii na ardhi", "Imiphakathi nomhlaba"],
 ["Registrations and tax for bidders", "Inscriptions et impôts des candidats", "Usajili na kodi kwa wazabuni", "Ukubhaliswa nentela yabafaka amathenda"],
 ["Added.", "Ajouté.", "Imeongezwa.", "Kwengeziwe."],
+["Watch or share it on YouTube", "La voir ou la partager sur YouTube", "Itazame au ishiriki kwenye YouTube", "Yibuke noma wabelane ngayo ku-YouTube"],
 ["Try with an example tender", "Essayer avec un exemple", "Jaribu kwa zabuni ya mfano", "Zama ngethenda eyisibonelo"],
 ["A mine, a buyer and a tender that do not exist.", "Une mine, un acheteur et un appel d'offres qui n'existent pas.", "Mgodi, mnunuzi na zabuni ambavyo havipo.", "Imayini, umthengi nethenda okungekho ngempela."],
 ["Download the PDF", "Télécharger le PDF", "Pakua PDF", "Landa i-PDF"],
