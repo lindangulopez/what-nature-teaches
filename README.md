@@ -2,7 +2,7 @@
 
 Mine rehabilitation with nature and with the people who live on the land: Environmental Management Plans, talks, trainings and one-to-one support by Linda Angulo Lopez, functional ecologist.
 
-Static site for GitHub Pages: plain HTML and CSS, no build step.
+Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Swahili and isiZulu pages are generated (see Translations).
 
 - `index.html`: short home page: the offers (links to their pages), a fees table (one-to-one fees and the main fees of each offer), a Special offers card (talks, summer camp), sign-up
 - `talks/`, `fr/conferences/`: the three free talks, with two maps
@@ -13,6 +13,17 @@ Static site for GitHub Pages: plain HTML and CSS, no build step.
 - `emp/index.html` and `fr/pge/index.html`: Environmental Management Plans with GeoAI, offers and fees (EN, FR)
 - `restoration/`, `value-chains/`, `ground-truth-session/`, `decolonising-technology/` and their French versions under `fr/` (`restauration/`, `chaines-de-valeur/`, `seance-ground-truth/`, `decoloniser-la-technologie/`): one page per offer, with fees
 - `game/index.html`: Ground Truth, a strategy game (restoration, consent, local value chains); plain JavaScript, no build
+- `tender-desk/`: Tender Desk, a free app for answering mine rehabilitation tenders in Africa. It runs in the browser, with menus in English, French, Swahili and isiZulu, and keeps the work on the person's device. After a change, raise the `?v=` number in its `index.html`
+- `sw/`, `zu/`: the site in Swahili and isiZulu, generated: do not edit by hand
+
+## Translations
+
+The Swahili and isiZulu pages are built from the English pages and the texts in `i18n/sw.txt` and `i18n/zu.txt`. After editing an English page:
+
+1. `python3 i18n/build.py list` shows the texts that still need a translation.
+2. Add them to the two files, then run `python3 i18n/build.py`.
+
+The game's texts are in `game/text.js`, the app's in `tender-desk/text.js`. The Swahili and isiZulu were written with AI and still need a check by a fluent speaker. French pages in `fr/` are edited by hand. Videos stay in English.
 
 ## Publish
 
