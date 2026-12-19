@@ -228,7 +228,7 @@ const FR = {
   "Your best score: {n}": "Votre meilleur score : {n}"
 };
 function tr(s, vars) {
-  let out = (LANG === "fr" && FR[s]) || s;
+  let out = (LANG === "fr" && FR[s]) || (typeof GAME_TEXT !== "undefined" && GAME_TEXT[LANG] && GAME_TEXT[LANG][s]) || s;
   if (vars) for (const k in vars) out = out.split("{" + k + "}").join(vars[k]);
   return out;
 }
@@ -588,7 +588,7 @@ function reportHtml(land, total, best, final) {
   if (S.know < 30) tips.push(tr("Share knowledge: meetings and an open archive unlock the elders' local knowledge at 30."));
   const nextTitle = final ? tr("Next time") : tr("For the seasons left");
   const next = tips.length ? `<h3>${nextTitle}</h3><ul>${tips.map(t => `<li>${t}</li>`).join("")}</ul>` : `<h3>${nextTitle}</h3><p>${tr("You met every goal. Try another landscape and see if it still works there.")}</p>`;
-  const today = new Date().toLocaleDateString(LANG === "fr" ? "fr-FR" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+  const today = new Date().toLocaleDateString(({ fr: "fr-FR", sw: "sw", zu: "zu" })[LANG] || "en-GB", { day: "numeric", month: "long", year: "numeric" });
   const afterLabel = final ? tr("After 12 seasons") : tr("Now, season {n}", { n: S.season });
   const verdict = final ? `<p class="verdict">${verdictFor(land)}</p>` : "";
   const bestTxt = final || best ? tr(" out of 100, the average of the five measures (your best here: {b}).", { b: Math.max(best, final ? total : 0) || "–" }) : tr(" out of 100, the average of the five measures.");
@@ -605,7 +605,7 @@ function reportHtml(land, total, best, final) {
     <h3>${tr("The land")}</h3><ul>${landRows}</ul>
     <h3>${tr("What you did")}</h3><p>${consent}</p><ul class="cols">${plays}</ul>
     ${choices}${next}
-    <p class="print-only small">${tr("Ground Truth, a free game by Linda Angulo Lopez:")} https://lindangulopez.github.io/what-nature-teaches/${LANG === "fr" ? "fr/jeu/" : "game/"}</p>
+    <p class="print-only small">${tr("Ground Truth, a free game by Linda Angulo Lopez:")} https://lindangulopez.github.io/what-nature-teaches/${({ fr: "fr/jeu/", sw: "sw/game/", zu: "zu/game/" })[LANG] || "game/"}</p>
     <p class="report-tools"><button type="button" class="btn" id="pdfReport">${tr("Save as PDF")}</button> <button type="button" class="btn secondary" id="copyReport">${tr("Copy the report")}</button></p>`;
 }
 

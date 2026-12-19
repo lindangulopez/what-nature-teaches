@@ -1,0 +1,766 @@
+#5c6aae95
+Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini
+#506849ca
+Uma imayini ivalwa, ubani owelapha umhlaba? Futhi ubani onqumayo?
+#da2479d2
+Bhukha iseshini noLinda Angulo Lopez, isazi se-ikholoji yokusebenza: Izinhlelo Zokuphathwa Kwemvelo nge-GeoAI, ukuvuselela nemiphakathi, uchungechunge lwenani olunobulungiswa, izinkulumo nokuqeqeshwa. Ku-inthanethi noma ubuso nobuso, ngesiNgisi noma ngesiFulentshi.
+#01d1815f
+<1>Bhukha iseshini</1> <2>Bona izinsizakalo nezindleko</2>
+#b4772809
+Qala ngengxoxo yokuqala yehora elilodwa, €50.
+#889ef3f6
+I-Pilanesberg National Park, eNingizimu Afrika. Isithombe: South African Tourism, CC BY 2.0.
+#ba1bc45c
+Sebenza nami
+#c253a7d8
+Kusukela ngo-1997 kuya ku-2002 ngengamele ezemvelo ezimayini zethusi neplatinamu eNingizimu Afrika, okuhlanganisa ukuvuselelwa komhlaba ngemva kokumbiwa. Ngisiza izinkampani zezimayini, abeluleki, izikhungo zomphakathi nemiphakathi ukuvuselela umhlaba owambiwa, ngokusebenzisana nemvelo nabantu abahlala kuwo.
+#db88b43e
+Izinsizakalo nezindleko
+#3898b9aa
+Insizakalo
+#c6e89c9c
+Inani
+#9663448c
+<1>Ingxoxo yokuqala yababili</1><2>Ihora elilodwa. Sibheka iphrojekthi yakho sivumelane ngohlelo lobuchwepheshe.</2>
+#cf41e636
+<1>Ukulandelela kwababili</1><2>Amaseshini angu-3 noma angu-5 emizuzu engu-45, ukusuka ohlelweni lobuchwepheshe kuya ekwenzeni.</2>
+#be1a0e5f
+€150 ngamaseshini angu-3, €240 ngangu-5
+#754fbe7b
+<1><2>Izinhlelo Zokuphathwa Kwemvelo nge-GeoAI</2></1><3>Ngiyazibhala futhi ngizibuyekeze, zezimayini namanye amaphrojekthi aguqula umhlaba, ngedatha yesathelayithi yesimo sokuqala nokuqapha ukuvuselelwa. Ukubuyekezwa kohlelo; umbiko wesimo sokuqala ngendawo ngayinye; uhlolo lwamasonto ayisishiyagalombili endaweni eyodwa. I-Tender Desk: ukuhlola ukuthi ulifake yini noma uliyeke ithenda lokuvuselela imayini.</3>
+#9ac337fd
+kusukela ku-€1,200; kusukela ku-€1,500; €2,500; €300
+#bb460e4e
+<1><2>Ukuvuselela umhlaba ngemva kokumbiwa, nemiphakathi</2></1><3>Amasu emvelo omhlaba owonakele, nokuvuselela okungokwabantu. Iwekshophu yokuvuselela; ukuhlela ndawonye izinsuku ezintathu.</3>
+#03c7d1c4
+€1,000 ngosuku; €3,000
+#8ee164aa
+<1><2>Uchungechunge lwenani olunobulungiswa</2></1><3>Indlela izifunda zezimayini nezinkampani namazwe athenga izinsimbi zazo ezingazuza ngayo ndawonye. Iseshini noma inkulumo, kufika emahoreni angu-4; umbiko wesifunda.</3>
+#d650b635
+€120 ngehora; kusukela ku-€3,000
+#33269a05
+<1><2>Iseshini ye-Ground Truth</2></1><3>Ithimba lakho lidlala umdlalo ndawonye, bese sixoxa ngezinqumo. Ukudlala nengxoxo, amahora angu-2.5; inkulumo, ukudlala nengxoxo, uhhafu wosuku.</3>
+#5a53569c
+<1><2>Ukususa ubukoloni kubuchwepheshe</2></1><3>Ingqalasizinda yethu yedijithali igcina ulwazi lukabani, ubani ofunda umhlaba, nokuthi yini esingayakha esikhundleni salokho. Inkulumo, ihora elilodwa; iwekshophu, uhhafu wosuku.</3>
+#acc529a0
+€120 (mahhala emaqenjini omphakathi nabafundi); €480
+#c9113364
+Amaseshini amaqembu namawekshophu angawabantu abangu-5 kuya ku-10. Ikhasi lensizakalo ngayinye linemininingwane nohlu olugcwele lwezindleko. Ngitshele ngephrojekthi yakho noma ngeqembu lakho, ngizophendula ngesiphakamiso.
+#ed53c21e
+<1>Cela ingxoxo yokuqala, inkulumo noma ukuqeqeshwa</1>
+#9ff20156
+Okukhethekile
+#d01a3d0d
+Izinkulumo zamahhala, ngo-Ephreli kuya kuJuni 2027
+#60aee9a6
+Izinkulumo ezintathu ezimfushane, ngesiNgisi, eziqoshiwe ezitholakala ku-inthanethi, kusukela ku-Ephreli kuya kuJuni 2027: indlela imvelo eyelapha ngayo imayini, ubani onqumayo ukuthi umhlaba welapheka kanjani, nochungechunge lwenani olunobulungiswa.
+#7d837361
+<1>Bona izinkulumo</1>
+#9b89bdeb
+Ikamu yasehlobo laseYurophu, eFontainebleau, 2027
+#1a6d3c14
+Ikamu encane ekhokhelwayo, ubuso nobuso, ehlathini laseFontainebleau, mayelana nendlela umhlaba olulama ngayo ngemva kokumbiwa.
+#732c60ce
+<1>Bona ikamu yasehlobo</1>
+#0b81497c
+Bhalisa
+#5f1a9b12
+Shiya igama lakho ne-imeyili, ngizokwazisa lapho inkulumo ngayinye isiphumile nalapho ikamu yasehlobo ivulwa. Ukubhalisa kumahhala. Lelo fomu yamukela nezicelo zengxoxo yokuqala, inkulumo noma ukuqeqeshwa.
+#a7c27662
+<1>Bhalisa (mahhala)</1>
+#0c54596b
+Ifomu isingathwa yi-Esri ArcGIS Survey123. Funda indlela engisebenzisa ngayo imininingwane yakho <1>esazisweni sobumfihlo</1>.
+#f732c4b7
+Iphrojekthi yomuntu siqu kaLinda Angulo Lopez. Imibono elapha ngeyami, hhayi eyomqashi wami.
+#36b2e77b
+<1>Isaziso sobumfihlo</1>
+#4222c8ca
+Izinhlelo
+#e3e82846
+Umdlalo
+#8692fa9f
+Uhlelo lwamathenda
+#15c674d7
+Izinkulumo
+#4141c2a6
+Ikamu yasehlobo
+#6b21fb79
+Mayelana nami
+#9acf6d2a
+↑ Phezulu
+#71fbfcbe
+Ukuvuselelwa kwezimayini nemvelo nabantu abahlala emhlabeni: Izinhlelo Zokuphathwa Kwemvelo, izinkulumo, ukuqeqeshwa nosizo lwababili noLinda Angulo Lopez, isazi se-ikholoji yokusebenza.
+#62bce942
+Imenyu enkulu
+#016ae2c3
+Amadube adla utshani ethafeni elivulekile
+#d3fc3a18
+Buyela phezulu
+#4a55ac35
+Isaziso sobumfihlo · Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini
+#ac9ba1a2
+Isaziso sobumfihlo
+#3f77f6f9
+Lesi saziso sichaza okwenzekayo ngemininingwane oyinikezayo lapho ubhalisela izindaba noma uthumela isicelo ngefomu.
+#9852c0af
+Ubani obhekene nalokhu
+#68c1ed52
+ULinda Angulo Lopez, eFontainebleau, eFulansi, njengomuntu ngamunye. Le yiphrojekthi yomuntu siqu, ayiqhutshwa umqashi wami.
+#b3c77cec
+Engikuqoqayo, nesizathu
+#443a3416
+Yilokho kuphela okufaka efomini: igama lakho nekheli le-imeyili, futhi, uma ucela inkulumo noma ukuqeqeshwa, inhlangano yakho nemininingwane yesicelo sakho. Ngikusebenzisela izinto ezintathu kuphela: ukukwazisa lapho inkulumo entsha yochungechunge isiphumile, ukumemezela ikamu yasehlobo (izinsuku, uhlelo nentengo), nokukuphendula uma ucela inkulumo noma ukuqeqeshwa (lapho ngisebenzisa nenhlangano yakho nemininingwane yesicelo sakho). Isisekelo somthetho yimvume yakho, oyinikeza lapho uthumela ifomu.
+#bf56ef65
+Lapho imininingwane yakho igcinwa khona
+#829fdb7e
+Ifomu isingathwa yi-Esri ArcGIS Survey123, futhi izimpendulo zakho zigcinwa ku-akhawunti yami ye-ArcGIS. Angiyidayisi futhi angiyabelani imininingwane yakho namuntu, futhi angiyisebenziseli izikhangiso.
+#5cc86d58
+Ngiyigcina isikhathi esingakanani
+#7e5c82a3
+Kuze kuphele ikamu yasehlobo ka-2027, noma uze ungicele ukuba ngiyisule, noma yikuphi okufika kuqala.
+#e71102d5
+Amalungelo akho
+#e80d9176
+Ungacela ukubona, ukulungisa noma ukusula imininingwane yakho noma nini, noma uhoxise imvume yakho. Ngithumelele umyalezo ku-<1>LinkedIn</1>, ngizokwenza lokho kungakapheli inyanga. Ungaphinda ukhalaze kwisiphathimandla saseFulansi sokuvikelwa kwedatha, i-<2>CNIL</2>.
+#36f80078
+Le webhusayithi
+#ccb71dad
+Le webhusayithi isingathwa ku-GitHub Pages. Ayibeki amakhukhi futhi ayisebenzisi amathuluzi okulandela izivakashi. I-GitHub ingarekhoda amakheli e-IP ezivakashi ngenxa yokuphepha, njengoba kuchaziwe <1>esitatimendeni sobumfihlo se-GitHub</1>.
+#946dc0af
+Uhlelo lwe-Tender Desk lufunda ithenda lakho kusiphequluli sakho futhi lugcina umsebenzi wakho lapho, kudivayisi yakho. Akukho okuthunyelwa kimi. Ukuze uwusule, khetha “Sula” eduze kwethenda ohlelweni, noma usule idatha yale webhusayithi kusiphequluli sakho.
+#68f2cd46
+Igcine ukubuyekezwa: 19 uDisemba 2026.
+#78acdd20
+Mayelana noLinda Angulo Lopez
+#286e477a
+Linda Angulo Lopez
+#d5c13f05
+Isazi se-ikholoji yokusebenza esisebenza kwisayensi evulekile
+#e7a026ef
+Ngikhulele ePort Shepstone, eNingizimu Afrika, futhi ngihlala eFontainebleau. Ngisebenza kwa-Software Heritage eParis, ngisiza izikhungo zocwaningo ukugcina, ukucaphuna nokuchaza ikhodi yesofthiwe esekela isayensi yazo, futhi ngingomunye wababhali be-CodeMeta 4.0, izinga lomhlaba lemethadatha yesofthiwe yocwaningo. Ngiphinde ngeluleke abantu abasebenzisa idatha yesathelayithi ne-GIS e-Afrika naseCaribbean.
+#2089374d
+<1>Funda ibhulogi</1> <2>I-CV</2> <3>Izindaba</3>
+#36356cf1
+Izithombe: iParis ngu-<1>Yann Caradec</1> (CC BY-SA 2.0) nehlathi laseFontainebleau ngu-<2>Thesupermat</2> (CC BY-SA 3.0), nge-Wikidata; i-Indian Ocean eMargate, ogwini oluseningizimu eduze kwasePort Shepstone, ngu-<3>Bernard Dupont</3> (CC BY-SA 2.0); amadube ePilanesberg National Park, ngaphakathi kwe-Bushveld, nge-<4>South African Tourism</4> (CC BY 2.0), nge-Flickr.
+#dc33f032
+Ukusuka ezimayini kuya kwisayensi evulekile
+#bbe5ffb0
+Kusukela ngo-1997 kuya ku-2002, njengePhini loMqondisi Wezemvelo eMnyangweni Wezimbiwa Namandla eNingizimu Afrika, ngengamele ezemvelo emayini yethusi yasePalabora, emaphethelweni e-Kruger National Park, nasezimayini zeplatinamu zase-Bushveld. Ngahola ukuvuselelwa komhlaba ngemva kokumbiwa. Lo msebenzi wangiletha eFulansi: e-Mines Paris – PSL, bese kuba se-INSEAD, lapho ngenza khona izingxoxo ngesibopho senhlalo sezinkampani kuphrojekthi yaseYurophu i-RESPONSE.
+#e680ccb1
+Kusukela ngo-2011 kuya ku-2020 ngafundisa abantu abadala isiNgisi sebhizinisi. Ngabe sengibuyela kwisayensi nobuchwepheshe, ngifunda ngezifundo ze-inthanethi, futhi ngasebenza njengonjiniyela wocwaningo kuma-database, ekwakhiweni kwamawebhusayithi nakwisayensi evulekile e-Muséum national d'Histoire naturelle, e-École centrale de Lyon nase-INRAE.
+#293d9032
+<1>Okwengeziwe ngami nomsebenzi wami</1> · <2>Sebenza nami</2> · <3>Ngilandele ku-LinkedIn</3>
+#462fbc3e
+ULinda Angulo Lopez, isazi se-ikholoji yokusebenza: ukuvuselela umhlaba ngemva kokumbiwa eNingizimu Afrika, bese kuba yi-Mines Paris, i-INSEAD nesayensi evulekile.
+#7c3dda6f
+Umbhoshongo i-Eiffel nomfula i-Seine, eParis
+#740007f8
+Amatshe esihlabathi nezihlahla ze-birch ehlathini laseFontainebleau
+#cd9a6304
+Ugu olunamadwala ne-Indian Ocean ogwini oluseningizimu yaKwaZulu-Natal
+#07dc111e
+Amadube adla utshani ehlanzeni lase-Pilanesberg National Park
+#2d44ed98
+Ukususa ubukoloni kubuchwepheshe
+#7fb84691
+Ingqalasizinda yethu yedijithali igcina ulwazi lukabani, futhi ubani ofunda umhlaba?
+#5ed592fb
+Okwamanyuvesi, amanethiwekhi ocwaningo nezinhlangano ezakha ingqalasizinda yedijithali. Inkulumo noma iwekshophu ngokuthi ingqalasizinda yethu igcina ulwazi lukabani, ubani oqashelwayo nobani oshiywa ngaphandle, nokuthi yini esingayakha esikhundleni salokho, ukuze ithimba lakho lihambe noshintsho olulodwa oluphathekayo emsebenzini walo.
+#8a57ee26
+<1>Bhukha inkulumo noma iwekshophu</1> <2>Ezinye izinsizakalo</2> <3>Bona izindleko</3>
+#6a231a3a
+Ku-inthanethi noma ubuso nobuso, ngesiNgisi noma ngesiFulentshi.
+#8ac7aa17
+Okutholayo
+#28fb6834
+Ingqalasizinda yethu yedijithali igcina ulwazi lukabani, futhi ubani ofunda umhlaba? Indaba ngamamephu ayishumi nantathu. Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Amamephu ngumbhali; idatha ivela ku-Natural Earth.
+#dd12f86d
+Uthola ushintsho olulodwa ithimba lakho elilubhala phansi ngaphambi kokuphela kweseshini: ubani elimqaphelayo, iyiphi idatha eliyigcinayo, noma lisungula nobani.
+#9878377d
+Ihora elilodwa
+#4e6a710d
+Inkulumo
+#ceefada6
+<1>Ukususa ubukoloni kubuchwepheshe</1>, indaba ngamamephu ayishumi nantathu: kusukela kokuthi ubani ofunda umhlaba kuya ochungechungeni lwenani olunobulungiswa, umcebo owabiwayo wemvelo nowedijithali ndawonye.
+#ee9cf59f
+Uhhafu wosuku
+#13b8fe38
+Iwekshophu
+#a4447848
+Ithimba lakho lidweba imephu yengqalasizinda yalo: ulwazi lukabani olungenayo, ubani oqashelwayo, ubani oshiywa ngaphandle. Ithimba ngalinye liqeda ngoshintsho olulodwa olubhaliwe.
+#16b0f57d
+Amaseshini amane
+#b6f98d4d
+Iqembu lokufunda
+#85acd9f2
+Amaseshini amane neqembu labantu abafika ku-10, kusukela ohlwini lokufundwayo olukwiwebhusayithi, ngayinye iphetha ngombuzo owodwa ngomsebenzi wakho.
+#29d3ba5a
+Qala kancane: iwekshophu eyodwa
+#52c0fdc0
+Zama iwekshophu eyodwa nethimba lakho noma inethiwekhi yakho, bese unquma ukuthi uyaqhubeka yini.
+#f97bea9e
+<1>Izilinganiso ezimbili:</1> ithimba ngalinye lihamba noshintsho olulodwa olubhaliwe; niyalandelela zingakapheli izinyanga ezintathu nibone okwenzekile.
+#7751f08d
+Okungeyikho lokhu
+#f589b6c0
+Angiyikhulumeli imiphakathi ulwazi lwayo olukhulunywa ngalo. Lapho ngikwazi, ngenza amaseshini nezazi eziphuma kuyo, futhi zikhokhelwa isabelo sazo.
+#db5cbe20
+Lokhu akukhona ukuqeqeshelwa ukuthobela imithetho. Kubuza imibuzo ngomsebenzi wakho, futhi izimpendulo ngezakho.
+#72abbc92
+Izindleko
+#10e504de
+Okuhlanganisiwe
+#cdfbb3fb
+Ihora elilodwa nemibuzo.
+#abdb1189
+€120; mahhala emaqenjini omphakathi nabafundi
+#b1959817
+Uhhafu wosuku, abantu abangu-5 kuya ku-10.
+#5d86750b
+Amaseshini amane emizuzu engu-45, iqembu elilodwa.
+#f38acd0b
+Uma iseshini iqhutshwa nomunye umgqugquzeli, imali iyabiwa.
+#ca1457dc
+<1>Bhukha inkulumo noma iwekshophu</1>
+#eb84254e
+Kungani kuyimi
+#a8ea6f59
+Ngikhulele eNingizimu Afrika, ngengamela izimayini khona egameni likahulumeni kusukela ngo-1997 kuya ku-2002, futhi manje ngisebenza kwisayensi evulekile eFulansi, engqalasizindeni egcina ulwazi. Ukususa ubukoloni kubuchwepheshe yilapho lezi zingxenye ezimbili zomsebenzi wami zihlangana khona: umcebo owabiwayo wemvelo nowedijithali.
+#401b60bc
+Funda amamephu: <1>Ukususa ubukoloni kubuchwepheshe</1>.
+#1a94e920
+<1>Ezinye izindlela zokusebenza nami</1>
+#b1a59fc9
+Qala kancane
+#61a0ae3b
+Imikhawulo
+#e1abe41e
+Izinkulumo, amawekshophu namaqembu okufunda ngokuthi ingqalasizinda yethu yedijithali igcina ulwazi lukabani, ubani ofunda umhlaba, nokuthi yini esingayakha esikhundleni salokho, noLinda Angulo Lopez.
+#b3ae9046
+Izinhlelo Zokuphathwa Kwemvelo nge-GeoAI
+#9ecb55b8
+Wonakalise umhlaba ongakanani kulo nyaka, uvuselele ongakanani, futhi ungakukhombisa yini lokho?
+#83f46e66
+Okwezinkampani zezimayini, abaqhubi bezinkwali nabeluleki ababhala izinhlelo zabo. Ngiguqula idatha yesathelayithi ibe ubufakazi obudingwa uHlelo Lokuphathwa Kwemvelo: isimo sokuqala ngaphambi kokuba umhlaba uguquke, bese kuba irekhodi lonyaka lokonakalisiwe nokuvuselelwe. Umphumela ngamunye uhlolwa endaweni, futhi imikhawulo yawo iyashiwo.
+#f591ea49
+<1>Bhukha ingxoxo yokuqala</1> <2>Ezinye izinsizakalo</2> <3>Bona izindleko</3>
+#37658a9d
+Ihora elilodwa, €50, ebanjwa enanini lephakheji oyibhukha zingakapheli izinyanga ezintathu.
+#0c5ba882
+Okwabobani
+#2b75085b
+Namuhla irekhodi livame ukuba ukuhamba endaweni kanye ngonyaka, noma ukuhlola ngedroni okubiza kakhulu ukuthi kuphindwe, kanti ifayela lokuvalwa kwemayini lihlanganiswa ngenkumbulo. Kunamaqembu amathathu azuzayo uma kwenziwa kangcono:
+#8c6b5f47
+<1>Osisebenzisayo:</1> isikhulu sezemvelo endaweni, noma umeluleki obhala uhlelo.
+#683dd01a
+<1>Okhokhayo:</1> inkampani yezimayini, umqhubi wenkwali, noma inkampani yabeluleki enenkontileka.
+#f920dc45
+<1>Ozuzayo:</1> abantu abahlala eduze kwendawo nabazohlala nalowo mhlaba ngemva kokuvalwa. Kuboniswana nabo ngaphambi kokusetshenziswa kwemephu yomhlaba wabo, futhi noma iyiphi imephu abayidwebayo ihlala ingeyabo.
+#81cf7bfe
+Lelo rekhodi liphendula nemibuzo yabanye abantu:
+#8613c0a8
+<1>Ababolekisi nezinkampani zomshwalense</1> abaxhasa imayini noma abaqinisekisa ukuvuselelwa kwayo: ingabe umhlaba uvuselelwa njengoba kuthenjisiwe?
+#1b06c400
+<1>Abathengi bezinsimbi</1> abahlola izimayini ezibahlinzekayo: kwenzekani emhlabeni okuvela kuwo iplatinamu noma ikhromu yethu?
+#effac58a
+<1>Iziphathimandla zendawo</1> ezithatha futhi inkwali evuselelwe: sidla liphi ifa?
+#7da84920
+<1>Abaqhubi besinxephezelo se-ikholoji</1>: ingabe indawo evuselelwe isawenza umsebenzi wayo, unyaka nonyaka?
+#04768dcc
+<1>Izinhlangano zokongiwa kwemvelo, ama-NGO nezinhlangano zomphakathi</1>: kwenzekani ngale kothango? Ngibuze ngenani elehlisiwe.
+#4c12609d
+<1>Amakhomishani ezigodi zemifula</1> anakekela imifula eyabiwa amazwe amaningana: ukumbiwa kwezimayini konakalise umhlaba ongakanani eduze kwaleyo mifula?
+#67dd9a66
+<1>Abathengi bomhlaba wezimayini ezindala</1>, njengamapulazi ezilwane zasendle: yini eyambiwa lapha, futhi ingabe ukuvuselelwa kwabambeka?
+#7b2243ff
+Uhlelo Lokuphathwa Kwemvelo, oluhlolwe kusukela emkhathini: umboniso ngedatha yomphakathi wemayini evulekile yase-Bushveld eduze kwe-Pilanesberg National Park, 2019 kuya ku-2026. Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Iqukethe idatha eguquliwe ye-Copernicus Sentinel-2 (2019, 2026); © abanikeli be-OpenStreetMap, ODbL. Isithombe: amadube e-Pilanesberg National Park, South African Tourism, CC BY 2.0.
+#a00b3f30
+Awuthengi izithombe zesathelayithi noma izinkomba zezitshalo. Uthola izimpendulo zemibuzo ebuzwa uhlelo lwakho, umcwaningi wakho nefayela lakho lokuvala, ngendlela ithimba lakho elingayisebenzisa ngoMsombuluko ekuseni: umbhalo we-PDF wekhasi elilodwa, ispredishithi, nezendlalelo zemephu (KML ne-GeoPackage) ezivuleka ku-Google Earth noma ku-QGIS futhi zisebenze ngaphandle kwe-inthanethi. Izexwayiso eziphuthumayo zingafika nangocingo noma nge-WhatsApp, uma uthanda.
+#66c809bf
+Ngaphambi kokuba umhlaba uguquke
+#37fd432b
+Umbiko wesimo sokuqala
+#65c40bf6
+Okumboze umhlaba, izitshalo, amanzi nokuthi indawo iguquke kanjani eminyakeni eyishumi edlule. Isinqumo okusekelayo: yini okumele ivikelwe, nokuthi ukuvuselela kuqale kuphi.
+#afc549df
+Okohlelo osunalo
+#4182f9c1
+Ukubuyekezwa kohlelo
+#27b36dfc
+Uhlelo lwakho Lokuphathwa Kwemvelo lufundwa kuqhathaniswa nohlu olunqunyiwe lwamaphuzu angu-28 nalokho okuvezwa umlando wendawo: isimo sokuqala, imithelela, ukuqapha, ukuvala nabantu. Iphuzu ngalinye liphawulwa ngokuluhlaza, okuphuzi noma okubomvu kanye nekhasi eliphuma kulo, futhi uthola izinto ezinhlanu okumele zilungiswe kuqala.
+#cea537cd
+Njalo ngonyaka
+#81c3517d
+Irekhodi lokuvuselela
+#f6e802c6
+Ithebula lamahektha onakalisiwe navuselelwe, namamephu, lohlelo lonyaka lokuvuselela, ukucwaningwa kohlelo noma ifayela lokuvala. Njalo ngekota, umbhalo wekhasi elilodwa uveza ukonakala okusha ngaphandle kwendawo evunyiwe, ukuguguleka, noma izitshalo ezehlulekayo ukumila futhi.
+#7f3932f9
+Njalo ngenyanga
+#882d09ba
+Footprint Watch
+#0742e297
+Umbhalo wekhasi elilodwa njalo ngenyanga okhombisa lapho umhlaba uguquke khona endaweni yakho: ukonakala okusha, ukumba ngale komngcele ovunyiwe, ukungena emhlabeni ongumakhelwane, ukuvuselela okwehlulekayo. Isexwayiso ngasinye sisho ukuthi siqinisekile kangakanani, ukuze isikhulu sakho sezemvelo sazi ukuthi siye kuphi kuqala. Ithebula lonyaka lamahektha lihlanganisiwe.
+#72d0c6c9
+<1>Bona umbhalo oyisibonelo</1>: imayini evulekile e-Bushveld Complex eduze kwe-Pilanesberg National Park, 2019 kuya ku-2026, ngedatha yomphakathi kuphela.
+#87c85a0c
+Lapho umhlaba unyakaza khona
+#f3a44f5d
+Ukuhlola ukunyakaza komhlaba
+#9d8d254b
+Ukuhlola konyaka kwemithambeko, izindunduma zemfucuza nezindawo zensalela yezimayini ukubona ukunyakaza komhlaba, ngedatha yerada yomphakathi lapho ikhona (eYurophu) noma nozakwethu ongungoti kwezinye izindawo. Izindawo ezinyakazayo ziphawulwa ukuze zihlolwe unjiniyela wobunjiniyela bomhlaba.
+#1d14a2e3
+Nethimba lakho
+#2893fe72
+Ukubhala uhlelo
+#6174bc14
+Ngibhala izingxenye ze-ikholoji nezokuqapha zohlelo olusha nochwepheshe olusayinayo: amasu emvelo omhlaba owonakele, nokuvuselela abantu abahlala khona abangakwenza okwabo.
+#9f0642d9
+Lapho ufaka ithenda lomsebenzi
+#e2b15837
+<1>I-Tender Desk</1>
+#a8964e34
+Okosonkontileka bokuvuselela nabeluleki abafaka amathenda omsebenzi wokuvuselela izimayini. Ithuluzi le-AI lifunda ithenda bese libhala zonke izimfuneko, ikhasi lazo namagama ngqo. Ngihlola uhlu, ngiluqhathanise nalokho ongakufakazela, bese ngikutshela ukuthi ulifake, uthole uzakwethu noma uliyeke. Uma ulifaka, ngikusiza ubhale izingxenye ze-ikholoji, zokuqapha nezomphakathi ngobufakazi bakho.
+#ee06073a
+Akukho okuqanjiwe: isitatimende ngasinye ethendeni lakho sinombhalo osisekelayo. Uyavuma, usayine, uthumele wena.
+#07a7a12a
+<1>Vula uhlelo lwamahhala</1>
+#cce98d30
+Indlela engihlola ngayo, nokushiwo yi-GeoAI lapha
+#0a5e968e
+<1>Idatha:</1> izithombe zamahhala ze-Copernicus Sentinel-2, nerada ye-Sentinel-1 lapho amafu ezivimba. Awekho amalayisense ezithombe okumele akhokhelwe.
+#610a9267
+<1>Ingxenye ye-GeoAI:</1> iphikseli ngayinye engu-10 m ihlukaniswa ngokuzenzakalela, isithombe ngesithombe, njengomhlaba ongenalutho noma owonakele, noma njengezitshalo, futhi uguquko phakathi kwezinsuku lulinganiswa ngamahektha. Ngifunda wonke umphumela ngaphambi kokuba uphume: amamephu, imikhawulo nesexwayiso ngasinye.
+#48fce66f
+<1>Ukuhlola endaweni:</1> isampula yezexwayiso ihlolwa endaweni, ngezithombe ezinendawo ezithathwe ngaphandle kwe-inthanethi (isibonelo nge-QField). Umbhalo ngamunye usho ukuthi zingaki izexwayiso eziqinisekiswe endaweni.
+#d7e2fa32
+<1>Ukuqiniseka kwesexwayiso ngasinye:</1> "siqinisekiswe ezithombeni ezimbili", "kungenzeka", noma "asiqinisekile (amafu)".
+#818a7c27
+<1>Isikhathi:</1> umbhalo we-Footprint Watch ufika ngosuku lomsebenzi lwe-10 lwenyanga ngayinye; izexwayiso eziphuthumayo zingakapheli izinsuku zomsebenzi ezingu-5 kutholakale isithombe esicacile; ngemva kwengxoxo yokuqala, ngiphendula imibuzo yakho phakathi kwezinsuku ezintathu namasonto amabili.
+#aeb8a040
+Qala kancane: indawo eyodwa, amasonto ayisishiyagalombili
+#8404ec82
+Ngaphambi kwanoma iyiphi inkontileka yonyaka, sihlola umsebenzi endaweni eyodwa. Uhlolo luwukuzama okunosuku lokuphela.
+#7b44ea5a
+<1>Ububanzi:</1> indawo eyodwa, amasonto ayisishiyagalombili, umbiko wesimo sokuqala nombhalo owodwa wekota.
+#579d3070
+<1>Izilinganiso ezintathu okuvunyelwana ngazo ngosuku lokuqala:</1> umsebenzi ulethwe ngesikhathi; okungenani u-85% wokuvumelana nokuhlola kwenu endaweni; futhi ithimba lakho lisebenzise umphumela esinqumweni sangempela.
+#8023676e
+<1>Okuvunyelwana ngakho ngaphambi kokuqala:</1> ubani ongumnikazi wedatha nemiphumela, nohlu lwamanani olusebenza ngonyaka wokuqala uma izilinganiso ezintathu zifinyelelwe.
+#d2e2dca6
+<1>Ekugcineni:</1> iqoqo elifushane lobufakazi (okusebenzile, lapho isathelayithi yenze iphutha, izindleko zangempela), bese sinquma ndawonye ukuqhubeka, ukushintsha indlela noma ukuma.
+#720bde48
+Angizisayini izinhlelo njengochwepheshe obhalisiwe. Ngisebenza nowakho, noma nenkampani yabeluleki enaleyo ndima.
+#25135cd1
+Idatha yesathelayithi ayithathi indawo yokuhlola endaweni. Ikutshela ukuthi ubheke kuphi, futhi ukuhlola endaweni kusitshela ukuthi siyethembe kangakanani.
+#c6bb810e
+Ngedatha yamahhala yesathelayithi (amaphikseli angu-10 m), indawo encane kakhulu engiyidweba ngokuthembekile icishe ibe uhhafu wehektha. Amafu angabambezela isithombe; uma kwenzeka, ngisebenzisa irada noma ngikutshele ukuthi indawo ayiqinisekile, angiqageli.
+#8dbaa08d
+Angikwazi ukuqinisekisa ukuthi isiphathimandla sizovuma uhlelo noma sikhulule isiqinisekiso.
+#cf59061d
+Ukuhlola ukunyakaza komhlaba akukona ukuhlolwa kokuphepha komthambeka noma kwedamu lensalela yezimayini. Isexwayiso siyisizathu sokuhlola kobunjiniyela bomhlaba, hhayi isigwebo.
+#d3f6367c
+Umbhalo ukhombisa uguquko uma kuqhathaniswa nomngcele onginika wona. Awusona isinqumo somthetho sokuthi imvume yephuliwe.
+#a7240b6a
+Isexwayiso siyisizathu sokubheka, hhayi ukumangalela. Ngicela kungabikho sexwayiso esisetshenziswa ngokumelene nomuntu noma umphakathi ngaphandle kokuhlola endaweni nethuba lokuba baphendule.
+#3820934c
+Ingxoxo yokuqala
+#5139167b
+Ihora elilodwa ngendawo yakho nohlelo lwakho; sivumelana ngokuzohlolwa.
+#b2d65b8f
+€50, ebanjwa enanini lephakheji ebhukhwe zingakapheli izinyanga ezingu-3
+#dade28a3
+Uhlelo olulodwa, ukuhlola okungu-28 okuphawulwe ngokuluhlaza, okuphuzi noma okubomvu, izinto ezinhlanu okumele zilungiswe kuqala, ucingo olulodwa lokudlula kukho.
+#4c05b10f
+kusukela ku-€1,200
+#b3f22a2e
+Indawo eyodwa: iminyaka eyishumi yoguquko, okumboze umhlaba, izitshalo namanzi, umbiko omfushane nezendlalelo zemephu.
+#18d1fd6f
+kusukela ku-€1,500 ngendawo ngayinye
+#3c769675
+Uhlolo lokuqala
+#4ecfea3e
+Indawo eyodwa, amasonto ayisishiyagalombili, izilinganiso ezintathu okuvunyelwene ngazo, iqoqo lobufakazi.
+#2acfe165
+Imibhalo emine yekota nethebula lonyaka lamahektha onakalisiwe navuselelwe.
+#4ff3fe0f
+kusukela ku-€2,400 ngonyaka ngendawo ngayinye; €1,200 ngendawo ngayinye eyengeziwe
+#ad0de01d
+Umbhalo wenyanga woguquko, ithebula lonyaka lamahektha, ucingo olulodwa ngekota. Izexwayiso eziphuthumayo zingakapheli izinsuku zomsebenzi ezingu-5 kutholakale isithombe esicacile.
+#497e6090
+kusukela ku-€4,800 ngonyaka ngendawo efika ku-50 km²; €2,400 ngendawo ngayinye eyengeziwe
+#bc055592
+Ukuhlola konyaka okunezindawo eziphawulelwe ukuhlolwa kobunjiniyela bomhlaba. Ngaphandle kweYurophu, nozakwethu ongungoti.
+#18d3407d
+kusukela ku-€1,200 ngendawo ngayinye; ngaphandle kweYurophu, intengo inikezwa ngesicelo
+#ea79bdba
+Ukubhala uhlelo nethimba lakho
+#c133b3a7
+Izingxenye ze-ikholoji, zokuqapha nezokuvala.
+#55f36093
+€600 ngosuku, intengo iphelele inikezwa ngemva kwengxoxo yokuqala
+#7ddfd474
+I-Tender Desk: ukulifaka noma ukuliyeka
+#269f4cac
+Ithenda elilodwa: imfuneko ngayinye nekhasi layo, izikhala zakho, imibuzo yokubuza umthengi, isincomo.
+#98158dca
+I-Tender Desk: usizo lwethenda
+#5e82e7ae
+Izingxenye ze-ikholoji, zokuqapha nezomphakathi ngobufakazi bakho, nokuhlola okugcwele ngaphambi kokuthumela. Umfaki-thenda oyedwa ngethenda ngalinye.
+#d529b41c
+kusukela ku-€1,800, inani elinqunyiwe, ayikho imali yempumelelo
+#01f9c98b
+Inkokhelo ngezingxenye ezintathu: 40% lapho sisayina, 40% ekulethweni kwaphakathi, 20% ekuvunyweni kokugcina. Amanani angama-euro; eNingizimu Afrika ngingawanika ngamarandi. Ukuvakashela indawo kukhokhelwa ngezindleko zangempela. Izinhlangano zomphakathi: ngibuzeni ngenani elehlisiwe.
+#9bff47bb
+<1>Bhukha ingxoxo yokuqala</1>
+#1806a777
+Ngiyisazi se-ikholoji yokusebenza. Kusukela ngo-1997 kuya ku-2002, eMnyangweni Wezimbiwa Namandla eNingizimu Afrika, ngengamele ezemvelo emayini yethusi yasePalabora nasezimayini zeplatinamu zase-Bushveld, okuhlanganisa ukuvuselelwa komhlaba ngemva kokumbiwa namathenda okuvuselela izimayini ezishiyiwe. Ngizifundile izinhlelo ngihlezi ohlangothini lomlawuli.
+#78cf0a22
+Kusukela lapho ngisebenze njengonjiniyela wocwaningo kuma-database nasekwakhiweni kwamawebhusayithi, futhi ngo-2025 ngeluleka osomabhizinisi eNigeria naseJamaica njengongoti wedatha yesathelayithi ohlelweni lwe-Innovate with EU Space Data.
+#f58a099a
+Bheka futhi: <1>I-Ground Truth, umdlalo</1>; <2>iseshini ye-Ground Truth</2>, lapho ithimba lakho lidlala ndawonye lixoxe nami ngezinqumo; <3>uchungechunge lwenani olunobulungiswa</3>; <4>nezinye izindlela zokusebenza nami</4>.
+#ee4cd02f
+Lapho ngingasebenza khona
+#a6845fcf
+INingizimu Afrika inezimayini, izinkwali nezitshalo zokucubungula ezisebenzayo ezicishe zibe ngu-2,000, ezisohlwini loMnyango Wezimbiwa Nemithombo Yamafutha. I-Bushveld Complex yiyona engiyazi kangcono: kusukela ngo-1997 kuya ku-2002 ngengamele izimayini zeplatinamu khona, ohlangothini lomlawuli. Ngingasebenza kunoma iyiphi yalezi zindawo nge-inthanethi, ngedatha yesathelayithi yomphakathi, futhi ngizivakashele ukuze ngihlole endaweni.
+#e00c0bbf
+Izimayini, izinkwali nezitshalo ezisebenzayo ngesifunda sikamantshi (2,059 sezizonke). Indilinga ngayinye isedolobheni elikhulu lesifunda, hhayi ezimayini, futhi imephu ikhombisa lapho izimayini zikhona, hhayi ukuthi obani amakhasimende ami. Idatha: Department of Mineral and Petroleum Resources, uhlu lwe-D1 lwezimayini ezisebenzayo (idatha ka-2024, eshicilelwe ngo-2026); izindawo zezifunda © abanikeli be-OpenStreetMap, ODbL; imingcele: Natural Earth. Imephu ngumbhali.
+#5c02c731
+Indlela engihlola ngayo
+#525f61b6
+Kuphi
+#85a522d6
+Izinhlelo Zokuphathwa Kwemvelo nge-GeoAI zezimayini nezinkwali: isimo sokuqala ngaphambi kokuba umhlaba uguquke, irekhodi lonyaka lamahektha onakalisiwe navuselelwe, ukuqapha indawo njalo ngenyanga, okuhlolwa endaweni. Izinsizakalo nezindleko, noLinda Angulo Lopez, isazi se-ikholoji yokusebenza.
+#fc382165
+Imephu yaseNingizimu Afrika enezindilinga zezimayini, izinkwali nezitshalo ezisebenzayo esifundeni ngasinye sikamantshi, ezinemibala ngokwezimbiwa eziyinhloko: iplatinamu, ikhromu ne-vanadium e-Bushveld Complex enyakatho yePitoli, amalahle eduze kwase-Emalahleni, amadayimane eduze kwaseKimberley nasenyakatho-ntshonalanga, nesihlabathi, amatshe nobumba ezweni lonke; amahhovisi ezifunda oMnyango ayishumi nanye aphawuliwe
+#9bfd5058
+I-Ground Truth: umdlalo wokuvuselela · Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini
+#50fa642c
+I-Ground Truth
+#4efc2345
+Imayini ivaliwe. Imvelo ibingawelapha kanjani lo mhlaba, futhi ubani onqumayo?
+#d0ba77fa
+Unezinkathi eziyishumi nambili zokuvuselela indawo ngemva kokumbiwa. Amathuluzi akho angamasu izinto eziphilayo esezivele ziwasebenzisa: utshani bokuqala, amanethiwekhi esikhunta, amaxhaphozi, izinyoni ezithwala imbewu. Umthetho wakho <1>Ubuntu</1>: akukho okwenziwa ngomhlaba ngaphandle kwabantu abahlala kuwo.
+#27644e29
+Nombuzo wesibili: lapho insimbi iphuma emhlabathini, abantu abahlala nemayini nabantu abasebenzisa insimbi, abaseduze noma abakude, bangazuza kanjani bobabili?
+#d65a8235
+Qala eNingizimu Afrika, emaphethelweni epaki likazwelonke, bese uthatha okufundile ukuse kulo lonke i-Afrika nasemhlabeni.
+#a8cd9b45
+<1>Buka ividiyo yemizuzu engu-10</1> kuqala, noma ukhethe indawo ngezansi.
+#2737e40c
+Khetha indawo
+#10d86d0b
+Izindawo zangempela zigqugquzele amamephu. Amamephu, izinombolo nezehlakalo kuyisibonelo sokufunda: akuyona idatha ngalezi zindawo.
+#4ec00394
+Indlela yokudlala
+#fda431a3
+<1>Inhloso yakho.</1> Ngezinkathi eziyishumi nambili, yelapha umhlaba nabantu abahlala kuwo. Ekugcineni, umhlaba welaphekile uma <2>impilo yomhlaba</2> okungenani ingu-55 futhi <3>amanzi ahlanzekile</3> okungenani engu-40. Finyelela no-60 <4>wokwethembana komphakathi</4> futhi niyobe niwelaphe ndawonye. Engeza u-50 <5>womcebo wendawo</5> ukuze uthole isiphetho esihle kakhulu.
+#3511c277
+<1>Khetha isu</1> kwesokudla. Izikwele lingangena kuzo zizungezwe ngombala wegolide.
+#4da15cd1
+<1>Chofoza isikwele.</1> Isu ngalinye libiza isenzo esingu-1 noma ezingu-2. Unezenzo ezingu-3 ngenkathi, ezingu-4 lapho ulwazi olwabiwayo selufinyelele ku-60.
+#859e2ef0
+<1>Qeda inkathi</1> lapho izenzo zakho seziphelile. Imvelo ibe isiqhubeka nokusebenza yodwa, futhi kungenzeka into edinga ukuba ukhethe.
+#9f1466d6
+📄 Umbiko wakho: ngemva kwenkathi ye-12, chofoza <1>Qeda umdlalo ubone umbiko wami</1>. Ungaphinda uchofoze <2>Umbiko wami</2> noma nini ukuze ubone ukuthi uqhuba kanjani. Umbiko ukhombisa umhlaba ngaphambili nangemva, futhi ungawulondoloza njenge-PDF.
+#e3950d2f
+Lalela kuqala
+#54f4ac56
+Bamba umhlangano esigodini (<1>Lalela kuqala</1>) ngaphambi kokuguqula umhlaba. Imvume ihlala kule nkathi nakwezimbili ezilandelayo. Uma ikhona imvume, ushintsho ngalunye emhlabeni longeza ukwethembana; ngaphandle kwayo, ushintsho ngalunye lubiza ukwethembana okungu-5. Uma kungekho sigodi esilalelwayo izinkathi ezingaphezu kwezintathu, ukwethembana kuyehla njalo ngenkathi.
+#4211404c
+Yelapha umhlaba, isinyathelo ngesinyathelo
+#fc2a2f62
+Insalela yezimayini noma umhlaba ongenalutho → <1>Utshani bokuqala</1> → umhlabathi oqinile → <2>Izitshalo ezingabazanyana</2> → ihlathi elincane → ihlanze, elikhula lodwa. <3>Inethiwekhi yesikhunta</3> ikhulisa isikwele nomakhelwane baso. <4>Izindawo zokuhlala izinyoni</4> zitshala umhlaba ongenalutho ozizungezile izinkathi ezintathu. <5>Ulwazi lwendawo</5> (kusukela ku-30 wolwazi olwabiwayo) lukhulisa isikwele izinyathelo ezimbili kanyekanye.
+#32908c2b
+Gcina amanzi ehlanzekile
+#bd1b1f34
+Njalo ngenkathi, insalela yezimayini eduze komfula ingcolisa amanzi, kanti ixhaphozi ngalinye liyawahlanza. Guqula umgodi noma isikwele somfula sibe <1>Isihlungi sexhaphozi</1>. Imboni yokucubungula eduze komfula idinga ixhaphozi eduze.
+#4f8a902f
+Gcina inani ekhaya
+#3eee16c1
+Umcebo wendawo wehla kancane njalo ngenkathi. <1>Ukuthumela insimbi eluhlaza ngaphandle</1> kuletha imali esheshayo kanye, futhi kubiza ukwethembana okuthile. <2>Ukwakha ukucubungula kwendawo</2> eduze kwesigodi kungenisa njalo ngenkathi. Bese <3>Isabelo somphakathi</3> sakha ukwethembana, futhi <4>Ukuhweba kulo lonke i-Afrika</4> (kanye ngenkathi) kwengeza umcebo nolwazi.
+#05449b3e
+<1>Impilo yomhlaba</1><2></2>
+#4443dea1
+<1>Amanzi ahlanzekile</1><2></2>
+#c2ff6480
+<1>Ukwethembana komphakathi</1><2></2>
+#8922fdeb
+<1>Ulwazi olwabiwayo</1><2></2>
+#6bceb12e
+<1>Umcebo wendawo</1><2></2>
+#6d75438f
+Qeda inkathi
+#e412ed6d
+📄 Umbiko wami
+#aa176ba9
+Shintsha indawo
+#4ae8a35a
+Okwenzekile <1>(okusha kuqala)</1>
+#a4e8b7cb
+I-Ground Truth iyingxenye ye-<1>Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini</1>, iphrojekthi yomuntu siqu kaLinda Angulo Lopez. Kumahhala ukudlala. Isebenza kusiphequluli sakho; kulondolozwa amaphuzu akho aphezulu kuphela, kudivayisi yakho.
+#9bc4be47
+Umdlalo wamahhala wamasu: vuselela umhlaba ngemva kokumbiwa ngamasu emvelo, nabantu abahlala khona. Qala eNingizimu Afrika, bese udlala kulo lonke i-Afrika nasemhlabeni.
+#188ef05c
+Imephu yendawo
+#f853e214
+Izinsiza nezenzo zakho
+#4adc35c9
+Iseshini ye-Ground Truth
+#59afb228
+Izinkathi eziyishumi nambili zokuvuselela imayini evaliwe. Ithimba lakho lingathatha siphi isinqumo?
+#bc4b1b46
+Okothisha, abaphathi bokuqeqesha nabahleli bezinkomfa. Iqembu lakho lidlala <1>I-Ground Truth</1> ndawonye: imayini ivaliwe emaphethelweni epaki likazwelonke, futhi abadlali banquma ukuthi bawuvuselela kanjani umhlaba, nobani, nokuthi insimbi ihamba iluhlaza noma icutshungulwa ekhaya. Bese sixoxa ngezinqumo. Abantu bakhumbula isinqumo okudingeke basithathe bona.
+#87c6624a
+<1>Bhukha iseshini</1> <2>Ezinye izinsizakalo</2> <3>Bona izindleko</3>
+#36c66929
+Amaseshini abantu abangu-5 kuya ku-10, ku-inthanethi noma ubuso nobuso, ngesiNgisi noma ngesiFulentshi.
+#0d2f22e4
+Imayini iyavalwa emaphethelweni epaki likazwelonke eNingizimu Afrika. Imvelo ibingawelapha kanjani umhlaba, futhi abantu abahlala khona nabasebenzisa insimbi bangazuza kanjani bobabili? Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Isithombe: amadube e-Pilanesberg National Park, South African Tourism, CC BY 2.0. Amamephu ngumbhali; idatha ivela ku-Natural Earth.
+#d34fec1e
+Uthola iseshini eyodwa ethinta i-ikholoji, imvume nochungechunge lwenani kanyekanye, nolimi olwabiwayo eqenjini lokuzolandela.
+#87ab3195
+Amahora angu-2.5
+#8ef3402a
+Ukudlala nengxoxo
+#ce7d3155
+Amathimba adlala umdlalo, alondoloze umbiko wokugcina njenge-PDF, bese siqhathanisa izinqumo nokuthi zibize ini emhlabeni, kubantu nakwisabelomali.
+#4ddc4159
+Inkulumo, ukudlala nengxoxo
+#e46c06f3
+Inkulumo emfushane ngendlela imvelo eyelapha ngayo imayini, bese kuba umdlalo nengxoxo ende. Ifanele isifundo noma usuku lokuqeqesha.
+#8019f32d
+Emcimbini wakho
+#1b9bc3ff
+Iwekshophu yenkomfa
+#d29305fd
+Iseshini efanayo esikhathini sewekshophu. Uma abantu bengaphezu kuka-10, ngenza amaseshini amabili.
+#ef85f261
+Amahora angu-2.5, abantu abangu-5 kuya ku-10.
+#25bb2b8e
+Amaqembu amakhulu
+#d5d5ad57
+Amaseshini amabili.
+#8e06ee91
+Intengo ngesicelo
+#bc831b7d
+Izikole namaqembu abafundi e-Afrika: ngibuzeni, iseshini ingaba mahhala.
+#d8901a58
+<1>Bhukha iseshini</1>
+#310c57cf
+Dlala: I-Ground Truth
+#446ef0d6
+Umdlalo wamahhala wamasu. Imayini ivaliwe emaphethelweni epaki likazwelonke eNingizimu Afrika. Unezinkathi eziyishumi nambili zokuvuselela umhlaba ngamasu emvelo, nabantu abahlala khona, nokunquma ukuthi insimbi ihamba iluhlaza noma icutshungulwa ekhaya. Bese udlala i-Copperbelt, i-Sahel nenkwali noma kuphi emhlabeni.
+#203f39bc
+<1>Dlala umdlalo</1>
+#2360dc53
+Qala kancane: iseshini eyodwa
+#ec14ed3c
+Zama iseshini eyodwa nekilasi lakho noma ithimba lakho, bese unquma ukuthi uyabhukha futhi yini.
+#5c0da935
+<1>Izilinganiso ezimbili:</1> okungenani u-80% wabadlali uthi ingxoxo ishintshe indlela ababona ngayo ukuvalwa kwemayini (ifomu lemibuzo emithathu ekugcineni); ubungayibhukha futhi noma uyincome.
+#f45b5cf8
+I-Ground Truth iwumdlalo, hhayi imodeli yemayini yangempela: yenza lula ngamabomu ukuze izinqumo zibonakale.
+#9c7b5430
+Umdlalo ngokwawo umahhala ku-inthanethi. Ukhokhela iseshini eholwayo nengxoxo.
+#fbf9dc99
+Ngakha i-Ground Truth ngomsebenzi wami: kusukela ngo-1997 kuya ku-2002 ngengamele ukuvuselelwa komhlaba ngemva kokumbiwa ezimayini zaseNingizimu Afrika, futhi ucwaningo lwami lukwi-ikholoji yokusebenza. Kusukela ngo-2011 kuya ku-2020 ngafundisa abantu abadala isiNgisi sebhizinisi, ngakho ngiyakwazi ukuhola iqembu.
+#c310d053
+<1>Dlala umdlalo</1> ngaphambi kokubhukha.
+#2e67d479
+Ithimba lakho lidlala i-Ground Truth ndawonye, bese sixoxa ngezinqumo: ukuvuselela umhlaba nemvelo, ngemvume, nochungechunge lwenani olunobulungiswa. Okwamakilasi, amathimba nezinkomfa, noLinda Angulo Lopez.
+#0b49e70b
+Ibhodi lomdlalo we-Ground Truth: imayini yethusi evaliwe eduze kwepaki likazwelonke, enezilinganiso zomhlaba, amanzi, ukwethembana, ulwazi nomcebo
+#b2551010
+Ukuvuselela umhlaba ngemva kokumbiwa, nemiphakathi
+#e4707370
+Lapho usonkontileka ehamba, ubani ozonakekela umhlaba?
+#44aaec3c
+Okwezinhlangano zokongiwa kwemvelo, amaqembu omphakathi nezinkampani zezimayini ezinezibopho zokuvuselela nezomphakathi. Ngenza ukuhlela kokuvuselela nabantu abahlala emhlabeni: amasu emvelo omhlaba owonakele, ehlanganiswe nalokho abantu asebekwazi ngawo, ukuze uhlelo lube olulokhu luqhutshwa umphakathi.
+#ebb0e127
+Lapho usonkontileka ehamba, ubani ozonakekela umhlaba? Amasu emvelo omhlaba owonakele, nohlelo lokuvuselela olungolomphakathi. Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Izithombe: amadube e-Pilanesberg National Park, South African Tourism, CC BY 2.0; ihlathi laseFontainebleau, Thesupermat, CC BY-SA 3.0. Imephu nebhodi lomdlalo ngumbhali.
+#f2c75cf9
+Uthola uhlelo abantu abazolwenza, hhayi umbiko oseshalofini: yiziphi izindawo okumele zivuselelwe kuqala, ngaziphi izitshalo nezindlela, nokuthi ubani onakekela indawo ngayinye.
+#9dbbd6c3
+Usuku olulodwa endaweni
+#3e09328d
+Iwekshophu yokuvuselela
+#85dd78d2
+Imephu yomhlaba edwetshwa ndawonye: inhlabathi, amanzi, izitshalo, indlela umhlaba owawusetshenziswa ngayo nalokho abantu abakwaziyo ngakho konke. Siphetha ngezindawo ezintathu okumele kuqalwe kuzo.
+#44ae2e61
+Izinsuku ezintathu
+#b6fa6518
+Ukuhlela ukuvuselela ndawonye
+#37344588
+Ukusuka ewekshophu kuya ohlelweni olufushane lokuvuselela, olubhalwe neqembu lomphakathi futhi lwavunywa yilo: izindawo, izinhlobo zezitshalo, izindlela, ubani onakekela ini, nini.
+#713e4622
+Ngemva kohlelo
+#f06522ab
+Ukulandelela kwababili
+#70b9b723
+Amaseshini nomholi wephrojekthi ukuze kusukwe ohlelweni kuyiwe emsebenzini wasendaweni.
+#8697c956
+Qala kancane: umphakathi owodwa, indawo eyodwa
+#dc87d9e4
+Siqala ngezinsuku ezimbili zewekshophu nephakheji eyodwa yokulandelela, bese sinquma ndawonye ukuthi siyaqhubeka yini.
+#cf3a502c
+<1>Izilinganiso ezintathu okuvunyelwana ngazo ngosuku lokuqala:</1> iqembu lomphakathi liyaluvuma uhlelo; uhlelo lusho ukuthi ubani onakekela indawo ngayinye; okungenani isenzo esisodwa siqalile zingakapheli izinyanga ezintathu.
+#5a0641de
+<1>Okuvunyelwana ngakho ngaphambi kokuqala, ngokubhaliwe:</1> iqembu lomphakathi lingumnikazi wamamephu nohlelo, ngisho noma kukhokha inkampani.
+#9eb0bf82
+Angithathi indawo yolwazi lwendawo: abantu abahlala emhlabeni bawazi kangcono kunami, futhi uhlelo ngolwabo.
+#12c71089
+Angiyena umhloli-mhlaba, futhi amamephu esiwadweba ndawonye akuwona amatayitela omhlaba.
+#05385edc
+Ukuvuselela kuthatha iminyaka. Ngingasiza kuqale kahle; angikwazi ukuthembisa ukuthi umhlaba uyobukeka kanjani ngemva kweminyaka eyishumi.
+#052a1b81
+Usuku olulodwa endaweni, kubantu abangu-5 kuya ku-10, imephu nombhalo omfushane.
+#0da25838
+€1,000 ngosuku
+#aa23100a
+Izinsuku ezintathu, kuhlanganise nohlelo olusayiniwe.
+#56349535
+Amaseshini angu-3 noma angu-5 emizuzu engu-45 nomholi wephrojekthi.
+#9750b9c1
+€150 noma €240
+#18bf78dd
+Ukuhamba nezindleko zasendaweni ngezindleko zangempela. Amaqembu aholwa umphakathi: ngibuzeni ngenani elehlisiwe.
+#7176abfb
+Kusukela ngo-1997 kuya ku-2002, eMnyangweni Wezimbiwa Namandla eNingizimu Afrika, ngengamele ukuvuselelwa komhlaba ngemva kokumbiwa emayini yethusi yasePalabora nasezimayini zeplatinamu zase-Bushveld. Ngabona izinhlelo ezazisebenza ephepheni zehluleke emhlabeni, ngoba akekho owayeseduze owayezithatha njengezakhe.
+#58acf723
+Ucwaningo lwami lukwi-ikholoji yokusebenza: indlela izitshalo zokuqala ezibamba futhi zakhe ngayo umhlabathi, indlela izinhlobo eziningi ezenza umsebenzi ofanayo ezenza ngayo umhlaba ukwazi ukumelana nobunzima, nendlela amanzi ahlala ngayo emhlabeni.
+#60bb9011
+Ukuhlela ukuvuselela nabantu abahlala emhlabeni: amasu emvelo omhlaba owonakele nolwazi lwendawo, ohlelweni olungolomphakathi. Izinsizakalo nezindleko, noLinda Angulo Lopez, isazi se-ikholoji yokusebenza.
+#1b1a962a
+Umhlaba ululama kanjani ngemva kokumbiwa?
+#058ea53c
+Ikamu encane yobuso nobuso ehlathini laseFontainebleau, elinezinkwali ezindala zamatshe esihlabathi: izinsuku ngaphandle nifunda ukubona indlela umhlaba olulama ngayo ngemva kokumbiwa, namawekshophu asebenzisa lokho ezindaweni nasemaphrojekthini akho.
+#cd154626
+Ikamu yasehlobo iyakhokhelwa. Izinsuku, uhlelo nentengo kuzothunyelwa kuqala kwababhalisile.
+#682ea7c5
+<1>Yizwa kuqala ngekamu yasehlobo</1>
+#9e9ad466
+Ukubhalisa kumahhala. Funda indlela engisebenzisa ngayo imininingwane yakho <1>esazisweni sobumfihlo</1>.
+#16840302
+<1>Izinkulumo zamahhala, ngo-Ephreli kuya kuJuni 2027</1>, noma <2>ezinye izindlela zokusebenza nami</2>.
+#50709060
+Ikamu encane yobuso nobuso ehlathini laseFontainebleau ngendlela umhlaba olulama ngayo ngemva kwezinkwali, noLinda Angulo Lopez, isazi se-ikholoji yokusebenza.
+#146b2db9
+Umhlaba welapheka kanjani ngemva kokumbiwa, futhi ubani onqumayo?
+#93c2bc54
+Izinkulumo ezintathu ezimfushane, ngesiNgisi, eziqoshiwe ezitholakala ku-inthanethi. Bhalisa, ngizokwazisa lapho ngayinye isiphumile.
+#e4cca76d
+Izinkulumo ezintathu
+#1cd25105
+Ukufunda umhlaba ophilayo. Imephu ngumbhali.
+#c9a99ca1
+Ubani ofunda umhlaba kuqala? Imephu ngumbhali.
+#b0b66cbf
+Inkulumo 1
+#7382c065
+Indlela imvelo eyelapha ngayo imayini
+#67e24b13
+Okufundiswa yi-ikholoji yokusebenza ngokuvuselela umhlaba owonakele: izitshalo zokuqala ezibamba futhi zakhe umhlabathi, izinhlobo eziningi ezenza umsebenzi ofanayo, namanzi ahlala emhlabeni.
+#36d5d2a8
+Inkulumo 2
+#c805c708
+Ubani onqumayo ukuthi umhlaba welapheka kanjani?
+#83ea4608
+Ukuvuselela okungokwabantu abahlala emhlabeni: imvume, ulwazi lwendawo, nokuthi ubani ofunda umhlaba.
+#3dd5f7cd
+Inkulumo 3
+#30e3c4e0
+Uchungechunge lwenani olunobulungiswa
+#275e8f19
+Ukusuka ePalabora kuya e-Copperbelt: indlela izifunda zezimayini nezinkampani namazwe athenga izinsimbi zazo ezingazuza ngayo ndawonye.
+#e2eef74b
+<1>Iseshini ye-Ground Truth</1> yeqembu lakho, noma <2>ezinye izindlela zokusebenza nami</2>.
+#6f1e5a19
+Izinkulumo ezintathu zamahhala ku-inthanethi ngokuvuselela umhlaba ngemva kokumbiwa, noLinda Angulo Lopez, isazi se-ikholoji yokusebenza.
+#afffdfd6
+Imephu: ukufunda umhlaba ophilayo
+#5b33b415
+Imephu: ubani ofunda umhlaba
+#2bacebb2
+Insimbi iphuma emayini. Inani layo lakhiwa kuphi, futhi ubani osala nalo?
+#37a93aa1
+Okwezinhlangano ezisebenza nezifunda zezimayini, nezinkampani ezithenga izinsimbi. Ngidweba lapho inani lensimbi lakhiwa khona, kusukela emayini kuya emkhiqizweni ophelile, nalapho isifunda singagcina khona ingxenye enkulu, ukuze isifunda nabathengi bazuze bobabili futhi ukuhlinzekwa kuqine.
+#2c2eae55
+Insimbi iphuma emayini. Inani layo lakhiwa kuphi, futhi ubani osala nalo? Ukusuka ePalabora kuya e-Copperbelt. Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Amamephu ngumbhali; idatha ivela ku-Natural Earth. Isithombe: amadube e-Pilanesberg National Park, South African Tourism, CC BY 2.0.
+#2a67b512
+Uthola izinketho ongazenza: lapho ukucubungula kwendawo, amakhono noma ubambiswano kungagcina khona inani elengeziwe esifundeni, nokuthi yiziphi izibophezelo abathengi abangazenza.
+#67610211
+Okweqembu lakho
+#c7fcd3a1
+Iseshini noma inkulumo
+#1bb8e78d
+Ukusuka ePalabora kuya e-Copperbelt: indlela isifunda sezimayini nabathengi bezinsimbi zaso abangazuza ngayo bobabili. Kunesikhathi semibuzo yakho.
+#cb12ee82
+Isifunda esisodwa, insimbi eyodwa
+#b2d07372
+Umbiko wesifunda
+#572ab814
+Imephu yochungechunge lwenani kusukela emayini kuya emkhiqizweni, lapho inani liya khona namuhla, nezinketho ezinhlanu zesifunda nabathengi baso. Ibhalwa nomcwaningi ophuma kuleso sifunda.
+#a1db7f9c
+Izinhlangothi zombili etafuleni elilodwa
+#67b4b15b
+Usuku oluhlanganisa abantu besifunda nabathengi bezungeze imephu, ukuze bavumelane ngesinyathelo esisodwa sokuqala.
+#a70f0149
+Uchungechunge lwenani olunobulungiswa: izifunda zezimayini nabathengi bayazuza bobabili. Imephu ye-13 ye-<1>Ukususa ubukoloni kubuchwepheshe</1>, indaba ngamamephu ayishumi nantathu. Imephu ngumbhali; idatha ivela ku-Natural Earth.
+#58f8d7b7
+Qala kancane: isifunda esisodwa, insimbi eyodwa, amasonto ayisishiyagalombili
+#37ea9073
+Siqala ngombiko owodwa, bese sinquma ndawonye ukuthi siyaqhubeka yini.
+#61583074
+<1>Izilinganiso ezintathu okuvunyelwana ngazo ngosuku lokuqala:</1> ulethwe ngesikhathi; ubuyekezwe umuntu ophuma esifundeni; usetshenziswe nguwe emhlanganweni noma esiphakamisweni esisodwa.
+#5b72ac04
+<1>Okuvunyelwana ngakho ngaphambi kokuqala:</1> okutholakele kuzimele, futhi kushicilelwa isifinyezo somphakathi.
+#abcd1202
+Angiyena umnothi. Umbiko ngamunye ubhalwa nesazi somnotho wezohwebo noma umcwaningi ophuma esifundeni.
+#40cd5c7e
+Ngisebenzisa idatha evulekile yokuhweba neyokukhiqiza, futhi ngiyasho lapho ingekho noma ibuthaka khona.
+#a9228daf
+Umbiko awuyiguquli inqubomgomo wodwa: unikeza abantu abasetafuleni isithombe esifanayo.
+#e649de77
+Kufika emahoreni angu-4, kubantu abangu-5 kuya ku-10.
+#9d8d0bb9
+€120 ngehora
+#44141f23
+Isifunda esisodwa nensimbi eyodwa: imephu, ukuhlaziya nezinketho ezinhlanu.
+#5653ada1
+kusukela ku-€3,000
+#7864cdd2
+Usuku olulodwa nemephu nezinhlangothi zombili etafuleni.
+#44650520
+Ukuhamba ngezindleko zangempela. Izinhlangano zomphakathi: ngibuzeni ngenani elehlisiwe.
+#5156fabc
+Kusukela ngo-1997 kuya ku-2002 ngangisohlangothini lomlawuli wemayini yethusi yasePalabora nezimayini zeplatinamu zase-Bushveld. Ngemva kwalokho, e-INSEAD, ngaxoxa nezinkampani ngesibopho senhlalo sezinkampani kuphrojekthi yaseYurophu i-RESPONSE.
+#6ae7b97b
+Uchungechunge lwenani olunobulungiswa luyimephu ye-13 ye-<1>Ukususa ubukoloni kubuchwepheshe</1>, indaba ngamamephu ayishumi nantathu.
+#f1671e1f
+Indlela izifunda zezimayini nezinkampani namazwe athenga izinsimbi zazo ezingazuza ngayo ndawonye: izinkulumo, imibiko yezifunda namawekshophu noLinda Angulo Lopez.
+#fba1af08
+Imephu yochungechunge lwenani olunobulungiswa phakathi kwezifunda zezimayini namazwe athenga izinsimbi zazo
+#ad53d536
+Lapho ngisebenza khona
+#22390ad1
+EParis
+#151140a3
+Lapho ngihlala khona
+#35a7e05f
+EFontainebleau
+#b90e2a14
+Lapho ngikhulele khona
+#f8551ad9
+EPort Shepstone
+#789ca05f
+Lapho ngengamele khona ukuvuselelwa kwezimayini
+#b1ad74e8
+Ithafa le-savanna
+#c7bbad3a
+Khetha isu, bese ukhetha isikwele emephini. Lapho izenzo zakho seziphelile, qeda inkathi.
+#3b110796
+Ephreli 2027
+#71ed189f
+Meyi 2027
+#28c39071
+Juni 2027

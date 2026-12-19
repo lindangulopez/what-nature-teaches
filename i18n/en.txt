@@ -1,0 +1,777 @@
+; index.html
+#5c6aae95
+Restoring land after mining
+#506849ca
+When a mine closes, who heals the land? And who decides?
+#da2479d2
+Book a session with Linda Angulo Lopez, functional ecologist: Environmental Management Plans with GeoAI, restoration with communities, fair value chains, talks and trainings. Online or in person, in English or French.
+#01d1815f
+<1>Book a session</1> <2>See the offer and fees</2>
+#b4772809
+Start with a one-hour scoping call, €50.
+#889ef3f6
+Pilanesberg National Park, South Africa. Photo: South African Tourism, CC BY 2.0.
+#ba1bc45c
+Work with me
+#c253a7d8
+From 1997 to 2002 I oversaw the environmental side of copper and platinum mines in South Africa, including post-mining land restoration. I help mining companies, consultancies, public bodies and communities rehabilitate mined land with nature and with the people who live on it.
+#db88b43e
+Offers and fees
+#3898b9aa
+Offer
+#c6e89c9c
+Fee
+#9663448c
+<1>One-to-one scoping</1><2>One hour. We look at your project and agree a technical plan.</2>
+#cf41e636
+<1>One-to-one follow-up</1><2>3 or 5 sessions of 45 minutes, to move from the technical plan to execution.</2>
+#be1a0e5f
+€150 for 3, €240 for 5
+#754fbe7b
+<1><2>Environmental Management Plans with GeoAI</2></1><3>I write and review them, for mining and other projects that change the land, with satellite data for the baseline and rehabilitation monitoring. Plan review; baseline brief per site; eight-week pilot on one site. Tender Desk: a bid-or-pass check for mine rehabilitation tenders.</3>
+#9ac337fd
+from €1,200; from €1,500; €2,500; €300
+#bb460e4e
+<1><2>Restoring land after mining, with communities</2></1><3>Nature's strategies for degraded land, and restoration that people own. Restoration workshop; three-day co-design.</3>
+#03c7d1c4
+€1,000 a day; €3,000
+#8ee164aa
+<1><2>Fair value chains</2></1><3>How mining regions and the companies and countries that buy their metals can both gain. Session or talk, up to 4 hours; regional brief.</3>
+#d650b635
+€120 an hour; from €3,000
+#33269a05
+<1><2>A Ground Truth session</2></1><3>Your team plays the game together, then we discuss the choices. Play and debrief, 2.5 hours; talk, play and debrief, half a day.</3>
+#5a53569c
+<1><2>Decolonising technology</2></1><3>Whose knowledge our digital infrastructures keep, who reads the ground, and what we could build instead. Talk, one hour; workshop, half a day.</3>
+#acc529a0
+€120 (free for community and student groups); €480
+#c9113364
+Group sessions and workshops are for 5 to 10 people. Each offer page gives the details and the full list of fees. Tell me about your project or your group and I will reply with a proposal.
+#ed53c21e
+<1>Request a scoping call, talk or training</1>
+#9ff20156
+Special offers
+#d01a3d0d
+Free talks, spring 2027
+#60aee9a6
+Three short talks, in English, recorded and online, from April to June 2027: how nature heals a mine, who decides how the land heals, and fair value chains.
+#7d837361
+<1>See the talks</1>
+#9b89bdeb
+Summer camp, Fontainebleau, summer 2027
+#1a6d3c14
+A small, paid, in-person summer camp in the forest of Fontainebleau, on how land recovers after it has been dug.
+#732c60ce
+<1>See the summer camp</1>
+#0b81497c
+Sign up
+#5f1a9b12
+Leave your name and email and I will tell you when each talk is out and when the summer camp opens. Signing up is free. The same form takes requests for a scoping call, a talk or a training.
+#a7c27662
+<1>Sign up (free)</1>
+#0c54596b
+The form is hosted by Esri ArcGIS Survey123. Read how I use your details in the <1>privacy note</1>.
+#f732c4b7
+A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.
+#36b2e77b
+<1>Privacy note</1>
+#4222c8ca
+EMPs
+#e3e82846
+Game
+#8692fa9f
+Tender app
+#15c674d7
+Talks
+#4141c2a6
+Summer camp
+#6b21fb79
+About
+#9acf6d2a
+↑ Top
+#71fbfcbe
+Mine rehabilitation with nature and with the people who live on the land: Environmental Management Plans, talks, trainings and one-to-one support by Linda Angulo Lopez, functional ecologist.
+#62bce942
+Main
+#016ae2c3
+Zebras grazing in open savanna
+#d3fc3a18
+Back to the top
+; privacy.html
+#4a55ac35
+Privacy note · Restoring land after mining
+#ac9ba1a2
+Privacy note
+#3f77f6f9
+This note explains what happens to the details you give when you sign up for news or send a request through the form.
+#9852c0af
+Who is responsible
+#68c1ed52
+Linda Angulo Lopez, Fontainebleau, France, as a private person. This is a personal project, not run by my employer.
+#b3c77cec
+What I collect, and why
+#443a3416
+Only what you enter in the form: your name and email address, and, if you request a talk or training, your organisation and the details of your request. I use them for three things only: to tell you when a new talk in the series is out, to announce the summer camp (dates, programme and price), and to reply if you ask for a talk or training (then I also use your organisation and the details of your request). The legal basis is your consent, given when you send the form.
+#bf56ef65
+Where your details are kept
+#829fdb7e
+The form is hosted by Esri ArcGIS Survey123, and your answers are stored in my ArcGIS account. I do not sell or share your details with anyone, and I do not use them for advertising.
+#5cc86d58
+How long I keep them
+#7e5c82a3
+Until the end of the 2027 summer camp, or until you ask me to delete them, whichever comes first.
+#e71102d5
+Your rights
+#e80d9176
+You can ask to see, correct or delete your details at any time, or withdraw your consent. Send me a message on <1>LinkedIn</1> and I will act on it within one month. You can also complain to the French data protection authority, the <2>CNIL</2>.
+#36f80078
+This website
+#ccb71dad
+This site is hosted on GitHub Pages. It sets no cookies and uses no analytics. GitHub may log visitors' IP addresses for security, as described in the <1>GitHub privacy statement</1>.
+#946dc0af
+The Tender Desk app reads your tender in your browser and keeps your work there, on your device. Nothing is sent to me. To delete it, choose “Delete” next to the tender in the app or clear the data for this site in your browser.
+#68f2cd46
+Last updated: 19 December 2026.
+; about/index.html
+#78acdd20
+About Linda Angulo Lopez
+#286e477a
+Linda Angulo Lopez
+#d5c13f05
+Functional ecologist working in open science
+#e7a026ef
+I grew up in Port Shepstone, South Africa, and I live in Fontainebleau. I work at Software Heritage in Paris, helping research institutions archive, cite and describe the source code behind their science, and I am one of the authors of CodeMeta 4.0, the international metadata standard for research software. I also mentor people who use satellite data and GIS in Africa and the Caribbean.
+#2089374d
+<1>Read the blog</1> <2>CV</2> <3>News</3>
+#36356cf1
+Photos: Paris by <1>Yann Caradec</1> (CC BY-SA 2.0) and the forest of Fontainebleau by <2>Thesupermat</2> (CC BY-SA 3.0), via Wikidata; the Indian Ocean at Margate, on the South Coast near Port Shepstone, by <3>Bernard Dupont</3> (CC BY-SA 2.0); zebras in Pilanesberg National Park, inside the Bushveld complex, by <4>South African Tourism</4> (CC BY 2.0), via Flickr.
+#dc33f032
+From mines to open science
+#bbe5ffb0
+From 1997 to 2002, as Environmental Deputy Director at South Africa's Department of Minerals and Energy, I oversaw the environmental side of the Palabora copper mine, on the edge of Kruger National Park, and of mines in the Bushveld platinum complex. I led post-mining land restoration. This work brought me to France: to Mines Paris – PSL, and then to INSEAD, where I conducted interviews on corporate social responsibility in the European RESPONSE project.
+#e680ccb1
+From 2011 to 2020 I taught business English to adults. Then I went back to science and technology, learning through online courses, and worked as a research engineer in databases, web development and open science at the Muséum national d'Histoire naturelle, École centrale de Lyon and INRAE.
+#293d9032
+<1>More about me and my work</1> · <2>Work with me</2> · <3>Follow me on LinkedIn</3>
+#ad53d536
+Where I work
+#22390ad1
+Paris
+#151140a3
+Where I live
+#35a7e05f
+Fontainebleau
+#b90e2a14
+Where I grew up
+#f8551ad9
+Port Shepstone
+#789ca05f
+Where I oversaw mine restoration
+#b1ad74e8
+The Savanna
+#462fbc3e
+Linda Angulo Lopez, functional ecologist: post-mining restoration in South Africa, then Mines Paris, INSEAD and open science.
+#7c3dda6f
+The Eiffel Tower and the Seine, Paris
+#740007f8
+Sandstone boulders and birches in the forest of Fontainebleau
+#cd9a6304
+Rocky shore and the Indian Ocean on the KwaZulu-Natal South Coast
+#07dc111e
+Plains zebras grazing in the bushveld of Pilanesberg National Park
+; decolonising-technology/index.html
+#2d44ed98
+Decolonising technology
+#7fb84691
+Whose knowledge do our digital infrastructures keep, and who reads the ground?
+#5ed592fb
+For universities, research networks and organisations that build digital infrastructure. A talk or workshop on whose knowledge our infrastructures keep, who is credited and who is left out, and what we could build instead, so your team leaves with one concrete change to its own practice.
+#8a57ee26
+<1>Book a talk or workshop</1> <2>Other offers</2> <3>See the fees</3>
+#6a231a3a
+Online or in person, in English or French.
+#8ac7aa17
+What you get
+#28fb6834
+Whose knowledge do our digital infrastructures keep, and who reads the ground? A story in thirteen maps. Narration in Linda's voice, partly generated with AI. Maps by the author; data from Natural Earth.
+#dd12f86d
+You get one change your team writes down before the session ends: who it credits, which data it keeps, or who it designs with.
+#9878377d
+One hour
+#4e6a710d
+Talk
+#ceefada6
+<1>Decolonising technology</1>, a story in thirteen maps: from who reads the ground to fair value chains, the environmental and the digital commons together.
+#ee9cf59f
+Half a day
+#13b8fe38
+Workshop
+#a4447848
+Your team maps its own infrastructure: whose knowledge goes in, who is credited, who is left out. Each team ends with one written change.
+#16b0f57d
+Four sessions
+#b6f98d4d
+Reading group
+#85acd9f2
+Four sessions with a group of up to 10, from the reading list on the site, each ending on one question for your own work.
+#29d3ba5a
+Start small: one workshop
+#52c0fdc0
+Try one workshop with your team or network, then decide whether to go further.
+#f97bea9e
+<1>Two measures:</1> every team leaves with one written change; you follow up within three months to see what happened.
+#7751f08d
+What this is not
+#f589b6c0
+I do not speak for the communities whose knowledge is at stake. Where I can, I run sessions with scholars from them, and they are paid their share.
+#db5cbe20
+This is not a compliance training. It asks questions about your own work, and the answers are yours.
+#72abbc92
+Fees
+#10e504de
+What it includes
+#cdfbb3fb
+One hour with questions.
+#abdb1189
+€120; free for community and student groups
+#b1959817
+Half a day, 5 to 10 people.
+#5d86750b
+Four sessions of 45 minutes, one group.
+#f38acd0b
+When a session is run with a co-facilitator, the fee is shared.
+#ca1457dc
+<1>Book a talk or workshop</1>
+#eb84254e
+Why me
+#a8ea6f59
+I grew up in South Africa, oversaw mines there for the state from 1997 to 2002, and now work in open science in France, on the infrastructures that keep knowledge. Decolonising technology is where these two parts of my work meet: the environmental and the digital commons.
+#401b60bc
+Read the maps: <1>Decolonising technology</1>.
+#1a94e920
+<1>Other ways to work with me</1>
+#b1a59fc9
+Start small
+#61a0ae3b
+Limits
+#e1abe41e
+Talks, workshops and reading groups on whose knowledge our digital infrastructures keep, who reads the ground, and what we could build instead, by Linda Angulo Lopez.
+; emp/index.html
+#b3ae9046
+Environmental Management Plans with GeoAI
+#9ecb55b8
+How much land have you disturbed this year, how much have you rehabilitated, and can you show it?
+#83f46e66
+For mining companies, quarry operators and the consultancies that write their plans. I turn satellite data into the evidence an Environmental Management Plan needs: a baseline before the land changes, then a yearly record of what was disturbed and what was rehabilitated. Every result is checked on the ground, and its limits are stated.
+#f591ea49
+<1>Book a scoping call</1> <2>Other offers</2> <3>See the fees</3>
+#37658a9d
+One hour, €50, deducted from any package you book within three months.
+#0c5ba882
+Who it is for
+#2b75085b
+Today the record is often a field walk once a year, or a drone survey that costs too much to repeat, and the closure file is pieced together from memory. Three groups have a stake in doing better:
+#8c6b5f47
+<1>Who uses it:</1> the environment officer on site, or the consultant writing the plan.
+#683dd01a
+<1>Who pays:</1> the mining company, the quarry operator, or the consultancy that holds the contract.
+#f920dc45
+<1>Who gains:</1> the people who live next to the site and will live with the land after closure. They are consulted before a map of their land is used, and any map they draw stays theirs.
+#81cf7bfe
+The same record answers other people's questions too:
+#8613c0a8
+<1>Lenders and insurers</1> that finance a mine or guarantee its rehabilitation: is the land being restored as promised?
+#1b06c400
+<1>Buyers of metals</1> checking their supplier mines: what happens to the land where our platinum or chrome comes from?
+#effac58a
+<1>Local authorities</1> taking back a restored quarry: what are we inheriting?
+#7da84920
+<1>Ecological compensation operators</1>: is the restored site still doing its job, year after year?
+#04768dcc
+<1>Conservation trusts, NGOs and community organisations</1>: what is happening on the other side of the fence? Ask me about a reduced rate.
+#4c12609d
+<1>River basin commissions</1> that look after rivers shared by several countries: how much land has mining disturbed near those rivers?
+#67dd9a66
+<1>Buyers of old mine land</1>, such as game farms: what was dug here, and did the rehabilitation hold?
+#7b2243ff
+An Environmental Management Plan, checked from space: a demonstration on public data for a Bushveld open-pit mine next to Pilanesberg National Park, 2019 to 2026. Narration in Linda's voice, partly generated with AI. Contains modified Copernicus Sentinel-2 data (2019, 2026); © OpenStreetMap contributors, ODbL. Photo: zebras in Pilanesberg National Park, South African Tourism, CC BY 2.0.
+#a00b3f30
+You do not buy satellite images or vegetation indices. You get answers to the questions your plan, your auditor and your closure file ask, in a form your team can use on Monday morning: a one-page PDF note, a spreadsheet, and map layers (KML and GeoPackage) that open in Google Earth or QGIS and work offline. Urgent flags can also come by phone or WhatsApp, if you prefer.
+#66c809bf
+Before the land changes
+#37fd432b
+Baseline brief
+#65c40bf6
+Land cover, vegetation, water and how the site has changed over the last ten years. The decision it supports: what to protect, and where rehabilitation should start.
+#afc549df
+For a plan you already have
+#4182f9c1
+Plan review
+#27b36dfc
+Your Environmental Management Plan read against a fixed checklist of 28 points and against what the site's history shows: baseline, impacts, monitoring, closure and people. Each point is marked green, amber or red with the page it comes from, and you get the five things to fix first.
+#cea537cd
+Every year
+#81c3517d
+Rehabilitation record
+#f6e802c6
+A table of hectares disturbed and rehabilitated, with maps, for the annual rehabilitation plan, the plan's audit or the closure file. Each quarter, a one-page note flags new disturbance outside the approved area, erosion, or regrowth that is failing.
+#7f3932f9
+Every month
+#882d09ba
+Footprint Watch
+#0742e297
+A one-page note each month on where the land changed around your site: new disturbance, digging past the approved boundary, encroachment on neighbouring land, rehabilitation that is failing. Each flag says how sure it is, so your environment officer knows where to go first. The yearly hectare table is included.
+#72d0c6c9
+<1>See a sample note</1>: an open-pit mine in the Bushveld Complex next to Pilanesberg National Park, 2019 to 2026, from public data only.
+#87c85a0c
+Where the ground moves
+#f3a44f5d
+Ground-motion screening
+#9d8d254b
+A yearly screen of slopes, waste dumps and tailings areas for ground movement, from public radar data where it exists (in Europe) or with a specialist partner elsewhere. Areas that move are flagged for a check by a geotechnical engineer.
+#1d14a2e3
+With your team
+#2893fe72
+Writing the plan
+#6174bc14
+I write the ecological and monitoring sections of a new plan with the practitioner who signs it: nature's strategies for degraded land, and restoration the people who live there can own.
+#9f0642d9
+When you bid for the work
+#e2b15837
+<1>Tender Desk</1>
+#a8964e34
+For rehabilitation contractors and consultancies bidding for mine rehabilitation work. An AI tool reads the tender and lists every requirement with its page and the exact words. I check the list, compare it with what you can prove, and tell you whether to bid, find a partner or pass. If you bid, I help you write the ecology, monitoring and community sections from your own evidence.
+#ee06073a
+Nothing is invented: every claim in your bid has a document behind it. You approve, sign and submit.
+#07a7a12a
+<1>Open the free app</1>
+#cce98d30
+How I check, and what GeoAI means here
+#0a5e968e
+<1>Data:</1> free Copernicus Sentinel-2 images, and Sentinel-1 radar when cloud blocks them. No image licences to pay for.
+#610a9267
+<1>The GeoAI part:</1> each 10 m pixel is classified automatically, image by image, as bare or disturbed ground, or as vegetation, and the change between dates is measured in hectares. I read every result before it leaves: the maps, the thresholds and each flag.
+#48fce66f
+<1>Field checks:</1> a sample of flags is checked on the ground, with geotagged photos collected offline (for example with QField). Each note says how many flags the field checks confirmed.
+#d7e2fa32
+<1>How sure each flag is:</1> "confirmed in two images", "likely", or "uncertain (cloud)".
+#818a7c27
+<1>Timing:</1> the Footprint Watch note arrives by the 10th working day of each month; urgent flags within 5 working days of a clear image; after the scoping call, I answer your questions within three days to two weeks.
+#aeb8a040
+Start small: one site, eight weeks
+#8404ec82
+Before any yearly contract, we test the work on one site. A pilot is an experiment with an end date.
+#7b44ea5a
+<1>Scope:</1> one site, eight weeks, a baseline brief and one quarterly note.
+#579d3070
+<1>Three measures agreed on day one:</1> delivered on time; at least 85% agreement with your field checks; and your team uses a result in a real decision.
+#8023676e
+<1>Agreed before we start:</1> who owns the data and the results, and the rate card that applies for the first year if the three measures are met.
+#d2e2dca6
+<1>At the end:</1> a short evidence pack (what worked, where the satellite was wrong, the real cost), then we decide together to continue, change course or stop.
+#720bde48
+I do not sign plans as the registered practitioner. I work with yours, or with a consultancy that holds that role.
+#25135cd1
+Satellite data does not replace field surveys. It tells you where to look, and the field checks tell us how far to trust it.
+#c6bb810e
+With free satellite data (10 m pixels), the smallest area I map reliably is about half a hectare. Cloud can delay an image; when it does, I use radar or tell you the area is uncertain, I do not guess.
+#8dbaa08d
+I cannot guarantee that an authority approves a plan or releases a guarantee.
+#cf59061d
+Ground-motion screening is not a safety assessment of a slope or a tailings dam. A flag is a reason for a geotechnical check, not a verdict.
+#d3f6367c
+A note shows change against the boundary you give me. It is not a legal finding that a permit was breached.
+#a7240b6a
+A flag is a reason to look, not an accusation. I ask that no flag be used against a person or a community without a field check and a chance for them to answer.
+#3820934c
+Scoping call
+#5139167b
+One hour on your site and plan; we agree what to test.
+#b2d65b8f
+€50, deducted from a package booked within 3 months
+#dade28a3
+One plan, 28 checks marked green, amber or red, the five things to fix first, one call to go through them.
+#4c05b10f
+from €1,200
+#b3f22a2e
+One site: ten years of change, land cover, vegetation and water, a short brief and the map layers.
+#18d1fd6f
+from €1,500 per site
+#3c769675
+Pilot
+#4ecfea3e
+One site, eight weeks, three agreed measures, evidence pack.
+#2acfe165
+Four quarterly notes and the yearly table of disturbed and rehabilitated hectares.
+#4ff3fe0f
+from €2,400 a year per site; €1,200 for each further site
+#ad0de01d
+A monthly change note, the yearly hectare table, one call a quarter. Urgent flags within 5 working days of a clear image.
+#497e6090
+from €4,800 a year per site up to 50 km²; €2,400 for each further site
+#bc055592
+A yearly screen with areas flagged for a geotechnical check. Outside Europe, with a specialist partner.
+#18d3407d
+from €1,200 per site; outside Europe, quoted
+#ea79bdba
+Writing the plan with your team
+#c133b3a7
+Ecology, monitoring and closure sections.
+#55f36093
+€600 a day, quoted after the scoping call
+#7ddfd474
+Tender Desk: bid or pass
+#269f4cac
+One tender: every requirement with its page, your gaps, the questions to ask the buyer, a recommendation.
+#98158dca
+Tender Desk: bid support
+#5e82e7ae
+Ecology, monitoring and community sections from your evidence, and a full check before you submit. One bidder per tender.
+#d529b41c
+from €1,800, fixed fee, no success fee
+#01f9c98b
+Payment in three parts: 40% when we sign, 40% at the interim delivery, 20% at final sign-off. Quotes are in euros; for South Africa I can quote in rand. Field visits are charged at cost. Community organisations: ask me about a reduced rate.
+#9bff47bb
+<1>Book a scoping call</1>
+#1806a777
+I am a functional ecologist. From 1997 to 2002, at South Africa's Department of Minerals and Energy, I oversaw the environmental side of the Palabora copper mine and of mines in the Bushveld platinum complex, including post-mining land restoration and the tenders for rehabilitating derelict mines. I have read plans from the regulator's side of the table.
+#78cf0a22
+Since then I have worked as a research engineer in databases and web development, and in 2025 I mentored entrepreneurs in Nigeria and Jamaica as a satellite data expert in the Innovate with EU Space Data programme.
+#f58a099a
+See also: <1>Ground Truth, the game</1>; a <2>Ground Truth session</2>, where your team plays together and discusses the choices with me; <3>fair value chains</3>; and the <4>other ways to work with me</4>.
+#ee4cd02f
+Where I can work
+#a6845fcf
+South Africa has about 2,000 operating mines, quarries and processing plants, listed in the Department of Mineral and Petroleum Resources' directory. I know the Bushveld Complex best: from 1997 to 2002 I oversaw platinum mines there, from the regulator's side. I can work on any of these sites online, from public satellite data, and visit them for the field checks.
+#e00c0bbf
+Operating mines, quarries and plants by magisterial district (2,059 in all). Each circle sits on the district's main town, not on the mines, and the map shows where mines are, not who my clients are. Data: Department of Mineral and Petroleum Resources, D1 directory of operating mines (2024 data, published 2026); district locations © OpenStreetMap contributors, ODbL; borders: Natural Earth. Map by the author.
+#5c02c731
+How I check
+#525f61b6
+Where
+#85a522d6
+Environmental Management Plans with GeoAI for mines and quarries: a baseline before the land changes, a yearly record of disturbed and rehabilitated hectares, a monthly watch of the site footprint, checked on the ground. Offers and fees, by Linda Angulo Lopez, functional ecologist.
+#fc382165
+Map of South Africa with circles for the operating mines, quarries and plants in each magisterial district, coloured by main commodity: platinum, chrome and vanadium in the Bushveld Complex north of Pretoria, coal around Emalahleni, diamonds around Kimberley and in the north-west, and sand, stone and clay across the country; the Department's eleven regional offices are marked
+; game/index.html
+#9bfd5058
+Ground Truth: a restoration game · Restoring land after mining
+#50fa642c
+Ground Truth
+#4efc2345
+A mine has closed. How would nature heal this land, and who decides?
+#d0ba77fa
+You have twelve seasons to restore a landscape after mining. Your tools are strategies that living things already use: pioneer grasses, fungal networks, wetlands, seed-carrying birds. Your rule is <1>Ubuntu</1>: nothing about the land without the people who live on it.
+#27644e29
+And a second question: when the ore comes out of the ground, how do the people who live with the mine and the people who use the metal, near or far, both come out ahead?
+#d65a8235
+Start in South Africa, on the edge of a national park, then take what you learnt across Africa and the world.
+#a8cd9b45
+<1>Watch the 10-minute video</1> first, or choose a landscape below.
+#2737e40c
+Choose a landscape
+#10d86d0b
+The places inspire the maps. Maps, numbers and events are illustrative, for learning: they are not data about these places.
+#4ec00394
+How to play
+#fda431a3
+<1>Your goal.</1> In twelve seasons, heal the land with the people who live on it. At the end, the land is healed if <2>land health</2> is at least 55 and <3>clean water</3> at least 40. Reach 60 <4>community trust</4> as well and you healed it together. Add 50 <5>local wealth</5> for the best ending.
+#3511c277
+<1>Pick a strategy</1> on the right. The squares where it can go are outlined in gold.
+#4da15cd1
+<1>Click a square.</1> Each strategy costs 1 or 2 actions. You have 3 actions a season, 4 once shared knowledge reaches 60.
+#859e2ef0
+<1>End the season</1> when your actions are used. Nature then keeps working on its own, and something may happen that asks you to choose.
+#9f1466d6
+📄 Your report: after season 12, click <1>End the game and see my report</1>. You can also click <2>My report</2> at any time to see how you are doing. The report shows the land before and after, and you can save it as a PDF.
+#e3950d2f
+Listen first
+#54f4ac56
+Hold a meeting in a village (<1>Listen first</1>) before you change the land. Consent lasts this season and the next two. With consent, each change to the land adds trust; without it, each change costs 5 trust. If no village is heard for more than three seasons, trust falls every season.
+#4211404c
+Heal the land, step by step
+#fc2a2f62
+Tailings or bare ground → <1>Pioneer grasses</1> → stabilised soil → <2>Nurse plants</2> → young bush → bushveld, which grows on its own. A <3>Fungal network</3> grows a square and its neighbours. <4>Perches for birds</4> seed the bare ground around them for three seasons. <5>Local knowledge</5> (from 30 shared knowledge) grows a square two steps at once.
+#32908c2b
+Keep the water clean
+#bd1b1f34
+Every season, tailings next to the river dirty the water and every wetland cleans it. Turn a pit or a river square into a <1>Wetland filter</1>. A processing plant next to the river needs a wetland nearby.
+#4f8a902f
+Keep the value at home
+#3eee16c1
+Local wealth falls a little every season. <1>Export raw ore</1> brings quick money once, and costs some trust. <2>Build local processing</2> next to a village earns every season. Then a <3>Community share</3> builds trust, and <4>Trade across Africa</4> (once a season) adds wealth and knowledge.
+#05449b3e
+<1>Land health</1><2></2>
+#4443dea1
+<1>Clean water</1><2></2>
+#c2ff6480
+<1>Community trust</1><2></2>
+#8922fdeb
+<1>Shared knowledge</1><2></2>
+#6bceb12e
+<1>Local wealth</1><2></2>
+#6d75438f
+End the season
+#e412ed6d
+📄 My report
+#aa176ba9
+Change landscape
+#4ae8a35a
+What happened <1>(newest first)</1>
+#a4e8b7cb
+Ground Truth is part of <1>Restoring land after mining</1>, a personal project by Linda Angulo Lopez. Free to play. It runs in your browser; only your best score is saved, on your own device.
+#c7bbad3a
+Pick a strategy, then a square on the map. When you have used your actions, end the season.
+#9bc4be47
+A free strategy game: restore land after mining with nature's strategies, and with the people who live there. Start in South Africa, then play across Africa and the world.
+#188ef05c
+Landscape map
+#f853e214
+Your resources and actions
+; ground-truth-session/index.html
+#4adc35c9
+A Ground Truth session
+#59afb228
+Twelve seasons to restore a closed mine. What would your team decide?
+#bc4b1b46
+For teachers, training managers and conference organisers. Your group plays <1>Ground Truth</1> together: a mine has closed on the edge of a national park, and the players decide how to restore the land, with whom, and whether the ore leaves raw or is processed at home. Then we talk through the choices. People remember a decision they had to make themselves.
+#87c6624a
+<1>Book a session</1> <2>Other offers</2> <3>See the fees</3>
+#36c66929
+Sessions for 5 to 10 people, online or in person, in English or French.
+#0d2f22e4
+A mine closes on the edge of a national park in South Africa. How would nature heal the land, and how can the people who live there and the people who use the metal both gain? Narration in Linda's voice, partly generated with AI. Photo: zebras in Pilanesberg National Park, South African Tourism, CC BY 2.0. Maps by the author; data from Natural Earth.
+#d34fec1e
+You get one session that covers ecology, consent and value chains at once, and a shared language in the group for what comes next.
+#87ab3195
+2.5 hours
+#8ef3402a
+Play and debrief
+#ce7d3155
+Teams play the game, save their end-of-game report as a PDF, then we compare the choices and what they cost the land, the people and the budget.
+#4ddc4159
+Talk, play and debrief
+#e46c06f3
+A short talk on how nature heals a mine, then the game and a longer debrief. Suited to a course or a training day.
+#8019f32d
+At your event
+#1b9bc3ff
+Conference workshop
+#d29305fd
+The same session in a workshop slot. For more than 10 people, I run two sessions.
+#ef85f261
+2.5 hours, 5 to 10 people.
+#25bb2b8e
+Larger groups
+#d5d5ad57
+Two sessions.
+#8e06ee91
+Quoted
+#bc831b7d
+Schools and student groups in Africa: ask me, the session can be free.
+#d8901a58
+<1>Book a session</1>
+#310c57cf
+Play: Ground Truth
+#446ef0d6
+A free strategy game. A mine has closed on the edge of a national park in South Africa. You have twelve seasons to restore the land with nature's strategies, with the people who live there, and to decide whether the ore leaves raw or is processed at home. Then play the Copperbelt, the Sahel and a quarry anywhere in the world.
+#203f39bc
+<1>Play the game</1>
+#2360dc53
+Start small: one session
+#ec14ed3c
+Try one session with your class or team, then decide whether to book more.
+#5c0da935
+<1>Two measures:</1> at least 80% of players say the debrief changed how they see mine closure (a three-question form at the end); you would book it again or recommend it.
+#f45b5cf8
+Ground Truth is a game, not a model of a real mine: it simplifies on purpose so the choices are visible.
+#9c7b5430
+The game itself is free to play online. You pay for the facilitated session and the debrief.
+#fbf9dc99
+I made Ground Truth from my own work: from 1997 to 2002 I oversaw post-mining land restoration at South African mines, and my research is in functional ecology. From 2011 to 2020 I taught business English to adults, so I know how to run a room.
+#c310d053
+<1>Play the game</1> before you book.
+#2e67d479
+Your team plays Ground Truth together, then we discuss the choices: restoring land with nature, with consent, and fair value chains. For classes, teams and conferences, by Linda Angulo Lopez.
+#0b49e70b
+Ground Truth game board: a closed copper mine beside a national park, with land, water, trust, knowledge and wealth meters
+; restoration/index.html
+#b2551010
+Restoring land after mining, with communities
+#e4707370
+When the contractor leaves, who will look after the land?
+#44aaec3c
+For conservation trusts, community groups and mining companies with rehabilitation and community commitments. I run restoration planning with the people who live on the land: nature's strategies for degraded ground, combined with what people already know about it, so the plan is one the community keeps up.
+#ebb0e127
+When the contractor leaves, who will look after the land? Nature's strategies for degraded ground, and a restoration plan the community owns. Narration in Linda's voice, partly generated with AI. Photos: zebras in Pilanesberg National Park, South African Tourism, CC BY 2.0; the forest of Fontainebleau, Thesupermat, CC BY-SA 3.0. Map and game board by the author.
+#f2c75cf9
+You get a plan people will carry out, not a report on a shelf: which areas to restore first, with which plants and methods, and who looks after each one.
+#9dbbd6c3
+One day on site
+#3e09328d
+Restoration workshop
+#85dd78d2
+A map of the land drawn together: soils, water, plants, past land use and what people know about each. We end with the three places to start.
+#44ae2e61
+Three days
+#b6fa6518
+Restoration co-design
+#37344588
+From the workshop to a short restoration plan, written with the community group and signed off by it: areas, species, methods, who looks after what, and when.
+#713e4622
+After the plan
+#f06522ab
+One-to-one follow-up
+#70b9b723
+Sessions with the project lead to move from the plan to the work on the ground.
+#8697c956
+Start small: one community, one site
+#dc87d9e4
+We begin with two workshop days and one follow-up package, then decide together whether to go further.
+#cf3a502c
+<1>Three measures agreed on day one:</1> the community group signs off the plan; the plan names who looks after each area; at least one action has started within three months.
+#5a0641de
+<1>Agreed before we start, in writing:</1> the community group owns the maps and the plan, even when a company pays.
+#9eb0bf82
+I do not replace local knowledge: the people who live on the land know it better than I do, and the plan is theirs.
+#12c71089
+I am not a land surveyor, and the maps we draw together are not title documents.
+#05385edc
+Restoration takes years. I can help start it well; I cannot promise what the land will look like in ten years.
+#052a1b81
+One day on site, for 5 to 10 people, the map and a short write-up.
+#0da25838
+€1,000 a day
+#aa23100a
+Three days, the signed plan included.
+#56349535
+3 or 5 sessions of 45 minutes with the project lead.
+#9750b9c1
+€150 or €240
+#18bf78dd
+Travel and field costs at cost. Community-led groups: ask me about a reduced rate.
+#7176abfb
+From 1997 to 2002, at South Africa's Department of Minerals and Energy, I oversaw post-mining land restoration at the Palabora copper mine and in the Bushveld platinum complex. I saw plans that worked on paper and failed on the land, because nobody nearby owned them.
+#58acf723
+My research is in functional ecology: how pioneer plants hold and build the soil, how many species doing the same job make the land resilient, and how water stays on the land.
+#60bb9011
+Restoration planning with the people who live on the land: nature&#x27;s strategies for degraded ground and local knowledge, in a plan the community owns. Offers and fees, by Linda Angulo Lopez, functional ecologist.
+; summer-camp/index.html
+#1b1a962a
+How does land recover after it has been dug?
+#058ea53c
+A small, in-person summer camp in the forest of Fontainebleau, home to old sandstone quarries: days outdoors learning to read how land recovers after it has been dug, and workshops that apply it to your own sites and projects.
+#cd154626
+The summer camp is paid. Dates, programme and price will go to the sign-up list first.
+#682ea7c5
+<1>Hear about the summer camp first</1>
+#9e9ad466
+Signing up is free. Read how I use your details in the <1>privacy note</1>.
+#16840302
+<1>Free talks, spring 2027</1>, or <2>other ways to work with me</2>.
+#50709060
+A small in-person summer camp in the forest of Fontainebleau on how land recovers after quarrying, by Linda Angulo Lopez, functional ecologist.
+; talks/index.html
+#146b2db9
+How does land heal after mining, and who decides?
+#93c2bc54
+Three short talks, in English, recorded and online. Sign up and I will tell you when each one is out.
+#e4cca76d
+The three talks
+#1cd25105
+Reading the living ground. Map by the author.
+#c9a99ca1
+Who reads the ground first? Map by the author.
+#b0b66cbf
+Talk 1
+#7382c065
+How nature heals a mine
+#67e24b13
+What functional ecology teaches about restoring disturbed land: pioneer plants that hold and build the soil, many species doing the same job, and water that stays on the land.
+#36d5d2a8
+Talk 2
+#c805c708
+Who decides how the land heals?
+#83ea4608
+Restoration that the people who live on the land own: consent, local knowledge, and who reads the ground.
+#3dd5f7cd
+Talk 3
+#30e3c4e0
+Fair value chains
+#275e8f19
+From Palabora to the Copperbelt: how mining regions and the companies and countries that buy their metals can both gain.
+#e2eef74b
+<1>A Ground Truth session</1> for your group, or <2>other ways to work with me</2>.
+#3b110796
+April 2027
+#71ed189f
+May 2027
+#28c39071
+June 2027
+#6f1e5a19
+Three free online talks on restoring land after mining, by Linda Angulo Lopez, functional ecologist.
+#afffdfd6
+Map: reading the living ground
+#5b33b415
+Map: who reads the ground
+; value-chains/index.html
+#2bacebb2
+A metal leaves the mine. Where is its value made, and who keeps it?
+#37a93aa1
+For organisations that work with mining regions, and for companies that buy metals. I map where the value of a metal is made, from the mine to the finished product, and where a region could keep more of it, so the region and the buyers both gain and supply is more secure.
+#2c2eae55
+A metal leaves the mine. Where is its value made, and who keeps it? From Palabora to the Copperbelt. Narration in Linda's voice, partly generated with AI. Maps by the author; data from Natural Earth. Photo: zebras in Pilanesberg National Park, South African Tourism, CC BY 2.0.
+#2a67b512
+You get options you can act on: where local processing, skills or partnerships could keep more value in the region, and which commitments buyers could make.
+#67610211
+For your group
+#c7fcd3a1
+Session or talk
+#1bb8e78d
+From Palabora to the Copperbelt: how a mining region and the buyers of its metals can both gain. With time for your questions.
+#cb12ee82
+One region, one metal
+#b2d07372
+Regional brief
+#572ab814
+A value-chain map from mine to product, where the value goes today, and five options for the region and its buyers. Written with a researcher from the region.
+#a1db7f9c
+Both sides at one table
+#67b4b15b
+A day that brings people from the region and buyers together around the map, to agree on one first step.
+#a70f0149
+Fair value chains: mining regions and buyers both gain. Map 13 of <1>Decolonising technology</1>, a story in thirteen maps. Map by the author; data from Natural Earth.
+#58f8d7b7
+Start small: one region, one metal, eight weeks
+#37ea9073
+We begin with one brief, then decide together whether to go further.
+#61583074
+<1>Three measures agreed on day one:</1> delivered on time; reviewed by someone from the region; used by you in one meeting or proposal.
+#5b72ac04
+<1>Agreed before we start:</1> the findings are independent, and a public summary is published.
+#abcd1202
+I am not an economist. Each brief is written with a trade economist or a researcher from the region.
+#40cd5c7e
+I use open trade and production data, and I say where it is missing or weak.
+#a9228daf
+A brief does not change a policy by itself: it gives the people around the table the same picture.
+#e649de77
+Up to 4 hours, for 5 to 10 people.
+#9d8d0bb9
+€120 an hour
+#44141f23
+One region and one metal: the map, the analysis and five options.
+#5653ada1
+from €3,000
+#7864cdd2
+One day with the map and both sides at the table.
+#44650520
+Travel at cost. Community organisations: ask me about a reduced rate.
+#5156fabc
+From 1997 to 2002 I was on the regulator's side of the Palabora copper mine and of mines in the Bushveld platinum complex. Then, at INSEAD, I interviewed companies on corporate social responsibility for the European RESPONSE project.
+#6ae7b97b
+Fair value chains is map 13 of <1>Decolonising technology</1>, a story in thirteen maps.
+#f1671e1f
+How mining regions and the companies and countries that buy their metals can both gain: talks, regional briefs and workshops by Linda Angulo Lopez.
+#fba1af08
+Map of fair value chains between mining regions and the countries that buy their metals

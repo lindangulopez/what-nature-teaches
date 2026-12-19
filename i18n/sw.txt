@@ -1,0 +1,766 @@
+#5c6aae95
+Kurejesha ardhi baada ya uchimbaji madini
+#506849ca
+Mgodi unapofungwa, nani anaiponya ardhi? Na nani anaamua?
+#da2479d2
+Panga kikao na Linda Angulo Lopez, mwanaikolojia wa utendaji: Mipango ya Usimamizi wa Mazingira kwa GeoAI, urejeshaji wa ardhi pamoja na jamii, minyororo ya thamani yenye haki, mihadhara na mafunzo. Mtandaoni au ana kwa ana, kwa Kiingereza au Kifaransa.
+#01d1815f
+<1>Panga kikao</1> <2>Tazama huduma na ada</2>
+#b4772809
+Anza na mazungumzo ya awali ya saa moja, €50.
+#889ef3f6
+Hifadhi ya Taifa ya Pilanesberg, Afrika Kusini. Picha: South African Tourism, CC BY 2.0.
+#ba1bc45c
+Fanya kazi nami
+#c253a7d8
+Kuanzia 1997 hadi 2002 nilisimamia masuala ya mazingira ya migodi ya shaba na platinamu nchini Afrika Kusini, ikiwemo urejeshaji wa ardhi baada ya uchimbaji. Ninasaidia kampuni za madini, washauri, taasisi za umma na jamii kurejesha ardhi iliyochimbwa, kwa kutumia njia za asili na pamoja na watu wanaoishi hapo.
+#db88b43e
+Huduma na ada
+#3898b9aa
+Huduma
+#c6e89c9c
+Ada
+#9663448c
+<1>Mazungumzo ya awali ya ana kwa ana</1><2>Saa moja. Tunaangalia mradi wako na kukubaliana mpango wa kiufundi.</2>
+#cf41e636
+<1>Ufuatiliaji wa ana kwa ana</1><2>Vikao 3 au 5 vya dakika 45, kutoka mpango wa kiufundi hadi utekelezaji.</2>
+#be1a0e5f
+€150 kwa 3, €240 kwa 5
+#754fbe7b
+<1><2>Mipango ya Usimamizi wa Mazingira kwa GeoAI</2></1><3>Ninaiandika na kuikagua, kwa uchimbaji madini na miradi mingine inayobadilisha ardhi, kwa data ya satelaiti kwa hali ya awali na ufuatiliaji wa urejeshaji. Ukaguzi wa mpango; muhtasari wa hali ya awali kwa kila eneo; jaribio la wiki nane kwenye eneo moja. Tender Desk: ukaguzi wa kuamua kuomba au kuacha zabuni za urejeshaji wa migodi.</3>
+#9ac337fd
+kuanzia €1,200; kuanzia €1,500; €2,500; €300
+#bb460e4e
+<1><2>Kurejesha ardhi baada ya uchimbaji, pamoja na jamii</2></1><3>Mbinu za asili kwa ardhi iliyoharibika, na urejeshaji unaomilikiwa na watu. Warsha ya urejeshaji; upangaji wa pamoja wa siku tatu.</3>
+#03c7d1c4
+€1,000 kwa siku; €3,000
+#8ee164aa
+<1><2>Minyororo ya thamani yenye haki</2></1><3>Jinsi maeneo ya uchimbaji na kampuni na nchi zinazonunua madini yao zinavyoweza kunufaika pamoja. Kikao au mhadhara, hadi saa 4; muhtasari wa eneo.</3>
+#d650b635
+€120 kwa saa; kuanzia €3,000
+#33269a05
+<1><2>Kikao cha Ground Truth</2></1><3>Timu yako inacheza mchezo pamoja, kisha tunajadili maamuzi. Mchezo na mjadala, saa 2.5; mhadhara, mchezo na mjadala, nusu siku.</3>
+#5a53569c
+<1><2>Kuondoa ukoloni katika teknolojia</2></1><3>Miundombinu yetu ya kidijitali inahifadhi maarifa ya nani, nani anaisoma ardhi, na tungeweza kujenga nini badala yake. Mhadhara, saa moja; warsha, nusu siku.</3>
+#acc529a0
+€120 (bure kwa vikundi vya jamii na wanafunzi); €480
+#c9113364
+Vikao vya vikundi na warsha ni kwa watu 5 hadi 10. Kila ukurasa wa huduma una maelezo na orodha kamili ya ada. Niambie kuhusu mradi wako au kikundi chako, nami nitajibu na pendekezo.
+#ed53c21e
+<1>Omba mazungumzo ya awali, mhadhara au mafunzo</1>
+#9ff20156
+Matukio maalum
+#d01a3d0d
+Mihadhara ya bure, Aprili hadi Juni 2027
+#60aee9a6
+Mihadhara mitatu mifupi, kwa Kiingereza, iliyorekodiwa na kuwekwa mtandaoni, kuanzia Aprili hadi Juni 2027: jinsi asili inavyoponya mgodi, nani anaamua jinsi ardhi inavyopona, na minyororo ya thamani yenye haki.
+#7d837361
+<1>Tazama mihadhara</1>
+#9b89bdeb
+Kambi ya kiangazi, Fontainebleau, Juni hadi Agosti 2027
+#1a6d3c14
+Kambi ndogo ya kulipia, ya ana kwa ana, katika msitu wa Fontainebleau, kuhusu jinsi ardhi inavyopona baada ya kuchimbwa.
+#732c60ce
+<1>Tazama kambi ya kiangazi</1>
+#0b81497c
+Jiandikishe
+#5f1a9b12
+Acha jina lako na barua pepe, nami nitakuambia kila mhadhara unapotoka na kambi ya kiangazi inapofunguliwa. Kujiandikisha ni bure. Fomu hiyohiyo inapokea maombi ya mazungumzo ya awali, mhadhara au mafunzo.
+#a7c27662
+<1>Jiandikishe (bure)</1>
+#0c54596b
+Fomu inahifadhiwa na Esri ArcGIS Survey123. Soma jinsi ninavyotumia taarifa zako katika <1>taarifa ya faragha</1>.
+#f732c4b7
+Mradi binafsi wa Linda Angulo Lopez. Maoni yaliyo hapa ni yangu, si ya mwajiri wangu.
+#36b2e77b
+<1>Taarifa ya faragha</1>
+#4222c8ca
+Mipango
+#e3e82846
+Mchezo
+#8692fa9f
+Programu ya zabuni
+#15c674d7
+Mihadhara
+#4141c2a6
+Kambi ya kiangazi
+#6b21fb79
+Kuhusu mimi
+#9acf6d2a
+↑ Juu
+#71fbfcbe
+Urejeshaji wa migodi kwa njia za asili na pamoja na watu wanaoishi kwenye ardhi: Mipango ya Usimamizi wa Mazingira, mihadhara, mafunzo na msaada wa ana kwa ana kutoka kwa Linda Angulo Lopez, mwanaikolojia wa utendaji.
+#62bce942
+Menyu kuu
+#016ae2c3
+Punda milia wakila nyasi katika savana wazi
+#d3fc3a18
+Rudi juu
+#4a55ac35
+Taarifa ya faragha · Kurejesha ardhi baada ya uchimbaji madini
+#ac9ba1a2
+Taarifa ya faragha
+#3f77f6f9
+Taarifa hii inaeleza kinachotokea kwa taarifa unazotoa unapojiandikisha kupata habari au kutuma ombi kupitia fomu.
+#9852c0af
+Nani anawajibika
+#68c1ed52
+Linda Angulo Lopez, Fontainebleau, Ufaransa, kama mtu binafsi. Huu ni mradi binafsi, hauendeshwi na mwajiri wangu.
+#b3c77cec
+Ninachokusanya, na kwa nini
+#443a3416
+Ni yale tu unayoandika kwenye fomu: jina lako na barua pepe, na, ukiomba mhadhara au mafunzo, shirika lako na maelezo ya ombi lako. Ninayatumia kwa mambo matatu tu: kukuambia mhadhara mpya wa mfululizo unapotoka, kutangaza kambi ya kiangazi (tarehe, ratiba na bei), na kukujibu ukiomba mhadhara au mafunzo (hapo pia natumia shirika lako na maelezo ya ombi lako). Msingi wa kisheria ni ridhaa yako, unayotoa unapotuma fomu.
+#bf56ef65
+Taarifa zako zinahifadhiwa wapi
+#829fdb7e
+Fomu inahifadhiwa na Esri ArcGIS Survey123, na majibu yako yanahifadhiwa kwenye akaunti yangu ya ArcGIS. Siuzi wala sishiriki taarifa zako na mtu yeyote, na sizitumii kwa matangazo.
+#5cc86d58
+Ninazihifadhi kwa muda gani
+#7e5c82a3
+Hadi mwisho wa kambi ya kiangazi ya 2027, au hadi uniombe nizifute, lolote litakalotangulia.
+#e71102d5
+Haki zako
+#e80d9176
+Unaweza kuomba kuona, kusahihisha au kufuta taarifa zako wakati wowote, au kuondoa ridhaa yako. Nitumie ujumbe kwenye <1>LinkedIn</1> nami nitaushughulikia ndani ya mwezi mmoja. Unaweza pia kulalamika kwa mamlaka ya Ufaransa ya ulinzi wa data, <2>CNIL</2>.
+#36f80078
+Tovuti hii
+#ccb71dad
+Tovuti hii inahifadhiwa kwenye GitHub Pages. Haiweki vidakuzi na haitumii zana za takwimu za wageni. GitHub inaweza kurekodi anwani za IP za wageni kwa ajili ya usalama, kama ilivyoelezwa katika <1>taarifa ya faragha ya GitHub</1>.
+#946dc0af
+Programu ya Tender Desk inasoma zabuni yako kwenye kivinjari chako na kuhifadhi kazi yako hapo, kwenye kifaa chako. Hakuna kinachotumwa kwangu. Ili kuifuta, chagua “Futa” karibu na zabuni kwenye programu, au futa data ya tovuti hii kwenye kivinjari chako.
+#68f2cd46
+Ilisasishwa mwisho: 19 Desemba 2026.
+#78acdd20
+Kuhusu Linda Angulo Lopez
+#286e477a
+Linda Angulo Lopez
+#d5c13f05
+Mwanaikolojia wa utendaji anayefanya kazi katika sayansi huria
+#e7a026ef
+Nilikulia Port Shepstone, Afrika Kusini, na ninaishi Fontainebleau. Ninafanya kazi Software Heritage mjini Paris, nikisaidia taasisi za utafiti kuhifadhi, kunukuu na kuelezea msimbo wa programu ulio nyuma ya sayansi yao, na mimi ni mmoja wa waandishi wa CodeMeta 4.0, kiwango cha kimataifa cha metadata kwa programu za utafiti. Pia ninawashauri watu wanaotumia data ya satelaiti na GIS barani Afrika na Karibiani.
+#2089374d
+<1>Soma blogu</1> <2>CV</2> <3>Habari</3>
+#36356cf1
+Picha: Paris na <1>Yann Caradec</1> (CC BY-SA 2.0) na msitu wa Fontainebleau na <2>Thesupermat</2> (CC BY-SA 3.0), kupitia Wikidata; Bahari ya Hindi huko Margate, kwenye Pwani ya Kusini karibu na Port Shepstone, na <3>Bernard Dupont</3> (CC BY-SA 2.0); punda milia katika Hifadhi ya Taifa ya Pilanesberg, ndani ya eneo la Bushveld, na <4>South African Tourism</4> (CC BY 2.0), kupitia Flickr.
+#dc33f032
+Kutoka migodini hadi sayansi huria
+#bbe5ffb0
+Kuanzia 1997 hadi 2002, nikiwa Naibu Mkurugenzi wa Mazingira katika Idara ya Madini na Nishati ya Afrika Kusini, nilisimamia masuala ya mazingira ya mgodi wa shaba wa Palabora, kando ya Hifadhi ya Taifa ya Kruger, na ya migodi katika eneo la platinamu la Bushveld. Niliongoza urejeshaji wa ardhi baada ya uchimbaji. Kazi hii ilinileta Ufaransa: Mines Paris – PSL, kisha INSEAD, ambako nilifanya mahojiano kuhusu wajibu wa kijamii wa kampuni katika mradi wa Ulaya wa RESPONSE.
+#e680ccb1
+Kuanzia 2011 hadi 2020 nilifundisha watu wazima Kiingereza cha biashara. Kisha nilirudi kwenye sayansi na teknolojia, nikijifunza kupitia kozi za mtandaoni, na nikafanya kazi kama mhandisi wa utafiti katika hifadhidata, utengenezaji wa tovuti na sayansi huria katika Muséum national d'Histoire naturelle, École centrale de Lyon na INRAE.
+#293d9032
+<1>Zaidi kunihusu na kazi yangu</1> · <2>Fanya kazi nami</2> · <3>Nifuate kwenye LinkedIn</3>
+#462fbc3e
+Linda Angulo Lopez, mwanaikolojia wa utendaji: urejeshaji wa ardhi baada ya uchimbaji nchini Afrika Kusini, kisha Mines Paris, INSEAD na sayansi huria.
+#7c3dda6f
+Mnara wa Eiffel na mto Seine, Paris
+#740007f8
+Miamba ya mchanga na miti ya birch katika msitu wa Fontainebleau
+#cd9a6304
+Pwani yenye miamba na Bahari ya Hindi kwenye Pwani ya Kusini ya KwaZulu-Natal
+#07dc111e
+Punda milia wakila nyasi katika bushveld ya Hifadhi ya Taifa ya Pilanesberg
+#2d44ed98
+Kuondoa ukoloni katika teknolojia
+#7fb84691
+Miundombinu yetu ya kidijitali inahifadhi maarifa ya nani, na nani anaisoma ardhi?
+#5ed592fb
+Kwa vyuo vikuu, mitandao ya utafiti na mashirika yanayojenga miundombinu ya kidijitali. Mhadhara au warsha kuhusu maarifa ya nani yanahifadhiwa na miundombinu yetu, nani anatambuliwa na nani anaachwa nje, na tungeweza kujenga nini badala yake, ili timu yako iondoke na badiliko moja dhahiri katika kazi yake.
+#8a57ee26
+<1>Panga mhadhara au warsha</1> <2>Huduma nyingine</2> <3>Tazama ada</3>
+#6a231a3a
+Mtandaoni au ana kwa ana, kwa Kiingereza au Kifaransa.
+#8ac7aa17
+Unachopata
+#28fb6834
+Miundombinu yetu ya kidijitali inahifadhi maarifa ya nani, na nani anaisoma ardhi? Hadithi katika ramani kumi na tatu. Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Ramani na mwandishi; data kutoka Natural Earth.
+#dd12f86d
+Unapata badiliko moja ambalo timu yako inaliandika kabla ya kikao kuisha: nani inamtambua, ni data gani inahifadhi, au inabuni pamoja na nani.
+#9878377d
+Saa moja
+#4e6a710d
+Mhadhara
+#ceefada6
+<1>Kuondoa ukoloni katika teknolojia</1>, hadithi katika ramani kumi na tatu: kuanzia nani anaisoma ardhi hadi minyororo ya thamani yenye haki, rasilimali za pamoja za mazingira na za kidijitali kwa pamoja.
+#ee9cf59f
+Nusu siku
+#13b8fe38
+Warsha
+#a4447848
+Timu yako inachora ramani ya miundombinu yake: maarifa ya nani yanaingia, nani anatambuliwa, nani anaachwa nje. Kila timu inamaliza na badiliko moja lililoandikwa.
+#16b0f57d
+Vikao vinne
+#b6f98d4d
+Kikundi cha kusoma
+#85acd9f2
+Vikao vinne na kikundi cha hadi watu 10, kutoka orodha ya usomaji iliyo kwenye tovuti, kila kimoja kikiisha na swali moja kwa kazi yako mwenyewe.
+#29d3ba5a
+Anza kidogo: warsha moja
+#52c0fdc0
+Jaribu warsha moja na timu yako au mtandao wako, kisha amua kama mtaendelea.
+#f97bea9e
+<1>Vipimo viwili:</1> kila timu inaondoka na badiliko moja lililoandikwa; mnafuatilia ndani ya miezi mitatu kuona kilichotokea.
+#7751f08d
+Hii si nini
+#f589b6c0
+Sizungumzi kwa niaba ya jamii ambazo maarifa yao yanahusika. Inapowezekana, ninaendesha vikao pamoja na wasomi kutoka jamii hizo, nao hulipwa sehemu yao.
+#db5cbe20
+Haya si mafunzo ya kutimiza masharti. Yanauliza maswali kuhusu kazi yako mwenyewe, na majibu ni yako.
+#72abbc92
+Ada
+#10e504de
+Kinachojumuishwa
+#cdfbb3fb
+Saa moja pamoja na maswali.
+#abdb1189
+€120; bure kwa vikundi vya jamii na wanafunzi
+#b1959817
+Nusu siku, watu 5 hadi 10.
+#5d86750b
+Vikao vinne vya dakika 45, kikundi kimoja.
+#f38acd0b
+Kikao kinapoendeshwa na mwezeshaji mwenza, ada hugawanywa.
+#ca1457dc
+<1>Panga mhadhara au warsha</1>
+#eb84254e
+Kwa nini mimi
+#a8ea6f59
+Nilikulia Afrika Kusini, nikasimamia migodi huko kwa niaba ya serikali kuanzia 1997 hadi 2002, na sasa ninafanya kazi katika sayansi huria nchini Ufaransa, kwenye miundombinu inayohifadhi maarifa. Kuondoa ukoloni katika teknolojia ndipo sehemu hizi mbili za kazi yangu zinapokutana: rasilimali za pamoja za mazingira na za kidijitali.
+#401b60bc
+Soma ramani: <1>Kuondoa ukoloni katika teknolojia</1>.
+#1a94e920
+<1>Njia nyingine za kufanya kazi nami</1>
+#b1a59fc9
+Anza kidogo
+#61a0ae3b
+Mipaka
+#e1abe41e
+Mihadhara, warsha na vikundi vya kusoma kuhusu maarifa ya nani yanahifadhiwa na miundombinu yetu ya kidijitali, nani anaisoma ardhi, na tungeweza kujenga nini badala yake, na Linda Angulo Lopez.
+#b3ae9046
+Mipango ya Usimamizi wa Mazingira kwa GeoAI
+#9ecb55b8
+Mwaka huu umeharibu ardhi kiasi gani, umerejesha kiasi gani, na unaweza kuonyesha hilo?
+#83f46e66
+Kwa kampuni za madini, waendeshaji wa machimbo ya mawe na washauri wanaoandika mipango yao. Ninageuza data ya satelaiti kuwa ushahidi ambao Mpango wa Usimamizi wa Mazingira unahitaji: hali ya awali kabla ardhi haijabadilika, kisha rekodi ya kila mwaka ya kilichoharibiwa na kilichorejeshwa. Kila matokeo hukaguliwa uwanjani, na mipaka yake huelezwa.
+#f591ea49
+<1>Panga mazungumzo ya awali</1> <2>Huduma nyingine</2> <3>Tazama ada</3>
+#37658a9d
+Saa moja, €50, inapunguzwa kwenye kifurushi chochote utakachoagiza ndani ya miezi mitatu.
+#0c5ba882
+Ni kwa ajili ya nani
+#2b75085b
+Leo rekodi mara nyingi ni matembezi ya uwanjani mara moja kwa mwaka, au upimaji wa droni ulio ghali mno kurudiwa, na faili ya kufunga mgodi huandaliwa kutokana na kumbukumbu. Makundi matatu yana maslahi katika kufanya vizuri zaidi:
+#8c6b5f47
+<1>Anayeitumia:</1> afisa wa mazingira kwenye eneo, au mshauri anayeandika mpango.
+#683dd01a
+<1>Anayelipa:</1> kampuni ya madini, mwendeshaji wa machimbo, au kampuni ya ushauri yenye mkataba.
+#f920dc45
+<1>Anayenufaika:</1> watu wanaoishi karibu na eneo na watakaoishi na ardhi hiyo baada ya mgodi kufungwa. Wanashauriwa kabla ramani ya ardhi yao haijatumika, na ramani yoyote wanayochora inabaki yao.
+#81cf7bfe
+Rekodi hiyohiyo inajibu pia maswali ya watu wengine:
+#8613c0a8
+<1>Wakopeshaji na kampuni za bima</1> zinazofadhili mgodi au kudhamini urejeshaji wake: je, ardhi inarejeshwa kama ilivyoahidiwa?
+#1b06c400
+<1>Wanunuzi wa metali</1> wanaokagua migodi inayowauzia: nini kinatokea kwa ardhi ambako platinamu au kromu yetu inatoka?
+#effac58a
+<1>Serikali za mitaa</1> zinazopokea tena machimbo yaliyorejeshwa: tunarithi nini?
+#7da84920
+<1>Waendeshaji wa fidia ya kiikolojia</1>: je, eneo lililorejeshwa bado linafanya kazi yake, mwaka hadi mwaka?
+#04768dcc
+<1>Mifuko ya uhifadhi, NGO na mashirika ya jamii</1>: nini kinaendelea upande wa pili wa uzio? Niulize kuhusu bei iliyopunguzwa.
+#4c12609d
+<1>Tume za mabonde ya mito</1> zinazotunza mito inayoshirikiwa na nchi kadhaa: uchimbaji umeharibu ardhi kiasi gani karibu na mito hiyo?
+#67dd9a66
+<1>Wanunuzi wa ardhi ya migodi ya zamani</1>, kama vile mashamba ya wanyamapori: nini kilichimbwa hapa, na je, urejeshaji ulidumu?
+#7b2243ff
+Mpango wa Usimamizi wa Mazingira, uliokaguliwa kutoka angani: onyesho kwa data ya umma kwa mgodi wa wazi wa Bushveld karibu na Hifadhi ya Taifa ya Pilanesberg, 2019 hadi 2026. Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Ina data iliyorekebishwa ya Copernicus Sentinel-2 (2019, 2026); © wachangiaji wa OpenStreetMap, ODbL. Picha: punda milia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0.
+#a00b3f30
+Hununui picha za satelaiti wala fahirisi za mimea. Unapata majibu ya maswali yanayoulizwa na mpango wako, mkaguzi wako na faili yako ya kufunga mgodi, katika muundo ambao timu yako inaweza kuutumia Jumatatu asubuhi: waraka wa PDF wa ukurasa mmoja, jedwali, na tabaka za ramani (KML na GeoPackage) zinazofunguka kwenye Google Earth au QGIS na kufanya kazi bila mtandao. Tahadhari za dharura zinaweza pia kuja kwa simu au WhatsApp, ukipenda.
+#66c809bf
+Kabla ardhi haijabadilika
+#37fd432b
+Muhtasari wa hali ya awali
+#65c40bf6
+Uoto wa ardhi, mimea, maji na jinsi eneo lilivyobadilika katika miaka kumi iliyopita. Uamuzi unaosaidiwa: nini cha kulinda, na urejeshaji uanzie wapi.
+#afc549df
+Kwa mpango ulio nao tayari
+#4182f9c1
+Ukaguzi wa mpango
+#27b36dfc
+Mpango wako wa Usimamizi wa Mazingira unasomwa dhidi ya orodha maalum ya mambo 28 na dhidi ya kile historia ya eneo inaonyesha: hali ya awali, athari, ufuatiliaji, kufunga na watu. Kila jambo linawekewa alama ya kijani, njano au nyekundu pamoja na ukurasa linakotoka, nawe unapata mambo matano ya kurekebisha kwanza.
+#cea537cd
+Kila mwaka
+#81c3517d
+Rekodi ya urejeshaji
+#f6e802c6
+Jedwali la hekta zilizoharibiwa na zilizorejeshwa, pamoja na ramani, kwa mpango wa mwaka wa urejeshaji, ukaguzi wa mpango au faili ya kufunga mgodi. Kila robo mwaka, waraka wa ukurasa mmoja unaonyesha uharibifu mpya nje ya eneo lililoidhinishwa, mmomonyoko, au mimea inayoshindwa kukua tena.
+#7f3932f9
+Kila mwezi
+#882d09ba
+Footprint Watch
+#0742e297
+Waraka wa ukurasa mmoja kila mwezi kuhusu mahali ardhi ilipobadilika kuzunguka eneo lako: uharibifu mpya, kuchimba nje ya mpaka ulioidhinishwa, kuvamia ardhi jirani, urejeshaji unaoshindwa. Kila tahadhari inasema ina uhakika kiasi gani, ili afisa wako wa mazingira ajue aende wapi kwanza. Jedwali la mwaka la hekta limejumuishwa.
+#72d0c6c9
+<1>Tazama waraka wa mfano</1>: mgodi wa wazi katika eneo la Bushveld karibu na Hifadhi ya Taifa ya Pilanesberg, 2019 hadi 2026, kwa data ya umma tu.
+#87c85a0c
+Pale ardhi inaposogea
+#f3a44f5d
+Uchunguzi wa kusogea kwa ardhi
+#9d8d254b
+Uchunguzi wa kila mwaka wa miteremko, marundo ya taka na maeneo ya mabaki ya madini kuona kama ardhi inasogea, kwa data ya umma ya rada inapopatikana (Ulaya) au na mshirika mtaalamu kwingineko. Maeneo yanayosogea yanawekewa alama ili yakaguliwe na mhandisi wa kijiotekniki.
+#1d14a2e3
+Pamoja na timu yako
+#2893fe72
+Kuandika mpango
+#6174bc14
+Ninaandika sehemu za ikolojia na ufuatiliaji za mpango mpya pamoja na mtaalamu anayeusaini: mbinu za asili kwa ardhi iliyoharibika, na urejeshaji ambao watu wanaoishi hapo wanaweza kuumiliki.
+#9f0642d9
+Unapoomba zabuni ya kazi hiyo
+#e2b15837
+<1>Tender Desk</1>
+#a8964e34
+Kwa wakandarasi wa urejeshaji na washauri wanaoomba zabuni za urejeshaji wa migodi. Zana ya AI inasoma zabuni na kuorodhesha kila sharti pamoja na ukurasa wake na maneno halisi. Ninakagua orodha, ninailinganisha na unachoweza kuthibitisha, na kukuambia kama uombe, utafute mshirika au uache. Ukiomba, ninakusaidia kuandika sehemu za ikolojia, ufuatiliaji na jamii kutokana na ushahidi wako mwenyewe.
+#ee06073a
+Hakuna kinachobuniwa: kila dai katika zabuni yako lina hati nyuma yake. Wewe unaidhinisha, unasaini na kuwasilisha.
+#07a7a12a
+<1>Fungua programu ya bure</1>
+#cce98d30
+Jinsi ninavyokagua, na maana ya GeoAI hapa
+#0a5e968e
+<1>Data:</1> picha za bure za Copernicus Sentinel-2, na rada ya Sentinel-1 mawingu yanapozizuia. Hakuna leseni za picha za kulipia.
+#610a9267
+<1>Sehemu ya GeoAI:</1> kila pikseli ya 10 m inaainishwa kiotomatiki, picha kwa picha, kuwa ardhi tupu au iliyoharibiwa, au kuwa mimea, na badiliko kati ya tarehe linapimwa kwa hekta. Ninasoma kila matokeo kabla hayajatoka: ramani, vizingiti na kila tahadhari.
+#48fce66f
+<1>Ukaguzi wa uwanjani:</1> sampuli ya tahadhari inakaguliwa uwanjani, kwa picha zenye mahali zilizochukuliwa bila mtandao (kwa mfano kwa QField). Kila waraka unasema ni tahadhari ngapi zilizothibitishwa uwanjani.
+#d7e2fa32
+<1>Uhakika wa kila tahadhari:</1> "imethibitishwa katika picha mbili", "inawezekana", au "haina uhakika (mawingu)".
+#818a7c27
+<1>Muda:</1> waraka wa Footprint Watch unafika kufikia siku ya 10 ya kazi ya kila mwezi; tahadhari za dharura ndani ya siku 5 za kazi baada ya picha safi; baada ya mazungumzo ya awali, ninajibu maswali yako ndani ya siku tatu hadi wiki mbili.
+#aeb8a040
+Anza kidogo: eneo moja, wiki nane
+#8404ec82
+Kabla ya mkataba wowote wa mwaka, tunaijaribu kazi kwenye eneo moja. Jaribio ni utafiti wenye tarehe ya mwisho.
+#7b44ea5a
+<1>Upeo:</1> eneo moja, wiki nane, muhtasari wa hali ya awali na waraka mmoja wa robo mwaka.
+#579d3070
+<1>Vipimo vitatu vinavyokubaliwa siku ya kwanza:</1> kazi kutolewa kwa wakati; angalau 85% ya makubaliano na ukaguzi wako wa uwanjani; na timu yako kutumia matokeo katika uamuzi halisi.
+#8023676e
+<1>Yanayokubaliwa kabla ya kuanza:</1> nani anamiliki data na matokeo, na bei zitakazotumika mwaka wa kwanza vipimo vitatu vikifikiwa.
+#d2e2dca6
+<1>Mwishoni:</1> kifurushi kifupi cha ushahidi (kilichofanya kazi, pale satelaiti ilipokosea, gharama halisi), kisha tunaamua pamoja kuendelea, kubadilisha mwelekeo au kuacha.
+#720bde48
+Sisaini mipango kama mtaalamu aliyesajiliwa. Ninafanya kazi na wako, au na kampuni ya ushauri yenye jukumu hilo.
+#25135cd1
+Data ya satelaiti haichukui nafasi ya uchunguzi wa uwanjani. Inakuambia uangalie wapi, na ukaguzi wa uwanjani unatuambia tuiamini kiasi gani.
+#c6bb810e
+Kwa data ya bure ya satelaiti (pikseli za 10 m), eneo dogo zaidi ninaloweza kulichora kwa uhakika ni takriban nusu hekta. Mawingu yanaweza kuchelewesha picha; hilo likitokea, ninatumia rada au ninakuambia eneo halina uhakika, sikisii.
+#8dbaa08d
+Siwezi kuhakikisha kuwa mamlaka itaidhinisha mpango au kuachilia dhamana.
+#cf59061d
+Uchunguzi wa kusogea kwa ardhi si tathmini ya usalama wa mteremko au bwawa la mabaki ya madini. Tahadhari ni sababu ya ukaguzi wa kijiotekniki, si hukumu.
+#d3f6367c
+Waraka unaonyesha badiliko dhidi ya mpaka unaonipa. Si uamuzi wa kisheria kwamba kibali kilivunjwa.
+#a7240b6a
+Tahadhari ni sababu ya kuangalia, si shutuma. Ninaomba tahadhari yoyote isitumike dhidi ya mtu au jamii bila ukaguzi wa uwanjani na nafasi ya wao kujibu.
+#3820934c
+Mazungumzo ya awali
+#5139167b
+Saa moja kuhusu eneo lako na mpango wako; tunakubaliana nini cha kujaribu.
+#b2d65b8f
+€50, inapunguzwa kwenye kifurushi kinachoagizwa ndani ya miezi 3
+#dade28a3
+Mpango mmoja, ukaguzi 28 wenye alama ya kijani, njano au nyekundu, mambo matano ya kurekebisha kwanza, simu moja ya kuyapitia.
+#4c05b10f
+kuanzia €1,200
+#b3f22a2e
+Eneo moja: miaka kumi ya mabadiliko, uoto wa ardhi, mimea na maji, muhtasari mfupi na tabaka za ramani.
+#18d1fd6f
+kuanzia €1,500 kwa eneo
+#3c769675
+Jaribio
+#4ecfea3e
+Eneo moja, wiki nane, vipimo vitatu vilivyokubaliwa, kifurushi cha ushahidi.
+#2acfe165
+Nyaraka nne za robo mwaka na jedwali la mwaka la hekta zilizoharibiwa na zilizorejeshwa.
+#4ff3fe0f
+kuanzia €2,400 kwa mwaka kwa eneo; €1,200 kwa kila eneo la ziada
+#ad0de01d
+Waraka wa mabadiliko kila mwezi, jedwali la mwaka la hekta, simu moja kila robo mwaka. Tahadhari za dharura ndani ya siku 5 za kazi baada ya picha safi.
+#497e6090
+kuanzia €4,800 kwa mwaka kwa eneo la hadi 50 km²; €2,400 kwa kila eneo la ziada
+#bc055592
+Uchunguzi wa kila mwaka wenye maeneo yaliyowekewa alama kwa ukaguzi wa kijiotekniki. Nje ya Ulaya, na mshirika mtaalamu.
+#18d3407d
+kuanzia €1,200 kwa eneo; nje ya Ulaya, bei hutolewa kwa ombi
+#ea79bdba
+Kuandika mpango pamoja na timu yako
+#c133b3a7
+Sehemu za ikolojia, ufuatiliaji na kufunga mgodi.
+#55f36093
+€600 kwa siku, bei kamili hutolewa baada ya mazungumzo ya awali
+#7ddfd474
+Tender Desk: kuomba au kuacha
+#269f4cac
+Zabuni moja: kila sharti na ukurasa wake, mapungufu yako, maswali ya kumuuliza mnunuzi, pendekezo.
+#98158dca
+Tender Desk: msaada wa zabuni
+#5e82e7ae
+Sehemu za ikolojia, ufuatiliaji na jamii kutokana na ushahidi wako, na ukaguzi kamili kabla ya kuwasilisha. Mzabuni mmoja kwa kila zabuni.
+#d529b41c
+kuanzia €1,800, ada isiyobadilika, hakuna ada ya ushindi
+#01f9c98b
+Malipo katika sehemu tatu: 40% tunaposaini, 40% wakati wa kazi ya kati, 20% wakati wa idhini ya mwisho. Bei ni kwa euro; kwa Afrika Kusini ninaweza kutoa bei kwa randi. Ziara za uwanjani hulipwa kwa gharama halisi. Mashirika ya jamii: niulize kuhusu bei iliyopunguzwa.
+#9bff47bb
+<1>Panga mazungumzo ya awali</1>
+#1806a777
+Mimi ni mwanaikolojia wa utendaji. Kuanzia 1997 hadi 2002, katika Idara ya Madini na Nishati ya Afrika Kusini, nilisimamia masuala ya mazingira ya mgodi wa shaba wa Palabora na ya migodi katika eneo la platinamu la Bushveld, ikiwemo urejeshaji wa ardhi baada ya uchimbaji na zabuni za kurejesha migodi iliyotelekezwa. Nimesoma mipango nikiwa upande wa msimamizi wa serikali.
+#78cf0a22
+Tangu wakati huo nimefanya kazi kama mhandisi wa utafiti katika hifadhidata na utengenezaji wa tovuti, na mwaka 2025 niliwashauri wajasiriamali nchini Nigeria na Jamaica kama mtaalamu wa data ya satelaiti katika programu ya Innovate with EU Space Data.
+#f58a099a
+Tazama pia: <1>Ground Truth, mchezo</1>; <2>kikao cha Ground Truth</2>, ambapo timu yako inacheza pamoja na kujadili maamuzi nami; <3>minyororo ya thamani yenye haki</3>; na <4>njia nyingine za kufanya kazi nami</4>.
+#ee4cd02f
+Ninakoweza kufanya kazi
+#a6845fcf
+Afrika Kusini ina takriban migodi, machimbo na viwanda vya kuchakata 2,000 vinavyofanya kazi, vilivyoorodheshwa na Idara ya Rasilimali za Madini na Petroli. Eneo la Bushveld ndilo ninalolijua zaidi: kuanzia 1997 hadi 2002 nilisimamia migodi ya platinamu huko, kwa upande wa serikali. Ninaweza kufanya kazi kwenye eneo lolote kati ya haya mtandaoni, kwa data ya umma ya satelaiti, na kuyatembelea kwa ukaguzi wa uwanjani.
+#e00c0bbf
+Migodi, machimbo na viwanda vinavyofanya kazi kwa wilaya ya mahakama (2,059 kwa jumla). Kila duara liko kwenye mji mkuu wa wilaya, si kwenye migodi, na ramani inaonyesha migodi iko wapi, si wateja wangu ni nani. Data: Department of Mineral and Petroleum Resources, orodha ya D1 ya migodi inayofanya kazi (data ya 2024, iliyochapishwa 2026); maeneo ya wilaya © wachangiaji wa OpenStreetMap, ODbL; mipaka: Natural Earth. Ramani na mwandishi.
+#5c02c731
+Jinsi ninavyokagua
+#525f61b6
+Wapi
+#85a522d6
+Mipango ya Usimamizi wa Mazingira kwa GeoAI kwa migodi na machimbo: hali ya awali kabla ardhi haijabadilika, rekodi ya mwaka ya hekta zilizoharibiwa na zilizorejeshwa, uangalizi wa kila mwezi wa eneo, unaokaguliwa uwanjani. Huduma na ada, na Linda Angulo Lopez, mwanaikolojia wa utendaji.
+#fc382165
+Ramani ya Afrika Kusini yenye miduara ya migodi, machimbo na viwanda vinavyofanya kazi katika kila wilaya ya mahakama, yenye rangi kulingana na madini makuu: platinamu, kromu na vanadiamu katika eneo la Bushveld kaskazini mwa Pretoria, makaa ya mawe karibu na Emalahleni, almasi karibu na Kimberley na kaskazini-magharibi, na mchanga, mawe na udongo wa mfinyanzi kote nchini; ofisi kumi na moja za mikoa za Idara zimeonyeshwa
+#9bfd5058
+Ground Truth: mchezo wa kurejesha ardhi · Kurejesha ardhi baada ya uchimbaji madini
+#50fa642c
+Ground Truth
+#4efc2345
+Mgodi umefungwa. Asili ingeiponyaje ardhi hii, na nani anaamua?
+#d0ba77fa
+Una misimu kumi na miwili ya kurejesha mandhari baada ya uchimbaji. Zana zako ni mbinu ambazo viumbe hai tayari wanazitumia: nyasi tangulizi, mitandao ya kuvu, maeneo oevu, ndege wanaobeba mbegu. Kanuni yako ni <1>Ubuntu</1>: hakuna lolote kuhusu ardhi bila watu wanaoishi hapo.
+#27644e29
+Na swali la pili: madini yanapotoka ardhini, je, watu wanaoishi na mgodi na watu wanaotumia metali hiyo, karibu au mbali, wanawezaje wote kunufaika?
+#d65a8235
+Anza Afrika Kusini, kando ya hifadhi ya taifa, kisha peleka uliyojifunza kote Afrika na duniani.
+#a8cd9b45
+<1>Tazama video ya dakika 10</1> kwanza, au chagua mandhari hapa chini.
+#2737e40c
+Chagua mandhari
+#10d86d0b
+Maeneo halisi yalihamasisha ramani. Ramani, namba na matukio ni ya kielelezo, kwa kujifunza: si data kuhusu maeneo haya.
+#4ec00394
+Jinsi ya kucheza
+#fda431a3
+<1>Lengo lako.</1> Katika misimu kumi na miwili, iponye ardhi pamoja na watu wanaoishi hapo. Mwishoni, ardhi imepona ikiwa <2>afya ya ardhi</2> ni angalau 55 na <3>maji safi</3> angalau 40. Fikia pia 60 ya <4>imani ya jamii</4> na mtakuwa mmeiponya pamoja. Ongeza 50 ya <5>utajiri wa wenyeji</5> kwa mwisho bora zaidi.
+#3511c277
+<1>Chagua mbinu</1> upande wa kulia. Miraba ambayo inaweza kuwekwa imezungushiwa rangi ya dhahabu.
+#4da15cd1
+<1>Bofya mraba.</1> Kila mbinu inagharimu kitendo 1 au 2. Una vitendo 3 kwa msimu, 4 maarifa ya pamoja yakifikia 60.
+#859e2ef0
+<1>Maliza msimu</1> vitendo vyako vikiisha. Kisha asili inaendelea kufanya kazi yenyewe, na jambo linaweza kutokea linalokutaka uchague.
+#9f1466d6
+📄 Ripoti yako: baada ya msimu wa 12, bofya <1>Maliza mchezo uone ripoti yangu</1>. Unaweza pia kubofya <2>Ripoti yangu</2> wakati wowote kuona unaendeleaje. Ripoti inaonyesha ardhi kabla na baada, na unaweza kuihifadhi kama PDF.
+#e3950d2f
+Sikiliza kwanza
+#54f4ac56
+Fanya mkutano kijijini (<1>Sikiliza kwanza</1>) kabla ya kubadilisha ardhi. Ridhaa inadumu msimu huu na miwili inayofuata. Kukiwa na ridhaa, kila badiliko la ardhi linaongeza imani; bila ridhaa, kila badiliko linapunguza imani 5. Ikiwa hakuna kijiji kinachosikilizwa kwa zaidi ya misimu mitatu, imani inashuka kila msimu.
+#4211404c
+Iponye ardhi, hatua kwa hatua
+#fc2a2f62
+Mabaki ya madini au ardhi tupu → <1>Nyasi tangulizi</1> → udongo ulioshikamana → <2>Mimea walezi</2> → kichaka kichanga → bushveld, ambayo hukua yenyewe. <3>Mtandao wa kuvu</3> unakuza mraba na majirani zake. <4>Vituo vya ndege</4> hupanda mbegu kwenye ardhi tupu inayovizunguka kwa misimu mitatu. <5>Maarifa ya wenyeji</5> (kuanzia 30 ya maarifa ya pamoja) hukuza mraba hatua mbili kwa mpigo.
+#32908c2b
+Weka maji yakiwa safi
+#bd1b1f34
+Kila msimu, mabaki ya madini karibu na mto huchafua maji na kila eneo oevu huyasafisha. Geuza shimo au mraba wa mto kuwa <1>Kichujio cha eneo oevu</1>. Kiwanda cha kuchakata kilicho karibu na mto kinahitaji eneo oevu karibu.
+#4f8a902f
+Bakiza thamani nyumbani
+#3eee16c1
+Utajiri wa wenyeji hupungua kidogo kila msimu. <1>Kuuza madini ghafi nje</1> huleta pesa za haraka mara moja, na hupunguza imani kiasi. <2>Kujenga uchakataji wa ndani</2> karibu na kijiji huleta mapato kila msimu. Kisha <3>Hisa ya jamii</3> hujenga imani, na <4>Biashara kote Afrika</4> (mara moja kwa msimu) huongeza utajiri na maarifa.
+#05449b3e
+<1>Afya ya ardhi</1><2></2>
+#4443dea1
+<1>Maji safi</1><2></2>
+#c2ff6480
+<1>Imani ya jamii</1><2></2>
+#8922fdeb
+<1>Maarifa ya pamoja</1><2></2>
+#6bceb12e
+<1>Utajiri wa wenyeji</1><2></2>
+#6d75438f
+Maliza msimu
+#e412ed6d
+📄 Ripoti yangu
+#aa176ba9
+Badilisha mandhari
+#4ae8a35a
+Kilichotokea <1>(mapya kwanza)</1>
+#a4e8b7cb
+Ground Truth ni sehemu ya <1>Kurejesha ardhi baada ya uchimbaji madini</1>, mradi binafsi wa Linda Angulo Lopez. Ni bure kucheza. Inafanya kazi kwenye kivinjari chako; alama yako bora pekee ndiyo inahifadhiwa, kwenye kifaa chako.
+#9bc4be47
+Mchezo wa bure wa mkakati: rejesha ardhi baada ya uchimbaji kwa mbinu za asili, na pamoja na watu wanaoishi hapo. Anza Afrika Kusini, kisha cheza kote Afrika na duniani.
+#188ef05c
+Ramani ya mandhari
+#f853e214
+Rasilimali na vitendo vyako
+#4adc35c9
+Kikao cha Ground Truth
+#59afb228
+Misimu kumi na miwili ya kurejesha mgodi uliofungwa. Timu yako ingeamua nini?
+#bc4b1b46
+Kwa walimu, wasimamizi wa mafunzo na waandaaji wa mikutano. Kikundi chako kinacheza <1>Ground Truth</1> pamoja: mgodi umefungwa kando ya hifadhi ya taifa, na wachezaji wanaamua jinsi ya kurejesha ardhi, pamoja na nani, na kama madini yataondoka yakiwa ghafi au yatachakatwa nyumbani. Kisha tunajadili maamuzi. Watu hukumbuka uamuzi waliolazimika kuufanya wenyewe.
+#87c6624a
+<1>Panga kikao</1> <2>Huduma nyingine</2> <3>Tazama ada</3>
+#36c66929
+Vikao vya watu 5 hadi 10, mtandaoni au ana kwa ana, kwa Kiingereza au Kifaransa.
+#0d2f22e4
+Mgodi unafungwa kando ya hifadhi ya taifa nchini Afrika Kusini. Asili ingeiponyaje ardhi, na je, watu wanaoishi hapo na watu wanaotumia metali hiyo wanawezaje kunufaika pamoja? Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Picha: punda milia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0. Ramani na mwandishi; data kutoka Natural Earth.
+#d34fec1e
+Unapata kikao kimoja kinachogusa ikolojia, ridhaa na minyororo ya thamani kwa pamoja, na lugha ya pamoja ndani ya kikundi kwa yatakayofuata.
+#87ab3195
+Saa 2.5
+#8ef3402a
+Mchezo na mjadala
+#ce7d3155
+Timu zinacheza mchezo, zinahifadhi ripoti ya mwisho kama PDF, kisha tunalinganisha maamuzi na yaligharimu nini kwa ardhi, watu na bajeti.
+#4ddc4159
+Mhadhara, mchezo na mjadala
+#e46c06f3
+Mhadhara mfupi kuhusu jinsi asili inavyoponya mgodi, kisha mchezo na mjadala mrefu zaidi. Unafaa kwa kozi au siku ya mafunzo.
+#8019f32d
+Kwenye tukio lako
+#1b9bc3ff
+Warsha ya mkutano
+#d29305fd
+Kikao hichohicho katika nafasi ya warsha. Kwa zaidi ya watu 10, ninaendesha vikao viwili.
+#ef85f261
+Saa 2.5, watu 5 hadi 10.
+#25bb2b8e
+Vikundi vikubwa zaidi
+#d5d5ad57
+Vikao viwili.
+#8e06ee91
+Bei kwa ombi
+#bc831b7d
+Shule na vikundi vya wanafunzi barani Afrika: niulize, kikao kinaweza kuwa bure.
+#d8901a58
+<1>Panga kikao</1>
+#310c57cf
+Cheza: Ground Truth
+#446ef0d6
+Mchezo wa bure wa mkakati. Mgodi umefungwa kando ya hifadhi ya taifa nchini Afrika Kusini. Una misimu kumi na miwili ya kurejesha ardhi kwa mbinu za asili, pamoja na watu wanaoishi hapo, na kuamua kama madini yataondoka yakiwa ghafi au yatachakatwa nyumbani. Kisha cheza Copperbelt, Sahel na machimbo popote duniani.
+#203f39bc
+<1>Cheza mchezo</1>
+#2360dc53
+Anza kidogo: kikao kimoja
+#ec14ed3c
+Jaribu kikao kimoja na darasa lako au timu yako, kisha amua kama utaagiza zaidi.
+#5c0da935
+<1>Vipimo viwili:</1> angalau 80% ya wachezaji wanasema mjadala umebadilisha wanavyoona kufungwa kwa mgodi (fomu ya maswali matatu mwishoni); ungekiagiza tena au kukipendekeza.
+#f45b5cf8
+Ground Truth ni mchezo, si kielelezo cha mgodi halisi: hurahisisha kwa makusudi ili maamuzi yaonekane.
+#9c7b5430
+Mchezo wenyewe ni bure kucheza mtandaoni. Unalipia kikao kinachoongozwa na mjadala.
+#fbf9dc99
+Nilitengeneza Ground Truth kutokana na kazi yangu mwenyewe: kuanzia 1997 hadi 2002 nilisimamia urejeshaji wa ardhi baada ya uchimbaji katika migodi ya Afrika Kusini, na utafiti wangu ni wa ikolojia ya utendaji. Kuanzia 2011 hadi 2020 nilifundisha watu wazima Kiingereza cha biashara, kwa hiyo najua kuongoza kikundi.
+#c310d053
+<1>Cheza mchezo</1> kabla ya kuagiza.
+#2e67d479
+Timu yako inacheza Ground Truth pamoja, kisha tunajadili maamuzi: kurejesha ardhi kwa njia za asili, kwa ridhaa, na minyororo ya thamani yenye haki. Kwa madarasa, timu na mikutano, na Linda Angulo Lopez.
+#0b49e70b
+Ubao wa mchezo wa Ground Truth: mgodi wa shaba uliofungwa kando ya hifadhi ya taifa, wenye vipimo vya ardhi, maji, imani, maarifa na utajiri
+#b2551010
+Kurejesha ardhi baada ya uchimbaji, pamoja na jamii
+#e4707370
+Mkandarasi anapoondoka, nani ataitunza ardhi?
+#44aaec3c
+Kwa mifuko ya uhifadhi, vikundi vya jamii na kampuni za madini zenye ahadi za urejeshaji na za jamii. Ninaendesha upangaji wa urejeshaji pamoja na watu wanaoishi kwenye ardhi: mbinu za asili kwa ardhi iliyoharibika, zikiunganishwa na yale ambayo watu tayari wanayajua kuihusu, ili mpango uwe ambao jamii itauendeleza.
+#ebb0e127
+Mkandarasi anapoondoka, nani ataitunza ardhi? Mbinu za asili kwa ardhi iliyoharibika, na mpango wa urejeshaji unaomilikiwa na jamii. Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Picha: punda milia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0; msitu wa Fontainebleau, Thesupermat, CC BY-SA 3.0. Ramani na ubao wa mchezo na mwandishi.
+#f2c75cf9
+Unapata mpango ambao watu watautekeleza, si ripoti iliyo kwenye rafu: maeneo gani yarejeshwe kwanza, kwa mimea na mbinu gani, na nani atatunza kila moja.
+#9dbbd6c3
+Siku moja kwenye eneo
+#3e09328d
+Warsha ya urejeshaji
+#85dd78d2
+Ramani ya ardhi inayochorwa pamoja: udongo, maji, mimea, matumizi ya zamani ya ardhi na kile watu wanachokijua kuhusu kila kimoja. Tunamaliza na mahali patatu pa kuanzia.
+#44ae2e61
+Siku tatu
+#b6fa6518
+Upangaji wa pamoja wa urejeshaji
+#37344588
+Kutoka warsha hadi mpango mfupi wa urejeshaji, ulioandikwa na kikundi cha jamii na kuidhinishwa nacho: maeneo, spishi, mbinu, nani anatunza nini, na lini.
+#713e4622
+Baada ya mpango
+#f06522ab
+Ufuatiliaji wa ana kwa ana
+#70b9b723
+Vikao na kiongozi wa mradi ili kutoka kwenye mpango hadi kazi ya uwanjani.
+#8697c956
+Anza kidogo: jamii moja, eneo moja
+#dc87d9e4
+Tunaanza na siku mbili za warsha na kifurushi kimoja cha ufuatiliaji, kisha tunaamua pamoja kama tuendelee.
+#cf3a502c
+<1>Vipimo vitatu vinavyokubaliwa siku ya kwanza:</1> kikundi cha jamii kinaidhinisha mpango; mpango unataja nani anatunza kila eneo; angalau kitendo kimoja kimeanza ndani ya miezi mitatu.
+#5a0641de
+<1>Yanayokubaliwa kabla ya kuanza, kwa maandishi:</1> kikundi cha jamii kinamiliki ramani na mpango, hata kampuni inapolipa.
+#9eb0bf82
+Sichukui nafasi ya maarifa ya wenyeji: watu wanaoishi kwenye ardhi wanaijua vizuri kuliko mimi, na mpango ni wao.
+#12c71089
+Mimi si mpima ardhi, na ramani tunazochora pamoja si hati za umiliki.
+#05385edc
+Urejeshaji huchukua miaka. Ninaweza kusaidia uanze vizuri; siwezi kuahidi ardhi itaonekanaje baada ya miaka kumi.
+#052a1b81
+Siku moja kwenye eneo, kwa watu 5 hadi 10, ramani na maelezo mafupi.
+#0da25838
+€1,000 kwa siku
+#aa23100a
+Siku tatu, pamoja na mpango uliosainiwa.
+#56349535
+Vikao 3 au 5 vya dakika 45 na kiongozi wa mradi.
+#9750b9c1
+€150 au €240
+#18bf78dd
+Safari na gharama za uwanjani kwa gharama halisi. Vikundi vinavyoongozwa na jamii: niulize kuhusu bei iliyopunguzwa.
+#7176abfb
+Kuanzia 1997 hadi 2002, katika Idara ya Madini na Nishati ya Afrika Kusini, nilisimamia urejeshaji wa ardhi baada ya uchimbaji katika mgodi wa shaba wa Palabora na katika eneo la platinamu la Bushveld. Niliona mipango iliyofanya kazi kwenye karatasi na kushindwa kwenye ardhi, kwa sababu hakuna mtu wa karibu aliyeimiliki.
+#58acf723
+Utafiti wangu ni wa ikolojia ya utendaji: jinsi mimea tangulizi inavyoshikilia na kujenga udongo, jinsi spishi nyingi zinazofanya kazi ileile zinavyoifanya ardhi iwe stahimilivu, na jinsi maji yanavyobaki kwenye ardhi.
+#60bb9011
+Upangaji wa urejeshaji pamoja na watu wanaoishi kwenye ardhi: mbinu za asili kwa ardhi iliyoharibika na maarifa ya wenyeji, katika mpango unaomilikiwa na jamii. Huduma na ada, na Linda Angulo Lopez, mwanaikolojia wa utendaji.
+#1b1a962a
+Ardhi inaponaje baada ya kuchimbwa?
+#058ea53c
+Kambi ndogo ya ana kwa ana katika msitu wa Fontainebleau, wenye machimbo ya zamani ya mawe ya mchanga: siku za nje mkijifunza kusoma jinsi ardhi inavyopona baada ya kuchimbwa, na warsha zinazotumia hayo kwenye maeneo na miradi yako mwenyewe.
+#cd154626
+Kambi ya kiangazi ni ya kulipia. Tarehe, ratiba na bei zitatumwa kwanza kwa waliojiandikisha.
+#682ea7c5
+<1>Uwe wa kwanza kusikia kuhusu kambi</1>
+#9e9ad466
+Kujiandikisha ni bure. Soma jinsi ninavyotumia taarifa zako katika <1>taarifa ya faragha</1>.
+#16840302
+<1>Mihadhara ya bure, Aprili hadi Juni 2027</1>, au <2>njia nyingine za kufanya kazi nami</2>.
+#50709060
+Kambi ndogo ya ana kwa ana katika msitu wa Fontainebleau kuhusu jinsi ardhi inavyopona baada ya uchimbaji wa mawe, na Linda Angulo Lopez, mwanaikolojia wa utendaji.
+#146b2db9
+Ardhi inaponaje baada ya uchimbaji, na nani anaamua?
+#93c2bc54
+Mihadhara mitatu mifupi, kwa Kiingereza, iliyorekodiwa na kuwekwa mtandaoni. Jiandikishe nami nitakuambia kila mmoja unapotoka.
+#e4cca76d
+Mihadhara mitatu
+#1cd25105
+Kuisoma ardhi iliyo hai. Ramani na mwandishi.
+#c9a99ca1
+Nani anaisoma ardhi kwanza? Ramani na mwandishi.
+#b0b66cbf
+Mhadhara 1
+#7382c065
+Jinsi asili inavyoponya mgodi
+#67e24b13
+Ikolojia ya utendaji inafundisha nini kuhusu kurejesha ardhi iliyoharibiwa: mimea tangulizi inayoshikilia na kujenga udongo, spishi nyingi zinazofanya kazi ileile, na maji yanayobaki kwenye ardhi.
+#36d5d2a8
+Mhadhara 2
+#c805c708
+Nani anaamua jinsi ardhi inavyopona?
+#83ea4608
+Urejeshaji unaomilikiwa na watu wanaoishi kwenye ardhi: ridhaa, maarifa ya wenyeji, na nani anaisoma ardhi.
+#3dd5f7cd
+Mhadhara 3
+#30e3c4e0
+Minyororo ya thamani yenye haki
+#275e8f19
+Kutoka Palabora hadi Copperbelt: jinsi maeneo ya uchimbaji na kampuni na nchi zinazonunua metali zao zinavyoweza kunufaika pamoja.
+#e2eef74b
+<1>Kikao cha Ground Truth</1> kwa kikundi chako, au <2>njia nyingine za kufanya kazi nami</2>.
+#6f1e5a19
+Mihadhara mitatu ya bure mtandaoni kuhusu kurejesha ardhi baada ya uchimbaji, na Linda Angulo Lopez, mwanaikolojia wa utendaji.
+#afffdfd6
+Ramani: kuisoma ardhi iliyo hai
+#5b33b415
+Ramani: nani anaisoma ardhi
+#2bacebb2
+Metali inaondoka mgodini. Thamani yake inatengenezwa wapi, na nani anabaki nayo?
+#37a93aa1
+Kwa mashirika yanayofanya kazi na maeneo ya uchimbaji, na kwa kampuni zinazonunua metali. Ninachora mahali thamani ya metali inapotengenezwa, kutoka mgodini hadi bidhaa ya mwisho, na pale eneo linapoweza kubaki na sehemu kubwa zaidi, ili eneo na wanunuzi wote wanufaike na ugavi uwe salama zaidi.
+#2c2eae55
+Metali inaondoka mgodini. Thamani yake inatengenezwa wapi, na nani anabaki nayo? Kutoka Palabora hadi Copperbelt. Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Ramani na mwandishi; data kutoka Natural Earth. Picha: punda milia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0.
+#2a67b512
+Unapata chaguo unazoweza kuzitekeleza: wapi uchakataji wa ndani, ujuzi au ushirikiano unaweza kubakiza thamani zaidi katika eneo, na ahadi gani wanunuzi wanaweza kutoa.
+#67610211
+Kwa kikundi chako
+#c7fcd3a1
+Kikao au mhadhara
+#1bb8e78d
+Kutoka Palabora hadi Copperbelt: jinsi eneo la uchimbaji na wanunuzi wa metali zake wanavyoweza kunufaika pamoja. Pamoja na muda wa maswali yako.
+#cb12ee82
+Eneo moja, metali moja
+#b2d07372
+Muhtasari wa eneo
+#572ab814
+Ramani ya mnyororo wa thamani kutoka mgodi hadi bidhaa, thamani inaenda wapi leo, na chaguo tano kwa eneo na wanunuzi wake. Imeandikwa pamoja na mtafiti kutoka eneo hilo.
+#a1db7f9c
+Pande zote mbili kwenye meza moja
+#67b4b15b
+Siku inayowaleta pamoja watu wa eneo na wanunuzi kuzunguka ramani, ili kukubaliana hatua moja ya kwanza.
+#a70f0149
+Minyororo ya thamani yenye haki: maeneo ya uchimbaji na wanunuzi wote wananufaika. Ramani ya 13 ya <1>Kuondoa ukoloni katika teknolojia</1>, hadithi katika ramani kumi na tatu. Ramani na mwandishi; data kutoka Natural Earth.
+#58f8d7b7
+Anza kidogo: eneo moja, metali moja, wiki nane
+#37ea9073
+Tunaanza na muhtasari mmoja, kisha tunaamua pamoja kama tuendelee.
+#61583074
+<1>Vipimo vitatu vinavyokubaliwa siku ya kwanza:</1> kutolewa kwa wakati; kukaguliwa na mtu kutoka eneo hilo; kutumiwa nawe katika mkutano au pendekezo moja.
+#5b72ac04
+<1>Yanayokubaliwa kabla ya kuanza:</1> matokeo ni huru, na muhtasari wa umma unachapishwa.
+#abcd1202
+Mimi si mchumi. Kila muhtasari unaandikwa pamoja na mchumi wa biashara au mtafiti kutoka eneo hilo.
+#40cd5c7e
+Ninatumia data huria ya biashara na uzalishaji, na ninasema pale inapokosekana au ni dhaifu.
+#a9228daf
+Muhtasari haubadilishi sera peke yake: unawapa watu walio mezani picha ileile.
+#e649de77
+Hadi saa 4, kwa watu 5 hadi 10.
+#9d8d0bb9
+€120 kwa saa
+#44141f23
+Eneo moja na metali moja: ramani, uchambuzi na chaguo tano.
+#5653ada1
+kuanzia €3,000
+#7864cdd2
+Siku moja na ramani na pande zote mbili mezani.
+#44650520
+Safari kwa gharama halisi. Mashirika ya jamii: niulize kuhusu bei iliyopunguzwa.
+#5156fabc
+Kuanzia 1997 hadi 2002 nilikuwa upande wa msimamizi wa serikali kwa mgodi wa shaba wa Palabora na migodi katika eneo la platinamu la Bushveld. Kisha, INSEAD, niliwahoji watu wa kampuni kuhusu wajibu wa kijamii wa kampuni kwa mradi wa Ulaya wa RESPONSE.
+#6ae7b97b
+Minyororo ya thamani yenye haki ni ramani ya 13 ya <1>Kuondoa ukoloni katika teknolojia</1>, hadithi katika ramani kumi na tatu.
+#f1671e1f
+Jinsi maeneo ya uchimbaji na kampuni na nchi zinazonunua metali zao zinavyoweza kunufaika pamoja: mihadhara, muhtasari wa maeneo na warsha na Linda Angulo Lopez.
+#fba1af08
+Ramani ya minyororo ya thamani yenye haki kati ya maeneo ya uchimbaji na nchi zinazonunua metali zao
+#ad53d536
+Ninapofanya kazi
+#22390ad1
+Paris
+#151140a3
+Ninapoishi
+#35a7e05f
+Fontainebleau
+#b90e2a14
+Nilikokulia
+#f8551ad9
+Port Shepstone
+#789ca05f
+Niliposimamia urejeshaji wa migodi
+#b1ad74e8
+Savana
+#c7bbad3a
+Chagua mbinu, kisha mraba kwenye ramani. Vitendo vyako vikiisha, maliza msimu.
+#3b110796
+Aprili 2027
+#71ed189f
+Mei 2027
+#28c39071
+Juni 2027

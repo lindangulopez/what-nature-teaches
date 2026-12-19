@@ -236,3 +236,7 @@ table.offers td:last-child { white-space: normal; }
 .offer-card h3 { margin: 0.9rem 0 0.3rem; }
 .offer-card .special + .special { border-top: 1px solid var(--line); margin-top: 0.8rem; }
 .offer-card .special p:last-child { margin-bottom: 0.4rem; }
+
+table.fees td, table.fees th { overflow-wrap: anywhere; hyphens: auto; }
+.tr-note { max-width: var(--max); margin: 1rem auto 0; padding: 0.6rem 1rem; background: var(--accent-soft); border-radius: 6px; font-size: 0.95rem; }
+header.site .lang + .lang { margin-left: 0; }

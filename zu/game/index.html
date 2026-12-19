@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I-Ground Truth: umdlalo wokuvuselela · Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini</title>
+  <meta name="description" content="Umdlalo wamahhala wamasu: vuselela umhlaba ngemva kokumbiwa ngamasu emvelo, nabantu abahlala khona. Qala eNingizimu Afrika, bese udlala kulo lonke i-Afrika nasemhlabeni.">
+  <link rel="alternate" hreflang="en" href="https://lindangulopez.github.io/what-nature-teaches/game/">
+  <link rel="alternate" hreflang="fr" href="https://lindangulopez.github.io/what-nature-teaches/fr/jeu/">
+  <link rel="alternate" hreflang="sw" href="https://lindangulopez.github.io/what-nature-teaches/sw/game/">
+  <link rel="alternate" hreflang="zu" href="https://lindangulopez.github.io/what-nature-teaches/zu/game/">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../game/game.css">
+</head>
+<body id="top">
+  <header class="site">
+    <nav aria-label="Imenyu enkulu">
+      <a class="brand" href="../">Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini</a>
+      <a href="../#book">Sebenza nami</a>
+      <a href="./">Umdlalo</a>
+      <a href="../summer-camp/">Ikamu yasehlobo</a>
+      <a href="../#signup">Bhalisa</a>
+      <a class="lang" href="../../game/" hreflang="en" lang="en">EN</a>
+      <a class="lang" href="../../fr/jeu/" hreflang="fr" lang="fr">FR</a>
+      <a class="lang" href="../../sw/game/" hreflang="sw" lang="sw">SW</a>
+    </nav>
+  </header>
+  <p class="tr-note">Leli khasi lihunyushwe nge-AI futhi alikahlolwa umuntu okhuluma kahle isiZulu. Amavidiyo angesiNgisi. Uma kukhona umehluko, kusebenza <a href="../../game/" hreflang="en">ikhasi lesiNgisi</a>.</p>
+
+  <main class="game">
+    <!-- Start screen -->
+    <section id="start">
+      <div class="intro">
+        <h1>I-Ground Truth</h1>
+        <p class="question" style="font-style:italic;color:var(--muted);font-size:1.2rem">Imayini ivaliwe. Imvelo ibingawelapha kanjani lo mhlaba, futhi ubani onqumayo?</p>
+        <p>Unezinkathi eziyishumi nambili zokuvuselela indawo ngemva kokumbiwa. Amathuluzi akho angamasu izinto eziphilayo esezivele ziwasebenzisa: utshani bokuqala, amanethiwekhi esikhunta, amaxhaphozi, izinyoni ezithwala imbewu. Umthetho wakho <strong>Ubuntu</strong>: akukho okwenziwa ngomhlaba ngaphandle kwabantu abahlala kuwo.</p>
+        <p>Nombuzo wesibili: lapho insimbi iphuma emhlabathini, abantu abahlala nemayini nabantu abasebenzisa insimbi, abaseduze noma abakude, bangazuza kanjani bobabili?</p>
+        <p>Qala eNingizimu Afrika, emaphethelweni epaki likazwelonke, bese uthatha okufundile ukuse kulo lonke i-Afrika nasemhlabeni.</p>
+        <p><a href="../ground-truth-session/#video">Buka ividiyo yemizuzu engu-10</a> kuqala, noma ukhethe indawo ngezansi.</p>
+      </div>
+      <h2>Khetha indawo</h2>
+      <div class="regions" id="regions"></div>
+      <p class="note">Izindawo zangempela zigqugquzele amamephu. Amamephu, izinombolo nezehlakalo kuyisibonelo sokufunda: akuyona idatha ngalezi zindawo.</p>
+    </section>
+
+    <!-- Game screen -->
+    <section id="play" hidden>
+      <div class="board">
+        <div>
+          <div class="topline">
+            <h2 id="regionName"></h2>
+            <span class="season" id="seasonLabel"></span>
+          </div>
+          <div class="map" id="map" role="grid" aria-label="Imephu yendawo"></div>
+          <div class="legend" id="legend"></div>
+          <details class="rules" open>
+            <summary>Indlela yokudlala</summary>
+            <p><strong>Inhloso yakho.</strong> Ngezinkathi eziyishumi nambili, yelapha umhlaba nabantu abahlala kuwo. Ekugcineni, umhlaba welaphekile uma <em>impilo yomhlaba</em> okungenani ingu-55 futhi <em>amanzi ahlanzekile</em> okungenani engu-40. Finyelela no-60 <em>wokwethembana komphakathi</em> futhi niyobe niwelaphe ndawonye. Engeza u-50 <em>womcebo wendawo</em> ukuze uthole isiphetho esihle kakhulu.</p>
+            <ol>
+              <li><strong>Khetha isu</strong> kwesokudla. Izikwele lingangena kuzo zizungezwe ngombala wegolide.</li>
+              <li><strong>Chofoza isikwele.</strong> Isu ngalinye libiza isenzo esingu-1 noma ezingu-2. Unezenzo ezingu-3 ngenkathi, ezingu-4 lapho ulwazi olwabiwayo selufinyelele ku-60.</li>
+              <li><strong>Qeda inkathi</strong> lapho izenzo zakho seziphelile. Imvelo ibe isiqhubeka nokusebenza yodwa, futhi kungenzeka into edinga ukuba ukhethe.</li>
+            </ol>
+            <p class="report-cta">📄 Umbiko wakho: ngemva kwenkathi ye-12, chofoza <em>Qeda umdlalo ubone umbiko wami</em>. Ungaphinda uchofoze <em>Umbiko wami</em> noma nini ukuze ubone ukuthi uqhuba kanjani. Umbiko ukhombisa umhlaba ngaphambili nangemva, futhi ungawulondoloza njenge-PDF.</p>
+            <h3>Lalela kuqala</h3>
+            <p>Bamba umhlangano esigodini (<em>Lalela kuqala</em>) ngaphambi kokuguqula umhlaba. Imvume ihlala kule nkathi nakwezimbili ezilandelayo. Uma ikhona imvume, ushintsho ngalunye emhlabeni longeza ukwethembana; ngaphandle kwayo, ushintsho ngalunye lubiza ukwethembana okungu-5. Uma kungekho sigodi esilalelwayo izinkathi ezingaphezu kwezintathu, ukwethembana kuyehla njalo ngenkathi.</p>
+            <h3>Yelapha umhlaba, isinyathelo ngesinyathelo</h3>
+            <p>Insalela yezimayini noma umhlaba ongenalutho → <em>Utshani bokuqala</em> → umhlabathi oqinile → <em>Izitshalo ezingabazanyana</em> → ihlathi elincane → ihlanze, elikhula lodwa. <em>Inethiwekhi yesikhunta</em> ikhulisa isikwele nomakhelwane baso. <em>Izindawo zokuhlala izinyoni</em> zitshala umhlaba ongenalutho ozizungezile izinkathi ezintathu. <em>Ulwazi lwendawo</em> (kusukela ku-30 wolwazi olwabiwayo) lukhulisa isikwele izinyathelo ezimbili kanyekanye.</p>
+            <h3>Gcina amanzi ehlanzekile</h3>
+            <p>Njalo ngenkathi, insalela yezimayini eduze komfula ingcolisa amanzi, kanti ixhaphozi ngalinye liyawahlanza. Guqula umgodi noma isikwele somfula sibe <em>Isihlungi sexhaphozi</em>. Imboni yokucubungula eduze komfula idinga ixhaphozi eduze.</p>
+            <h3>Gcina inani ekhaya</h3>
+            <p>Umcebo wendawo wehla kancane njalo ngenkathi. <em>Ukuthumela insimbi eluhlaza ngaphandle</em> kuletha imali esheshayo kanye, futhi kubiza ukwethembana okuthile. <em>Ukwakha ukucubungula kwendawo</em> eduze kwesigodi kungenisa njalo ngenkathi. Bese <em>Isabelo somphakathi</em> sakha ukwethembana, futhi <em>Ukuhweba kulo lonke i-Afrika</em> (kanye ngenkathi) kwengeza umcebo nolwazi.</p>
+          </details>
+        </div>
+
+        <aside class="panel" aria-label="Izinsiza nezenzo zakho">
+          <div class="meters">
+            <div class="meter"><label><span>Impilo yomhlaba</span><span id="vLand"></span></label><div class="bar"><span id="bLand"></span></div></div>
+            <div class="meter"><label><span>Amanzi ahlanzekile</span><span id="vWater"></span></label><div class="bar water"><span id="bWater"></span></div></div>
+            <div class="meter"><label><span>Ukwethembana komphakathi</span><span id="vTrust"></span></label><div class="bar trust"><span id="bTrust"></span></div></div>
+            <div class="meter"><label><span>Ulwazi olwabiwayo</span><span id="vKnow"></span></label><div class="bar know"><span id="bKnow"></span></div></div>
+            <div class="meter"><label><span>Umcebo wendawo</span><span id="vWealth"></span></label><div class="bar wealth"><span id="bWealth"></span></div></div>
+          </div>
+
+          <div class="points" id="points"></div>
+          <div class="cards" id="cards"></div>
+          <div class="lesson" id="lesson" aria-live="polite"><strong>Indlela yokudlala</strong>Khetha isu, bese ukhetha isikwele emephini. Lapho izenzo zakho seziphelile, qeda inkathi.</div>
+          <div class="actions">
+            <button class="btn" id="endSeason">Qeda inkathi</button>
+            <button class="btn secondary" id="seeReport">📄 Umbiko wami</button>
+            <button class="btn secondary" id="quit">Shintsha indawo</button>
+          </div>
+          <div class="logbox"><h3>Okwenzekile <span>(okusha kuqala)</span></h3>
+          <div class="log" id="log" aria-live="polite"></div></div>
+        </aside>
+      </div>
+    </section>
+
+    <dialog id="dialog"><h3 id="dTitle"></h3><div id="dBody"></div><div class="choice" id="dChoices"></div></dialog>
+  </main>
+
+  <footer>
+    <p>I-Ground Truth iyingxenye ye-<a href="../">Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini</a>, iphrojekthi yomuntu siqu kaLinda Angulo Lopez. Kumahhala ukudlala. Isebenza kusiphequluli sakho; kulondolozwa amaphuzu akho aphezulu kuphela, kudivayisi yakho.</p>
+  </footer>
+
+<script src="../../game/text.js"></script>
+<script src="../../game/game.js"></script>
+  <a class="to-top" href="#top" aria-label="Buyela phezulu">↑ Phezulu</a>
+</body>
+</html>
