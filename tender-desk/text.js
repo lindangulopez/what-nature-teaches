@@ -83,7 +83,9 @@
 ["Environmental permit", "Autorisation environnementale", "Kibali cha mazingira", "Imvume yezemvelo"],
 ["Communities and land", "Communautés et foncier", "Jamii na ardhi", "Imiphakathi nomhlaba"],
 ["Registrations and tax for bidders", "Inscriptions et impôts des candidats", "Usajili na kodi kwa wazabuni", "Ukubhaliswa nentela yabafaka amathenda"],
-["Added.", "Ajouté.", "Imeongezwa.", "Kwengeziwe."]
+["Added.", "Ajouté.", "Imeongezwa.", "Kwengeziwe."],
+["Watch the demo (1 min 37 s, in English)", "Voir la démonstration (1 min 37 s, en anglais)", "Tazama onyesho (dakika 1 na sekunde 37, kwa Kiingereza)", "Buka umboniso (umzuzu ongu-1 namasekhondi angu-37, ngesiNgisi)"],
+["A French speaker answers a tender in English. The company and the tender are invented, the app is real. Narration in Linda's voice, partly generated with AI. Photo: South African Tourism, CC BY 2.0.", "Une francophone répond à un appel d'offres en anglais. L'entreprise et l'appel d'offres sont inventés, l'application est réelle. Narration avec la voix de Linda, en partie générée par IA. Photo : South African Tourism, CC BY 2.0.", "Msemaji wa Kifaransa anajibu zabuni kwa Kiingereza. Kampuni na zabuni ni za kubuni, programu ni halisi. Simulizi kwa sauti ya Linda, sehemu yake imetengenezwa kwa AI. Picha: South African Tourism, CC BY 2.0.", "Umuntu okhuluma isiFulentshi uphendula ithenda ngesiNgisi. Inkampani nethenda kuqanjiwe, uhlelo lona lungolwangempela. Ukulandisa kungezwi likaLinda, ingxenye yakho yenziwe nge-AI. Isithombe: South African Tourism, CC BY 2.0."]
   ];
   window.TD_TEXT = { fr: {}, sw: {}, zu: {} };
   R.forEach(r => ["fr", "sw", "zu"].forEach((l, i) => { if (r.length !== 4) throw new Error("Text row: " + r[0]); window.TD_TEXT[l][r[0]] = r[i + 1]; }));

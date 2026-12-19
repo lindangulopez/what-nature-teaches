@@ -105,7 +105,7 @@ def main():
             s = convert(s, lambda t: d[ident(t)]).replace('<html lang="en">', f'<html lang="{l}">'); s = relink(s, p); s = menus(s, p, l)
             s = s.replace("</header>", "</header>\n  <p class=\"tr-note\">" + NOTE[l].format("../" + depth(p) + p.replace("index.html", "")) + "</p>", 1)
             s = s.replace('<script src="../../game/game.js">', '<script src="../../game/text.js"></script>\n<script src="../../game/game.js">')
-            s = re.sub(r'(tender-desk/)(")', rf"\1?lang={l}\2", s)
+            s = re.sub(r'(tender-desk/)((?:#video)?")', rf"\1?lang={l}\2", s)
             out = os.path.join(ROOT, l, p); os.makedirs(os.path.dirname(out), exist_ok=True); open(out, "w", encoding="utf-8").write(s)
     for p, s in src.items():
         open(os.path.join(ROOT, p), "w", encoding="utf-8").write(menus(s, p, "en"))

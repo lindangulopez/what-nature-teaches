@@ -347,6 +347,8 @@ For rehabilitation contractors and consultancies bidding for mine rehabilitation
 Nothing is invented: every claim in your bid has a document behind it. You approve, sign and submit.
 #07a7a12a
 <1>Open the free app</1>
+#26d4df72
+<1>Watch the demo</1>
 #cce98d30
 How I check, and what GeoAI means here
 #0a5e968e
