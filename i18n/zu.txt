@@ -576,8 +576,8 @@ Ukuvuselela umhlaba ngemva kokumbiwa, nemiphakathi
 Lapho usonkontileka ehamba, ubani ozonakekela umhlaba?
 #44aaec3c
 Okwezinhlangano zokongiwa kwemvelo, amaqembu omphakathi nezinkampani zezimayini ezinezibopho zokuvuselela nezomphakathi. Ngenza ukuhlela kokuvuselela nabantu abahlala emhlabeni: amasu emvelo omhlaba owonakele, ehlanganiswe nalokho abantu asebekwazi ngawo, ukuze uhlelo lube olulokhu luqhutshwa umphakathi.
-#ebb0e127
-Lapho usonkontileka ehamba, ubani ozonakekela umhlaba? Amasu emvelo omhlaba owonakele, nohlelo lokuvuselela olungolomphakathi. Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Izithombe: amadube e-Pilanesberg National Park, South African Tourism, CC BY 2.0; ihlathi laseFontainebleau, Thesupermat, CC BY-SA 3.0. Imephu nebhodi lomdlalo ngumbhali.
+#1d6823e8
+Lapho usonkontileka ehamba, ubani ozonakekela umhlaba? Amasu emvelo omhlaba owonakele, nohlelo lokuvuselela olungolomphakathi. Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Isithombe: amadube e-Pilanesberg National Park, South African Tourism, CC BY 2.0. Imephu nebhodi lomdlalo ngumbhali.
 #f2c75cf9
 Uthola uhlelo abantu abazolwenza, hhayi umbiko oseshalofini: yiziphi izindawo okumele zivuselelwe kuqala, ngaziphi izitshalo nezindlela, nokuthi ubani onakekela indawo ngayinye.
 #9dbbd6c3

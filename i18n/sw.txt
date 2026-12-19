@@ -576,8 +576,8 @@ Kurejesha ardhi baada ya uchimbaji, pamoja na jamii
 Mkandarasi anapoondoka, nani ataitunza ardhi?
 #44aaec3c
 Kwa mifuko ya uhifadhi, vikundi vya jamii na kampuni za madini zenye ahadi za urejeshaji na za jamii. Ninaendesha upangaji wa urejeshaji pamoja na watu wanaoishi kwenye ardhi: mbinu za asili kwa ardhi iliyoharibika, zikiunganishwa na yale ambayo watu tayari wanayajua kuihusu, ili mpango uwe ambao jamii itauendeleza.
-#ebb0e127
-Mkandarasi anapoondoka, nani ataitunza ardhi? Mbinu za asili kwa ardhi iliyoharibika, na mpango wa urejeshaji unaomilikiwa na jamii. Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Picha: punda milia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0; msitu wa Fontainebleau, Thesupermat, CC BY-SA 3.0. Ramani na ubao wa mchezo na mwandishi.
+#1d6823e8
+Mkandarasi anapoondoka, nani ataitunza ardhi? Mbinu za asili kwa ardhi iliyoharibika, na mpango wa urejeshaji unaomilikiwa na jamii. Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Picha: punda milia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0. Ramani na ubao wa mchezo na mwandishi.
 #f2c75cf9
 Unapata mpango ambao watu watautekeleza, si ripoti iliyo kwenye rafu: maeneo gani yarejeshwe kwanza, kwa mimea na mbinu gani, na nani atatunza kila moja.
 #9dbbd6c3
