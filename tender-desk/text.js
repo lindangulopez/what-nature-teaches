@@ -84,6 +84,10 @@
 ["Communities and land", "Communautés et foncier", "Jamii na ardhi", "Imiphakathi nomhlaba"],
 ["Registrations and tax for bidders", "Inscriptions et impôts des candidats", "Usajili na kodi kwa wazabuni", "Ukubhaliswa nentela yabafaka amathenda"],
 ["Added.", "Ajouté.", "Imeongezwa.", "Kwengeziwe."],
+["Try with an example tender", "Essayer avec un exemple", "Jaribu kwa zabuni ya mfano", "Zama ngethenda eyisibonelo"],
+["A mine, a buyer and a tender that do not exist.", "Une mine, un acheteur et un appel d'offres qui n'existent pas.", "Mgodi, mnunuzi na zabuni ambavyo havipo.", "Imayini, umthengi nethenda okungekho ngempela."],
+["Download the PDF", "Télécharger le PDF", "Pakua PDF", "Landa i-PDF"],
+["The example could not be loaded. Download the PDF and choose it yourself.", "L'exemple n'a pas pu être chargé. Téléchargez le PDF et choisissez-le vous-même.", "Mfano haukuweza kupakiwa. Pakua PDF na uichague mwenyewe.", "Isibonelo asikwazanga ukulayishwa. Landa i-PDF bese uyikhetha wena."],
 ["Watch the demo (1 min 37 s, in English)", "Voir la démonstration (1 min 37 s, en anglais)", "Tazama onyesho (dakika 1 na sekunde 37, kwa Kiingereza)", "Buka umboniso (umzuzu ongu-1 namasekhondi angu-37, ngesiNgisi)"],
 ["A French speaker answers a tender in English. The company and the tender are invented, the app is real. Narration in Linda's voice, partly generated with AI. Photo: South African Tourism, CC BY 2.0.", "Une francophone répond à un appel d'offres en anglais. L'entreprise et l'appel d'offres sont inventés, l'application est réelle. Narration avec la voix de Linda, en partie générée par IA. Photo : South African Tourism, CC BY 2.0.", "Msemaji wa Kifaransa anajibu zabuni kwa Kiingereza. Kampuni na zabuni ni za kubuni, programu ni halisi. Simulizi kwa sauti ya Linda, sehemu yake imetengenezwa kwa AI. Picha: South African Tourism, CC BY 2.0.", "Umuntu okhuluma isiFulentshi uphendula ithenda ngesiNgisi. Inkampani nethenda kuqanjiwe, uhlelo lona lungolwangempela. Ukulandisa kungezwi likaLinda, ingxenye yakho yenziwe nge-AI. Isithombe: South African Tourism, CC BY 2.0."]
   ];
