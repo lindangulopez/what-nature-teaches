@@ -1,0 +1,47 @@
+{
+  "@context": "https://w3id.org/codemeta/4.0",
+  "type": "SoftwareSourceCode",
+  "name": "What nature teaches: restoring land after mining",
+  "description": "A static website on mine rehabilitation with nature and with the people who live on the land, with two free tools that run in the browser. Ground Truth is a strategy game: twelve seasons to restore land after mining, with the community's consent and a choice on fair value chains. Tender Desk helps teams answer mine rehabilitation tenders in Africa: it reads the tender PDF on the person's own device, lists the requirements with their page, checks what the tender leaves out, and exports the bid in the language required. The site, the game and the menus of the app are in English, French, Swahili and isiZulu; the Swahili and isiZulu were translated with AI and still need a check by a fluent speaker.",
+  "author": [
+    {
+      "type": "Person",
+      "id": "https://orcid.org/0009-0009-5689-7148",
+      "givenName": "Linda",
+      "familyName": "Angulo Lopez"
+    }
+  ],
+  "license": "https://spdx.org/licenses/MIT",
+  "copyrightHolder": {
+    "type": "Person",
+    "id": "https://orcid.org/0009-0009-5689-7148",
+    "givenName": "Linda",
+    "familyName": "Angulo Lopez"
+  },
+  "copyrightYear": 2026,
+  "codeRepository": "https://github.com/lindangulopez/what-nature-teaches",
+  "url": "https://lindangulopez.github.io/what-nature-teaches/",
+  "readme": "https://github.com/lindangulopez/what-nature-teaches/blob/main/README.md",
+  "issueTracker": "https://github.com/lindangulopez/what-nature-teaches/issues",
+  "dateCreated": "2026-12-16",
+  "dateModified": "2026-12-19",
+  "developmentStatus": "https://www.repostatus.org/#active",
+  "applicationCategory": "Web application",
+  "programmingLanguage": ["HTML", "CSS", "JavaScript", "Python"],
+  "runtimePlatform": "Web browser",
+  "softwareRequirements": ["PDF.js 3.11.174 (included, Apache-2.0)"],
+  "isAccessibleForFree": true,
+  "keywords": [
+    "mine rehabilitation",
+    "ecological restoration",
+    "functional ecology",
+    "Environmental Management Plan",
+    "tenders",
+    "serious game",
+    "fair value chains",
+    "community consent",
+    "Africa",
+    "Swahili",
+    "isiZulu"
+  ]
+}
