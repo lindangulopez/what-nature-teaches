@@ -1,6 +1,8 @@
 ; index.html
 #5c6aae95
 Restoring land after mining
+#7c263dd4
+Tools and events
 #506849ca
 When a mine closes, who heals the land? And who decides?
 #da2479d2

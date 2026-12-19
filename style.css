@@ -240,3 +240,11 @@ table.offers td:last-child { white-space: normal; }
 table.fees td, table.fees th { overflow-wrap: anywhere; hyphens: auto; }
 .tr-note { max-width: var(--max); margin: 1rem auto 0; padding: 0.6rem 1rem; background: var(--accent-soft); border-radius: 6px; font-size: 0.95rem; }
 header.site .lang + .lang { margin-left: 0; }
+
+/* home menu: game, app, talks and camp under one entry */
+details.menu { position: relative; }
+details.menu summary { cursor: pointer; color: var(--accent); }
+details.menu summary:hover { color: var(--gold); }
+details.menu div { position: absolute; top: 100%; left: 0; z-index: 30; display: grid; min-width: 11rem; margin-top: 0.4rem; padding: 0.3rem 0; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }
+details.menu div a { padding: 0.55rem 0.9rem; }
+@media (max-width: 40rem) { header.site nav { overflow: visible; } header.site .brand { white-space: normal; } details.menu { position: static; } details.menu div { left: 1rem; right: 1rem; margin: 0; } }

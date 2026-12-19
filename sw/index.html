@@ -17,10 +17,15 @@
       <a class="brand" href="./">Kurejesha ardhi baada ya uchimbaji madini</a>
       <a href="#book">Fanya kazi nami</a>
       <a href="emp/">Mipango</a>
-      <a href="game/">Mchezo</a>
-      <a href="../tender-desk/?lang=sw">Programu ya zabuni</a>
-      <a href="talks/">Mihadhara</a>
-      <a href="summer-camp/">Kambi ya kiangazi</a>
+      <details class="menu">
+        <summary>Zana na matukio</summary>
+        <div>
+          <a href="game/">Mchezo</a>
+          <a href="../tender-desk/?lang=sw">Programu ya zabuni</a>
+          <a href="talks/">Mihadhara</a>
+          <a href="summer-camp/">Kambi ya kiangazi</a>
+        </div>
+      </details>
       <a href="about/">Kuhusu mimi</a>
       <a href="#signup">Jiandikishe</a>
       <a class="lang" href="../" hreflang="en" lang="en">EN</a>
@@ -29,6 +34,7 @@
     </nav>
   </header>
   <p class="tr-note">Ukurasa huu ulitafsiriwa kwa AI na bado haujakaguliwa na mzungumzaji fasaha. Video ni za Kiingereza. Ikiwa kuna tofauti, <a href="../" hreflang="en">ukurasa wa Kiingereza</a> ndio unaotumika.</p>
+  <script>document.addEventListener("click", e => { const m = document.querySelector("details.menu"); if (m && !m.contains(e.target)) m.open = false; }); document.addEventListener("keydown", e => { const m = document.querySelector("details.menu"); if (e.key === "Escape" && m && m.open) { m.open = false; m.firstElementChild.focus(); } });</script>
 
   <main>
     <section class="hero">

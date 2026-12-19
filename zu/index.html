@@ -17,10 +17,15 @@
       <a class="brand" href="./">Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini</a>
       <a href="#book">Sebenza nami</a>
       <a href="emp/">Izinhlelo</a>
-      <a href="game/">Umdlalo</a>
-      <a href="../tender-desk/?lang=zu">Uhlelo lwamathenda</a>
-      <a href="talks/">Izinkulumo</a>
-      <a href="summer-camp/">Ikamu yasehlobo</a>
+      <details class="menu">
+        <summary>Amathuluzi nemicimbi</summary>
+        <div>
+          <a href="game/">Umdlalo</a>
+          <a href="../tender-desk/?lang=zu">Uhlelo lwamathenda</a>
+          <a href="talks/">Izinkulumo</a>
+          <a href="summer-camp/">Ikamu yasehlobo</a>
+        </div>
+      </details>
       <a href="about/">Mayelana nami</a>
       <a href="#signup">Bhalisa</a>
       <a class="lang" href="../" hreflang="en" lang="en">EN</a>
@@ -29,6 +34,7 @@
     </nav>
   </header>
   <p class="tr-note">Leli khasi lihunyushwe nge-AI futhi alikahlolwa umuntu okhuluma kahle isiZulu. Amavidiyo angesiNgisi. Uma kukhona umehluko, kusebenza <a href="../" hreflang="en">ikhasi lesiNgisi</a>.</p>
+  <script>document.addEventListener("click", e => { const m = document.querySelector("details.menu"); if (m && !m.contains(e.target)) m.open = false; }); document.addEventListener("keydown", e => { const m = document.querySelector("details.menu"); if (e.key === "Escape" && m && m.open) { m.open = false; m.firstElementChild.focus(); } });</script>
 
   <main>
     <section class="hero">
