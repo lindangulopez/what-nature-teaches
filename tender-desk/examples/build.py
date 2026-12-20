@@ -106,9 +106,9 @@ TENDERS = {
            (NWT, NWT_U, "Comments are “clearly and accurately documented and considered” (section 1.4). Good practice from Canada, not law in South Africa."),
            (SL, SL_U, "Regulation 6 describes a liaison committee with two women or more. Borrowed as an idea: it is not law in South Africa.")]),
 "knowledge": dict(
-  ref="GT-KNOW-001", measure="Shared knowledge", title="An open archive of what heals the land, closed Marulanga mine, Limpopo, South Africa",
-  buyer="Marulanga Land Archive", closing="11 June 2027, 12:00", length="24 months",
-  background=["The Marulanga mine closed in 2012. Since then villagers, a school and two contractors have tried to restore 35 hectares. Some plots are green, others failed, and nobody wrote down why.",
+  ref="GT-KNOW-001", measure="Shared knowledge", title="An open archive of what heals the land, closed Dzumbathi mine, Limpopo, South Africa",
+  buyer="Dzumbathi Land Archive", closing="11 June 2027, 12:00", length="24 months",
+  background=["The Dzumbathi mine closed in 2012. Since then villagers, a school and two contractors have tried to restore 35 hectares. Some plots are green, others failed, and nobody wrote down why.",
               "The purpose of this contract is to record what works, with the people who found it, and to keep it open for the next village."],
   bid=ZA_BID + ["The bidder must have delivered at least 1 public data set or archive about land, plants or water in the last 5 years.",
        "The team must include an ecologist, a data manager and an interpreter who speaks Sepedi or Xitsonga fluently.",
