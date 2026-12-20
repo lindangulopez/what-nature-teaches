@@ -35,6 +35,9 @@ main.game { max-width: 72rem; }
 .bar span { display: block; height: 100%; background: var(--accent); transition: width 0.3s; }
 .bar.trust span { background: #c0773a; } .bar.water span { background: #3f8fc9; } .bar.know span { background: var(--gold); }
 
+.meter .tender-link { display: inline-block; font-size: 0.82rem; padding: 0.25rem 0; }
+.tender-note { margin: 0; font-size: 0.82rem; color: var(--muted); }
+
 .points { font-weight: 600; }
 .cards { display: grid; gap: 0.5rem; }
 .card { text-align: left; font: inherit; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 0.55rem 0.7rem; cursor: pointer; }

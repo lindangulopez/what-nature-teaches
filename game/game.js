@@ -225,7 +225,10 @@ const FR = {
   "Before and after": "Avant et après",
   "Before: season 1": "Avant : saison 1",
   "Now": "Maintenant",
-  "Your best score: {n}": "Votre meilleur score : {n}"
+  "Your best score: {n}": "Votre meilleur score : {n}",
+  "See an example tender": "Voir un exemple d'appel d'offres",
+  "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "Du jeu au travail réel : chaque lien ouvre un appel d'offres inventé dans Tender Desk, une application gratuite qui vous aide à y répondre. Votre partie reste ouverte ici.",
+  "Now try it for real: answer an example tender in Tender Desk.": "Passez à la pratique : répondez à un exemple d'appel d'offres dans Tender Desk."
 };
 function tr(s, vars) {
   let out = (LANG === "fr" && FR[s]) || (typeof GAME_TEXT !== "undefined" && GAME_TEXT[LANG] && GAME_TEXT[LANG][s]) || s;
@@ -581,13 +584,13 @@ function reportHtml(land, total, best, final) {
   const consent = moves ? tr("{a} of your {b} changes to the land had the community's consent.", { a: S.withConsent, b: moves }) : tr("You made no changes to the land.");
   const choices = S.choices.length ? `<h3>${tr("Your choices")}</h3><ul>${S.choices.map(c => `<li>${tr("Season {n}, {title}: {label}", { n: c.season, title: c.title, label: c.label })}</li>`).join("")}</ul>` : "";
   const tips = [];
-  if (land < 55) tips.push(tr("Heal more land: pioneer grasses on tailings, then nurse plants, and a fungal network to spread growth."));
-  if (S.water < 40) tips.push(tr("Clean the water: turn a pit or river square into a wetland, early, before the rains."));
-  if (S.trust < 60) tips.push(tr("Listen first, and every other season: changes made with consent build trust, changes without it cost trust."));
-  if (S.wealth < 50) tips.push(tr("Keep the value at home: build local processing next to a village, give the community a share, then trade across Africa."));
-  if (S.know < 30) tips.push(tr("Share knowledge: meetings and an open archive unlock the elders' local knowledge at 30."));
+  if (land < 55) tips.push(tr("Heal more land: pioneer grasses on tailings, then nurse plants, and a fungal network to spread growth.") + tenderLink("land"));
+  if (S.water < 40) tips.push(tr("Clean the water: turn a pit or river square into a wetland, early, before the rains.") + tenderLink("water"));
+  if (S.trust < 60) tips.push(tr("Listen first, and every other season: changes made with consent build trust, changes without it cost trust.") + tenderLink("trust"));
+  if (S.wealth < 50) tips.push(tr("Keep the value at home: build local processing next to a village, give the community a share, then trade across Africa.") + tenderLink("wealth"));
+  if (S.know < 30) tips.push(tr("Share knowledge: meetings and an open archive unlock the elders' local knowledge at 30.") + tenderLink("knowledge"));
   const nextTitle = final ? tr("Next time") : tr("For the seasons left");
-  const next = tips.length ? `<h3>${nextTitle}</h3><ul>${tips.map(t => `<li>${t}</li>`).join("")}</ul>` : `<h3>${nextTitle}</h3><p>${tr("You met every goal. Try another landscape and see if it still works there.")}</p>`;
+  const next = tips.length ? `<h3>${nextTitle}</h3><ul>${tips.map(t => `<li>${t}</li>`).join("")}</ul>` : `<h3>${nextTitle}</h3><p>${tr("You met every goal. Try another landscape and see if it still works there.")}</p><p><a class="tender-link" href="${tenderUrl()}" target="_blank" rel="noopener">${tr("Now try it for real: answer an example tender in Tender Desk.")}</a></p>`;
   const today = new Date().toLocaleDateString(({ fr: "fr-FR", sw: "sw", zu: "zu" })[LANG] || "en-GB", { day: "numeric", month: "long", year: "numeric" });
   const afterLabel = final ? tr("After 12 seasons") : tr("Now, season {n}", { n: S.season });
   const verdict = final ? `<p class="verdict">${verdictFor(land)}</p>` : "";
@@ -684,6 +687,19 @@ function openDialog(title, html, choices) {
   });
   d.showModal();
 }
+
+/* ---------- Tender Desk: an example tender for each measure ---------- */
+function tenderUrl(id) {
+  const q = [LANG !== "en" && "lang=" + LANG, id && "example=" + id].filter(Boolean).join("&");
+  return (LANG === "en" ? "../" : "../../") + "tender-desk/" + (q ? "?" + q : "");
+}
+function tenderLink(id, measure) {
+  const text = tr("See an example tender");
+  return ` <a class="tender-link" href="${tenderUrl(id)}" target="_blank" rel="noopener"${measure ? ` aria-label="${text}: ${tr(measure)}"` : ""}>${text} ↗</a>`;
+}
+for (const [k, id, name] of [["Land", "land", "Land health"], ["Water", "water", "Clean water"], ["Trust", "trust", "Community trust"], ["Know", "knowledge", "Shared knowledge"], ["Wealth", "wealth", "Local wealth"]])
+  $("v" + k).closest(".meter").insertAdjacentHTML("beforeend", tenderLink(id, name));
+document.querySelector(".meters").insertAdjacentHTML("beforeend", `<p class="tender-note">${tr("From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.")}</p>`);
 
 /* ---------- Start screen ---------- */
 function showStart() {

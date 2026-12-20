@@ -48,10 +48,26 @@ const download = (name, text, type) => { const a = document.createElement("a"); 
 const evPick = (o, k, i) => D.evidence.length ? `<details data-key="${k}${i}"><summary>Link evidence (${o.evidence.length})</summary>${D.evidence.map(e => `<label><input type="checkbox" data-link="${k}" data-i="${i}" value="${e.id}" ${o.evidence.includes(e.id) ? "checked" : ""}> <span translate="no">${esc(e.name)}</span></label>`).join("")}</details>` : `<p class="small mut">Add your documents in step 4 to link them here.</p>`;
 
 const langPick = f => `<select data-f="${f}" data-lang>${["", ...new Set([...TD.LANGUAGES, D[f]].filter(Boolean))].map(l => `<option value="${esc(l)}" ${l ? 'translate="no"' : ""} ${l === D[f] ? "selected" : ""}>${esc(l || "Choose…")}</option>`).join("")}<option value="__other">Another language…</option></select>`;
+/* Invented tenders. The first five follow the measures of the game Ground Truth, which links here with ?example=land and so on */
+const EXAMPLES = [
+  { id: "land", name: "Land health", file: "examples/land.pdf", actions: ["Pioneer grasses", "Nurse plants", "Fungal network", "Perches for birds", "Local knowledge"], title: "closed Motswedira copper mine", buyer: "Motswedira Land Recovery Trust", closing: "2027-04-30", country: "ZA" },
+  { id: "water", name: "Clean water", file: "examples/water.pdf", actions: ["Wetland filter", "Pioneer grasses", "Listen first"], title: "closed Kambasso mine, water", buyer: "Kambasso River Recovery Office", closing: "2027-05-14", country: "SL" },
+  { id: "trust", name: "Community trust", file: "examples/trust.pdf", actions: ["Listen first", "Cool like a termite mound", "Community share"], title: "closed Dumazela mine, community plan", buyer: "Dumazela Community Land Office", closing: "2027-05-28", country: "ZA" },
+  { id: "knowledge", name: "Shared knowledge", file: "examples/knowledge.pdf", actions: ["Open the archive", "Listen first", "Local knowledge"], title: "closed Marulanga mine, open archive", buyer: "Marulanga Land Archive", closing: "2027-06-11", country: "ZA" },
+  { id: "wealth", name: "Local wealth", file: "examples/wealth.pdf", actions: ["Build local processing", "Export raw ore", "Community share", "Trade across Africa", "Wetland filter"], title: "closed Lufimba mine, local processing plant", buyer: "Lufimba Community Enterprise Office", closing: "2027-06-25", country: "ZM" },
+  { id: "site", name: "A whole mine site", file: "example-tender.pdf", actions: [], title: "closed Musanza copper mine", buyer: "Musanza Land Recovery Office", closing: "2027-03-31", country: "ZM" }
+];
+async function openExample(x) {
+  let pdf; try { const r = await fetch(x.file); if (!r.ok) throw 0; pdf = await r.blob(); } catch { say("The example could not be loaded. Download the PDF and choose it yourself."); return; }
+  if (D.title || D.buyer || D.pages.length || D.reqs.length || D.evidence.length || D.claims.length || D.rules.length) { if (!save()) return; D = Object.assign(blank(), { id: newId(), myLang: D.myLang }); }
+  step = 0; Object.assign(D, { example: x.id, title: `Example: ${x.title} (invented)`, buyer: `${x.buyer} (invented)`, closing: x.closing, country: x.country });
+  try { await readPdf(pdf); } catch (e) { say("The PDF could not be read: " + e.message); }
+}
+const exampleList = () => `<div class="box"><h3 style="margin-top:0">Try with an example tender</h3><p>Mines, buyers and tenders that do not exist. The first five follow the measures of the game <a href="../${{ fr: "fr/jeu/", sw: "sw/game/", zu: "zu/game/" }[I18N.lang] || "game/"}" translate="no">Ground Truth</a>: each shows what its actions look like in a tender. The PDFs are in English.</p>${EXAMPLES.map(x => `<div class="row"><span style="flex:1 1 260px"><strong>${x.name}</strong>${x.actions.length ? `<br><span class="small mut">${x.actions.map(a => `<span>${a}</span>`).join(", ")}</span>` : ""}</span><button data-a="example" data-id="${x.id}" aria-label="${esc(tr("Open this example") + ": " + tr(x.name))}">Open this example</button><a class="small" href="${x.file}" download="tender-example-${x.id}.pdf" aria-label="${esc(tr("Download the PDF") + ": " + tr(x.name))}">Download the PDF</a></div>`).join("")}</div>`;
 const VIEWS = [
   () => `<h2>1. The tender</h2><div class="box">
     <label>Tender document (PDF with text, not a scan)<input type="file" id="pdf" accept="application/pdf"></label>
-    <p>${D.pages.length ? `<strong>${D.pages.length} pages read, ${D.reqs.length} possible requirements found.</strong>${TD.isEnglish(D.pages) ? "" : " This tender does not seem to be in English, and the search rules only know English. Add the requirements yourself or with an AI tool in step 2."}${TD.isArabic(D.pages) ? " In Arabic PDFs the app cannot check quotes or copy the text reliably: compare each sentence with the page yourself." : ""}` : "Choose the PDF. The app reads it here, on your device."}</p>${D.pages.length ? "" : `<div class="row" style="margin:0"><button data-a="example">Try with an example tender</button><span class="small mut">A mine, a buyer and a tender that do not exist. <a href="example-tender.pdf" download>Download the PDF</a></span></div>`}</div>
+    <p>${D.pages.length ? `<strong>${D.pages.length} pages read, ${D.reqs.length} possible requirements found.</strong>${TD.isEnglish(D.pages) ? "" : " This tender does not seem to be in English, and the search rules only know English. Add the requirements yourself or with an AI tool in step 2."}${TD.isArabic(D.pages) ? " In Arabic PDFs the app cannot check quotes or copy the text reliably: compare each sentence with the page yourself." : ""}` : "Choose the PDF. The app reads it here, on your device."}</p></div>${D.pages.length ? "" : exampleList()}
     <div class="box"><div class="grid"><label>Language you write in${langPick("myLang")}</label><label>Language the buyer requires for the bid${langPick("bidLang")}</label></div>
     <div class="grid">
     <label>Title, as the buyer writes it<input data-f="title" value="${esc(D.title)}" dir="auto"></label><label>Buyer<input data-f="buyer" value="${esc(D.buyer)}" dir="auto"></label>
@@ -119,12 +135,7 @@ document.addEventListener("click", async e => {
   const b = e.target.closest("button"); if (!b) return; const a = b.dataset.a; say("");
   if (b.dataset.step) { step = +b.dataset.step; D.step = step; if (D.saved) save(); draw(true); scrollTo(0, 0); return; }
   if (a === "reset") { const lang = D.myLang; if (D.saved && !save()) return; D = Object.assign(blank(), { id: newId(), myLang: lang }); step = 0; LS.del(CUR); draw(); status(""); say("New tender. The earlier one stays in your saved tenders."); }
-  if (a === "example") {
-    let pdf; try { const r = await fetch("example-tender.pdf"); if (!r.ok) throw 0; pdf = await r.blob(); } catch { say("The example could not be loaded. Download the PDF and choose it yourself."); return; }
-    if (D.title || D.buyer || D.reqs.length || D.evidence.length || D.claims.length || D.rules.length) { if (!save()) return; D = Object.assign(blank(), { id: newId(), myLang: D.myLang }); }
-    Object.assign(D, { title: "Example: closed Musanza copper mine (invented)", buyer: "Musanza Land Recovery Office (invented)", closing: "2027-03-31", country: "ZM" });
-    try { await readPdf(pdf); } catch (x) { say("The PDF could not be read: " + x.message); } return;
-  }
+  if (a === "example") { const x = EXAMPLES.find(x => x.id === b.dataset.id); if (x) await openExample(x); return; }
   if (a === "openone") { if (D.saved && !save()) return; const x = load(b.dataset.id); if (x) { D = x; step = D.step || 0; LS.set(CUR, D.id); draw(true); status(""); say("Opened where you left it."); } else { draw(); say("This tender could not be opened."); } }
   if (a === "delone" && confirm(tr("Delete this tender from this device? This cannot be undone. Save a file first if you may need it."))) { LS.del(PRE + b.dataset.id); if (b.dataset.id === D.id) { D = Object.assign(blank(), { id: newId() }); LS.del(CUR); status(""); } draw(); say("Deleted from this device."); }
   if (a === "submission") { const ok = D.claims.filter(can), h = heads(); if (!ok.length) { say("Nothing is ready yet. Each claim needs proof, and a checked translation if the bid is in another language."); return; } if (h.some(x => !x)) { say(`Type the four headings in ${D.bidLang} first.`); return; }
@@ -153,3 +164,12 @@ draw();
 if (D.saved) status("Your saved work is open.");
 /* The same tender changed in another tab: show that version instead of overwriting it later */
 addEventListener("storage", e => { if (e.key === PRE + D.id && e.newValue) { const x = load(D.id); if (x) { D = x; draw(); status("Updated from another tab."); } } });
+/* A link from the game opens its example. If it was opened before, the player gets that work back. */
+{
+  const q = new URLSearchParams(location.search), x = EXAMPLES.find(x => x.id === q.get("example"));
+  if (x) {
+    q.delete("example"); history.replaceState(null, "", location.pathname + (q.size ? "?" + q : ""));
+    const old = saved().find(t => t.example === x.id);
+    if (old) { D = old; step = D.step || 0; LS.set(CUR, D.id); draw(); say("Opened where you left it."); } else openExample(x);
+  }
+}

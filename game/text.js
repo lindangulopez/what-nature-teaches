@@ -195,7 +195,10 @@ const GAME_TEXT = {
   "Before and after": "Kabla na baada",
   "Before: season 1": "Kabla: msimu wa 1",
   "Now": "Sasa",
-  "Your best score: {n}": "Alama yako bora: {n}"
+  "Your best score: {n}": "Alama yako bora: {n}",
+  "See an example tender": "Tazama zabuni ya mfano",
+  "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "Kutoka mchezoni hadi kazi halisi: kila kiungo kinafungua zabuni ya kubuni katika Tender Desk, programu ya bure inayokusaidia kuijibu. Mchezo wako unabaki wazi hapa.",
+  "Now try it for real: answer an example tender in Tender Desk.": "Sasa jaribu kwa vitendo: jibu zabuni ya mfano katika Tender Desk."
  },
  "zu": {
   "Open pit": "Umgodi ovulekile",
@@ -392,6 +395,9 @@ const GAME_TEXT = {
   "Before and after": "Ngaphambili nangemva",
   "Before: season 1": "Ngaphambili: inkathi yoku-1",
   "Now": "Manje",
-  "Your best score: {n}": "Amaphuzu akho aphezulu: {n}"
+  "Your best score: {n}": "Amaphuzu akho aphezulu: {n}",
+  "See an example tender": "Bona isibonelo sethenda",
+  "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "Kusuka emdlalweni kuya emsebenzini wangempela: isixhumanisi ngasinye sivula ithenda eqanjiwe ku-Tender Desk, uhlelo lwamahhala olukusiza uliphendule. Umdlalo wakho uhlala uvuliwe lapha.",
+  "Now try it for real: answer an example tender in Tender Desk.": "Manje kuzame ngokwenza: phendula isibonelo sethenda ku-Tender Desk."
  }
 };

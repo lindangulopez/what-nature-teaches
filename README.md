@@ -14,6 +14,7 @@ Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Swahili a
 - `restoration/`, `value-chains/`, `ground-truth-session/`, `decolonising-technology/` and their French versions under `fr/` (`restauration/`, `chaines-de-valeur/`, `seance-ground-truth/`, `decoloniser-la-technologie/`): one page per offer, with fees
 - `game/index.html`: Ground Truth, a strategy game (restoration, consent, local value chains); plain JavaScript, no build
 - `tender-desk/`: Tender Desk, a free app for answering mine rehabilitation tenders in Africa. It runs in the browser, with menus in English, French, Swahili and isiZulu, and keeps the work on the person's device. After a change, raise the `?v=` number in its `index.html`
+- `tender-desk/examples/`: five invented tenders, one for each measure of the game (land, water, trust, knowledge, wealth). The game links to them with `tender-desk/?example=land`. To change a clause, edit `build.py` there and run it
 - `sw/`, `zu/`: the site in Swahili and isiZulu, generated: do not edit by hand
 
 ## Translations
@@ -56,7 +57,7 @@ Copyright (c) 2026 Linda Angulo Lopez. From 19 December 2026, three sets of term
 | What | Terms |
 |---|---|
 | Code: HTML, CSS, JavaScript and Python, including the game, the Tender Desk app and the translation scripts | [MIT](LICENSE) |
-| Texts in all languages, the maps and game board in `img/`, and `tender-desk/example-tender.pdf` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Linda Angulo Lopez and a link to the site |
+| Texts in all languages, the maps and game board in `img/`, `tender-desk/example-tender.pdf` and `tender-desk/examples/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Linda Angulo Lopez and a link to the site |
 | Videos, their captions and poster images in `media/`, and the narration and voice in them | All rights reserved. You may link to them. Ask before you copy, edit or publish them elsewhere, or use the voice in any way, including to train or clone a voice |
 
 `codemeta.json` describes the software (CodeMeta 4.0).
