@@ -55,22 +55,23 @@ const langPick = f => `<select data-f="${f}" data-lang><option value="" ${D[f] ?
 const langWarn = () => [D.myLang, D.bidLang].filter((l, i, all) => l && !known(l) && all.indexOf(l) === i).map(l => `<p class="small" style="color:#b3261e;font-weight:700">⚠ <span translate="no">${esc(l)}</span>: <span>Tender Desk does not read or write this language: it will not find the requirements, and the menus and headings stay in another language. Read the tender yourself and have a fluent speaker check the bid.</span></p>`).join("");
 /* Invented tenders. The first five follow the measures of the game Ground Truth, which links here with ?example=land and so on */
 const EXAMPLES = [
-  { id: "land", name: "Land health", file: "examples/land.pdf", actions: ["Pioneer grasses", "Nurse plants", "Fungal network", "Perches for birds", "Local knowledge"], title: "closed Motswedira copper mine", buyer: "Motswedira Land Recovery Trust", closing: "2027-04-30", country: "ZA", t: {"fr": ["mine de cuivre fermée de Motswedira", "Fonds de restauration des terres de Motswedira"], "pt": ["mina de cobre encerrada de Motswedira", "Fundo de Recuperação de Terras de Motswedira"], "sw": ["mgodi wa shaba uliofungwa wa Motswedira", "Mfuko wa Kurejesha Ardhi wa Motswedira"]} },
+  { id: "land", name: "Land health", file: "examples/land.pdf", actions: ["Pioneer grasses", "Nurse plants", "Fungal network", "Perches for birds", "Local knowledge"], title: "closed Motswedira copper mine", buyer: "Motswedira Land Recovery Trust", closing: "2027-04-30", country: "ZA", t: {"fr": ["mine de cuivre fermée de Motswedira", "Fonds de restauration des terres de Motswedira"], "pt": ["mina de cobre encerrada de Motswedira", "Fundo de Recuperação de Terras de Motswedira"], "sw": ["mgodi wa shaba uliofungwa wa Motswedira", "Mfuko wa Kurejesha Ardhi wa Motswedira"], "ar": ["منجم موتسويديرا للنحاس المغلق", "صندوق استصلاح أراضي موتسويديرا"], "am": ["የተዘጋው የሞትስዌዲራ የመዳብ ማዕድን ማውጫ", "የሞትስዌዲራ መሬት መልሶ ማቋቋሚያ ትረስት"]} },
   { id: "water", name: "Clean water", file: "examples/water.pdf", actions: ["Wetland filter", "Pioneer grasses", "Listen first"], title: "closed Kambasso mine, water", buyer: "Kambasso River Recovery Office", closing: "2027-05-14", country: "SL", t: {"fr": ["mine fermée de Kambasso, eau", "Bureau de restauration de la rivière Kambasso"], "pt": ["mina encerrada de Kambasso, água", "Gabinete de Recuperação do Rio Kambasso"], "sw": ["mgodi uliofungwa wa Kambasso, maji", "Ofisi ya Kurejesha Mto Kambasso"]} },
   { id: "trust", name: "Community trust", file: "examples/trust.pdf", actions: ["Listen first", "Cool like a termite mound", "Community share"], title: "closed Dumazela mine, community plan", buyer: "Dumazela Community Land Office", closing: "2027-05-28", country: "ZA", t: {"fr": ["mine fermée de Dumazela, plan communautaire", "Bureau foncier communautaire de Dumazela"], "pt": ["mina encerrada de Dumazela, plano comunitário", "Gabinete Comunitário de Terras de Dumazela"], "sw": ["mgodi uliofungwa wa Dumazela, mpango wa jamii", "Ofisi ya Ardhi ya Jamii ya Dumazela"]} },
   { id: "knowledge", name: "Shared knowledge", file: "examples/knowledge.pdf", actions: ["Open the archive", "Listen first", "Local knowledge"], title: "closed Dzumbathi mine, open archive", buyer: "Dzumbathi Land Archive", closing: "2027-06-11", country: "ZA", t: {"fr": ["mine fermée de Dzumbathi, archives ouvertes", "Archives foncières de Dzumbathi"], "pt": ["mina encerrada de Dzumbathi, arquivo aberto", "Arquivo de Terras de Dzumbathi"], "sw": ["mgodi uliofungwa wa Dzumbathi, kumbukumbu wazi", "Kumbukumbu za Ardhi za Dzumbathi"]} },
   { id: "wealth", name: "Local wealth", file: "examples/wealth.pdf", actions: ["Build local processing", "Export raw ore", "Community share", "Trade across Africa", "Wetland filter"], title: "closed Lufimba mine, local processing plant", buyer: "Lufimba Community Enterprise Office", closing: "2027-06-25", country: "ZM", t: {"fr": ["mine fermée de Lufimba, unité de transformation locale", "Bureau des entreprises communautaires de Lufimba"], "pt": ["mina encerrada de Lufimba, unidade de processamento local", "Gabinete de Empresas Comunitárias de Lufimba"], "sw": ["mgodi uliofungwa wa Lufimba, kiwanda cha kuchakata cha ndani", "Ofisi ya Biashara za Jamii ya Lufimba"]} },
   { id: "site", name: "A whole mine site", file: "example-tender.pdf", actions: [], title: "closed Musanza copper mine", buyer: "Musanza Land Recovery Office", closing: "2027-03-31", country: "ZM" }
 ];
-/* The five game examples also exist in French, Portuguese and Swahili (examples/land.fr.pdf and so on): the menu language picks one */
-const EX_WORDS = { en: ["Example", "invented"], fr: ["Exemple", "fictif"], pt: ["Exemplo", "fictício"], sw: ["Mfano", "wa kubuni"] };
-const exLang = x => x.t && x.t[I18N.lang] ? I18N.lang : "en";
-const exFile = x => exLang(x) === "en" ? x.file : x.file.replace(/\.pdf$/, `.${exLang(x)}.pdf`);
-async function openExample(x) {
-  let pdf; try { const r = await fetch(exFile(x)); if (!r.ok) throw 0; pdf = await r.blob(); } catch { say("The example could not be loaded. Download the PDF and choose it yourself."); return; }
+/* The five game examples also exist in French, Portuguese and Swahili (examples/land.fr.pdf and so on): the menu language picks one.
+   The land example also exists in Arabic and Amharic. A link with ?example=land&tender=ar opens the tender in that language, whatever the menus. */
+const EX_WORDS = { en: ["Example", "invented"], fr: ["Exemple", "fictif"], pt: ["Exemplo", "fictício"], sw: ["Mfano", "wa kubuni"], ar: ["مثال", "خيالي"], am: ["ምሳሌ", "ምናባዊ"] };
+const exLang = (x, want) => x.t && x.t[want] ? want : x.t && x.t[I18N.lang] ? I18N.lang : "en";
+const exFile = (x, want) => exLang(x, want) === "en" ? x.file : x.file.replace(/\.pdf$/, `.${exLang(x, want)}.pdf`);
+async function openExample(x, want) {
+  let pdf; try { const r = await fetch(exFile(x, want)); if (!r.ok) throw 0; pdf = await r.blob(); } catch { say("The example could not be loaded. Download the PDF and choose it yourself."); return; }
   if (D.title || D.buyer || D.pages.length || D.reqs.length || D.evidence.length || D.claims.length || D.rules.length) { if (!save()) return; D = Object.assign(blank(), { id: newId(), myLang: D.myLang }); }
-  step = 0; const l = exLang(x), [ex, inv] = EX_WORDS[l], [title, buyer] = l === "en" ? [x.title, x.buyer] : x.t[l];
-  Object.assign(D, { example: x.id, title: `${ex}: ${title} (${inv})`, buyer: `${buyer} (${inv})`, closing: x.closing, country: x.country });
+  step = 0; const l = exLang(x, want), [ex, inv] = EX_WORDS[l], [title, buyer] = l === "en" ? [x.title, x.buyer] : x.t[l];
+  Object.assign(D, { example: x.id, exampleLang: l, title: `${ex}: ${title} (${inv})`, buyer: `${buyer} (${inv})`, closing: x.closing, country: x.country });
   try { await readPdf(pdf); } catch (e) { say("The PDF could not be read: " + e.message); }
 }
 const exampleList = () => `<div class="box"><h3 style="margin-top:0">Try with an example tender</h3><p>Mines, buyers and tenders that do not exist. The first five follow the measures of the game <a href="../${{ fr: "fr/jeu/", pt: "pt/game/", sw: "sw/game/", zu: "zu/game/" }[I18N.lang] || "game/"}" translate="no">Ground Truth</a>: each shows what its actions look like in a tender. They are in English, French, Portuguese and Swahili: the app opens the one in the language of the menus, and English for isiZulu.</p>${EXAMPLES.map(x => `<div class="row"><span style="flex:1 1 260px"><strong>${x.name}</strong>${x.actions.length ? `<br><span class="small mut">${x.actions.map(a => `<span>${a}</span>`).join(", ")}</span>` : ""}</span><button data-a="example" data-id="${x.id}" aria-label="${esc(tr("Open this example") + ": " + tr(x.name))}">Open this example</button><a class="small" href="${exFile(x)}" download="tender-example-${x.id}${exLang(x) === "en" ? "" : "." + exLang(x)}.pdf" aria-label="${esc(tr("Download the PDF") + ": " + tr(x.name))}">Download the PDF</a></div>`).join("")}</div>`;
@@ -117,10 +118,32 @@ const many = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 function draw(focus) { redraw = false; const open = [...document.querySelectorAll("details[data-key][open]")].map(x => x.dataset.key); $("#nav").innerHTML = STEPS.map((s, i) => `<button class="${i === step ? "on" : ""}" ${i === step ? 'aria-current="step"' : ""} data-step="${i}">${i + 1}. ${s}</button>`).join(""); $("#main").innerHTML = VIEWS[step](); open.forEach(k => { const x = $(`details[data-key="${k}"]`); if (x) x.open = true; }); I18N.page(document.body); if (focus) $("#main").focus(); }
 const copy = async (t, m) => { try { await navigator.clipboard.writeText(t); say(m); } catch { download("tender-desk.txt", t, "text/plain"); say("Copying is blocked here, so the text was saved as a file."); } };
 
+/* Some PDFs (Chrome's among them) store Arabic as one glyph per item, in visual order and in presentation forms. Rebuild each line right to left,
+   put runs of left-to-right text (Latin, numbers) back in their order, attach the vowel marks to their line, and normalise the letters ("ىل" cannot occur inside a word: it is the lam and alif maqsura ligature read backwards). */
+function rtlText(items) {
+  const AR = /[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc]/, MARK = /^[\u064b-\u065f\u0670\ufe70-\ufe7f]+$/, LTR = /^[\p{L}\p{N}.,:;%()\/\-–'’ ]+$/u, lines = [];
+  const its = items.filter(x => x.str);
+  for (const x of its.filter(x => !MARK.test(x.str))) { const y = x.transform[5]; let l = lines.find(l => Math.abs(l.y - y) < 3); if (!l) lines.push(l = { y, it: [] }); l.it.push(x); }
+  if (!lines.length) return "";
+  for (const x of its.filter(x => MARK.test(x.str))) lines.reduce((a, b) => Math.abs(b.y - x.transform[5]) < Math.abs(a.y - x.transform[5]) ? b : a).it.push(x);
+  return lines.sort((a, b) => b.y - a.y).map(l => {
+    l.it.sort((a, b) => b.transform[4] + b.width - a.transform[4] - a.width);
+    let s = "", run = [], prev = null;
+    const flush = () => { s += run.reverse().map(x => x.str).join(""); run = []; };
+    for (const x of l.it) {
+      const gap = prev ? prev.transform[4] - (x.transform[4] + x.width) : 0, size = Math.hypot(x.transform[0], x.transform[1]) || 10;
+      if (gap > size * 0.8) { flush(); s += " "; }
+      if (LTR.test(x.str) && !AR.test(x.str)) run.push(x); else { flush(); s += x.str; }
+      if (!MARK.test(x.str)) prev = x;
+    }
+    flush(); return s.normalize("NFKC").replace(/ىل/g, "لى").replace(/[ \t]+/g, " ").trim();
+  }).join("\n") + "\n";
+}
+const arabicItems = items => { const t = items.map(x => x.str).join("").replace(/\s/g, ""); return t && (t.match(/[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc]/g) || []).length > 0.3 * t.length; };
 async function readPdf(file) {
   say("Reading the PDF…");
   const doc = await pdfjsLib.getDocument({ data: await file.arrayBuffer(), isEvalSupported: false }).promise, pages = [];
-  for (let i = 1; i <= doc.numPages; i++) pages.push((await (await doc.getPage(i)).getTextContent()).items.map(x => x.str + (x.hasEOL ? "\n" : "")).join("").replace(/[ \t]+/g, " "));
+  for (let i = 1; i <= doc.numPages; i++) { const items = (await (await doc.getPage(i)).getTextContent()).items; pages.push(arabicItems(items) ? rtlText(items) : items.map(x => x.str + (x.hasEOL ? "\n" : "")).join("").replace(/[ \t]+/g, " ")); }
   if (pages.join("").trim().length < 40 * pages.length) { say("This PDF has almost no text. It is probably a scan: run text recognition first."); return; }
   D.pages = pages; D.reqs = TD.extract(pages); if (!D.bidLangSet) D.bidLang = TD.guessLanguage(pages); if (!D.title) D.title = file.name.replace(/\.pdf$/i, "");
   save(); draw(); say(`${pages.length} pages read.`);
@@ -176,10 +199,10 @@ if (D.saved) status("Your saved work is open.");
 addEventListener("storage", e => { if (e.key === PRE + D.id && e.newValue) { const x = load(D.id); if (x) { D = x; draw(); status("Updated from another tab."); } } });
 /* A link from the game opens its example. If it was opened before, the player gets that work back. */
 {
-  const q = new URLSearchParams(location.search), x = EXAMPLES.find(x => x.id === q.get("example"));
+  const q = new URLSearchParams(location.search), x = EXAMPLES.find(x => x.id === q.get("example")), want = q.get("tender"), l = exLang(x || {}, want);
   if (x) {
-    q.delete("example"); history.replaceState(null, "", location.pathname + (q.size ? "?" + q : ""));
-    const old = saved().find(t => t.example === x.id);
-    if (old) { D = old; step = D.step || 0; LS.set(CUR, D.id); draw(); say("Opened where you left it."); } else openExample(x);
+    q.delete("example"); q.delete("tender"); history.replaceState(null, "", location.pathname + (q.size ? "?" + q : ""));
+    const old = saved().find(t => t.example === x.id && (t.exampleLang || exLang(x)) === l);
+    if (old) { D = old; step = D.step || 0; LS.set(CUR, D.id); draw(); say("Opened where you left it."); } else openExample(x, want);
   }
 }

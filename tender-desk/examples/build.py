@@ -2,7 +2,9 @@
 """Builds the five invented example tenders, one for each measure of the game Ground Truth.
 
   python3 tender-desk/examples/build.py      writes land.pdf, water.pdf, trust.pdf, knowledge.pdf, wealth.pdf (needs Google Chrome),
-                                             and the French, Portuguese and Swahili versions, land.fr.pdf and so on (texts in lang_*.py)
+                                             and the French, Portuguese and Swahili versions, land.fr.pdf and so on (texts in lang_*.py);
+                                             Arabic and Amharic exist for the land tender only (land.ar.pdf, land.am.pdf)
+  python3 tender-desk/examples/build.py land.ar.pdf    writes only the files named
 
 Mines, buyers, places and numbers are invented. The sources on the last page are real.
 Each section opens with a short sentence, and the last page avoids "must" and "at least", so that
@@ -165,7 +167,7 @@ CSS = """@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;font:10.6p
 section{position:relative;width:210mm;height:296.5mm;padding:17mm 22mm 20mm;break-after:page;overflow:hidden}section:last-child{break-after:auto}
 h1{font-size:18pt;margin:0 0 3mm}h2{font-size:13pt;margin:5.5mm 0 2mm}p{margin:0 0 2.3mm}.sub{font-weight:700}
 .box{border:1.5px solid #b3261e;padding:2.5mm 3.5mm;font-weight:700;margin:3mm 0}table{width:100%;border-collapse:collapse;margin:2mm 0 3mm}
-td,th{border:1px solid #777;padding:1.5mm 2.3mm;text-align:left;vertical-align:top}footer{position:absolute;left:0;right:0;bottom:9mm;text-align:center;color:#b3261e;font-size:8.5pt}
+td,th{border:1px solid #777;padding:1.5mm 2.3mm;text-align:start;vertical-align:top}footer{position:absolute;left:0;right:0;bottom:9mm;text-align:center;color:#b3261e;font-size:8.5pt}
 .src{font-size:9.6pt}a{color:#1d4f8f;overflow-wrap:anywhere}"""
 e = html.escape
 def clauses(n, items): return "".join(f"<p>{n}.{i} {e(t)}</p>" for i, t in enumerate(items, 1))
@@ -209,20 +211,23 @@ def build(t, u=EN):
 <p class="src">{e(u['game'])}: <a href="https://lindangulopez.github.io/what-nature-teaches/{u['site']}">lindangulopez.github.io/what-nature-teaches/{u['site']}</a><br>Tender Desk: <a href="https://lindangulopez.github.io/what-nature-teaches/tender-desk/">lindangulopez.github.io/what-nature-teaches/tender-desk/</a></p>
 <p class="src">{e(u['licence'])}</p>"""
     page = lambda body, n: f"<section>{body}<footer>{e(u['footer'].format(n=n))}</footer></section>"
-    return f'<!doctype html><html lang="{u["lang"]}"><meta charset="utf-8"><title>{e(u["title"] + t["title"])}</title><style>{CSS}</style>' + "".join(page(b, i) for i, b in enumerate([p1, p2, p3, p4], 1)) + "</html>"
+    return f'<!doctype html><html lang="{u["lang"]}"' + (f' dir="{u["dir"]}"' if u.get("dir") else "") + f'><meta charset="utf-8"><title>{e(u["title"] + t["title"])}</title><style>{CSS}</style>' + "".join(page(b, i) for i, b in enumerate([p1, p2, p3, p4], 1)) + "</html>"
 
 def versions():
-    """English, then French, Portuguese and Swahili (lang_fr.py, lang_pt.py, lang_sw.py): file name, tender, page texts"""
+    """English, then French, Portuguese and Swahili (lang_fr.py, lang_pt.py, lang_sw.py), then Arabic and Amharic for the tenders they have: file name, tender, page texts"""
     import importlib, sys; sys.path.insert(0, HERE)
     for k, t in TENDERS.items(): yield k + ".pdf", t, EN
-    for l in ("fr", "pt", "sw"):
+    for l in ("fr", "pt", "sw", "ar", "am"):
         m = importlib.import_module("lang_" + l)
         for k, t in TENDERS.items():
-            x = m.T[k]; assert len(x["notes"]) == len(t["sources"]) and [a[1] for a in x["actions"]] == [a[1].replace(" to ", {"fr": " à ", "pt": " a ", "sw": " hadi "}[l]) for a in t["actions"]], (l, k)
+            if k not in m.T: continue
+            x = m.T[k]; assert len(x["notes"]) == len(t["sources"]) and [a[1] for a in x["actions"]] == [a[1].replace(" to ", {"fr": " à ", "pt": " a ", "sw": " hadi ", "ar": " إلى ", "am": " እስከ "}[l]) for a in t["actions"]], (l, k)
             yield f"{k}.{l}.pdf", dict(t, **{a: b for a, b in x.items() if a != "notes"}, sources=[(a, u, c) for (a, u, _), c in zip(t["sources"], x["notes"])]), m.UI
 
 if __name__ == "__main__":
+    import sys; only = sys.argv[1:]
     for name, t, u in versions():
+        if only and name not in only: continue
         with tempfile.TemporaryDirectory() as d:
             src = os.path.join(d, "t.html"); open(src, "w", encoding="utf-8").write(build(t, u))
             out = os.path.join(HERE, name)
