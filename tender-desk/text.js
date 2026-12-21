@@ -100,6 +100,7 @@
 ["requirements.csv", "exigences.csv", "mahitaji.csv", "izimfuneko.csv", "requisitos.csv", "المتطلبات.csv", "መስፈርቶች.csv"],
 ["submission.docx", "offre.docx", "pendekezo.docx", "isiphakamiso.docx", "proposta.docx", "العرض.docx", "የጨረታ-ሰነድ.docx"],
 ["working-copy.txt", "copie-de-travail.txt", "nakala-ya-kazi.txt", "ikhophi-yokusebenza.txt", "copia-de-trabalho.txt", "نسخة-العمل.txt", "የሥራ-ቅጂ.txt"],
+["tender-desk.json", "travail-enregistré.json", "kazi-iliyohifadhiwa.json", "umsebenzi-olondoloziwe.json", "trabalho-guardado.json", "العمل-المحفوظ.json", "የተቀመጠ-ሥራ.json"],
 ["Group", "Groupe", "Kundi", "Iqembu", "Grupo", "المجموعة", "ቡድን"],
 ["Requirement", "Exigence", "Hitaji", "Imfuneko", "Requisito", "المتطلب", "መስፈርት"],
 ["Can exclude", "Peut exclure", "Linaweza kuondoa", "Ingakhipha", "Pode excluir", "قد يستبعد", "ሊያስወጣ ይችላል"],
