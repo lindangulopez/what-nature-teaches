@@ -23,5 +23,5 @@
     const w = document.createTreeWalker(el, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeType === 1 ? (/^(TEXTAREA|SCRIPT|STYLE)$/.test(n.tagName) || n.getAttribute("translate") === "no" ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP) : NodeFilter.FILTER_ACCEPT });
     while (w.nextNode()) { const n = w.currentNode, en = orig.get(n) ?? n.nodeValue; if (!en.trim()) continue; orig.set(n, en); n.nodeValue = en.match(/^\s*/)[0] + norm(tr(en)) + en.match(/\s*$/)[0]; }
   }
-  root.I18N = { tr, page, miss, KEY, get lang() { return lang; }, set, names: { en: "English", fr: "Français", pt: "Português", sw: "Kiswahili" }, of: name => ({ english: "en", french: "fr", portuguese: "pt", swahili: "sw", kiswahili: "sw", isizulu: "zu", zulu: "zu" })[String(name).trim().toLowerCase()] };
+  root.I18N = { tr, page, miss, KEY, get lang() { return lang; }, set, names: { en: "English", fr: "Français", pt: "Português", sw: "Kiswahili", zu: "isiZulu" }, of: name => ({ english: "en", french: "fr", portuguese: "pt", swahili: "sw", kiswahili: "sw", isizulu: "zu", zulu: "zu" })[String(name).trim().toLowerCase()] };
 })(window);

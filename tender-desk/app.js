@@ -48,10 +48,12 @@ const download = (name, text, type) => { const a = document.createElement("a"); 
 const evPick = (o, k, i) => D.evidence.length ? `<details data-key="${k}${i}"><summary>Link evidence (${o.evidence.length})</summary>${D.evidence.map(e => `<label><input type="checkbox" data-link="${k}" data-i="${i}" value="${e.id}" ${o.evidence.includes(e.id) ? "checked" : ""}> <span translate="no">${esc(e.name)}</span></label>`).join("")}</details>` : `<p class="small mut">Add your documents in step 4 to link them here.</p>`;
 
 /* The six languages the rules read come first, each named in its own script */
-const READS = [["English", "English"], ["French", "Français"], ["Portuguese", "Português"], ["Arabic", "العربية"], ["Swahili", "Kiswahili"], ["Amharic", "አማርኛ"]];
+/* The languages Tender Desk reads (search rules) and writes (menus or headings). Any other language is typed, and gets a warning. */
+const READS = [["English", "English"], ["French", "Français"], ["Portuguese", "Português"], ["Arabic", "العربية"], ["Swahili", "Kiswahili"], ["Amharic", "አማርኛ"], ["isiZulu", "isiZulu"]];
+const known = l => !l || READS.some(r => r[0].toLowerCase() === l.trim().toLowerCase().replace("kiswahili", "swahili"));
 const langOpt = (f, l, n) => `<option value="${esc(l)}" translate="no" ${l === D[f] ? "selected" : ""}>${esc(n && n !== l ? `${n} (${l})` : l)}</option>`;
-const langPick = f => { const top = READS.map(r => r[0]), rest = [...new Set([...TD.LANGUAGES, D[f]].filter(l => l && !top.includes(l)))];
-  return `<select data-f="${f}" data-lang><option value="" ${D[f] ? "" : "selected"}>Choose…</option>${READS.map(([l, n]) => langOpt(f, l, n)).join("")}<option disabled>──────────</option>${rest.map(l => langOpt(f, l)).join("")}<option value="__other">Another language…</option></select>`; };
+const langPick = f => `<select data-f="${f}" data-lang><option value="" ${D[f] ? "" : "selected"}>Choose…</option>${READS.map(([l, n]) => langOpt(f, l, n)).join("")}${known(D[f]) ? "" : `<option value="${esc(D[f])}" translate="no" selected>⚠ ${esc(D[f])}</option>`}<option disabled>──────────</option><option value="__other">Another language (not supported)…</option></select>`;
+const langWarn = () => [D.myLang, D.bidLang].filter((l, i, all) => l && !known(l) && all.indexOf(l) === i).map(l => `<p class="small" style="color:#b3261e;font-weight:700">⚠ <span translate="no">${esc(l)}</span>: <span>Tender Desk does not read or write this language: it will not find the requirements, and the menus and headings stay in another language. Read the tender yourself and have a fluent speaker check the bid.</span></p>`).join("");
 /* Invented tenders. The first five follow the measures of the game Ground Truth, which links here with ?example=land and so on */
 const EXAMPLES = [
   { id: "land", name: "Land health", file: "examples/land.pdf", actions: ["Pioneer grasses", "Nurse plants", "Fungal network", "Perches for birds", "Local knowledge"], title: "closed Motswedira copper mine", buyer: "Motswedira Land Recovery Trust", closing: "2027-04-30", country: "ZA", t: {"fr": ["mine de cuivre fermée de Motswedira", "Fonds de restauration des terres de Motswedira"], "pt": ["mina de cobre encerrada de Motswedira", "Fundo de Recuperação de Terras de Motswedira"], "sw": ["mgodi wa shaba uliofungwa wa Motswedira", "Mfuko wa Kurejesha Ardhi wa Motswedira"]} },
@@ -77,7 +79,7 @@ const VIEWS = [
   () => `<h2>1. The tender</h2><div class="box">
     <label>Tender document (PDF with text, not a scan)<input type="file" id="pdf" accept="application/pdf"></label>
     <p>${D.pages.length ? `<strong>${D.pages.length} pages read, ${D.reqs.length} possible requirements found.</strong>${TD.canRead(D.pages) ? "" : ` <span>The search rules read English, French, Portuguese, Arabic, Swahili, Amharic and isiZulu, and this tender does not seem to be in one of them. Add the requirements yourself or with an AI tool in step 2.</span>`}${TD.isArabic(D.pages) ? " In Arabic PDFs the app cannot check quotes or copy the text reliably: compare each sentence with the page yourself." : ""}` : "Choose the PDF. The app reads it here, on your device."}</p></div>${D.pages.length ? "" : exampleList()}
-    <div class="box"><div class="grid"><label>Language you write in${langPick("myLang")}</label><label>Language the buyer requires for the bid${langPick("bidLang")}</label></div>
+    <div class="box"><div class="grid"><label>Language you write in${langPick("myLang")}</label><label>Language the buyer requires for the bid${langPick("bidLang")}</label></div>${langWarn()}
     <div class="grid">
     <label>Title, as the buyer writes it<input data-f="title" value="${esc(D.title)}" dir="auto"></label><label>Buyer<input data-f="buyer" value="${esc(D.buyer)}" dir="auto"></label>
     <label>Country where the mine is${countryPick()}</label>
