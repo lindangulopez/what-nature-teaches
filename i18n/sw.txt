@@ -1044,3 +1044,6 @@ Kabla ya kambi, ona jinsi urejeshaji wa ardhi iliyochimbwa unavyoandikwa katika 
 
 #c0599bd1
 Katika Copperbelt, tazama <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa nchini Zambia, katika Tender Desk: angalau asilimia 40 ya wafanyakazi lazima watoke vijiji vinavyozunguka (kifungu 5.2).
+
+#39648141
+Kwa eneo zima, tazama <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi wa shaba uliofungwa, katika Tender Desk: udongo wa juu uhifadhiwe mbali na utumike tena, spishi za asili tu, asilimia 60 ya mfuniko wa mimea ifikapo mwezi wa 18, na mkutano na kijiji kila baada ya miezi mitatu (vifungu 4.1 hadi 4.3 na 5.1).

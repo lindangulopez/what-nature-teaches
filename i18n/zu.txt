@@ -1039,3 +1039,6 @@ Ngaphambi kwekamu, bona ukuthi ukululama komhlaba owembiwe kubhalwa kanjani ethe
 
 #c0599bd1
 ECopperbelt, bona <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke eZambia, ku-Tender Desk: okungenani u-40% wabasebenzi kumele bavele ezigodini ezizungezile (isigatshana 5.2).
+
+#39648141
+Ngendawo yonke, bona <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe, ku-Tender Desk: inhlabathi engaphezulu igcinwe ngokwehlukile futhi isetshenziswe futhi, izinhlobo zomdabu kuphela, u-60% wokumbozwa yizitshalo ngenyanga ye-18, nomhlangano nesigodi njalo ezinyangeni ezintathu (izigatshana 4.1 kuya ku-4.3 no-5.1).
