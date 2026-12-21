@@ -3,7 +3,7 @@
 
   python3 tender-desk/examples/build.py      writes land.pdf, water.pdf, trust.pdf, knowledge.pdf, wealth.pdf (needs Google Chrome),
                                              and the French, Portuguese and Swahili versions, land.fr.pdf and so on (texts in lang_*.py);
-                                             Arabic and Amharic for all five (land.ar.pdf, land.am.pdf…), isiZulu for the land tender only (land.zu.pdf)
+                                             and the Arabic, Amharic and isiZulu versions (land.ar.pdf, land.am.pdf, land.zu.pdf and so on)
   python3 tender-desk/examples/build.py land.ar.pdf    writes only the files named
 
 Mines, buyers, places and numbers are invented. The sources on the last page are real.

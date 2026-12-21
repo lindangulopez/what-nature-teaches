@@ -68,7 +68,7 @@
     if (isArabic(pages)) return "Arabic";
     if (isEnglish(pages)) return "English";
     const w = low(all).split(" "), share = re => w.filter(x => re.test(x)).length / w.length;
-    const s = { French: share(/^(le|la|les|des|du|une?|et|est|dans|pour|doit|sont|aux?)$/), Portuguese: share(/^(o|os|da|do|das|dos|uma?|e|em|para|deve|não|ao|à)$/), Swahili: share(/^(na|ya|wa|za|kwa|katika|cha|la|ni|hii|au|kama)$/), isiZulu: share(/^(futhi|noma|uma|ukuthi|nokuthi|kanye|kanti|kodwa|ngoba|lokhu|leli|lezi|kumele|kufanele|okungenani|ngaphambi|ngemuva|ngemva|ukuze|lapho|lokho|yonke|zonke|wonke|bonke|kuphela|ngaphezu|ngaphezulu|ngaphansi|kusukela|kuze|njengoba|ngamunye|ngayinye|bese|kuqala|eduze|lapha|manje|kakhulu|ngakho|kepha|ngokwe\p{L}*|kwe\p{L}+|nge\p{L}{3,})$/u) };
+    const s = { French: share(/^(le|la|les|des|du|une?|et|est|dans|pour|doit|sont|aux?)$/), Portuguese: share(/^(o|os|da|do|das|dos|uma?|e|em|para|deve|não|ao|à)$/), Swahili: share(/^(na|ya|wa|za|kwa|katika|cha|la|ni|hii|au|kama)$/), isiZulu: share(/^(futhi|noma|uma|ukuthi|nokuthi|kanye|kanti|kodwa|ngoba|lokhu|leli|lezi|kumele|kufanele|okungenani|ngaphambi|ngemuva|ngemva|ukuze|lapho|lokho|yonke|zonke|wonke|bonke|kuphela|ngaphezu|ngaphezulu|ngaphansi|kusukela|kuze|njengoba|ngamunye|ngayinye|bese|kuqala|eduze|lapha|manje|kakhulu|ngakho|kepha|kube|abe|libe|ngayo|kwayo|nalokho|akumele|ngeke|kuya|ubani|kungani|amayelana|ngokwe\p{L}*|kwe\p{L}+|nge\p{L}{3,})$/u) };
     const [best, n] = Object.entries(s).sort((a, b) => b[1] - a[1])[0];
     return n < 0.1 ? "" : best;
   }
