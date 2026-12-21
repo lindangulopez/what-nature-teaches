@@ -1,5 +1,7 @@
 # Restoring land after mining
 
+*En français : [README.fr.md](README.fr.md).*
+
 Mine rehabilitation with nature and with the people who live on the land: Environmental Management Plans, talks, trainings and one-to-one support by Linda Angulo Lopez, functional ecologist.
 
 Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Portuguese, Swahili, isiZulu, Arabic and Amharic pages are generated (see Translations).
@@ -22,12 +24,12 @@ Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Portugues
 
 ## Translations
 
-The Portuguese, Swahili, isiZulu, Arabic and Amharic pages are built from the English pages and the texts in `i18n/pt.txt`, `i18n/sw.txt`, `i18n/zu.txt`, `i18n/ar.txt` and `i18n/am.txt`. Arabic pages get `dir="rtl"`; the game inside them stays in English, left to right, until its texts are translated. After editing an English page:
+The Portuguese, Swahili, isiZulu, Arabic and Amharic pages are built from the English pages and the texts in `i18n/pt.txt`, `i18n/sw.txt`, `i18n/zu.txt`, `i18n/ar.txt` and `i18n/am.txt`. Arabic pages get `dir="rtl"`. After editing an English page:
 
 1. `python3 i18n/build.py list` shows the texts that still need a translation.
-2. Add them to the two files, then run `python3 i18n/build.py`.
+2. Add them to those files, then run `python3 i18n/build.py`.
 
-The game's texts are in `game/text.js`, the app's in `tender-desk/text.js`. The Portuguese, Swahili, isiZulu, Arabic and Amharic were written with AI and still need a check by a fluent speaker. French pages in `fr/` are edited by hand. Videos stay in English.
+The game's texts are in `game/text.js` (French in `game/game.js`), the app's in `tender-desk/text.js`. The Portuguese, Swahili, isiZulu, Arabic and Amharic were written with AI and still need a check by a fluent speaker. French pages in `fr/` are edited by hand. Videos stay in English.
 
 ## Check a language
 
