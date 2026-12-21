@@ -12,6 +12,7 @@ PAGES = ["index.html", "privacy.html", "about/index.html", "decolonising-technol
 FR = {"index.html": "fr/", "privacy.html": "fr/confidentialite.html", "about/index.html": "fr/a-propos/", "decolonising-technology/index.html": "fr/decoloniser-la-technologie/", "emp/index.html": "fr/pge/", "game/index.html": "fr/jeu/", "ground-truth-session/index.html": "fr/seance-ground-truth/", "restoration/index.html": "fr/restauration/", "summer-camp/index.html": "fr/stage-ete/", "talks/index.html": "fr/conferences/", "value-chains/index.html": "fr/chaines-de-valeur/"}
 SITE = "https://lindangulopez.github.io/what-nature-teaches/"
 NAMES = {"en": "EN", "fr": "FR", "pt": "PT", "sw": "SW", "zu": "ZU"}
+FULL = {"en": "English", "fr": "Français", "pt": "Português", "sw": "Kiswahili", "zu": "isiZulu"}
 BLOCK = re.compile(r'(<(title|h[1-6]|p|li|td|th|caption|figcaption|summary|label|button|option|legend)\b[^>]*>|<(div) class="(?:num|label|time)"[^>]*>)(.*?)(</(?:\2|\3)>)', re.S)
 NAVA = re.compile(r'(<a\b[^>]*>)([^<]+)(</a>)')
 ATTR = re.compile(r'((?:alt|aria-label|content)=")([^"]*)(")')
@@ -62,14 +63,15 @@ def switch(page, lang):
     up = depth(page) + ("../" if lang not in ("en", "fr") else ""); d = page.replace("index.html", "")
     to = {"en": d, "fr": FR[page], **{l: l + "/" + d for l in NAMES if l not in ("en", "fr")}}
     if lang == "fr": up = "../" * FR[page].count("/")
-    return "\n      ".join(f'<a class="lang" href="{(up + to[l]) or "./"}" hreflang="{l}" lang="{l}">{NAMES[l]}</a>' for l in NAMES if l != lang)
+    items = "".join(f'\n          <a href="{(up + to[l]) or "./"}" hreflang="{l}" lang="{l}"' + (' aria-current="page"' if l == lang else "") + f'>{FULL[l]}</a>' for l in NAMES)
+    return f'<details class="menu langs">\n        <summary title="{FULL[lang]}"><span class="africa" aria-hidden="true"></span>{NAMES[lang]}</summary>\n        <div>{items}\n        </div>\n      </details>'
 def heads(page):
     d = page.replace("index.html", ""); to = {"en": d, "fr": FR[page], **{l: l + "/" + d for l in NAMES if l not in ("en", "fr")}}
     return "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{SITE}{to[l]}">' for l in NAMES)
 def menus(s, page, lang):
     s = re.sub(r'[ \t]*<link rel="alternate" hreflang=[^>]*>\n?', "", s)
     s = re.sub(r'([ \t]*<link rel="(?:stylesheet|icon)")', lambda m: heads(page) + "\n" + m[1], s, count=1)
-    return re.sub(r'<a class="lang".*</a>(?=\s*</nav>)', switch(page, lang), s, count=1, flags=re.S)
+    return re.sub(r'(?:<details class="menu langs">.*?</details>|<a class="lang".*</a>)(?=\s*</nav>)', switch(page, lang), s, count=1, flags=re.S)
 
 def relink(s, page):
     """Pages live one level deeper: links to translated pages stay inside the language, the rest goes up one level"""
