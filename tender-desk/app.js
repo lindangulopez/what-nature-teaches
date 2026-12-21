@@ -31,7 +31,8 @@ const clean = x => {
 const load = id => { try { const x = JSON.parse(LS.get(PRE + id)); return valid(x) ? clean(Object.assign(blank(), x, { id })) : null; } catch { return null; } };
 let D = blank(), step = 0;
 { const old = LS.get(KEY); if (old) try { const x = JSON.parse(old), id = newId(); if (valid(x) && (x.pages.length || x.title) && LS.set(PRE + id, JSON.stringify(Object.assign(blank(), x, { id })))) { LS.set(CUR, id); LS.del(KEY); } } catch { } }
-I18N.set(new URLSearchParams(location.search).get("lang") || LS.get(I18N.KEY) || "en");
+/* ?tender=pt alone also sets the menus to that language, when they exist in it; ?lang= wins */
+{ const q = new URLSearchParams(location.search), t = q.get("tender"); I18N.set(q.get("lang") || (t && I18N.names[t] ? t : "") || LS.get(I18N.KEY) || "en"); }
 D = load(LS.get(CUR)) || Object.assign(blank(), { id: newId() }); step = D.step || 0;
 let asked = false;
 const status = t => { $("#saved").textContent = tr(t); };
@@ -197,9 +198,9 @@ draw();
 if (D.saved) status("Your saved work is open.");
 /* The same tender changed in another tab: show that version instead of overwriting it later */
 addEventListener("storage", e => { if (e.key === PRE + D.id && e.newValue) { const x = load(D.id); if (x) { D = x; draw(); status("Updated from another tab."); } } });
-/* A link from the game opens its example. If it was opened before, the player gets that work back. */
+/* A link from the game opens its example; ?tender=pt alone opens the land example in that language. If it was opened before, the player gets that work back. */
 {
-  const q = new URLSearchParams(location.search), x = EXAMPLES.find(x => x.id === q.get("example")), want = q.get("tender"), l = exLang(x || {}, want);
+  const q = new URLSearchParams(location.search), want = q.get("tender"), x = EXAMPLES.find(x => x.id === (q.get("example") || (want ? "land" : ""))), l = exLang(x || {}, want);
   if (x) {
     q.delete("example"); q.delete("tender"); history.replaceState(null, "", location.pathname + (q.size ? "?" + q : ""));
     const old = saved().find(t => t.example === x.id && (t.exampleLang || exLang(x)) === l);
