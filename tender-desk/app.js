@@ -98,6 +98,15 @@ async function openPlanExample(want) {
     if (D.title || D.pages.length) { if (D.saved && !save()) return; D = Object.assign(blank(), { id: newId(), myLang: D.myLang, kind: "plan" }); }
     Object.assign(D, { kind: "plan", example: "plan", exampleLang: l, title: PLAN_EX[l][1] }); step = 0; await readPdf(pdf);
 }
+/* The commitments table: each commitment with the site points it speaks of, then one row per site point:
+   committed to, only mentioned (a gap to ask about), or not in the plan at all */
+function ccsvRows() {
+  const lang = TD.tenderLang(D.pages), tags = D.commits.map(x => TD.siteTags(x.quote, lang));
+  return [["Page", "Also on pages", "Kind", "Found by", "Quote", "Site points"],
+    ...D.commits.map((x, i) => [x.page, x.pages.slice(1).join(" "), KINDS[x.kind], BY[x.by], x.quote, tags[i].join("; ")]),
+    ...TD.siteCheck(D.pages).map(p => { const n = tags.filter(t => t.includes(p.name)).length;
+      return [p.page || "", "", "Site point", !p.page ? "Not in the plan" : n ? `${n} ${n > 1 ? "commitments" : "commitment"}` : "Mentioned, no commitment", p.found, p.name]; })];
+}
 const PLAN_VIEWS = [
   () => { const L = D.pages.length, start = L ? TD.programmeStart(D.pages) : 0; return `<h2>1. The plan</h2>${kindPick()}<div class="box">
     <label>Management plan (PDF with text, not a scan)<input type="file" id="pdf" accept="application/pdf"></label>
@@ -250,7 +259,7 @@ document.addEventListener("click", async e => {
   if (a === "delclaim") { D.claims.splice(+b.dataset.i, 1); save(); draw(); }
   if (a === "export") { const ok = D.claims.filter(can), out = c => (needTr() ? c.tr : c.text).trim(), refs = c => c.evidence.map(i => D.evidence.find(e => e.id === i)?.name).filter(Boolean).join("; "); download("working-copy.txt", "\ufeff" + Object.keys(SECTIONS).map(s => s.toUpperCase() + "\n\n" + (ok.filter(c => c.section === s).map(c => `${out(c)} [${refs(c)}]`).join("\n\n") || "No claim ready yet.")).join("\n\n\n") + (needTr() && ok.length ? `\n\n\nFOR YOUR FILE: THE ORIGINAL, IN ${D.myLang.toUpperCase()}\n\n` + ok.map(c => c.text.trim()).join("\n\n") : ""), "text/plain;charset=utf-8"); say(`${many(ok.length, "claim")} exported, ${D.claims.length - ok.length} left out. This is for your own files, not for the buyer.`); }
   if (a === "print") print();
-  if (a === "ccsv") { const c = s => { s = String(s); if (/^[=+\-@\t]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; }; download("commitments.csv", "\ufeff" + [["Page", "Also on pages", "Kind", "Found by", "Quote"], ...D.commits.map(x => [x.page, x.pages.slice(1).join(" "), KINDS[x.kind], BY[x.by], x.quote])].map(r => r.map(c).join(",")).join("\r\n"), "text/csv"); }
+  if (a === "ccsv") { const c = s => { s = String(s); if (/^[=+\-@\t]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; }; download("commitments.csv", "\ufeff" + ccsvRows().map(r => r.map(c).join(",")).join("\r\n"), "text/csv"); }
   if (a === "csv") { const c = s => { s = String(s); if (/^[=+\-@\t]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; }; download("requirements.csv", "\ufeff" + [["Group", "Requirement", "Page", "Quote", "Can exclude", "Status", "Evidence"], ...D.reqs.map(r => [r.group, r.item, r.page, r.quote, r.knockout ? "yes" : "no", LABEL[TD.ready(r, D.evidence, D.closing)], r.evidence.map(i => D.evidence.find(e => e.id === i)?.name).join("; ")]), ...D.rules.map(r => ["Rule: " + place(D.country), r.topic + ": " + r.text, "", "", "", r.source ? "" : "Source missing", r.source])].map(r => r.map(c).join(",")).join("\r\n"), "text/csv"); }
 });
 draw();

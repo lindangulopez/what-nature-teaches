@@ -2,7 +2,7 @@
      node tender-desk/examples/site_check.cjs           all examples
      node tender-desk/examples/site_check.cjs -v        also print the words found
    Every language should find the points English finds (a point the English misses may still be found elsewhere: shown with +),
-   and every example plan should mention all 14 points. */
+   every example plan should mention all 14 points, and its commitments speak of the same points in every language. */
 const fs = require("fs"), path = require("path");
 const HERE = __dirname, pdfjsLib = require(path.join(HERE, "../vendor/pdf.js")), { TD } = require(path.join(HERE, "../core.js"));
 const app = fs.readFileSync(path.join(HERE, "../app.js"), "utf8"), rtlText = new Function(app.match(/^function rtlText[\s\S]*?^}/m)[0] + "\nreturn rtlText;")();
@@ -26,11 +26,17 @@ const read = async f => { const doc = await pdfjsLib.getDocument({ data: new Uin
     }
   }
   /* The example plans mention all 14 points, in every language */
+  /* and each of their commitments speaks of the same site points as in English (what the commitments export shows) */
+  let enTags;
   for (const l of ["", "fr.", "pt.", "sw.", "zu.", "ar.", "am."]) {
     const pages = await read(path.join(HERE, `plan.${l}pdf`)), s = TD.siteCheck(pages), missed = s.filter(x => !x.page).map(x => x.name);
-    if (missed.length) bad++;
-    console.log(`${`plan.${l}pdf`.padEnd(12)} ${TD.tenderLang(pages).padEnd(10)} ${s.map(x => x.page ? "x" : "!").join("")}${missed.length ? "  missed: " + missed.join(", ") : ""}`);
+    const lang = TD.tenderLang(pages), tags = TD.commitments(pages, TD.programmeStart(pages), pages.length).map(c => [TD.siteTags(c.quote, lang).join("; "), c.quote]);
+    enTags = enTags || tags;
+    const differ = tags.length === enTags.length ? tags.map((t, i) => [i, t]).filter(([i, t]) => t[0] !== enTags[i][0]) : [[-1, ["", "a different number of commitments"]]];
+    if (missed.length || differ.length) bad++;
+    differ.forEach(([i, t]) => console.log(`   commitment ${i + 1}: "${t[0]}" where English has "${(enTags[i] || [""])[0]}": ${t[1].slice(0, 80)}`));
+    console.log(`${`plan.${l}pdf`.padEnd(12)} ${TD.tenderLang(pages).padEnd(10)} ${s.map(x => x.page ? "x" : "!").join("")}${missed.length ? "  missed: " + missed.join(", ") : ""}  commitments tagged ${tags.filter(t => t[0]).length} of ${tags.length}${differ.length ? `, ${differ.length} unlike English` : ""}`);
     if (verbose) s.forEach(x => x.page && console.log(`               ${x.name}: ${x.found.slice(0, 110)}`));
   }
-  console.log(bad ? `${bad} version(s) miss a point` : "Every checked language finds what the English finds, and every plan mentions all 14 points."); process.exitCode = bad ? 1 : 0;
+  console.log(bad ? `${bad} version(s) miss a point` : "Every checked language finds what the English finds, every plan mentions all 14 points, and every commitment speaks of the same site points as in English."); process.exitCode = bad ? 1 : 0;
 })();
