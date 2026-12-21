@@ -273,13 +273,25 @@ details.langs a[aria-current] { font-weight: 700; }
 [dir="rtl"] header.site .lang + .lang { margin-left: 0; margin-right: -0.6rem; }
 @media (min-width: 40.01rem) { [dir="rtl"] details.menu div { left: auto; right: 0; } }
 
-/* Hub and spoke diagram on the support pages */
-.hubmap { width: 100%; height: auto; max-width: 40rem; display: block; margin: 0 auto; }
-.hubmap rect { fill: var(--card); stroke: var(--line); stroke-width: 1.5; }
-.hubmap rect.centre { fill: var(--accent-soft); stroke: var(--accent); }
-.hubmap rect.hub { fill: var(--accent-soft); stroke: var(--gold); stroke-width: 2; }
-.hubmap rect.spoke { stroke: var(--accent); }
-.hubmap line, .hubmap path { stroke: var(--accent); stroke-width: 2; fill: none; }
-.hubmap text { text-anchor: middle; fill: var(--text); font-family: inherit; }
-.hubmap .t { font-size: 15px; font-weight: 600; }
-.hubmap .s { font-size: 12px; fill: var(--muted); }
+/* Hub and spoke network on the support pages */
+.net { display: grid; grid-template-columns: 1fr auto 1fr auto 1.4fr; gap: 0.6rem; align-items: center; margin: 1.2rem 0 0.4rem; }
+.net-node { background: var(--accent-soft); border: 1.5px solid var(--accent); border-radius: 8px; padding: 0.7rem; text-align: center; }
+.net-node.hub { border-color: var(--gold); border-width: 2px; }
+.net-node strong, .net-spokes strong { display: block; }
+.net-node span, .net-spokes span { font-size: 0.85rem; color: var(--muted); }
+.net-arrow { color: var(--accent); font-size: 1.4rem; text-align: center; }
+[dir="rtl"] .net-arrow { transform: scaleX(-1); }
+.net-spokes { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+.net-spokes li { background: var(--card); border: 1px solid var(--line); border-inline-start: 4px solid var(--accent); border-radius: 6px; padding: 0.35rem 0.6rem; line-height: 1.3; }
+.net-spokes .k1 { border-inline-start-color: #6b8e23; }
+.net-spokes .k2 { border-inline-start-color: #2f7fb5; }
+.net-spokes .k3 { border-inline-start-color: var(--gold); }
+.net-spokes .k4 { border-inline-start-color: #a0522d; }
+.hubs { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.hubs li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.7rem; }
+.hubs span { font-size: 0.8rem; color: var(--muted); }
+@media (max-width: 640px) {
+  .net { grid-template-columns: 1fr; }
+  .net-arrow { transform: rotate(90deg); }
+  [dir="rtl"] .net-arrow { transform: rotate(90deg); }
+}

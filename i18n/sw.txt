@@ -804,3 +804,225 @@ isiZulu
 
 #91cf5578
 አማርኛ
+
+#f32d5a3b
+Saidia
+
+#d867de36
+Wito kwa wafadhili, washirika wa ruzuku na wahakiki wa lugha
+
+#2daf5904
+Nani analipia sehemu ya bure ya kazi hii?
+
+#e20331c1
+Sehemu ya kazi hii ni ya bure, ili watu wanaoishi kwenye ardhi iliyochimbwa madini waweze kushiriki: mihadhara, tafsiri za Kiswahili na isiZulu, na vikao vya vikundi vya jamii na wanafunzi. Wafadhili na washirika wa ruzuku wanaweza kusaidia kuilipia.
+
+#eb3a0202
+<1>Toa msaada au ushirika wa ruzuku</1> <2>Inalipia nini</2> <3>Hakiki lugha</3> <4>Jiunge na mtandao</4>
+
+#f12b1cb4
+Tumia fomu na uandike "mfadhili", "ruzuku" au "mhakiki" kwenye ujumbe. Nitakujibu kwa pendekezo fupi.
+
+#c1b47853
+Msaada wako unalipia nini
+
+#cada1479
+Aprili hadi Juni 2027
+
+#34358164
+<1>Mihadhara ya bure</1>
+
+#9ab736d8
+Mihadhara mitatu mifupi iliyorekodiwa, mtandaoni, bure kwa yeyote kutazama na kushiriki.
+
+#102ff3fa
+Kiswahili na isiZulu
+
+#261fc624
+Ukaguzi na mzungumzaji fasaha
+
+#b9338983
+Tovuti, <1>mchezo wa Ground Truth</1> na <2>Tender Desk</2> vilitafsiriwa kwa AI. Mzungumzaji fasaha anahitaji kuvikagua kabla havijashirikiwa Afrika Mashariki na KwaZulu-Natal.
+
+#209f2fef
+Bure kwa vikundi
+
+#10ee1024
+Vikao vya jamii na wanafunzi
+
+#8d214f26
+Mihadhara ya bure kwa vikundi vya jamii na wanafunzi, na malipo ya haki kwa wawezeshaji-wenza kutoka jamii hizo wanaoendesha vikao pamoja nami.
+
+#47cfb9d7
+Wanatafutwa: wahakiki wa lugha
+
+#624af338
+Sehemu za tovuti hii zilitafsiriwa kwa AI, na Tender Desk sasa inasoma zabuni kwa lugha sita. Wazungumzaji fasaha wanahitaji kukagua vyote viwili, ili mtu asitegemee neno lisilo sahihi.
+
+#ae7c985d
+Kiswahili, isiZulu
+
+#88636577
+Tovuti, mchezo na Tender Desk
+
+#6a22d88f
+Soma kurasa, <1>mchezo wa Ground Truth</1> na menyu za <2>Tender Desk</2>, na urekebishe kinachosikika vibaya au kisicho wazi.
+
+#554105f2
+Kiarabu, Kiswahili, Kiamhari
+
+#b5e168d9
+Maneno ambayo Tender Desk inatafuta
+
+#8563e79c
+Orodha fupi ya maneno na misemo inayotumiwa na zabuni, kama "lazima", "tarehe ya mwisho" au "zitakataliwa". Niambie kilicho kibaya na kinachokosekana. Kujua zabuni za umma kunasaidia.
+
+#bfc1d571
+Kifaransa, Kireno
+
+#2f543f6a
+Lugha ya zabuni, na watu wanaojibu zabuni
+
+#8fdb9e22
+Orodha hiyo hiyo kwa Kifaransa na Kireno, ikilinganishwa na zabuni unazozijua, katika nchi yako.
+
+#6893b5a2
+<1>Kwa sasa, changia kwenye GitHub:</1> fanya fork ya mradi, rekebisha maandishi katika lugha yako, na ufungue pull request. <2>Hatua ziko kwenye mwongozo wa wachangiaji</2>.
+
+#335af501
+<1>Huna GitHub?</1> Tumia fomu na uandike "mhakiki" na lugha yako kwenye ujumbe. Nitakutumia maandishi kama hati.
+
+#cc1eafaf
+<1>Ukaguzi wa kulipwa baadaye:</1> ufadhili ukija, nitachapisha wito tofauti wa ukaguzi wa kulipwa kwenye ukurasa huu.
+
+#b7a6272d
+<1>Sifa:</1> jina lako kwenye ulichokagua, ukipenda.
+
+#cd863290
+<1>Changia kwenye GitHub</1> <2>Jitolee kuhakiki lugha</2>
+
+#65a4c310
+Vitovu na matawi kote Afrika
+
+#202e148a
+Ili kuwafikia watu kote Afrika kwa lugha zao wenyewe, mchezo, Tender Desk na tovuti vinahitaji watu mashinani: <1>vitovu 10 vya kikanda</1>, kila kimoja katika nchi inayozungumza lugha ya Tender Desk, na <2>matawi 5 kwa kila kitovu</2>, moja kwa kila alama katika <3>mchezo wa Ground Truth</3>.
+
+#d06caa17
+<1>Sikiliza kwanza</1> <2>imani ya jamii</2>
+
+#ac48aa92
+<1>Nyasi tangulizi</1> <2>afya ya ardhi</2>
+
+#d6ace921
+<1>Kichujio cha eneo oevu</1> <2>maji safi</2>
+
+#ba8322b1
+<1>Maarifa ya wenyeji</1> <2>maarifa ya pamoja</2>
+
+#553a1110
+<1>Jenga uchakataji wa ndani</1> <2>utajiri wa wenyeji</2>
+
+#b3cab83e
+Uza madini ghafi nje haina tawi: ni chaguo ambalo mchezo unalipinga.
+
+#43566f50
+Vitovu 10
+
+#315a5293
+Dakar <1>fr</1>
+
+#84af72a6
+Accra <1>en</1>
+
+#62dd63a6
+Rabat <1>ar · fr</1>
+
+#79dc1f69
+Cairo <1>ar · en</1>
+
+#ed61cf40
+Addis Ababa <1>am</1>
+
+#758ba2db
+Luanda <1>pt</1>
+
+#e62d4907
+Lusaka <1>en</1>
+
+#4caba924
+Johannesburg <1>en · zu</1>
+
+#ee04b4f5
+Maputo <1>pt</1>
+
+#6f554678
+Nairobi <1>sw · en</1>
+
+#4353deea
+<1>Kinachorudi:</1> marekebisho ya lugha, mifano ya zabuni za ndani, na hadithi zinazoshirikiwa kwa ridhaa.
+
+#31cbc665
+<1>Mpangilio:</1> Johannesburg mwaka 2027; Lusaka, Dakar na Nairobi mwaka 2028; kisha vingine. Kitovu kinafunguliwa lugha yake ikishakaguliwa.
+
+#c327405c
+<1>Kwa sasa:</1> kazi ya kujitolea, ikitajwa kwa jina lako ukipenda. Vikao vya kulipwa vitakuja na ufadhili.
+
+#08e8ad4d
+<1>Jiunge kama kitovu au tawi</1> <2>Huna GitHub? Tumia fomu</2>
+
+#82cebd0c
+Wafadhili
+
+#969fac8c
+Mfadhili analipia kimoja kati ya vilivyo hapo juu, kwa mfano mhadhara mmoja au ukaguzi wa lugha moja.
+
+#e7060671
+<1>Unachopata:</1> jina lako kwenye ukurasa wa ulichokilipia, na kwenye ukurasa huu.
+
+#78b578ec
+<1>Usichopata:</1> sauti yoyote juu ya maudhui ya mihadhara, mchezo au tafsiri.
+
+#9da2ccd3
+<1>Hesabu wazi:</1> ukurasa huu utaorodhesha kila mfadhili na kile pesa zake zililipia.
+
+#5ad1b855
+Washirika wa ruzuku
+
+#60fcffc2
+Ikiwa shirika lako linaandika ombi la ruzuku linalojumuisha urejeshaji pamoja na jamii, ukarabati wa migodi, mafunzo au minyororo ya thamani ya haki, unaweza kunitaja ndani yake kama mkufunzi au mshauri. Kwa mfano, NGO, chuo kikuu au mfuko wa uhifadhi.
+
+#bbb0574a
+<1>Ninacholeta:</1> <2>huduma za tovuti hii</2>, zilizorekebishwa kwa mradi wako, kwa Kiingereza au Kifaransa.
+
+#c41880f8
+<1>Wakati wa kuuliza:</1> maombi ya ruzuku huchukua miezi kuamuliwa, kwa hivyo wasiliana nami unapoandika pendekezo, si baada ya kufadhiliwa.
+
+#3c27b474
+Msaada ambao sipokei
+
+#2f55ebae
+Kampuni za madini, au kampuni ambazo huenda nikakagua maeneo au mipango yao. Mihadhara lazima ibaki huru.
+
+#2c6e3fcb
+Washirika wa mwajiri wangu.
+
+#13b481ce
+<1>Toa msaada au ushirika wa ruzuku</1>
+
+#bcd61745
+Kituo cha mtandaoni
+
+#8a54b8b7
+tovuti, mchezo, Tender Desk
+
+#1d6be95d
+Vitovu 10
+
+#d81a90e4
+mhakiki wa lugha na mwezeshaji-mwenza
+
+#93e3c529
+Fadhili mihadhara ya bure, tafsiri na vikao vya jamii vya Kurejesha ardhi baada ya uchimbaji madini, au mtaje Linda Angulo Lopez kama mkufunzi au mshauri katika ombi lako la ruzuku.
+
+#473543a6
+Matawi 5 ya kila kitovu

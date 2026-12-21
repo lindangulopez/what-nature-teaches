@@ -8,8 +8,8 @@ Translations: i18n/sw.txt and i18n/zu.txt, blocks of "#id", then the text. <1>..
 English texts: i18n/en.txt, written by this script with the same ids, so a reviewer can compare the two files."""
 import hashlib, html, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ["index.html", "privacy.html", "about/index.html", "decolonising-technology/index.html", "emp/index.html", "game/index.html", "ground-truth-session/index.html", "restoration/index.html", "summer-camp/index.html", "talks/index.html", "value-chains/index.html"]
-FR = {"index.html": "fr/", "privacy.html": "fr/confidentialite.html", "about/index.html": "fr/a-propos/", "decolonising-technology/index.html": "fr/decoloniser-la-technologie/", "emp/index.html": "fr/pge/", "game/index.html": "fr/jeu/", "ground-truth-session/index.html": "fr/seance-ground-truth/", "restoration/index.html": "fr/restauration/", "summer-camp/index.html": "fr/stage-ete/", "talks/index.html": "fr/conferences/", "value-chains/index.html": "fr/chaines-de-valeur/"}
+PAGES = ["index.html", "privacy.html", "about/index.html", "decolonising-technology/index.html", "emp/index.html", "game/index.html", "ground-truth-session/index.html", "restoration/index.html", "summer-camp/index.html", "talks/index.html", "value-chains/index.html", "support/index.html"]
+FR = {"index.html": "fr/", "privacy.html": "fr/confidentialite.html", "about/index.html": "fr/a-propos/", "decolonising-technology/index.html": "fr/decoloniser-la-technologie/", "emp/index.html": "fr/pge/", "game/index.html": "fr/jeu/", "ground-truth-session/index.html": "fr/seance-ground-truth/", "restoration/index.html": "fr/restauration/", "summer-camp/index.html": "fr/stage-ete/", "talks/index.html": "fr/conferences/", "value-chains/index.html": "fr/chaines-de-valeur/", "support/index.html": "fr/soutenir/"}
 SITE = "https://lindangulopez.github.io/what-nature-teaches/"
 NAMES = {"en": "EN", "fr": "FR", "pt": "PT", "sw": "SW", "zu": "ZU", "ar": "AR", "am": "AM"}
 FULL = {"en": "English", "fr": "Français", "pt": "Português", "sw": "Kiswahili", "zu": "isiZulu", "ar": "العربية", "am": "አማርኛ"}

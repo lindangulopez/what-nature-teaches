@@ -798,3 +798,225 @@ Izilimi ze-Tender Desk
 <1></1>EN
 #43eed589
 isiZulu
+
+#f32d5a3b
+Sekela
+
+#d867de36
+Isicelo sabaxhasi, abalingani bezibonelelo nabahloli bezilimi
+
+#2daf5904
+Ubani okhokhela ingxenye yamahhala yalo msebenzi?
+
+#e20331c1
+Enye ingxenye yalo msebenzi iyamahhala, ukuze abantu abahlala emhlabeni owambiwe bakwazi ukubamba iqhaza: izinkulumo, ukuhunyushelwa esiSwahili nesiZulu, nezikhathi zamaqembu omphakathi nabafundi. Abaxhasi nabalingani bezibonelelo bangasiza ukuyikhokhela.
+
+#eb3a0202
+<1>Nikeza ukwesekwa noma ubambiswano lwesibonelelo</1> <2>Okukhokhelwayo</2> <3>Hlola ulimi</3> <4>Joyina inethiwekhi</4>
+
+#f12b1cb4
+Sebenzisa ifomu bese ubhala ethi "umxhasi", "isibonelelo" noma "umhloli" kumlayezo. Ngizophendula ngesiphakamiso esifushane.
+
+#c1b47853
+Okukhokhelwa ukwesekwa kwakho
+
+#cada1479
+U-Ephreli kuya kuJuni 2027
+
+#34358164
+<1>Izinkulumo zamahhala</1>
+
+#9ab736d8
+Izinkulumo ezintathu ezimfushane eziqoshiwe, ku-inthanethi, zamahhala ukuze noma ubani azibuke futhi azabelane.
+
+#102ff3fa
+IsiSwahili nesiZulu
+
+#261fc624
+Ukuhlolwa yisikhulumi esiphelele
+
+#b9338983
+Isayithi, <1>umdlalo i-Ground Truth</1> ne-<2>Tender Desk</2> kuhunyushwe nge-AI. Isikhulumi esiphelele kufanele sikuhlole ngaphambi kokuba kwabelwane ngakho eMpumalanga Afrika naKwaZulu-Natal.
+
+#209f2fef
+Mahhala emaqenjini
+
+#10ee1024
+Izikhathi zomphakathi nabafundi
+
+#8d214f26
+Izinkulumo zamahhala zamaqembu omphakathi nabafundi, nenkokhelo efanele kubaqhubi abavela kuleyo miphakathi abaqhuba izikhathi nami.
+
+#47cfb9d7
+Kudingeka: abahloli bezilimi
+
+#624af338
+Ezinye izingxenye zaleli sayithi zihunyushwe nge-AI, futhi i-Tender Desk manje ifunda amathenda ngezilimi eziyisithupha. Izikhulumi eziphelele kufanele zihlole kokubili, ukuze kungabikho muntu oncika egameni elingalungile.
+
+#ae7c985d
+IsiSwahili, isiZulu
+
+#88636577
+Isayithi, umdlalo ne-Tender Desk
+
+#6a22d88f
+Funda amakhasi, <1>umdlalo i-Ground Truth</1> nezimenyu ze-<2>Tender Desk</2>, bese ulungisa okuzwakala kungalungile noma kungacacile.
+
+#554105f2
+Isi-Arabhu, isiSwahili, isi-Amharic
+
+#b5e168d9
+Amagama i-Tender Desk ewafunayo
+
+#8563e79c
+Uhlu olufushane lwamagama nemisho esetshenziswa amathenda, njengokuthi "kufanele", "usuku lokuvala" noma "kuzolahlwa". Ngitshele okungalungile nokushodayo. Ukwazi amathenda kahulumeni kuyasiza.
+
+#bfc1d571
+IsiFulentshi, isiPutukezi
+
+#2f543f6a
+Ulimi lwamathenda, ngabantu abaphendula amathenda
+
+#8fdb9e22
+Uhlu olufanayo ngesiFulentshi nangesiPutukezi, luhlolwe ngamathenda owaziyo, ezweni lakho.
+
+#6893b5a2
+<1>Okwamanje, faka isandla ku-GitHub:</1> yenza i-fork yephrojekthi, ulungise imibhalo ngolimi lwakho, bese uvula i-pull request. <2>Izinyathelo zisemhlahlandleleni wabanikeli</2>.
+
+#335af501
+<1>Awunayo i-GitHub?</1> Sebenzisa ifomu bese ubhala ethi "umhloli" nolimi lwakho kumlayezo. Ngizokuthumelela imibhalo njengedokhumenti.
+
+#cc1eafaf
+<1>Ukuhlola okukhokhelwayo kamuva:</1> lapho ukuxhaswa kufika, ngizoshicilela isicelo esihlukile sokuhlola okukhokhelwayo kuleli khasi.
+
+#b7a6272d
+<1>Udumo:</1> igama lakho kulokho okuhlolile, uma uthanda.
+
+#cd863290
+<1>Faka isandla ku-GitHub</1> <2>Zinikele ukuhlola ulimi</2>
+
+#65a4c310
+Izizinda namagatsha kulo lonke elase-Afrika
+
+#202e148a
+Ukuze kufinyelelwe kubantu kulo lonke elase-Afrika ngezilimi zabo, umdlalo, i-Tender Desk nesayithi kudinga abantu abasendaweni: <1>izizinda zesifunda ezingu-10</1>, ngasinye ezweni elikhuluma ulimi lwe-Tender Desk, kanye <2>namagatsha angu-5 esizindeni ngasinye</2>, elilodwa kumaphuzu ngamunye <3>omdlalo i-Ground Truth</3>.
+
+#d06caa17
+<1>Lalela kuqala</1> <2>ukwethembana komphakathi</2>
+
+#ac48aa92
+<1>Utshani bokuqala</1> <2>impilo yomhlaba</2>
+
+#d6ace921
+<1>Isihlungi sexhaphozi</1> <2>amanzi ahlanzekile</2>
+
+#ba8322b1
+<1>Ulwazi lwendawo</1> <2>ulwazi olwabiwayo</2>
+
+#553a1110
+<1>Yakha ukucubungula kwendawo</1> <2>umcebo wendawo</2>
+
+#b3cab83e
+Ukuthumela insimbi eluhlaza ngaphandle akunalo igatsha: yisinqumo umdlalo ophikisana naso.
+
+#43566f50
+Izizinda ezingu-10
+
+#315a5293
+Dakar <1>fr</1>
+
+#84af72a6
+Accra <1>en</1>
+
+#62dd63a6
+Rabat <1>ar · fr</1>
+
+#79dc1f69
+Cairo <1>ar · en</1>
+
+#ed61cf40
+Addis Ababa <1>am</1>
+
+#758ba2db
+Luanda <1>pt</1>
+
+#e62d4907
+Lusaka <1>en</1>
+
+#4caba924
+eGoli <1>en · zu</1>
+
+#ee04b4f5
+Maputo <1>pt</1>
+
+#6f554678
+Nairobi <1>sw · en</1>
+
+#4353deea
+<1>Okubuyayo:</1> ukulungiswa kolimi, izibonelo zamathenda endawo, nezindaba ezabelwana ngazo ngemvume.
+
+#31cbc665
+<1>Uhlelo:</1> eGoli ngo-2027; iLusaka, iDakar neNairobi ngo-2028; bese kulandela ezinye. Isizinda sivulwa uma ulimi lwaso seluhloliwe.
+
+#c327405c
+<1>Okwamanje:</1> umsebenzi wokuzithandela, onikezwa udumo ngegama lakho uma uthanda. Izikhathi ezikhokhelwayo zizofika nokuxhaswa.
+
+#08e8ad4d
+<1>Joyina njengesizinda noma igatsha</1> <2>Awunayo i-GitHub? Sebenzisa ifomu</2>
+
+#82cebd0c
+Abaxhasi
+
+#969fac8c
+Umxhasi ukhokhela okukodwa kokungenhla, isibonelo inkulumo eyodwa noma ukuhlolwa kolimi olulodwa.
+
+#e7060671
+<1>Okutholayo:</1> igama lakho ekhasini lalokho okukhokhele, nakuleli khasi.
+
+#78b578ec
+<1>Ongakutholi:</1> noma yiliphi izwi ngokuqukethwe yizinkulumo, umdlalo noma izinguqulo.
+
+#9da2ccd3
+<1>Izincwadi ezivulekile:</1> leli khasi lizobala umxhasi ngamunye nalokho imali yakhe ekukhokhele.
+
+#5ad1b855
+Abalingani bezibonelelo
+
+#60fcffc2
+Uma inhlangano yakho ibhala isicelo sesibonelelo esihlanganisa ukubuyisela umhlaba nemiphakathi, ukuvuselelwa kwezimayini, ukuqeqeshwa noma amaketango enani alungile, ungangibala kuso njengomqeqeshi noma umeluleki. Isibonelo, i-NGO, inyuvesi noma isikhwama sokulondoloza.
+
+#bbb0574a
+<1>Engikulethayo:</1> <2>izinsiza zaleli sayithi</2>, zilungiselelwe iphrojekthi yakho, ngesiNgisi noma ngesiFulentshi.
+
+#c41880f8
+<1>Nini ukubuza:</1> izibonelelo zithatha izinyanga ukunqunywa, ngakho xhumana nami ngenkathi ubhala isiphakamiso, hhayi ngemva kokuba sesixhasiwe.
+
+#3c27b474
+Ukwesekwa engingakwamukeli
+
+#2f55ebae
+Izinkampani zezimayini, noma amafemu engingase ngibuyekeze izindawo noma izinhlelo zawo. Izinkulumo kufanele zihlale zizimele.
+
+#2c6e3fcb
+Abalingani bomqashi wami.
+
+#13b481ce
+<1>Nikeza ukwesekwa noma ubambiswano lwesibonelelo</1>
+
+#bcd61745
+Isikhungo se-inthanethi
+
+#8a54b8b7
+isayithi, umdlalo, i-Tender Desk
+
+#1d6be95d
+Izizinda ezingu-10
+
+#d81a90e4
+umhloli wolimi nomqhubi
+
+#93e3c529
+Xhasa izinkulumo zamahhala, izinguqulo nezikhathi zomphakathi zokuBuyisela umhlaba ngemva kwezimayini, noma ubale u-Linda Angulo Lopez njengomqeqeshi noma umeluleki esicelweni sakho sesibonelelo.
+
+#473543a6
+Amagatsha angu-5 esizinda ngasinye

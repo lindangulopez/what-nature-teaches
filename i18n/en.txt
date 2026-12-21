@@ -99,6 +99,8 @@ Talks
 Summer camp
 #6b21fb79
 About
+#f32d5a3b
+Support
 #649df08a
 English
 #2ca514eb
@@ -813,3 +815,150 @@ Fair value chains is map 13 of <1>Decolonising technology</1>, a story in thirte
 How mining regions and the companies and countries that buy their metals can both gain: talks, regional briefs and workshops by Linda Angulo Lopez.
 #fba1af08
 Map of fair value chains between mining regions and the countries that buy their metals
+; support/index.html
+#d867de36
+Call for sponsors, grant partners and language validators
+#2daf5904
+Who pays for the free part of the work?
+#e20331c1
+Some of this work is free, so that people who live on mined land can take part: the talks, the translations into Swahili and isiZulu, and the sessions for community and student groups. Sponsors and grant partners can help pay for it.
+#eb3a0202
+<1>Offer support or a grant partnership</1> <2>What it pays for</2> <3>Check a language</3> <4>Join the network</4>
+#f12b1cb4
+Use the form and write "sponsor", "grant" or "validator" in the message. I will reply with a short proposal.
+#c1b47853
+What your support pays for
+#cada1479
+April to June 2027
+#34358164
+<1>Free talks</1>
+#9ab736d8
+Three short recorded talks, online, free for anyone to watch and share.
+#102ff3fa
+Swahili and isiZulu
+#261fc624
+A fluent check
+#b9338983
+The site, the <1>Ground Truth game</1> and <2>Tender Desk</2> were translated with AI. A fluent speaker needs to check them before they are shared in East Africa and KwaZulu-Natal.
+#209f2fef
+Free for groups
+#10ee1024
+Community and student sessions
+#8d214f26
+Free talks for community and student groups, and a fair fee for the co-facilitators from those communities who run sessions with me.
+#47cfb9d7
+Wanted: language validators
+#624af338
+Parts of this site were translated with AI, and Tender Desk now reads tenders in six languages. Fluent speakers need to check both, so that nobody relies on a wrong word.
+#ae7c985d
+Swahili, isiZulu
+#88636577
+The site, the game and Tender Desk
+#6a22d88f
+Read the pages, the <1>Ground Truth game</1> and the <2>Tender Desk</2> menus, and correct what sounds wrong or unclear.
+#554105f2
+Arabic, Swahili, Amharic
+#b5e168d9
+The words Tender Desk looks for
+#8563e79c
+A short list of words and phrases that tenders use, such as "must", "closing date" or "will be rejected". Tell me what is wrong and what is missing. Knowing public tenders helps.
+#bfc1d571
+French, Portuguese
+#2f543f6a
+Tender wording, by people who answer tenders
+#8fdb9e22
+The same list in French and Portuguese, checked against the tenders you know, in your country.
+#6893b5a2
+<1>For now, contribute on GitHub:</1> fork the project, correct the texts in your language, and open a pull request. The <2>steps are in the contributor guide</2>.
+#335af501
+<1>No GitHub?</1> Use the form and write "validator" and your language in the message. I will send you the texts as a document.
+#cc1eafaf
+<1>Paid checks later:</1> when sponsorship comes in, I will publish a separate call for paid checks on this page.
+#b7a6272d
+<1>Credit:</1> your name on what you checked, if you wish.
+#cd863290
+<1>Contribute on GitHub</1> <2>Offer to check a language</2>
+#65a4c310
+Hubs and spokes across Africa
+#202e148a
+To reach people across Africa in their own languages, the game, Tender Desk and the site need people on the ground: <1>10 regional hubs</1>, each in a country that speaks a Tender Desk language, and <2>5 spokes per hub</2>, one for each score in the <3>Ground Truth game</3>.
+#d06caa17
+<1>Listen first</1> <2>community trust</2>
+#ac48aa92
+<1>Pioneer grasses</1> <2>land health</2>
+#d6ace921
+<1>Wetland filter</1> <2>clean water</2>
+#ba8322b1
+<1>Local knowledge</1> <2>shared knowledge</2>
+#553a1110
+<1>Build local processing</1> <2>local wealth</2>
+#b3cab83e
+Export raw ore has no spoke: it is the choice the game argues against.
+#43566f50
+The 10 hubs
+#315a5293
+Dakar <1>fr</1>
+#84af72a6
+Accra <1>en</1>
+#62dd63a6
+Rabat <1>ar · fr</1>
+#79dc1f69
+Cairo <1>ar · en</1>
+#ed61cf40
+Addis Ababa <1>am</1>
+#758ba2db
+Luanda <1>pt</1>
+#e62d4907
+Lusaka <1>en</1>
+#4caba924
+Johannesburg <1>en · zu</1>
+#ee04b4f5
+Maputo <1>pt</1>
+#6f554678
+Nairobi <1>sw · en</1>
+#4353deea
+<1>What comes back:</1> language corrections, local tender examples, and stories shared with consent.
+#31cbc665
+<1>Order:</1> Johannesburg in 2027; Lusaka, Dakar and Nairobi in 2028; then the others. A hub opens once its language has been checked.
+#c327405c
+<1>For now:</1> volunteer work, credited by name if you wish. Paid sessions come with sponsorship.
+#08e8ad4d
+<1>Join as a hub or spoke</1> <2>No GitHub? Use the form</2>
+#82cebd0c
+Sponsors
+#969fac8c
+A sponsor pays for one of the items above, for example one talk or the check of one language.
+#e7060671
+<1>What you get:</1> your name on the page of what you paid for, and on this page.
+#78b578ec
+<1>What you don't get:</1> any say over what the talks, the game or the translations contain.
+#9da2ccd3
+<1>Open books:</1> this page will list each sponsor and what their money paid for.
+#5ad1b855
+Grant partners
+#60fcffc2
+If your organisation is writing a grant that includes restoration with communities, mine rehabilitation, training or fair value chains, you can name me in it as trainer or consultant. For example, an NGO, a university or a conservation trust.
+#bbb0574a
+<1>What I bring:</1> the <2>offers on this site</2>, adapted to your project, in English or French.
+#c41880f8
+<1>When to ask:</1> grants take months to decide, so contact me while you write the proposal, not after it is funded.
+#3c27b474
+Whose support I don't take
+#2f55ebae
+Mining companies, or firms whose sites or plans I might review. The talks have to stay independent.
+#2c6e3fcb
+Partners of my employer.
+#13b481ce
+<1>Offer support or a grant partnership</1>
+#bcd61745
+Online centre
+#8a54b8b7
+the site, the game, Tender Desk
+#1d6be95d
+10 hubs
+#d81a90e4
+a language checker and a co-facilitator
+#93e3c529
+Sponsor the free talks, the translations and the community sessions of Restoring land after mining, or name Linda Angulo Lopez as trainer or consultant in your grant.
+#473543a6
+The 5 spokes of every hub
