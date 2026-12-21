@@ -228,6 +228,7 @@ const FR = {
   "Your best score: {n}": "Votre meilleur score : {n}",
   "See an example tender": "Voir un exemple d'appel d'offres",
   "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "Du jeu au travail réel : chaque lien ouvre un appel d'offres inventé dans Tender Desk, une application gratuite qui vous aide à y répondre. Votre partie reste ouverte ici.",
+  "A whole mine site in one tender": "Tout un site minier dans un seul appel d'offres",
   "Now try it for real: answer an example tender in Tender Desk.": "Passez à la pratique : répondez à un exemple d'appel d'offres dans Tender Desk."
 };
 function tr(s, vars) {
@@ -699,7 +700,7 @@ function tenderLink(id, measure) {
 }
 for (const [k, id, name] of [["Land", "land", "Land health"], ["Water", "water", "Clean water"], ["Trust", "trust", "Community trust"], ["Know", "knowledge", "Shared knowledge"], ["Wealth", "wealth", "Local wealth"]])
   $("v" + k).closest(".meter").insertAdjacentHTML("beforeend", tenderLink(id, name));
-document.querySelector(".meters").insertAdjacentHTML("beforeend", `<p class="tender-note">${tr("From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.")}</p>`);
+document.querySelector(".meters").insertAdjacentHTML("beforeend", `<p class="tender-note">${tr("From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.")}</p>` + `<p class="tender-note"><a class="tender-link" href="${tenderUrl("site")}" target="_blank" rel="noopener">${tr("A whole mine site in one tender")} ↗</a></p>`);
 
 /* ---------- Start screen ---------- */
 function showStart() {
