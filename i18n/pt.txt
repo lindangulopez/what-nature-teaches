@@ -1062,5 +1062,5 @@ Para um local inteiro, veja o <1>concurso de Musanza</1>, um concurso fictício 
 #b6a87fd8
 Para ver as provas que um contrato pode pedir, abra o <1>concurso de Musanza</1>, um concurso fictício para uma mina de cobre encerrada inteira, no Tender Desk: 60% de cobertura vegetal nas escombreiras no mês 18, um relatório de progresso com mapas da área plantada de três em três meses, e todos os dados de campo num formato aberto (cláusulas 4.3, 6.1 e 6.2).
 
-#e107616a
-Um pequeno exemplo: o <1>concurso de Musanza</1>, um concurso fictício para uma mina de cobre encerrada inteira, existe em sete línguas, entre elas o suaíli, o isiZulu e o amárico, e pede que todos os dados de campo sejam entregues num formato aberto (cláusula 6.2). Abre no Tender Desk, na sua língua.
+#71549f1f
+Um pequeno exemplo: o <1>concurso de Musanza</1>, um concurso fictício para uma mina de cobre encerrada inteira, existe em sete línguas, entre elas o suaíli, o isiZulu e o amárico, e pede que todos os dados de campo sejam entregues num formato aberto (cláusula 6.2). Abre no Tender Desk, na sua língua. As suas traduções foram feitas com IA e ainda precisam de ser verificadas por falantes fluentes: <2>pode ajudar?</2>

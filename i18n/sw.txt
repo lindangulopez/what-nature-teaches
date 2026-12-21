@@ -1051,5 +1051,5 @@ Kwa eneo zima, tazama <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi wa sha
 #b6a87fd8
 Kuona ushahidi ambao mkataba unaweza kudai, fungua <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, katika Tender Desk: asilimia 60 ya mfuniko wa mimea kwenye marundo ifikapo mwezi wa 18, ripoti ya maendeleo yenye ramani za eneo lililopandwa kila baada ya miezi mitatu, na data zote za uwandani katika muundo wazi (vifungu 4.3, 6.1 na 6.2).
 
-#e107616a
-Mfano mdogo: <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, iko katika lugha saba, zikiwemo Kiswahili, isiZulu na Kiamhari, na inataka data zote za uwandani zikabidhiwe katika muundo wazi (kifungu 6.2). Inafunguka katika Tender Desk, kwa lugha yako.
+#71549f1f
+Mfano mdogo: <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, iko katika lugha saba, zikiwemo Kiswahili, isiZulu na Kiamhari, na inataka data zote za uwandani zikabidhiwe katika muundo wazi (kifungu 6.2). Inafunguka katika Tender Desk, kwa lugha yako. Tafsiri zake zilifanywa kwa AI na bado zinahitaji kukaguliwa na wazungumzaji fasaha: <2>unaweza kusaidia?</2>

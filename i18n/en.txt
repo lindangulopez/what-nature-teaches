@@ -234,8 +234,8 @@ What you get
 Whose knowledge do our digital infrastructures keep, and who reads the ground? A story in thirteen maps. Narration in Linda's voice, partly generated with AI. Maps by the author; data from Natural Earth.
 #33f9eac6
 The video ends with a clause from an example tender, which is invented, and with my fees.
-#e107616a
-A small example: <1>the Musanza tender</1>, an invented call for a whole closed copper mine, is in seven languages, Swahili, isiZulu and Amharic among them, and asks that all field data be handed over in an open format (clause 6.2). It opens in Tender Desk, in your language.
+#71549f1f
+A small example: <1>the Musanza tender</1>, an invented call for a whole closed copper mine, is in seven languages, Swahili, isiZulu and Amharic among them, and asks that all field data be handed over in an open format (clause 6.2). It opens in Tender Desk, in your language. Its translations were made with AI and still need a check by fluent speakers: <2>can you help?</2>
 #dd12f86d
 You get one change your team writes down before the session ends: who it credits, which data it keeps, or who it designs with.
 #9878377d
