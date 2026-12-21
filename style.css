@@ -256,7 +256,6 @@ details.menu div a { padding: 0.55rem 0.9rem; }
 .lang-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .lang-chips a { display: inline-block; padding: 0.3rem 0.8rem; border: 1.5px solid var(--accent); border-radius: 999px; text-decoration: none; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.95rem; color: var(--accent); background: var(--card); }
 .lang-chips a:hover { background: var(--accent); color: var(--bg); }
-.langs .chips-next { margin: 0.9rem 0 0.4rem; }
 .langs .plan-mode { margin: 0.7rem 0 0; }
 .plan-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0 0.6rem; }
 .plan-row .button { flex: 1; white-space: normal; }
