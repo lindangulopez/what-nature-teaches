@@ -529,6 +529,13 @@ function verdictFor(land) {
   return tr("Still a wounded place. Try listening first, and let nature's strategies work together.");
 }
 function finish() { S.over = true; showReport(true); }
+/* The report date in the game's language, with Latin digits as in the rest of the game. Browsers have no isiZulu dates
+   (they would give their own language), so isiZulu is written out here */
+const ZU_MONTHS = ["Januwari", "Februwari", "Mashi", "Ephreli", "Meyi", "Juni", "Julayi", "Agasti", "Septhemba", "Okthoba", "Novemba", "Disemba"];
+function reportDate(d) {
+  if (LANG === "zu") return `${d.getDate()} ${ZU_MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+  return d.toLocaleDateString({ en: "en-GB", fr: "fr-FR", pt: "pt-PT", ar: "ar-u-nu-latn" }[LANG] || LANG, { day: "numeric", month: "long", year: "numeric" });
+}
 function showReport(final) {
   const land = landHealth();
   const total = Math.round((land + S.water + S.trust + S.know + S.wealth) / 5);
@@ -593,7 +600,7 @@ function reportHtml(land, total, best, final) {
   if (S.know < 30) tips.push(tr("Share knowledge: meetings and an open archive unlock the elders' local knowledge at 30.") + tenderLink("knowledge"));
   const nextTitle = final ? tr("Next time") : tr("For the seasons left");
   const next = tips.length ? `<h3>${nextTitle}</h3><ul>${tips.map(t => `<li>${t}</li>`).join("")}</ul>` : `<h3>${nextTitle}</h3><p>${tr("You met every goal. Try another landscape and see if it still works there.")}</p><p><a class="tender-link" href="${tenderUrl()}" target="_blank" rel="noopener">${tr("Now try it for real: answer an example tender in Tender Desk.")}</a></p>`;
-  const today = new Date().toLocaleDateString(({ fr: "fr-FR", sw: "sw", zu: "zu" })[LANG] || "en-GB", { day: "numeric", month: "long", year: "numeric" });
+  const today = reportDate(new Date());
   const afterLabel = final ? tr("After 12 seasons") : tr("Now, season {n}", { n: S.season });
   const verdict = final ? `<p class="verdict">${verdictFor(land)}</p>` : "";
   const bestTxt = final || best ? tr(" out of 100, the average of the five measures (your best here: {b}).", { b: Math.max(best, final ? total : 0) || "–" }) : tr(" out of 100, the average of the five measures.");
@@ -611,7 +618,7 @@ function reportHtml(land, total, best, final) {
     <h3>${tr("What you did")}</h3><p>${consent}</p><ul class="cols">${plays}</ul>
     ${choices}${next}
     <p>${tr("All five measures at once:")} <a class="tender-link" href="${tenderUrl("site")}" target="_blank" rel="noopener">${tr("A whole mine site in one tender")} ↗</a></p>
-    <p class="print-only small">${tr("Ground Truth, a free game by Linda Angulo Lopez:")} https://lindangulopez.github.io/what-nature-teaches/${({ fr: "fr/jeu/", sw: "sw/game/", zu: "zu/game/" })[LANG] || "game/"}</p>
+    <p class="print-only small">${tr("Ground Truth, a free game by Linda Angulo Lopez:")} https://lindangulopez.github.io/what-nature-teaches/${LANG === "en" ? "game/" : LANG === "fr" ? "fr/jeu/" : LANG + "/game/"}</p>
     <p class="report-tools"><button type="button" class="btn" id="pdfReport">${tr("Save as PDF")}</button> <button type="button" class="btn secondary" id="copyReport">${tr("Copy the report")}</button></p>`;
 }
 
