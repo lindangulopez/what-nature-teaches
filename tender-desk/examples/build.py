@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Builds the five invented example tenders, one for each measure of the game Ground Truth.
 
-  python3 tender-desk/examples/build.py      writes land.pdf, water.pdf, trust.pdf, knowledge.pdf, wealth.pdf (needs Google Chrome)
+  python3 tender-desk/examples/build.py      writes land.pdf, water.pdf, trust.pdf, knowledge.pdf, wealth.pdf (needs Google Chrome),
+                                             and the French, Portuguese and Swahili versions, land.fr.pdf and so on (texts in lang_*.py)
 
 Mines, buyers, places and numbers are invented. The sources on the last page are real.
 Each section opens with a short sentence, and the last page avoids "must" and "at least", so that
@@ -168,35 +169,62 @@ td,th{border:1px solid #777;padding:1.5mm 2.3mm;text-align:left;vertical-align:t
 .src{font-size:9.6pt}a{color:#1d4f8f;overflow-wrap:anywhere}"""
 e = html.escape
 def clauses(n, items): return "".join(f"<p>{n}.{i} {e(t)}</p>" for i, t in enumerate(items, 1))
-def page(body, n): return f"<section>{body}<footer>Fictional document for learning. Not a real tender. Page {n}</footer></section>"
-def build(t):
+EN = dict(
+  lang="en", rfp="Request for Proposals", box="Fictional document, written for the game Ground Truth and the Tender Desk app. The mine, the buyer and the tender do not exist. Do not submit a bid.",
+  buyer="Buyer", fictional="fictional", closing="Closing date", length="Length of the contract",
+  h1="1. Background", h2="2. Who can bid", i2="The points below decide who is considered.",
+  h3="3. How to bid", i3="The points below are about the file you send.",
+  how=["The proposal must be written in English.", "The technical proposal must not exceed {pages} pages.", "The price must be given in a separate envelope.", "Late bids will not be accepted."],
+  h4="4. The work", i4="The points below describe the work itself.",
+  h5="5. People and reports", i5="The points below are about the people around the site, and what they receive.",
+  h6="6. How bids are scored", i6="The table shows the points.", need="6.1 Bids that score below {need} points out of {tech} on the technical parts will not be considered.",
+  part="Part", points="Points", price="Price",
+  h7="7. Questions", q="Bidders may send questions in writing until {date}.",
+  hg="From the game to this tender", ig="In Ground Truth, these actions help with the measure “{measure}”. This is how each one could read in a tender.",
+  ga="Action in the game", gc="Clauses", gw="Why",
+  hs="Real sources behind it", is_="The sources below are real. The places, dates, areas and other targets are invented. Some questions are left open on purpose: step 3 of Tender Desk helps you find them.",
+  game="Game", licence="Linda Angulo Lopez, CC BY 4.0. Read the current law of the country before a real bid.",
+  footer="Fictional document for learning. Not a real tender. Page {n}", title="Fictional tender: ", site="game/")
+
+def build(t, u=EN):
     assert sum(p for _, p in t["score"]) == 100, t["ref"]
-    tech = sum(p for k, p in t["score"] if k != "Price"); need = round(tech * .625 / 5) * 5
+    tech = sum(p for k, p in t["score"] if k != u["price"]); need = round(tech * .625 / 5) * 5
     row = lambda a, b: f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>"
-    p1 = f"""<h1>Request for Proposals {t['ref']}</h1><p class="sub">{e(t['title'])}</p>
-<p class="box">Fictional document, written for the game Ground Truth and the Tender Desk app. The mine, the buyer and the tender do not exist. Do not submit a bid.</p>
-<table>{row('Buyer', t['buyer'] + ' (fictional)')}{row('Closing date', t['closing'])}{row('Length of the contract', t['length'])}</table>
-<h2>1. Background</h2>{''.join(f'<p>{e(x)}</p>' for x in t['background'])}
-<h2>2. Who can bid</h2><p>The points below decide who is considered.</p>{clauses(2, t['bid'])}"""
-    p2 = f"""<h2 style="margin-top:0">3. How to bid</h2><p>The points below are about the file you send.</p>
-{clauses(3, ['The proposal must be written in English.', f"The technical proposal must not exceed {t['pages']} pages.", 'The price must be given in a separate envelope.', 'Late bids will not be accepted.'])}
-<h2>4. The work</h2><p>The points below describe the work itself.</p>{clauses(4, t['work'])}"""
-    p3 = f"""<h2 style="margin-top:0">5. People and reports</h2><p>The points below are about the people around the site, and what they receive.</p>{clauses(5, t['people'])}
-<h2>6. How bids are scored</h2><p>The table shows the points.</p><p>6.1 Bids that score below {need} points out of {tech} on the technical parts will not be considered.</p>
-<table><tr><th>Part</th><th>Points</th></tr>{''.join(f'<tr><td>{e(a)}</td><td>{b}</td></tr>' for a, b in t['score'])}</table>
-<h2>7. Questions</h2><p>Bidders may send questions in writing until {t['questions']}.</p>"""
-    p4 = f"""<h2 style="margin-top:0">From the game to this tender</h2><p>In Ground Truth, these actions help with the measure “{e(t['measure'])}”. This is how each one could read in a tender.</p>
-<table><tr><th>Action in the game</th><th>Clauses</th><th>Why</th></tr>{''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in t['actions'])}</table>
-<h2>Real sources behind it</h2><p>The sources below are real. The places, dates, areas and other targets are invented. Some questions are left open on purpose: step 3 of Tender Desk helps you find them.</p>
-{''.join(f'<p class="src"><strong>{e(a)}.</strong> {e(c)}<br><a href="{e(u)}">{e(u)}</a></p>' for a, u, c in t['sources'])}
-<p class="src">Game: <a href="https://lindangulopez.github.io/what-nature-teaches/game/">lindangulopez.github.io/what-nature-teaches/game/</a><br>Tender Desk: <a href="https://lindangulopez.github.io/what-nature-teaches/tender-desk/">lindangulopez.github.io/what-nature-teaches/tender-desk/</a></p>
-<p class="src">Linda Angulo Lopez, CC BY 4.0. Read the current law of the country before a real bid.</p>"""
-    return f'<!doctype html><html lang="en"><meta charset="utf-8"><title>{e("Fictional tender: " + t["title"])}</title><style>{CSS}</style>' + "".join(page(b, i) for i, b in enumerate([p1, p2, p3, p4], 1)) + "</html>"
+    p1 = f"""<h1>{e(u['rfp'])} {t['ref']}</h1><p class="sub">{e(t['title'])}</p>
+<p class="box">{e(u['box'])}</p>
+<table>{row(u['buyer'], t['buyer'] + ' (' + u['fictional'] + ')')}{row(u['closing'], t['closing'])}{row(u['length'], t['length'])}</table>
+<h2>{e(u['h1'])}</h2>{''.join(f'<p>{e(x)}</p>' for x in t['background'])}
+<h2>{e(u['h2'])}</h2><p>{e(u['i2'])}</p>{clauses(2, t['bid'])}"""
+    p2 = f"""<h2 style="margin-top:0">{e(u['h3'])}</h2><p>{e(u['i3'])}</p>
+{clauses(3, [x.format(pages=t['pages']) for x in u['how']])}
+<h2>{e(u['h4'])}</h2><p>{e(u['i4'])}</p>{clauses(4, t['work'])}"""
+    p3 = f"""<h2 style="margin-top:0">{e(u['h5'])}</h2><p>{e(u['i5'])}</p>{clauses(5, t['people'])}
+<h2>{e(u['h6'])}</h2><p>{e(u['i6'])}</p><p>{e(u['need'].format(need=need, tech=tech))}</p>
+<table><tr><th>{e(u['part'])}</th><th>{e(u['points'])}</th></tr>{''.join(f'<tr><td>{e(a)}</td><td>{b}</td></tr>' for a, b in t['score'])}</table>
+<h2>{e(u['h7'])}</h2><p>{e(u['q'].format(date=t['questions']))}</p>"""
+    p4 = f"""<h2 style="margin-top:0">{e(u['hg'])}</h2><p>{e(u['ig'].format(measure=t['measure']))}</p>
+<table><tr><th>{e(u['ga'])}</th><th>{e(u['gc'])}</th><th>{e(u['gw'])}</th></tr>{''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in t['actions'])}</table>
+<h2>{e(u['hs'])}</h2><p>{e(u['is_'])}</p>
+{''.join(f'<p class="src"><strong>{e(a)}.</strong> {e(c)}<br><a href="{e(x)}">{e(x)}</a></p>' for a, x, c in t['sources'])}
+<p class="src">{e(u['game'])}: <a href="https://lindangulopez.github.io/what-nature-teaches/{u['site']}">lindangulopez.github.io/what-nature-teaches/{u['site']}</a><br>Tender Desk: <a href="https://lindangulopez.github.io/what-nature-teaches/tender-desk/">lindangulopez.github.io/what-nature-teaches/tender-desk/</a></p>
+<p class="src">{e(u['licence'])}</p>"""
+    page = lambda body, n: f"<section>{body}<footer>{e(u['footer'].format(n=n))}</footer></section>"
+    return f'<!doctype html><html lang="{u["lang"]}"><meta charset="utf-8"><title>{e(u["title"] + t["title"])}</title><style>{CSS}</style>' + "".join(page(b, i) for i, b in enumerate([p1, p2, p3, p4], 1)) + "</html>"
+
+def versions():
+    """English, then French, Portuguese and Swahili (lang_fr.py, lang_pt.py, lang_sw.py): file name, tender, page texts"""
+    import importlib, sys; sys.path.insert(0, HERE)
+    for k, t in TENDERS.items(): yield k + ".pdf", t, EN
+    for l in ("fr", "pt", "sw"):
+        m = importlib.import_module("lang_" + l)
+        for k, t in TENDERS.items():
+            x = m.T[k]; assert len(x["notes"]) == len(t["sources"]) and [a[1] for a in x["actions"]] == [a[1].replace(" to ", {"fr": " à ", "pt": " a ", "sw": " hadi "}[l]) for a in t["actions"]], (l, k)
+            yield f"{k}.{l}.pdf", dict(t, **{a: b for a, b in x.items() if a != "notes"}, sources=[(a, u, c) for (a, u, _), c in zip(t["sources"], x["notes"])]), m.UI
 
 if __name__ == "__main__":
-    for k, t in TENDERS.items():
+    for name, t, u in versions():
         with tempfile.TemporaryDirectory() as d:
-            src = os.path.join(d, "t.html"); open(src, "w", encoding="utf-8").write(build(t))
-            out = os.path.join(HERE, k + ".pdf")
+            src = os.path.join(d, "t.html"); open(src, "w", encoding="utf-8").write(build(t, u))
+            out = os.path.join(HERE, name)
             subprocess.run(["google-chrome", "--headless", "--disable-gpu", "--no-pdf-header-footer", f"--user-data-dir={d}/p", f"--print-to-pdf={out}", "file://" + src], check=True, capture_output=True, timeout=90)
             print(out)
