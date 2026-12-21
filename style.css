@@ -239,7 +239,8 @@ table.offers td:last-child { white-space: normal; }
 
 table.fees td, table.fees th { overflow-wrap: anywhere; hyphens: auto; }
 .tr-note { max-width: var(--max); margin: 1rem auto 0; padding: 0.6rem 1rem; background: var(--accent-soft); border-radius: 6px; font-size: 0.95rem; }
-header.site .lang + .lang { margin-left: 0; }
+header.site .lang + .lang { margin-left: -0.6rem; }
+header.site .lang { font-size: 0.85rem; }
 
 /* home menu: game, app, talks and camp under one entry */
 details.menu { position: relative; }

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <link rel="alternate" hreflang="en" href="https://lindangulopez.github.io/what-nature-teaches/game/">
+  <link rel="alternate" hreflang="fr" href="https://lindangulopez.github.io/what-nature-teaches/fr/jeu/">
+  <link rel="alternate" hreflang="pt" href="https://lindangulopez.github.io/what-nature-teaches/pt/game/">
+  <link rel="alternate" hreflang="sw" href="https://lindangulopez.github.io/what-nature-teaches/sw/game/">
+  <link rel="alternate" hreflang="zu" href="https://lindangulopez.github.io/what-nature-teaches/zu/game/">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" href="../../icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ground Truth: um jogo de recuperação · Recuperar a terra depois da mineração</title>
+  <meta name="description" content="Um jogo de estratégia gratuito: recupere a terra depois da mineração com as estratégias da natureza e com as pessoas que lá vivem. Comece na África do Sul e depois jogue por África e pelo mundo.">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../game/game.css">
+</head>
+<body id="top">
+  <header class="site">
+    <nav aria-label="Principal">
+      <a class="brand" href="../">Recuperar a terra depois da mineração</a>
+      <a href="../#book">Trabalhe comigo</a>
+      <a href="./">Jogo</a>
+      <a href="../summer-camp/">Campo de verão</a>
+      <a href="../#signup">Inscrever-se</a>
+      <a class="lang" href="../../game/" hreflang="en" lang="en">EN</a>
+      <a class="lang" href="../../fr/jeu/" hreflang="fr" lang="fr">FR</a>
+      <a class="lang" href="../../sw/game/" hreflang="sw" lang="sw">SW</a>
+      <a class="lang" href="../../zu/game/" hreflang="zu" lang="zu">ZU</a>
+    </nav>
+  </header>
+  <p class="tr-note">Esta página foi traduzida com IA e ainda não foi verificada por um falante fluente. Os vídeos estão em inglês. Em caso de diferença, vale a <a href="../../game/" hreflang="en">página em inglês</a>.</p>
+
+  <main class="game">
+    <!-- Start screen -->
+    <section id="start">
+      <div class="intro">
+        <h1>Ground Truth</h1>
+        <p class="question" style="font-style:italic;color:var(--muted);font-size:1.2rem">Uma mina fechou. Como curaria a natureza esta terra, e quem decide?</p>
+        <p>Tem doze estações para recuperar uma paisagem depois da mineração. As suas ferramentas são estratégias que os seres vivos já usam: gramíneas pioneiras, redes de fungos, zonas húmidas, aves que transportam sementes. A sua regra é <strong>Ubuntu</strong>: nada sobre a terra sem as pessoas que nela vivem.</p>
+        <p>E uma segunda pergunta: quando o minério sai do chão, como podem as pessoas que vivem com a mina e as pessoas que usam o metal, perto ou longe, sair ambas a ganhar?</p>
+        <p>Comece na África do Sul, à beira de um parque nacional, e depois leve o que aprendeu por África e pelo mundo.</p>
+        <p><a href="../ground-truth-session/#video">Veja primeiro o vídeo de 10 minutos</a>, ou escolha uma paisagem abaixo.</p>
+        <video id="video" class="promo" controls preload="none" poster="../../media/ask-first-poster.jpg">
+          <source src="../../media/ask-first.mp4" type="video/mp4">
+          <track kind="captions" src="../../media/ask-first.en.vtt" srclang="en" label="English" default>
+          Your browser cannot play this video. <a href="../../media/ask-first.mp4">Download it</a>.
+        </video>
+        <p class="small">Alguém perguntou às aldeias? Uma escolha no jogo, e depois a mesma regra num concurso de exemplo, que é inventado. Termina com a minha oferta e os meus preços. Narração na voz de Linda, gerada em parte com IA. Foto: South African Tourism, CC BY 2.0.</p>
+        <p class="small"><a href="https://youtu.be/h99b3pl_kjk" target="_blank" rel="noopener">Ver ou partilhar no YouTube</a></p>
+      </div>
+      <h2>Escolha uma paisagem</h2>
+      <div class="regions" id="regions"></div>
+      <p class="note">Os lugares inspiram os mapas. Mapas, números e acontecimentos são ilustrativos, para aprender: não são dados sobre estes lugares.</p>
+    </section>
+
+    <!-- Game screen -->
+    <section id="play" hidden>
+      <div class="board">
+        <div>
+          <div class="topline">
+            <h2 id="regionName"></h2>
+            <span class="season" id="seasonLabel"></span>
+          </div>
+          <div class="map" id="map" role="grid" aria-label="Mapa da paisagem"></div>
+          <div class="legend" id="legend"></div>
+          <details class="rules" open>
+            <summary>Como jogar</summary>
+            <p><strong>O seu objetivo.</strong> Em doze estações, cure a terra com as pessoas que nela vivem. No fim, a terra está curada se a <em>saúde da terra</em> for pelo menos 55 e a <em>água limpa</em> pelo menos 40. Atinja também 60 de <em>confiança da comunidade</em> e curaram-na juntos. Some 50 de <em>riqueza local</em> para o melhor final.</p>
+            <ol>
+              <li><strong>Escolha uma estratégia</strong> à direita. Os quadrados onde pode ser colocada ficam contornados a dourado.</li>
+              <li><strong>Clique num quadrado.</strong> Cada estratégia custa 1 ou 2 ações. Tem 3 ações por estação, 4 quando o conhecimento partilhado chega a 60.</li>
+              <li><strong>Termine a estação</strong> quando tiver usado as suas ações. A natureza continua então a trabalhar sozinha, e pode acontecer algo que lhe pede uma escolha.</li>
+            </ol>
+            <p class="report-cta">📄 O seu relatório: depois da estação 12, clique em <em>End the game and see my report</em>. Pode também clicar em <em>My report</em> a qualquer momento para ver como está a correr. O relatório mostra a terra antes e depois, e pode guardá-lo em PDF.</p>
+            <h3>Ouvir primeiro</h3>
+            <p>Faça uma reunião numa aldeia (<em>Listen first</em>) antes de alterar a terra. O consentimento dura esta estação e as duas seguintes. Com consentimento, cada mudança na terra aumenta a confiança; sem ele, cada mudança custa 5 de confiança. Se nenhuma aldeia for ouvida durante mais de três estações, a confiança desce em cada estação.</p>
+            <h3>Curar a terra, passo a passo</h3>
+            <p>Rejeitados ou solo nu → <em>Pioneer grasses</em> → solo estabilizado → <em>Nurse plants</em> → mato jovem → bushveld, que cresce sozinho. Uma <em>Fungal network</em> faz crescer um quadrado e os seus vizinhos. Os <em>Perches for birds</em> semeiam o solo nu à volta durante três estações. O <em>Local knowledge</em> (a partir de 30 de conhecimento partilhado) faz um quadrado avançar dois passos de uma vez.</p>
+            <h3>Manter a água limpa</h3>
+            <p>Em cada estação, os rejeitados junto ao rio sujam a água e cada zona húmida limpa-a. Transforme uma cava ou um quadrado de rio num <em>Wetland filter</em>. Uma unidade de processamento junto ao rio precisa de uma zona húmida perto.</p>
+            <h3>Manter o valor em casa</h3>
+            <p>A riqueza local desce um pouco em cada estação. <em>Export raw ore</em> traz dinheiro rápido uma vez, e custa alguma confiança. <em>Build local processing</em> junto a uma aldeia rende em cada estação. Depois uma <em>Community share</em> cria confiança, e <em>Trade across Africa</em> (uma vez por estação) acrescenta riqueza e conhecimento.</p>
+          </details>
+        </div>
+
+        <aside class="panel" aria-label="Os seus recursos e ações ; ground-truth-session/index.html">
+          <div class="meters">
+            <div class="meter"><label><span>Saúde da terra</span><span id="vLand"></span></label><div class="bar"><span id="bLand"></span></div></div>
+            <div class="meter"><label><span>Água limpa</span><span id="vWater"></span></label><div class="bar water"><span id="bWater"></span></div></div>
+            <div class="meter"><label><span>Confiança da comunidade</span><span id="vTrust"></span></label><div class="bar trust"><span id="bTrust"></span></div></div>
+            <div class="meter"><label><span>Conhecimento partilhado</span><span id="vKnow"></span></label><div class="bar know"><span id="bKnow"></span></div></div>
+            <div class="meter"><label><span>Riqueza local</span><span id="vWealth"></span></label><div class="bar wealth"><span id="bWealth"></span></div></div>
+          </div>
+
+          <div class="points" id="points"></div>
+          <div class="cards" id="cards"></div>
+          <div class="lesson" id="lesson" aria-live="polite"><strong>Como jogar</strong>Escolha uma estratégia e depois um quadrado no mapa. Quando tiver usado as suas ações, termine a estação.</div>
+          <div class="actions">
+            <button class="btn" id="endSeason">Terminar a estação</button>
+            <button class="btn secondary" id="seeReport">📄 O meu relatório</button>
+            <button class="btn secondary" id="quit">Mudar de paisagem</button>
+          </div>
+          <div class="logbox"><h3>O que aconteceu <span>(mais recente primeiro)</span></h3>
+          <div class="log" id="log" aria-live="polite"></div></div>
+        </aside>
+      </div>
+    </section>
+
+    <dialog id="dialog"><h3 id="dTitle"></h3><div id="dBody"></div><div class="choice" id="dChoices"></div></dialog>
+  </main>
+
+  <footer>
+    <p>Ground Truth faz parte de <a href="../">Recuperar a terra depois da mineração</a>, um projeto pessoal de Linda Angulo Lopez. Gratuito. Corre no seu navegador; só a sua melhor pontuação é guardada, no seu próprio dispositivo.</p>
+  </footer>
+
+<script src="../../game/text.js"></script>
+<script src="../../game/game.js"></script>
+  <a class="to-top" href="#top" aria-label="Voltar ao topo ; privacy.html">↑ Topo</a>
+</body>
+</html>

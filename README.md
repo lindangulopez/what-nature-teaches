@@ -2,7 +2,7 @@
 
 Mine rehabilitation with nature and with the people who live on the land: Environmental Management Plans, talks, trainings and one-to-one support by Linda Angulo Lopez, functional ecologist.
 
-Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Swahili and isiZulu pages are generated (see Translations).
+Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Portuguese, Swahili and isiZulu pages are generated (see Translations).
 
 - `index.html`: short home page: the offers (links to their pages), a fees table (one-to-one fees and the main fees of each offer), a Special offers card (talks, summer camp), sign-up
 - `talks/`, `fr/conferences/`: the three free talks, with two maps
@@ -17,16 +17,16 @@ Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Swahili a
 - `game/index.html`: Ground Truth, a strategy game (restoration, consent, local value chains); plain JavaScript, no build
 - `tender-desk/`: Tender Desk, a free app for answering mine rehabilitation tenders in Africa. It runs in the browser, with menus in English, French, Portuguese, Swahili and isiZulu, and keeps the work on the person's device. Its rules (`core.js`) read tenders in English, French, Portuguese, Arabic, Swahili and Amharic; the site check reads English, French and Portuguese. The Arabic, Swahili and Amharic rules still need a check by a fluent speaker. After a change, raise the `?v=` number in its `index.html`
 - `tender-desk/examples/`: five invented tenders, one for each measure of the game (land, water, trust, knowledge, wealth). The game links to them with `tender-desk/?example=land`. To change a clause, edit `build.py` there and run it
-- `sw/`, `zu/`: the site in Swahili and isiZulu, generated: do not edit by hand
+- `pt/`, `sw/`, `zu/`: the site in Portuguese, Swahili and isiZulu, generated: do not edit by hand
 
 ## Translations
 
-The Swahili and isiZulu pages are built from the English pages and the texts in `i18n/sw.txt` and `i18n/zu.txt`. After editing an English page:
+The Portuguese, Swahili and isiZulu pages are built from the English pages and the texts in `i18n/pt.txt`, `i18n/sw.txt` and `i18n/zu.txt`. After editing an English page:
 
 1. `python3 i18n/build.py list` shows the texts that still need a translation.
 2. Add them to the two files, then run `python3 i18n/build.py`.
 
-The game's texts are in `game/text.js`, the app's in `tender-desk/text.js`. The Swahili and isiZulu were written with AI and still need a check by a fluent speaker. French pages in `fr/` are edited by hand. Videos stay in English.
+The game's texts are in `game/text.js`, the app's in `tender-desk/text.js`. The Portuguese, Swahili and isiZulu were written with AI and still need a check by a fluent speaker. French pages in `fr/` are edited by hand. Videos stay in English.
 
 ## Check a language
 
@@ -43,12 +43,12 @@ Volunteers who speak a language fluently can check it now; when sponsorship come
 
 | What | Languages | File | How it is written |
 |---|---|---|---|
-| Site pages | Swahili, isiZulu | `i18n/sw.txt`, `i18n/zu.txt` | Blocks of `#id`, then the text. The English text with the same `#id` is in `i18n/en.txt` |
+| Site pages | Portuguese, Swahili, isiZulu | `i18n/pt.txt`, `i18n/sw.txt`, `i18n/zu.txt` | Blocks of `#id`, then the text. The English text with the same `#id` is in `i18n/en.txt` |
 | Ground Truth game | Swahili, isiZulu | `game/text.js` | `"English text": "translation",` |
 | Tender Desk menus | French, Swahili, isiZulu, Portuguese | `tender-desk/text.js` | One list per text: `["English", "French", "Swahili", "isiZulu", "Portuguese"]` |
 | Words Tender Desk looks for in tenders | French, Portuguese, Arabic, Swahili, Amharic | `tender-desk/core.js`, `PACKS` (requirements) and `SITE_WORDS` (site check, French and Portuguese) | Words separated by `\|`. `rule`: words that mark a requirement ("must", "closing date"); the three `groups`: eligibility, format and deadline, price; `knock`: words for clauses that exclude a bid. If the code is hard to read, list the wrong and the missing words in the pull request or the form, and they will be added for you |
 
-After a merge, the Swahili and isiZulu pages are rebuilt with `python3 i18n/build.py` (see Translations).
+After a merge, the Portuguese, Swahili and isiZulu pages are rebuilt with `python3 i18n/build.py` (see Translations).
 
 ## Publish
 

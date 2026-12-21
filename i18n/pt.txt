@@ -1,0 +1,807 @@
+; index.html
+#5c6aae95
+Recuperar a terra depois da mineração
+#7c263dd4
+Ferramentas e eventos
+#4107f9e4
+O <1>Tender Desk</1>, a aplicação gratuita para propostas, lê concursos em seis línguas:
+#506849ca
+Quando uma mina fecha, quem cura a terra? E quem decide?
+#da2479d2
+Marque uma sessão com Linda Angulo Lopez, ecóloga funcional: Planos de Gestão Ambiental com GeoAI, recuperação com as comunidades, cadeias de valor justas, palestras e formações. Online ou presencial, em inglês ou francês.
+#01d1815f
+<1>Marcar uma sessão</1> <2>Ver a oferta e os preços</2>
+#b4772809
+Comece com uma chamada de enquadramento de uma hora, 50 €.
+#889ef3f6
+Parque Nacional de Pilanesberg, África do Sul. Foto: South African Tourism, CC BY 2.0.
+#ba1bc45c
+Trabalhe comigo
+#c253a7d8
+De 1997 a 2002 supervisionei a vertente ambiental de minas de cobre e de platina na África do Sul, incluindo a recuperação da terra depois da mineração. Ajudo empresas mineiras, consultoras, organismos públicos e comunidades a reabilitar terrenos minerados com a natureza e com as pessoas que neles vivem.
+#db88b43e
+Ofertas e preços
+#3898b9aa
+Oferta
+#c6e89c9c
+Preço
+#9663448c
+<1>Enquadramento individual</1><2>Uma hora. Analisamos o seu projeto e acordamos um plano técnico.</2>
+#cf41e636
+<1>Acompanhamento individual</1><2>3 ou 5 sessões de 45 minutos, para passar do plano técnico à execução.</2>
+#be1a0e5f
+150 € por 3, 240 € por 5
+#754fbe7b
+<1><2>Planos de Gestão Ambiental com GeoAI</2></1><3>Redijo-os e reviso-os, para a mineração e outros projetos que alteram a terra, com dados de satélite para a situação de referência e o acompanhamento da reabilitação. Revisão do plano; relatório de referência por local; piloto de oito semanas num local. Tender Desk: uma verificação «concorrer ou não» para concursos de reabilitação mineira.</3>
+#9ac337fd
+desde 1200 €; desde 1500 €; 2500 €; 300 €
+#bb460e4e
+<1><2>Recuperar a terra depois da mineração, com as comunidades</2></1><3>As estratégias da natureza para terras degradadas, e uma recuperação que pertence às pessoas. Oficina de recuperação; co-conceção em três dias.</3>
+#03c7d1c4
+1000 € por dia; 3000 €
+#8ee164aa
+<1><2>Cadeias de valor justas</2></1><3>Como as regiões mineiras e as empresas e países que compram os seus metais podem ganhar ambos. Sessão ou palestra, até 4 horas; relatório regional.</3>
+#d650b635
+120 € por hora; desde 3000 €
+#33269a05
+<1><2>Uma sessão Ground Truth</2></1><3>A sua equipa joga em conjunto e depois discutimos as escolhas. Jogo e debate, 2,5 horas; palestra, jogo e debate, meio dia.</3>
+#5a53569c
+<1><2>Descolonizar a tecnologia</2></1><3>De quem é o conhecimento que as nossas infraestruturas digitais guardam, quem lê o terreno, e o que poderíamos construir em vez disso. Palestra, uma hora; oficina, meio dia.</3>
+#acc529a0
+120 € (gratuito para grupos comunitários e de estudantes); 480 €
+#c9113364
+As sessões de grupo e as oficinas são para 5 a 10 pessoas. Cada página de oferta dá os pormenores e a lista completa de preços. Fale-me do seu projeto ou do seu grupo e responderei com uma proposta.
+#ed53c21e
+<1>Pedir uma chamada de enquadramento, palestra ou formação</1>
+#9ff20156
+Ofertas especiais
+#d01a3d0d
+Palestras gratuitas, primavera de 2027
+#60aee9a6
+Três palestras curtas, em inglês, gravadas e online, de abril a junho de 2027: como a natureza cura uma mina, quem decide como a terra se cura, e cadeias de valor justas.
+#7d837361
+<1>Ver as palestras</1>
+#9b89bdeb
+Campo de verão, Fontainebleau, verão de 2027
+#1a6d3c14
+Um pequeno campo de verão, pago e presencial, na floresta de Fontainebleau, sobre como a terra recupera depois de escavada.
+#732c60ce
+<1>Ver o campo de verão</1>
+#71b0e075
+Apelo a patrocinadores e parceiros de financiamento
+#ebe9a8cc
+Ajude a pagar as palestras gratuitas, as traduções em suaíli e isiZulu, e as sessões para grupos comunitários e de estudantes.
+#650d45f8
+<1>Ver o apelo</1>
+#0b81497c
+Inscrever-se
+#5f1a9b12
+Deixe o seu nome e email e aviso-o quando cada palestra sair e quando o campo de verão abrir. A inscrição é gratuita. O mesmo formulário recebe pedidos de chamada de enquadramento, palestra ou formação.
+#a7c27662
+<1>Inscrever-me (gratuito)</1>
+#0c54596b
+O formulário está alojado no Esri ArcGIS Survey123. Leia como uso os seus dados na <1>nota de privacidade</1>.
+#f732c4b7
+Um projeto pessoal de Linda Angulo Lopez. As opiniões aqui expressas são minhas, não do meu empregador.
+#36b2e77b
+<1>Nota de privacidade</1>
+#4222c8ca
+PGA
+#e3e82846
+Jogo
+#8692fa9f
+App de concursos
+#15c674d7
+Palestras
+#4141c2a6
+Campo de verão
+#6b21fb79
+Sobre
+#9acf6d2a
+↑ Topo
+#649df08a
+English
+#2ca514eb
+Français
+#053aa1d8
+Português
+#1fa52793
+Kiswahili
+#c57136a2
+summary_large_image
+#71fbfcbe
+Reabilitação mineira com a natureza e com as pessoas que vivem na terra: Planos de Gestão Ambiental, palestras, formações e apoio individual de Linda Angulo Lopez, ecóloga funcional.
+#62bce942
+Principal
+#853d5889
+Línguas do Tender Desk
+#016ae2c3
+Zebras a pastar na savana aberta
+#d3fc3a18
+Voltar ao topo
+; privacy.html
+#4a55ac35
+Nota de privacidade · Recuperar a terra depois da mineração
+#ac9ba1a2
+Nota de privacidade
+#3f77f6f9
+Esta nota explica o que acontece aos dados que fornece quando se inscreve para receber notícias ou envia um pedido através do formulário.
+#9852c0af
+Quem é responsável
+#68c1ed52
+Linda Angulo Lopez, Fontainebleau, França, a título pessoal. Este é um projeto pessoal, não gerido pelo meu empregador.
+#b3c77cec
+O que recolho, e porquê
+#443a3416
+Apenas o que introduz no formulário: o seu nome e endereço de email e, se pedir uma palestra ou formação, a sua organização e os pormenores do pedido. Uso-os apenas para três coisas: avisá-lo quando sai uma nova palestra da série, anunciar o campo de verão (datas, programa e preço) e responder se pedir uma palestra ou formação (nesse caso uso também a sua organização e os pormenores do pedido). A base jurídica é o seu consentimento, dado quando envia o formulário.
+#bf56ef65
+Onde ficam os seus dados
+#829fdb7e
+O formulário está alojado no Esri ArcGIS Survey123, e as suas respostas ficam guardadas na minha conta ArcGIS. Não vendo nem partilho os seus dados com ninguém, e não os uso para publicidade.
+#5cc86d58
+Durante quanto tempo os guardo
+#7e5c82a3
+Até ao fim do campo de verão de 2027, ou até me pedir que os apague, o que acontecer primeiro.
+#e71102d5
+Os seus direitos
+#e80d9176
+Pode pedir para ver, corrigir ou apagar os seus dados a qualquer momento, ou retirar o seu consentimento. Envie-me uma mensagem no <1>LinkedIn</1> e tratarei do pedido no prazo de um mês. Pode também apresentar queixa à autoridade francesa de proteção de dados, a <2>CNIL</2>.
+#36f80078
+Este sítio
+#ccb71dad
+Este sítio está alojado no GitHub Pages. Não usa cookies nem ferramentas de estatística. O GitHub pode registar os endereços IP dos visitantes por razões de segurança, como descrito na <1>declaração de privacidade do GitHub</1>.
+#946dc0af
+A aplicação Tender Desk lê o seu concurso no seu navegador e guarda o seu trabalho aí, no seu dispositivo. Nada me é enviado. Para o apagar, escolha «Delete» ao lado do concurso na aplicação ou limpe os dados deste sítio no seu navegador.
+#68f2cd46
+Última atualização: 19 de dezembro de 2026.
+; about/index.html
+#78acdd20
+Sobre Linda Angulo Lopez
+#286e477a
+Linda Angulo Lopez
+#d5c13f05
+Ecóloga funcional a trabalhar em ciência aberta
+#e7a026ef
+Cresci em Port Shepstone, na África do Sul, e vivo em Fontainebleau. Trabalho na Software Heritage, em Paris, ajudando instituições de investigação a arquivar, citar e descrever o código-fonte por trás da sua ciência, e sou uma das autoras do CodeMeta 4.0, a norma internacional de metadados para software de investigação. Sou também mentora de pessoas que usam dados de satélite e SIG em África e nas Caraíbas.
+#2089374d
+<1>Ler o blogue</1> <2>CV</2> <3>Notícias</3>
+#36356cf1
+Fotos: Paris por <1>Yann Caradec</1> (CC BY-SA 2.0) e a floresta de Fontainebleau por <2>Thesupermat</2> (CC BY-SA 3.0), via Wikidata; o oceano Índico em Margate, na South Coast perto de Port Shepstone, por <3>Bernard Dupont</3> (CC BY-SA 2.0); zebras no Parque Nacional de Pilanesberg, dentro do complexo do Bushveld, por <4>South African Tourism</4> (CC BY 2.0), via Flickr.
+#dc33f032
+Das minas à ciência aberta
+#bbe5ffb0
+De 1997 a 2002, como Diretora Adjunta do Ambiente no Departamento de Minerais e Energia da África do Sul, supervisionei a vertente ambiental da mina de cobre de Palabora, à beira do Parque Nacional Kruger, e de minas do complexo de platina do Bushveld. Dirigi a recuperação da terra depois da mineração. Este trabalho trouxe-me a França: à Mines Paris – PSL e depois ao INSEAD, onde realizei entrevistas sobre responsabilidade social das empresas no projeto europeu RESPONSE.
+#e680ccb1
+De 2011 a 2020 ensinei inglês de negócios a adultos. Depois voltei à ciência e à tecnologia, aprendendo através de cursos online, e trabalhei como engenheira de investigação em bases de dados, desenvolvimento web e ciência aberta no Muséum national d'Histoire naturelle, na École centrale de Lyon e no INRAE.
+#293d9032
+<1>Mais sobre mim e o meu trabalho</1> · <2>Trabalhe comigo</2> · <3>Siga-me no LinkedIn</3>
+#ad53d536
+Onde trabalho
+#22390ad1
+Paris
+#151140a3
+Onde vivo
+#35a7e05f
+Fontainebleau
+#b90e2a14
+Onde cresci
+#f8551ad9
+Port Shepstone
+#789ca05f
+Onde supervisionei a recuperação de minas
+#b1ad74e8
+A savana
+#462fbc3e
+Linda Angulo Lopez, ecóloga funcional: recuperação pós-mineira na África do Sul, depois Mines Paris, INSEAD e ciência aberta.
+#7c3dda6f
+A Torre Eiffel e o Sena, Paris
+#740007f8
+Rochedos de arenito e bétulas na floresta de Fontainebleau
+#cd9a6304
+Costa rochosa e o oceano Índico na South Coast do KwaZulu-Natal
+#07dc111e
+Zebras-das-planícies a pastar no bushveld do Parque Nacional de Pilanesberg
+; decolonising-technology/index.html
+#2d44ed98
+Descolonizar a tecnologia
+#7fb84691
+De quem é o conhecimento que as nossas infraestruturas digitais guardam, e quem lê o terreno?
+#67e1a38a
+Para universidades, bibliotecas, museus e organizações que constroem infraestruturas digitais. Uma palestra ou oficina sobre de quem é o conhecimento que as nossas infraestruturas guardam, quem é reconhecido e quem fica de fora, e o que poderíamos construir em vez disso, para que a sua equipa saia com uma mudança concreta na sua própria prática.
+#8a57ee26
+<1>Marcar uma palestra ou oficina</1> <2>Outras ofertas</2> <3>Ver os preços</3>
+#6a231a3a
+Online ou presencial, em inglês ou francês.
+#8ac7aa17
+O que recebe
+#28fb6834
+De quem é o conhecimento que as nossas infraestruturas digitais guardam, e quem lê o terreno? Uma história em treze mapas. Narração na voz de Linda, gerada em parte com IA. Mapas da autora; dados de Natural Earth.
+#33f9eac6
+O vídeo termina com uma cláusula de um concurso de exemplo, que é inventado, e com os meus preços.
+#dd12f86d
+Recebe uma mudança que a sua equipa escreve antes do fim da sessão: quem reconhece, que dados guarda, ou com quem concebe.
+#9878377d
+Uma hora
+#4e6a710d
+Palestra
+#ceefada6
+<1>Descolonizar a tecnologia</1>, uma história em treze mapas: de quem lê o terreno às cadeias de valor justas, os bens comuns ambientais e digitais em conjunto.
+#ee9cf59f
+Meio dia
+#13b8fe38
+Oficina
+#a4447848
+A sua equipa mapeia a sua própria infraestrutura: de quem é o conhecimento que entra, quem é reconhecido, quem fica de fora. Cada equipa termina com uma mudança escrita.
+#16b0f57d
+Quatro sessões
+#b6f98d4d
+Grupo de leitura
+#85acd9f2
+Quatro sessões com um grupo de até 10 pessoas, a partir da lista de leituras do sítio, cada uma terminando com uma pergunta para o seu próprio trabalho.
+#29d3ba5a
+Começar pequeno: uma oficina
+#52c0fdc0
+Experimente uma oficina com a sua equipa ou rede, e depois decida se quer ir mais longe.
+#f97bea9e
+<1>Duas medidas:</1> cada equipa sai com uma mudança escrita; faz um acompanhamento no prazo de três meses para ver o que aconteceu.
+#7751f08d
+O que isto não é
+#f589b6c0
+Não falo em nome das comunidades cujo conhecimento está em jogo. Sempre que posso, conduzo as sessões com investigadores dessas comunidades, que recebem a parte que lhes cabe.
+#db5cbe20
+Isto não é uma formação de conformidade. Faz perguntas sobre o seu próprio trabalho, e as respostas são suas.
+#72abbc92
+Preços
+#10e504de
+O que inclui
+#cdfbb3fb
+Uma hora com perguntas.
+#abdb1189
+120 €; gratuito para grupos comunitários e de estudantes
+#b1959817
+Meio dia, 5 a 10 pessoas.
+#5d86750b
+Quatro sessões de 45 minutos, um grupo.
+#f38acd0b
+Quando uma sessão é conduzida com um co-facilitador, o preço é partilhado.
+#ca1457dc
+<1>Marcar uma palestra ou oficina</1>
+#eb84254e
+Porquê eu
+#a8ea6f59
+Cresci na África do Sul, supervisionei lá minas para o Estado de 1997 a 2002, e hoje trabalho em ciência aberta em França, nas infraestruturas que guardam o conhecimento. Descolonizar a tecnologia é onde estas duas partes do meu trabalho se encontram: os bens comuns ambientais e os digitais.
+#401b60bc
+Leia os mapas: <1>Descolonizar a tecnologia</1>.
+#1a94e920
+<1>Outras formas de trabalhar comigo</1>
+#b1a59fc9
+Começar pequeno
+#61a0ae3b
+Limites
+#e1abe41e
+Palestras, oficinas e grupos de leitura sobre de quem é o conhecimento que as nossas infraestruturas digitais guardam, quem lê o terreno e o que poderíamos construir em vez disso, por Linda Angulo Lopez.
+; emp/index.html
+#b3ae9046
+Planos de Gestão Ambiental com GeoAI
+#9ecb55b8
+Quanta terra perturbou este ano, quanta reabilitou, e consegue demonstrá-lo?
+#83f46e66
+Para empresas mineiras, exploradores de pedreiras e as consultoras que redigem os seus planos. Transformo dados de satélite nas provas de que um Plano de Gestão Ambiental precisa: uma situação de referência antes de a terra mudar, e depois um registo anual do que foi perturbado e do que foi reabilitado. Cada resultado é verificado no terreno, e os seus limites são indicados.
+#f591ea49
+<1>Marcar uma chamada de enquadramento</1> <2>Outras ofertas</2> <3>Ver os preços</3>
+#37658a9d
+Uma hora, 50 €, descontados de qualquer pacote que contrate no prazo de três meses.
+#0c5ba882
+Para quem é
+#2b75085b
+Hoje o registo é muitas vezes uma visita de campo uma vez por ano, ou um levantamento por drone demasiado caro para repetir, e o dossiê de encerramento é montado de memória. Três grupos têm interesse em fazer melhor:
+#8c6b5f47
+<1>Quem o usa:</1> o responsável ambiental no local, ou o consultor que redige o plano.
+#683dd01a
+<1>Quem paga:</1> a empresa mineira, o explorador da pedreira, ou a consultora que detém o contrato.
+#f920dc45
+<1>Quem ganha:</1> as pessoas que vivem ao lado do local e viverão com a terra depois do encerramento. São consultadas antes de um mapa da sua terra ser usado, e qualquer mapa que desenhem continua a ser delas.
+#81cf7bfe
+O mesmo registo responde também às perguntas de outras pessoas:
+#8613c0a8
+<1>Financiadores e seguradoras</1> que financiam uma mina ou garantem a sua reabilitação: a terra está a ser recuperada como prometido?
+#1b06c400
+<1>Compradores de metais</1> que verificam as minas dos seus fornecedores: o que acontece à terra de onde vem a nossa platina ou o nosso crómio?
+#effac58a
+<1>Autarquias</1> que recebem de volta uma pedreira recuperada: o que estamos a herdar?
+#7da84920
+<1>Operadores de compensação ecológica</1>: o local recuperado continua a cumprir a sua função, ano após ano?
+#04768dcc
+<1>Fundos de conservação, ONG e organizações comunitárias</1>: o que se passa do outro lado da vedação? Pergunte-me por uma tarifa reduzida.
+#4c12609d
+<1>Comissões de bacia hidrográfica</1> que cuidam de rios partilhados por vários países: quanta terra perturbou a mineração perto desses rios?
+#67dd9a66
+<1>Compradores de antigos terrenos mineiros</1>, como reservas de caça: o que foi escavado aqui, e a reabilitação aguentou?
+#7b2243ff
+Um Plano de Gestão Ambiental, verificado a partir do espaço: uma demonstração com dados públicos para uma mina a céu aberto no Bushveld ao lado do Parque Nacional de Pilanesberg, de 2019 a 2026. Narração na voz de Linda, gerada em parte com IA. Contém dados Copernicus Sentinel-2 modificados (2019, 2026); © contribuidores do OpenStreetMap, ODbL. Foto: zebras no Parque Nacional de Pilanesberg, South African Tourism, CC BY 2.0.
+#a00b3f30
+Não compra imagens de satélite nem índices de vegetação. Recebe respostas às perguntas que o seu plano, o seu auditor e o seu dossiê de encerramento colocam, numa forma que a sua equipa pode usar na segunda-feira de manhã: uma nota PDF de uma página, uma folha de cálculo, e camadas de mapa (KML e GeoPackage) que abrem no Google Earth ou no QGIS e funcionam offline. Os alertas urgentes também podem chegar por telefone ou WhatsApp, se preferir.
+#66c809bf
+Antes de a terra mudar
+#37fd432b
+Relatório de referência
+#65c40bf6
+Ocupação do solo, vegetação, água e como o local mudou nos últimos dez anos. A decisão que apoia: o que proteger, e onde deve começar a reabilitação.
+#afc549df
+Para um plano que já tem
+#4182f9c1
+Revisão do plano
+#27b36dfc
+O seu Plano de Gestão Ambiental lido face a uma lista fixa de 28 pontos e ao que o histórico do local mostra: situação de referência, impactes, monitorização, encerramento e pessoas. Cada ponto é marcado a verde, âmbar ou vermelho com a página de onde vem, e recebe as cinco coisas a corrigir primeiro.
+#cea537cd
+Todos os anos
+#81c3517d
+Registo de reabilitação
+#f6e802c6
+Uma tabela de hectares perturbados e reabilitados, com mapas, para o plano anual de reabilitação, a auditoria do plano ou o dossiê de encerramento. Em cada trimestre, uma nota de uma página assinala nova perturbação fora da área aprovada, erosão, ou recuperação da vegetação que está a falhar.
+#7f3932f9
+Todos os meses
+#882d09ba
+Footprint Watch
+#0742e297
+Uma nota de uma página por mês sobre onde a terra mudou à volta do seu local: nova perturbação, escavação para lá do limite aprovado, ocupação de terrenos vizinhos, reabilitação que está a falhar. Cada alerta indica o seu grau de certeza, para que o seu responsável ambiental saiba onde ir primeiro. A tabela anual de hectares está incluída.
+#72d0c6c9
+<1>Ver uma nota de exemplo</1>: uma mina a céu aberto no complexo do Bushveld ao lado do Parque Nacional de Pilanesberg, de 2019 a 2026, apenas com dados públicos.
+#87c85a0c
+Onde o terreno se move
+#f3a44f5d
+Rastreio de movimentos do terreno
+#9d8d254b
+Um rastreio anual de taludes, escombreiras e zonas de rejeitados para detetar movimentos do terreno, a partir de dados públicos de radar onde existem (na Europa) ou com um parceiro especializado noutros lugares. As zonas que se movem são assinaladas para verificação por um engenheiro geotécnico.
+#1d14a2e3
+Com a sua equipa
+#2893fe72
+Redigir o plano
+#6174bc14
+Redijo as secções de ecologia e de monitorização de um novo plano com o técnico que o assina: as estratégias da natureza para terras degradadas, e uma recuperação que as pessoas que lá vivem possam assumir como sua.
+#9f0642d9
+Quando concorre ao trabalho
+#e2b15837
+<1>Tender Desk</1>
+#a8964e34
+Para empreiteiros de reabilitação e consultoras que concorrem a trabalhos de reabilitação mineira. Uma ferramenta de IA lê o concurso e lista cada requisito com a sua página e as palavras exatas. Verifico a lista, comparo-a com o que consegue comprovar, e digo-lhe se deve concorrer, procurar um parceiro ou não concorrer. Se concorrer, ajudo-o a redigir as secções de ecologia, monitorização e comunidades a partir das suas próprias provas.
+#ee06073a
+Nada é inventado: cada afirmação na sua proposta tem um documento por trás. É o senhor quem aprova, assina e submete.
+#07a7a12a
+<1>Abrir a aplicação gratuita</1>
+#26d4df72
+<1>Ver a demonstração</1>
+#cce98d30
+Como verifico, e o que GeoAI significa aqui
+#0a5e968e
+<1>Dados:</1> imagens Copernicus Sentinel-2 gratuitas, e radar Sentinel-1 quando as nuvens as tapam. Sem licenças de imagens a pagar.
+#610a9267
+<1>A parte GeoAI:</1> cada píxel de 10 m é classificado automaticamente, imagem a imagem, como solo nu ou perturbado, ou como vegetação, e a mudança entre datas é medida em hectares. Leio cada resultado antes de sair: os mapas, os limiares e cada alerta.
+#48fce66f
+<1>Verificações no terreno:</1> uma amostra de alertas é verificada no terreno, com fotos georreferenciadas recolhidas offline (por exemplo com o QField). Cada nota indica quantos alertas as verificações no terreno confirmaram.
+#d7e2fa32
+<1>Grau de certeza de cada alerta:</1> «confirmado em duas imagens», «provável» ou «incerto (nuvens)».
+#818a7c27
+<1>Prazos:</1> a nota Footprint Watch chega até ao 10.º dia útil de cada mês; alertas urgentes no prazo de 5 dias úteis após uma imagem sem nuvens; depois da chamada de enquadramento, respondo às suas perguntas num prazo de três dias a duas semanas.
+#aeb8a040
+Começar pequeno: um local, oito semanas
+#8404ec82
+Antes de qualquer contrato anual, testamos o trabalho num local. Um piloto é uma experiência com data de fim.
+#7b44ea5a
+<1>Âmbito:</1> um local, oito semanas, um relatório de referência e uma nota trimestral.
+#579d3070
+<1>Três medidas acordadas no primeiro dia:</1> entregue a tempo; pelo menos 85% de concordância com as suas verificações no terreno; e a sua equipa usa um resultado numa decisão real.
+#8023676e
+<1>Acordado antes de começarmos:</1> quem é dono dos dados e dos resultados, e a tabela de preços que se aplica no primeiro ano se as três medidas forem cumpridas.
+#d2e2dca6
+<1>No fim:</1> um breve dossiê de provas (o que funcionou, onde o satélite errou, o custo real), e depois decidimos em conjunto continuar, mudar de rumo ou parar.
+#720bde48
+Não assino planos como técnica registada. Trabalho com o seu, ou com uma consultora que desempenhe esse papel.
+#25135cd1
+Os dados de satélite não substituem os levantamentos de campo. Dizem onde procurar, e as verificações no terreno dizem-nos até que ponto confiar neles.
+#c6bb810e
+Com dados de satélite gratuitos (píxeis de 10 m), a menor área que cartografo com fiabilidade é de cerca de meio hectare. As nuvens podem atrasar uma imagem; quando isso acontece, uso radar ou digo-lhe que a área é incerta, não adivinho.
+#8dbaa08d
+Não posso garantir que uma autoridade aprove um plano ou liberte uma garantia.
+#cf59061d
+O rastreio de movimentos do terreno não é uma avaliação de segurança de um talude ou de uma barragem de rejeitados. Um alerta é uma razão para uma verificação geotécnica, não um veredicto.
+#d3f6367c
+Uma nota mostra a mudança em relação ao limite que me fornece. Não é uma conclusão jurídica de que uma licença foi violada.
+#a7240b6a
+Um alerta é uma razão para olhar, não uma acusação. Peço que nenhum alerta seja usado contra uma pessoa ou uma comunidade sem uma verificação no terreno e a oportunidade de responderem.
+#3820934c
+Chamada de enquadramento
+#5139167b
+Uma hora sobre o seu local e o seu plano; acordamos o que testar.
+#b2d65b8f
+50 €, descontados de um pacote contratado no prazo de 3 meses
+#dade28a3
+Um plano, 28 pontos marcados a verde, âmbar ou vermelho, as cinco coisas a corrigir primeiro, uma chamada para os analisar.
+#4c05b10f
+desde 1200 €
+#b3f22a2e
+Um local: dez anos de mudança, ocupação do solo, vegetação e água, um breve relatório e as camadas de mapa.
+#18d1fd6f
+desde 1500 € por local
+#3c769675
+Piloto
+#4ecfea3e
+Um local, oito semanas, três medidas acordadas, dossiê de provas.
+#2acfe165
+Quatro notas trimestrais e a tabela anual de hectares perturbados e reabilitados.
+#4ff3fe0f
+desde 2400 € por ano e por local; 1200 € por cada local adicional
+#ad0de01d
+Uma nota mensal de mudanças, a tabela anual de hectares, uma chamada por trimestre. Alertas urgentes no prazo de 5 dias úteis após uma imagem sem nuvens.
+#497e6090
+desde 4800 € por ano e por local até 50 km²; 2400 € por cada local adicional
+#bc055592
+Um rastreio anual com as zonas assinaladas para verificação geotécnica. Fora da Europa, com um parceiro especializado.
+#18d3407d
+desde 1200 € por local; fora da Europa, sob orçamento
+#ea79bdba
+Redigir o plano com a sua equipa
+#c133b3a7
+Secções de ecologia, monitorização e encerramento.
+#55f36093
+600 € por dia, orçamentado após a chamada de enquadramento
+#7ddfd474
+Tender Desk: concorrer ou não
+#269f4cac
+Um concurso: cada requisito com a sua página, as suas lacunas, as perguntas a fazer à entidade contratante, uma recomendação.
+#98158dca
+Tender Desk: apoio à proposta
+#5e82e7ae
+Secções de ecologia, monitorização e comunidades a partir das suas provas, e uma verificação completa antes de submeter. Um concorrente por concurso.
+#d529b41c
+desde 1800 €, preço fixo, sem comissão de sucesso
+#01f9c98b
+Pagamento em três partes: 40% na assinatura, 40% na entrega intermédia, 20% na aprovação final. Os orçamentos são em euros; para a África do Sul posso orçamentar em rands. As visitas ao terreno são cobradas ao custo. Organizações comunitárias: pergunte-me por uma tarifa reduzida.
+#9bff47bb
+<1>Marcar uma chamada de enquadramento</1>
+#1806a777
+Sou ecóloga funcional. De 1997 a 2002, no Departamento de Minerais e Energia da África do Sul, supervisionei a vertente ambiental da mina de cobre de Palabora e de minas do complexo de platina do Bushveld, incluindo a recuperação da terra depois da mineração e os concursos para reabilitar minas abandonadas. Li planos do lado do regulador.
+#78cf0a22
+Desde então trabalhei como engenheira de investigação em bases de dados e desenvolvimento web, e em 2025 fui mentora de empreendedores na Nigéria e na Jamaica como especialista em dados de satélite no programa Innovate with EU Space Data.
+#f58a099a
+Veja também: <1>Ground Truth, o jogo</1>; uma <2>sessão Ground Truth</2>, em que a sua equipa joga em conjunto e discute as escolhas comigo; <3>cadeias de valor justas</3>; e as <4>outras formas de trabalhar comigo</4>.
+#ee4cd02f
+Onde posso trabalhar
+#a6845fcf
+A África do Sul tem cerca de 2000 minas, pedreiras e unidades de processamento em atividade, listadas no diretório do Departamento de Recursos Minerais e Petrolíferos. O complexo do Bushveld é o que conheço melhor: de 1997 a 2002 supervisionei lá minas de platina, do lado do regulador. Posso trabalhar em qualquer destes locais online, a partir de dados de satélite públicos, e visitá-los para as verificações no terreno.
+#e00c0bbf
+Minas, pedreiras e unidades em atividade por distrito judicial (2059 no total). Cada círculo está na sede do distrito, não sobre as minas, e o mapa mostra onde estão as minas, não quem são os meus clientes. Dados: Department of Mineral and Petroleum Resources, diretório D1 de minas em atividade (dados de 2024, publicados em 2026); localização dos distritos © contribuidores do OpenStreetMap, ODbL; fronteiras: Natural Earth. Mapa da autora.
+#5c02c731
+Como verifico
+#525f61b6
+Onde
+#85a522d6
+Planos de Gestão Ambiental com GeoAI para minas e pedreiras: uma situação de referência antes de a terra mudar, um registo anual de hectares perturbados e reabilitados, uma vigilância mensal da área do local, verificados no terreno. Ofertas e preços, por Linda Angulo Lopez, ecóloga funcional.
+#fc382165
+Mapa da África do Sul com círculos para as minas, pedreiras e unidades em atividade em cada distrito judicial, coloridos pelo principal produto: platina, crómio e vanádio no complexo do Bushveld a norte de Pretória, carvão à volta de Emalahleni, diamantes à volta de Kimberley e no noroeste, e areia, pedra e argila por todo o país; estão assinalados os onze escritórios regionais do Departamento
+; game/index.html
+#9bfd5058
+Ground Truth: um jogo de recuperação · Recuperar a terra depois da mineração
+#50fa642c
+Ground Truth
+#4efc2345
+Uma mina fechou. Como curaria a natureza esta terra, e quem decide?
+#d0ba77fa
+Tem doze estações para recuperar uma paisagem depois da mineração. As suas ferramentas são estratégias que os seres vivos já usam: gramíneas pioneiras, redes de fungos, zonas húmidas, aves que transportam sementes. A sua regra é <1>Ubuntu</1>: nada sobre a terra sem as pessoas que nela vivem.
+#27644e29
+E uma segunda pergunta: quando o minério sai do chão, como podem as pessoas que vivem com a mina e as pessoas que usam o metal, perto ou longe, sair ambas a ganhar?
+#d65a8235
+Comece na África do Sul, à beira de um parque nacional, e depois leve o que aprendeu por África e pelo mundo.
+#a8cd9b45
+<1>Veja primeiro o vídeo de 10 minutos</1>, ou escolha uma paisagem abaixo.
+#c799df1d
+Alguém perguntou às aldeias? Uma escolha no jogo, e depois a mesma regra num concurso de exemplo, que é inventado. Termina com a minha oferta e os meus preços. Narração na voz de Linda, gerada em parte com IA. Foto: South African Tourism, CC BY 2.0.
+#85bfd605
+<1>Ver ou partilhar no YouTube</1>
+#2737e40c
+Escolha uma paisagem
+#10d86d0b
+Os lugares inspiram os mapas. Mapas, números e acontecimentos são ilustrativos, para aprender: não são dados sobre estes lugares.
+#4ec00394
+Como jogar
+#fda431a3
+<1>O seu objetivo.</1> Em doze estações, cure a terra com as pessoas que nela vivem. No fim, a terra está curada se a <2>saúde da terra</2> for pelo menos 55 e a <3>água limpa</3> pelo menos 40. Atinja também 60 de <4>confiança da comunidade</4> e curaram-na juntos. Some 50 de <5>riqueza local</5> para o melhor final.
+#3511c277
+<1>Escolha uma estratégia</1> à direita. Os quadrados onde pode ser colocada ficam contornados a dourado.
+#4da15cd1
+<1>Clique num quadrado.</1> Cada estratégia custa 1 ou 2 ações. Tem 3 ações por estação, 4 quando o conhecimento partilhado chega a 60.
+#859e2ef0
+<1>Termine a estação</1> quando tiver usado as suas ações. A natureza continua então a trabalhar sozinha, e pode acontecer algo que lhe pede uma escolha.
+#9f1466d6
+📄 O seu relatório: depois da estação 12, clique em <1>End the game and see my report</1>. Pode também clicar em <2>My report</2> a qualquer momento para ver como está a correr. O relatório mostra a terra antes e depois, e pode guardá-lo em PDF.
+#e3950d2f
+Ouvir primeiro
+#54f4ac56
+Faça uma reunião numa aldeia (<1>Listen first</1>) antes de alterar a terra. O consentimento dura esta estação e as duas seguintes. Com consentimento, cada mudança na terra aumenta a confiança; sem ele, cada mudança custa 5 de confiança. Se nenhuma aldeia for ouvida durante mais de três estações, a confiança desce em cada estação.
+#4211404c
+Curar a terra, passo a passo
+#fc2a2f62
+Rejeitados ou solo nu → <1>Pioneer grasses</1> → solo estabilizado → <2>Nurse plants</2> → mato jovem → bushveld, que cresce sozinho. Uma <3>Fungal network</3> faz crescer um quadrado e os seus vizinhos. Os <4>Perches for birds</4> semeiam o solo nu à volta durante três estações. O <5>Local knowledge</5> (a partir de 30 de conhecimento partilhado) faz um quadrado avançar dois passos de uma vez.
+#32908c2b
+Manter a água limpa
+#bd1b1f34
+Em cada estação, os rejeitados junto ao rio sujam a água e cada zona húmida limpa-a. Transforme uma cava ou um quadrado de rio num <1>Wetland filter</1>. Uma unidade de processamento junto ao rio precisa de uma zona húmida perto.
+#4f8a902f
+Manter o valor em casa
+#3eee16c1
+A riqueza local desce um pouco em cada estação. <1>Export raw ore</1> traz dinheiro rápido uma vez, e custa alguma confiança. <2>Build local processing</2> junto a uma aldeia rende em cada estação. Depois uma <3>Community share</3> cria confiança, e <4>Trade across Africa</4> (uma vez por estação) acrescenta riqueza e conhecimento.
+#05449b3e
+<1>Saúde da terra</1><2></2>
+#4443dea1
+<1>Água limpa</1><2></2>
+#c2ff6480
+<1>Confiança da comunidade</1><2></2>
+#8922fdeb
+<1>Conhecimento partilhado</1><2></2>
+#6bceb12e
+<1>Riqueza local</1><2></2>
+#6d75438f
+Terminar a estação
+#e412ed6d
+📄 O meu relatório
+#aa176ba9
+Mudar de paisagem
+#4ae8a35a
+O que aconteceu <1>(mais recente primeiro)</1>
+#a4e8b7cb
+Ground Truth faz parte de <1>Recuperar a terra depois da mineração</1>, um projeto pessoal de Linda Angulo Lopez. Gratuito. Corre no seu navegador; só a sua melhor pontuação é guardada, no seu próprio dispositivo.
+#c7bbad3a
+Escolha uma estratégia e depois um quadrado no mapa. Quando tiver usado as suas ações, termine a estação.
+#9bc4be47
+Um jogo de estratégia gratuito: recupere a terra depois da mineração com as estratégias da natureza e com as pessoas que lá vivem. Comece na África do Sul e depois jogue por África e pelo mundo.
+#188ef05c
+Mapa da paisagem
+#f853e214
+Os seus recursos e ações
+; ground-truth-session/index.html
+#4adc35c9
+Uma sessão Ground Truth
+#59afb228
+Doze estações para recuperar uma mina fechada. O que decidiria a sua equipa?
+#bc4b1b46
+Para professores, responsáveis de formação e organizadores de conferências. O seu grupo joga <1>Ground Truth</1> em conjunto: uma mina fechou à beira de um parque nacional, e os jogadores decidem como recuperar a terra, com quem, e se o minério sai em bruto ou é processado localmente. Depois falamos sobre as escolhas. As pessoas lembram-se de uma decisão que tiveram de tomar elas próprias.
+#87c6624a
+<1>Marcar uma sessão</1> <2>Outras ofertas</2> <3>Ver os preços</3>
+#36c66929
+Sessões para 5 a 10 pessoas, online ou presenciais, em inglês ou francês.
+#0d2f22e4
+Uma mina fecha à beira de um parque nacional na África do Sul. Como curaria a natureza a terra, e como podem as pessoas que lá vivem e as pessoas que usam o metal ganhar ambas? Narração na voz de Linda, gerada em parte com IA. Foto: zebras no Parque Nacional de Pilanesberg, South African Tourism, CC BY 2.0. Mapas da autora; dados de Natural Earth.
+#d34fec1e
+Recebe uma sessão que cobre ecologia, consentimento e cadeias de valor de uma só vez, e uma linguagem comum no grupo para o que vem a seguir.
+#87ab3195
+2,5 horas
+#8ef3402a
+Jogo e debate
+#ce7d3155
+As equipas jogam, guardam o seu relatório de fim de jogo em PDF, e depois comparamos as escolhas e o que custaram à terra, às pessoas e ao orçamento.
+#4ddc4159
+Palestra, jogo e debate
+#e46c06f3
+Uma palestra curta sobre como a natureza cura uma mina, depois o jogo e um debate mais longo. Adequado a um curso ou a um dia de formação.
+#8019f32d
+No seu evento
+#1b9bc3ff
+Oficina em conferência
+#d29305fd
+A mesma sessão num horário de oficina. Para mais de 10 pessoas, conduzo duas sessões.
+#ef85f261
+2,5 horas, 5 a 10 pessoas.
+#25bb2b8e
+Grupos maiores
+#d5d5ad57
+Duas sessões.
+#8e06ee91
+Sob orçamento
+#bc831b7d
+Escolas e grupos de estudantes em África: pergunte-me, a sessão pode ser gratuita.
+#d8901a58
+<1>Marcar uma sessão</1>
+#310c57cf
+Jogar: Ground Truth
+#446ef0d6
+Um jogo de estratégia gratuito. Uma mina fechou à beira de um parque nacional na África do Sul. Tem doze estações para recuperar a terra com as estratégias da natureza, com as pessoas que lá vivem, e para decidir se o minério sai em bruto ou é processado localmente. Depois jogue no Copperbelt, no Sahel e numa pedreira em qualquer parte do mundo.
+#203f39bc
+<1>Jogar o jogo</1>
+#2360dc53
+Começar pequeno: uma sessão
+#ec14ed3c
+Experimente uma sessão com a sua turma ou equipa, e depois decida se quer marcar mais.
+#5c0da935
+<1>Duas medidas:</1> pelo menos 80% dos jogadores dizem que o debate mudou a forma como veem o encerramento de minas (um formulário de três perguntas no fim); voltaria a marcá-la ou recomendá-la-ia.
+#f45b5cf8
+Ground Truth é um jogo, não um modelo de uma mina real: simplifica de propósito para que as escolhas fiquem visíveis.
+#9c7b5430
+O jogo em si é gratuito online. Paga a sessão facilitada e o debate.
+#fbf9dc99
+Criei Ground Truth a partir do meu próprio trabalho: de 1997 a 2002 supervisionei a recuperação da terra depois da mineração em minas sul-africanas, e a minha investigação é em ecologia funcional. De 2011 a 2020 ensinei inglês de negócios a adultos, por isso sei conduzir uma sala.
+#c310d053
+<1>Jogue o jogo</1> antes de marcar.
+#2e67d479
+A sua equipa joga Ground Truth em conjunto e depois discutimos as escolhas: recuperar a terra com a natureza, com consentimento, e cadeias de valor justas. Para turmas, equipas e conferências, por Linda Angulo Lopez.
+#0b49e70b
+Tabuleiro do jogo Ground Truth: uma mina de cobre fechada ao lado de um parque nacional, com medidores de terra, água, confiança, conhecimento e riqueza
+; restoration/index.html
+#b2551010
+Recuperar a terra depois da mineração, com as comunidades
+#e4707370
+Quando o empreiteiro se for embora, quem vai cuidar da terra?
+#44aaec3c
+Para fundos de conservação, grupos comunitários e empresas mineiras com compromissos de reabilitação e para com as comunidades. Conduzo o planeamento da recuperação com as pessoas que vivem na terra: as estratégias da natureza para solos degradados, combinadas com o que as pessoas já sabem sobre eles, para que o plano seja um que a comunidade mantém.
+#1d6823e8
+Quando o empreiteiro se for embora, quem vai cuidar da terra? As estratégias da natureza para solos degradados, e um plano de recuperação que pertence à comunidade. Narração na voz de Linda, gerada em parte com IA. Foto: zebras no Parque Nacional de Pilanesberg, South African Tourism, CC BY 2.0. Mapa e tabuleiro do jogo da autora.
+#f2c75cf9
+Recebe um plano que as pessoas vão executar, não um relatório numa prateleira: que áreas recuperar primeiro, com que plantas e métodos, e quem cuida de cada uma.
+#9dbbd6c3
+Um dia no local
+#3e09328d
+Oficina de recuperação
+#85dd78d2
+Um mapa da terra desenhado em conjunto: solos, água, plantas, usos passados da terra e o que as pessoas sabem sobre cada um. Terminamos com os três lugares por onde começar.
+#44ae2e61
+Três dias
+#b6fa6518
+Co-conceção da recuperação
+#37344588
+Da oficina a um plano de recuperação curto, escrito com o grupo comunitário e aprovado por ele: áreas, espécies, métodos, quem cuida de quê, e quando.
+#713e4622
+Depois do plano
+#f06522ab
+Acompanhamento individual
+#70b9b723
+Sessões com o responsável do projeto para passar do plano ao trabalho no terreno.
+#8697c956
+Começar pequeno: uma comunidade, um local
+#dc87d9e4
+Começamos com dois dias de oficina e um pacote de acompanhamento, e depois decidimos em conjunto se vamos mais longe.
+#cf3a502c
+<1>Três medidas acordadas no primeiro dia:</1> o grupo comunitário aprova o plano; o plano indica quem cuida de cada área; pelo menos uma ação começou no prazo de três meses.
+#5a0641de
+<1>Acordado por escrito antes de começarmos:</1> o grupo comunitário é dono dos mapas e do plano, mesmo quando é uma empresa a pagar.
+#9eb0bf82
+Não substituo o conhecimento local: as pessoas que vivem na terra conhecem-na melhor do que eu, e o plano é delas.
+#12c71089
+Não sou topógrafa, e os mapas que desenhamos em conjunto não são títulos de propriedade.
+#05385edc
+A recuperação leva anos. Posso ajudar a começá-la bem; não posso prometer como será a terra daqui a dez anos.
+#052a1b81
+Um dia no local, para 5 a 10 pessoas, o mapa e um breve relatório.
+#0da25838
+1000 € por dia
+#aa23100a
+Três dias, o plano aprovado incluído.
+#56349535
+3 ou 5 sessões de 45 minutos com o responsável do projeto.
+#9750b9c1
+150 € ou 240 €
+#18bf78dd
+Deslocações e custos de terreno ao custo. Grupos liderados pela comunidade: pergunte-me por uma tarifa reduzida.
+#7176abfb
+De 1997 a 2002, no Departamento de Minerais e Energia da África do Sul, supervisionei a recuperação da terra depois da mineração na mina de cobre de Palabora e no complexo de platina do Bushveld. Vi planos que funcionavam no papel e falhavam na terra, porque ninguém ali perto os sentia como seus.
+#58acf723
+A minha investigação é em ecologia funcional: como as plantas pioneiras seguram e constroem o solo, como muitas espécies a fazer o mesmo trabalho tornam a terra resiliente, e como a água fica na terra.
+#60bb9011
+Planeamento da recuperação com as pessoas que vivem na terra: as estratégias da natureza para solos degradados e o conhecimento local, num plano que pertence à comunidade. Ofertas e preços, por Linda Angulo Lopez, ecóloga funcional.
+; summer-camp/index.html
+#1b1a962a
+Como recupera a terra depois de escavada?
+#058ea53c
+Um pequeno campo de verão presencial na floresta de Fontainebleau, onde existem antigas pedreiras de arenito: dias ao ar livre a aprender a ler como a terra recupera depois de escavada, e oficinas que o aplicam aos seus próprios locais e projetos.
+#cd154626
+O campo de verão é pago. As datas, o programa e o preço serão enviados primeiro à lista de inscritos.
+#682ea7c5
+<1>Saber primeiro do campo de verão</1>
+#9e9ad466
+A inscrição é gratuita. Leia como uso os seus dados na <1>nota de privacidade</1>.
+#16840302
+<1>Palestras gratuitas, primavera de 2027</1>, ou <2>outras formas de trabalhar comigo</2>.
+#50709060
+Um pequeno campo de verão presencial na floresta de Fontainebleau sobre como a terra recupera depois da exploração de pedreiras, por Linda Angulo Lopez, ecóloga funcional.
+; talks/index.html
+#146b2db9
+Como se cura a terra depois da mineração, e quem decide?
+#93c2bc54
+Três palestras curtas, em inglês, gravadas e online. Inscreva-se e aviso-o quando cada uma sair.
+#e4cca76d
+As três palestras
+#1cd25105
+Ler o solo vivo. Mapa da autora.
+#c9a99ca1
+Quem lê o terreno primeiro? Mapa da autora.
+#b0b66cbf
+Palestra 1
+#7382c065
+Como a natureza cura uma mina
+#67e24b13
+O que a ecologia funcional ensina sobre a recuperação de terras perturbadas: plantas pioneiras que seguram e constroem o solo, muitas espécies a fazer o mesmo trabalho, e água que fica na terra.
+#36d5d2a8
+Palestra 2
+#c805c708
+Quem decide como a terra se cura?
+#83ea4608
+Uma recuperação que pertence às pessoas que vivem na terra: consentimento, conhecimento local, e quem lê o terreno.
+#3dd5f7cd
+Palestra 3
+#30e3c4e0
+Cadeias de valor justas
+#275e8f19
+De Palabora ao Copperbelt: como as regiões mineiras e as empresas e países que compram os seus metais podem ganhar ambos.
+#e2eef74b
+<1>Uma sessão Ground Truth</1> para o seu grupo, ou <2>outras formas de trabalhar comigo</2>.
+#3b110796
+Abril de 2027
+#71ed189f
+Maio de 2027
+#28c39071
+Junho de 2027
+#6f1e5a19
+Três palestras online gratuitas sobre a recuperação da terra depois da mineração, por Linda Angulo Lopez, ecóloga funcional.
+#afffdfd6
+Mapa: ler o solo vivo
+#5b33b415
+Mapa: quem lê o terreno
+; value-chains/index.html
+#2bacebb2
+Um metal sai da mina. Onde se cria o seu valor, e quem o guarda?
+#37a93aa1
+Para organizações que trabalham com regiões mineiras, e para empresas que compram metais. Mapeio onde se cria o valor de um metal, da mina ao produto final, e onde uma região poderia guardar mais desse valor, para que a região e os compradores ganhem ambos e o abastecimento seja mais seguro.
+#2c2eae55
+Um metal sai da mina. Onde se cria o seu valor, e quem o guarda? De Palabora ao Copperbelt. Narração na voz de Linda, gerada em parte com IA. Mapas da autora; dados de Natural Earth. Foto: zebras no Parque Nacional de Pilanesberg, South African Tourism, CC BY 2.0.
+#2a67b512
+Recebe opções sobre as quais pode agir: onde o processamento local, as competências ou as parcerias poderiam manter mais valor na região, e que compromissos os compradores poderiam assumir.
+#67610211
+Para o seu grupo
+#c7fcd3a1
+Sessão ou palestra
+#1bb8e78d
+De Palabora ao Copperbelt: como uma região mineira e os compradores dos seus metais podem ganhar ambos. Com tempo para as suas perguntas.
+#cb12ee82
+Uma região, um metal
+#b2d07372
+Relatório regional
+#572ab814
+Um mapa da cadeia de valor da mina ao produto, para onde vai hoje o valor, e cinco opções para a região e os seus compradores. Escrito com um investigador da região.
+#a1db7f9c
+Os dois lados à mesma mesa
+#67b4b15b
+Um dia que junta pessoas da região e compradores à volta do mapa, para acordar um primeiro passo.
+#a70f0149
+Cadeias de valor justas: as regiões mineiras e os compradores ganham ambos. Mapa 13 de <1>Descolonizar a tecnologia</1>, uma história em treze mapas. Mapa da autora; dados de Natural Earth.
+#58f8d7b7
+Começar pequeno: uma região, um metal, oito semanas
+#37ea9073
+Começamos com um relatório, e depois decidimos em conjunto se vamos mais longe.
+#61583074
+<1>Três medidas acordadas no primeiro dia:</1> entregue a tempo; revisto por alguém da região; usado por si numa reunião ou proposta.
+#5b72ac04
+<1>Acordado antes de começarmos:</1> as conclusões são independentes, e é publicado um resumo público.
+#abcd1202
+Não sou economista. Cada relatório é escrito com um economista do comércio ou um investigador da região.
+#40cd5c7e
+Uso dados abertos de comércio e produção, e digo onde faltam ou são fracos.
+#a9228daf
+Um relatório não muda uma política por si só: dá às pessoas à volta da mesa a mesma imagem.
+#e649de77
+Até 4 horas, para 5 a 10 pessoas.
+#9d8d0bb9
+120 € por hora
+#44141f23
+Uma região e um metal: o mapa, a análise e cinco opções.
+#5653ada1
+desde 3000 €
+#7864cdd2
+Um dia com o mapa e os dois lados à mesa.
+#44650520
+Deslocações ao custo. Organizações comunitárias: pergunte-me por uma tarifa reduzida.
+#5156fabc
+De 1997 a 2002 estive do lado do regulador da mina de cobre de Palabora e de minas do complexo de platina do Bushveld. Depois, no INSEAD, entrevistei empresas sobre responsabilidade social para o projeto europeu RESPONSE.
+#6ae7b97b
+As cadeias de valor justas são o mapa 13 de <1>Descolonizar a tecnologia</1>, uma história em treze mapas.
+#f1671e1f
+Como as regiões mineiras e as empresas e países que compram os seus metais podem ganhar ambos: palestras, relatórios regionais e oficinas por Linda Angulo Lopez.
+#fba1af08
+Mapa das cadeias de valor justas entre as regiões mineiras e os países que compram os seus metais
