@@ -47,7 +47,11 @@ const say = t => { $("#msg").textContent = t ? tr(t) : ""; };
 const download = (name, text, type) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); };
 const evPick = (o, k, i) => D.evidence.length ? `<details data-key="${k}${i}"><summary>Link evidence (${o.evidence.length})</summary>${D.evidence.map(e => `<label><input type="checkbox" data-link="${k}" data-i="${i}" value="${e.id}" ${o.evidence.includes(e.id) ? "checked" : ""}> <span translate="no">${esc(e.name)}</span></label>`).join("")}</details>` : `<p class="small mut">Add your documents in step 4 to link them here.</p>`;
 
-const langPick = f => `<select data-f="${f}" data-lang>${["", ...new Set([...TD.LANGUAGES, D[f]].filter(Boolean))].map(l => `<option value="${esc(l)}" ${l ? 'translate="no"' : ""} ${l === D[f] ? "selected" : ""}>${esc(l || "Choose…")}</option>`).join("")}<option value="__other">Another language…</option></select>`;
+/* The six languages the rules read come first, each named in its own script */
+const READS = [["English", "English"], ["French", "Français"], ["Portuguese", "Português"], ["Arabic", "العربية"], ["Swahili", "Kiswahili"], ["Amharic", "አማርኛ"]];
+const langOpt = (f, l, n) => `<option value="${esc(l)}" translate="no" ${l === D[f] ? "selected" : ""}>${esc(n && n !== l ? `${n} (${l})` : l)}</option>`;
+const langPick = f => { const top = READS.map(r => r[0]), rest = [...new Set([...TD.LANGUAGES, D[f]].filter(l => l && !top.includes(l)))];
+  return `<select data-f="${f}" data-lang><option value="" ${D[f] ? "" : "selected"}>Choose…</option>${READS.map(([l, n]) => langOpt(f, l, n)).join("")}<option disabled>──────────</option>${rest.map(l => langOpt(f, l)).join("")}<option value="__other">Another language…</option></select>`; };
 /* Invented tenders. The first five follow the measures of the game Ground Truth, which links here with ?example=land and so on */
 const EXAMPLES = [
   { id: "land", name: "Land health", file: "examples/land.pdf", actions: ["Pioneer grasses", "Nurse plants", "Fungal network", "Perches for birds", "Local knowledge"], title: "closed Motswedira copper mine", buyer: "Motswedira Land Recovery Trust", closing: "2027-04-30", country: "ZA" },

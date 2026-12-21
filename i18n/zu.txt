@@ -57,7 +57,7 @@ Izinkulumo ezintathu ezimfushane, ngesiNgisi, eziqoshiwe ezitholakala ku-inthane
 #7d837361
 <1>Bona izinkulumo</1>
 #9b89bdeb
-Ikamu yasehlobo laseYurophu, eFontainebleau, 2027
+Ikamu yasehlobo, eFontainebleau, ihlobo lika-2027
 #1a6d3c14
 Ikamu encane ekhokhelwayo, ubuso nobuso, ehlathini laseFontainebleau, mayelana nendlela umhlaba olulama ngayo ngemva kokumbiwa.
 #732c60ce

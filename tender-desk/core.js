@@ -91,7 +91,7 @@
     return tenderLang(pages);
   }
   /* Headings of the submission; other languages are typed by the user */
-  const HEADINGS = { english: ["Ecology", "Monitoring", "Communities", "Supporting documents"], french: ["Écologie", "Suivi", "Communautés", "Pièces justificatives"], swahili: ["Ikolojia", "Ufuatiliaji", "Jamii", "Nyaraka za uthibitisho"], isizulu: ["Imvelo", "Ukuqapha", "Imiphakathi", "Imibhalo yobufakazi"], portuguese: ["Ecologia", "Monitorização", "Comunidades", "Documentos comprovativos"] };
+  const HEADINGS = { english: ["Ecology", "Monitoring", "Communities", "Supporting documents"], french: ["Écologie", "Suivi", "Communautés", "Pièces justificatives"], swahili: ["Ikolojia", "Ufuatiliaji", "Jamii", "Nyaraka za uthibitisho"], isizulu: ["Imvelo", "Ukuqapha", "Imiphakathi", "Imibhalo yobufakazi"], portuguese: ["Ecologia", "Monitorização", "Comunidades", "Documentos comprovativos"], arabic: ["البيئة", "الرصد", "المجتمعات", "المستندات الداعمة"], amharic: ["ሥነ-ምህዳር", "ክትትል", "ማኅበረሰቦች", "ደጋፊ ሰነዶች"] };
   const digits = s => (norm(s).replace(/[\u0660-\u0669\u06f0-\u06f9]/g, c => c.charCodeAt(0) & 15).replace(/(\d)[.,\s\u066b\u066c](?=\d)/g, "$1").match(/\d+/g) || []).sort().join(" ");
   const sameNumbers = (a, b) => digits(a) === digits(b);
   /* Takes back [{"n": 1, "translation": "..."}]; a translation always starts unchecked */
