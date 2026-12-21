@@ -89,10 +89,10 @@ The form is hosted by Esri ArcGIS Survey123. Read how I use your details in the 
 A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.
 #36b2e77b
 <1>Privacy note</1>
-#f32d5a3b
-Support
 #4222c8ca
 EMPs
+#f32d5a3b
+Support
 #e3e82846
 Game
 #8692fa9f
