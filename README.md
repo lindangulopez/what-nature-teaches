@@ -32,7 +32,7 @@ The game's texts are in `game/text.js`, the app's in `tender-desk/text.js`. The 
 
 Volunteers who speak a language fluently can check it now; when sponsorship comes in, a separate call for paid checks will go on the [support page](https://lindangulopez.github.io/what-nature-teaches/support/#validators). Contributions are credited by name if you wish, and are shared under the same terms as the rest of the site (see Licence and metadata).
 
-**How to contribute** (the full steps, for first-time contributors too, are in [CONTRIBUTING.md](CONTRIBUTING.md))
+**How to contribute** (the full steps, for first-time contributors too, are in [CONTRIBUTING.md](CONTRIBUTING.md); everyone follows the [Code of Conduct](CODE_OF_CONDUCT.md))
 
 1. Fork this repository on GitHub (the "Fork" button at the top right), then edit the files in your fork, on GitHub or on your computer.
 2. Change only the texts in your language (below). Keep everything inside `<1>…</1>` tags, numbers and names as they are.

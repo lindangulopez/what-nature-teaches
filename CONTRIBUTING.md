@@ -2,7 +2,7 @@
 
 Thank you for helping. This is a small, open site on restoring land after mining, with a free strategy game, [Ground Truth](https://lindangulopez.github.io/what-nature-teaches/game/), and a free bid app, [Tender Desk](https://lindangulopez.github.io/what-nature-teaches/tender-desk/). It is plain HTML, CSS and JavaScript: no framework and nothing to install to read or edit it.
 
-The rule of the game is Ubuntu: nothing about the land without the people who live on it. The same goes for this project. Be kind, assume good faith, and say so when you do not know.
+The rule of the game is Ubuntu: nothing about the land without the people who live on it. The same goes for this project. Be kind, assume good faith, and say so when you do not know. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md) (Contributor Covenant 2.1).
 
 ## Ways to help
 
