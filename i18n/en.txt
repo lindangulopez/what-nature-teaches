@@ -916,6 +916,8 @@ Johannesburg <1>en · zu</1>
 Maputo <1>pt</1>
 #6f554678
 Nairobi <1>sw · en</1>
+#ab65c37e
+<1>Already in:</1> I join the English and French hubs remotely, from France: Dakar, Accra, Rabat, Cairo, Lusaka, Johannesburg and Nairobi. I check those languages and run sessions online until local people join.
 #4353deea
 <1>What comes back:</1> language corrections, local tender examples, and stories shared with consent.
 #31cbc665
