@@ -8,7 +8,7 @@
     for (const [k, v] of Object.entries(DICT[lang] || {})) /\{\d\}|~/.test(k)
       ? patterns.push([new RegExp("^" + k.replace(/[.*+?^$()|[\]\\]/g, "\\$&").replace(/~/g, "s?").replace(/\{\d\}/g, "(.+?)") + "$"), v]) : exact.set(k, v);
     patterns.sort((a, b) => b[0].source.length - a[0].source.length);
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang; document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   }
   function tr(s) {
     if (lang === "en") return s;
@@ -23,5 +23,5 @@
     const w = document.createTreeWalker(el, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeType === 1 ? (/^(TEXTAREA|SCRIPT|STYLE)$/.test(n.tagName) || n.getAttribute("translate") === "no" ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP) : NodeFilter.FILTER_ACCEPT });
     while (w.nextNode()) { const n = w.currentNode, en = orig.get(n) ?? n.nodeValue; if (!en.trim()) continue; orig.set(n, en); n.nodeValue = en.match(/^\s*/)[0] + norm(tr(en)) + en.match(/\s*$/)[0]; }
   }
-  root.I18N = { tr, page, miss, KEY, get lang() { return lang; }, set, names: { en: "English", fr: "Français", pt: "Português", sw: "Kiswahili", zu: "isiZulu" }, of: name => ({ english: "en", french: "fr", portuguese: "pt", swahili: "sw", kiswahili: "sw", isizulu: "zu", zulu: "zu" })[String(name).trim().toLowerCase()] };
+  root.I18N = { tr, page, miss, KEY, get lang() { return lang; }, set, names: { en: "English", fr: "Français", pt: "Português", sw: "Kiswahili", zu: "isiZulu", ar: "العربية", am: "አማርኛ" }, of: name => ({ english: "en", french: "fr", portuguese: "pt", swahili: "sw", kiswahili: "sw", isizulu: "zu", zulu: "zu", arabic: "ar", "العربية": "ar", amharic: "am", "አማርኛ": "am" })[String(name).trim().toLowerCase()] };
 })(window);
