@@ -7,6 +7,7 @@ Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Swahili a
 - `index.html`: short home page: the offers (links to their pages), a fees table (one-to-one fees and the main fees of each offer), a Special offers card (talks, summer camp), sign-up
 - `talks/`, `fr/conferences/`: the three free talks, with two maps
 - `summer-camp/`, `fr/stage-ete/`: the Fontainebleau summer camp, summer 2027
+- `support/`, `fr/soutenir/`: call for sponsors and grant partners (free talks, the Swahili and isiZulu check, community sessions); English and French only for now, not yet in `i18n/build.py`
 - `about/`, `fr/a-propos/`: intro and place cards from the personal knowledge base home page (photos credited on the page), the full biography, links back to https://lindangulopez.github.io/personal_knowledge_base/
 - `privacy.html`: privacy note for the sign-up form
 - `style.css`: styles (light and dark)
