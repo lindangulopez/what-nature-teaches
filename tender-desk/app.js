@@ -80,7 +80,7 @@ const EXAMPLES = [
 /* Every example also exists in French, Portuguese, Swahili, isiZulu, Arabic and Amharic (examples/land.fr.pdf, example-tender.fr.pdf
    and so on): the menu language picks one; t holds the title and buyer in each. A link with ?example=land&tender=ar opens the tender in that language, whatever the menus. */
 const EX_WORDS = { en: ["Example", "invented"], fr: ["Exemple", "fictif"], pt: ["Exemplo", "fictício"], sw: ["Mfano", "wa kubuni"], ar: ["مثال", "خيالي"], am: ["ምሳሌ", "ምናባዊ"], zu: ["Isibonelo", "eqanjiwe"] };
-const exLang = (x, want) => x.t && x.t[want] ? want : x.t && x.t[I18N.lang] ? I18N.lang : "en";
+const exLang = (x, want) => want === "en" ? "en" : x.t && x.t[want] ? want : x.t && x.t[I18N.lang] ? I18N.lang : "en";
 const exFile = (x, want) => exLang(x, want) === "en" ? x.file : x.file.replace(/\.pdf$/, `.${exLang(x, want)}.pdf`);
 /* An example's title and buyer, as the app wrote them, in menu language l (English when the example has none in it) */
 const exLabel = (x, l) => { const n = x.t || {}; l = l === "en" || n[l] ? l : "en"; const [ex, inv] = EX_WORDS[l], [title, buyer] = l === "en" ? [x.title, x.buyer] : n[l]; return [`${ex}${{ fr: " :", am: "፦" }[l] || ":"} ${title} (${inv})`, `${buyer} (${inv})`]; };

@@ -1008,3 +1008,6 @@ Amagatsha angu-5 esizinda ngasinye
 
 #910b4e9c
 <1><2>Imodi yezibophezelo:</2> bhala uhlu lwalokho okuthenjiswa wuhlelo lokuphathwa kwemvelo</1>
+
+#c73068fc
+Noma vula ithenda yendawo yonke yemayini:

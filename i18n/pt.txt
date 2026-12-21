@@ -1025,3 +1025,5 @@ Os 5 raios de cada polo
 
 #910b4e9c
 <1><2>Modo de compromissos:</2> liste o que promete um plano de gestão ambiental</1>
+#c73068fc
+Ou abra um concurso para um local mineiro inteiro:
