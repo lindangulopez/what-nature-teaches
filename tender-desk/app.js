@@ -90,7 +90,7 @@ const keep = () => `<div class="row"><button data-a="savefile">Save to a file</b
 const kinds = () => Object.keys(KINDS).map(k => [k, D.commits.filter(c => c.kind === k)]).filter(([, l]) => l.length);
 /* Commitments mode: the views of a management plan review */
 /* The example plan, from step 1 of plan mode or the home page (?example=plan), in the language of the menus when it exists in it */
-const PLAN_EX = { en: ["examples/plan.pdf", "Example: closed Motswedira copper mine, management plan (invented)"], fr: ["examples/plan.fr.pdf", "Exemple : mine de cuivre fermée de Motswedira, plan de gestion (fictif)"], pt: ["examples/plan.pt.pdf", "Exemplo: mina de cobre encerrada de Motswedira, plano de gestão (fictício)"] };
+const PLAN_EX = { en: ["examples/plan.pdf", "Example: closed Motswedira copper mine, management plan (invented)"], fr: ["examples/plan.fr.pdf", "Exemple : mine de cuivre fermée de Motswedira, plan de gestion (fictif)"], pt: ["examples/plan.pt.pdf", "Exemplo: mina de cobre encerrada de Motswedira, plano de gestão (fictício)"], sw: ["examples/plan.sw.pdf", "Mfano: mgodi wa shaba uliofungwa wa Motswedira, mpango wa usimamizi (wa kubuni)"], zu: ["examples/plan.zu.pdf", "Isibonelo: imayini yethusi evaliwe yaseMotswedira, uhlelo lokuphatha (oluqanjiwe)"] };
 const planLang = () => PLAN_EX[I18N.lang] ? I18N.lang : "en";
 async function openPlanExample() {
   let pdf; try { const l = planLang(), r = await fetch(PLAN_EX[l][0]); if (!r.ok) throw 0; pdf = await r.blob(); } catch { say("The example could not be loaded. Download the PDF and choose it yourself."); return; }
@@ -100,9 +100,9 @@ async function openPlanExample() {
 const PLAN_VIEWS = [
   () => { const L = D.pages.length, start = L ? TD.programmeStart(D.pages) : 0; return `<h2>1. The plan</h2>${kindPick()}<div class="box">
     <label>Management plan (PDF with text, not a scan)<input type="file" id="pdf" accept="application/pdf"></label>
-    <p>${L ? `<strong>${L} pages read, ${D.commits.length} possible commitments found on pages ${D.from} to ${D.to}.</strong>` : `Choose the PDF. The app reads it here, on your device. <span>Plans in English, French or Portuguese, of up to ${LIMIT.plan} pages.</span>`}</p>
+    <p>${L ? `<strong>${L} pages read, ${D.commits.length} possible commitments found on pages ${D.from} to ${D.to}.</strong>` : `Choose the PDF. The app reads it here, on your device. <span>Plans in English, French, Portuguese, Swahili or isiZulu, of up to ${LIMIT.plan} pages.</span>`}</p>
     ${L ? `<div class="grid"><label>From page<input type="number" data-range="from" min="1" max="${L}" value="${D.from}"></label><label>To page<input type="number" data-range="to" min="1" max="${L}" value="${D.to}"></label></div><p class="small mut">At most ${RANGE} pages at a time. Give the pages of the management programme itself: plans also describe the project with “will”, and those chapters bring noise.${start ? ` <span>The management programme seems to start on page ${start}.</span>` : ""}</p>` : ""}</div>
-    ${L ? "" : `<div class="box"><h3 style="margin-top:0">Try with an example plan</h3><p>A management plan for a mine that does not exist: the closed Motswedira copper mine of the land example tender. Chapters 1 and 2 describe the project; the commitments are in chapter 3, which starts on page 3. <span>It is in English, French and Portuguese: the app opens the one in the language of the menus.</span></p><div class="row"><button data-a="exampleplan">Open the example plan</button><a class="small" href="${PLAN_EX[planLang()][0]}" download="plan-example${planLang() === "en" ? "" : "." + planLang()}.pdf">Download the PDF</a></div></div>`}
+    ${L ? "" : `<div class="box"><h3 style="margin-top:0">Try with an example plan</h3><p>A management plan for a mine that does not exist: the closed Motswedira copper mine of the land example tender. Chapters 1 and 2 describe the project; the commitments are in chapter 3, which starts on page 3. <span>It is in English, French, Portuguese, Swahili and isiZulu: the app opens the one in the language of the menus.</span></p><div class="row"><button data-a="exampleplan">Open the example plan</button><a class="small" href="${PLAN_EX[planLang()][0]}" download="plan-example${planLang() === "en" ? "" : "." + planLang()}.pdf">Download the PDF</a></div></div>`}
     <div class="box"><label style="margin:0">Title<input data-f="title" value="${esc(D.title)}" dir="auto"></label></div>
     ${keep()}`; },
   () => `<h2>2. What the plan commits to</h2>${D.pages.length ? `<p>Sentences that promise something: “will” or “shall”, orders such as “Monitor…”, and timing words such as “monthly”. Rules miss things and also catch descriptions: read the plan yourself too. A commitment repeated word for word is listed once, with every page it is on.</p>
@@ -190,7 +190,7 @@ async function readPdf(file) {
   finally { reading = false; if (doc) doc.destroy(); }
   if (pages.join("").trim().length < 40 * pages.length) { say("This PDF has almost no text. It is probably a scan: run text recognition first."); return false; }
   if (plan) {
-    if (!TD.canCommit(pages)) { say("Commitments mode reads plans in English, French and Portuguese, and this one does not seem to be in one of them. It was not opened."); return false; }
+    if (!TD.canCommit(pages)) { say("Commitments mode reads plans in English, French, Portuguese, Swahili and isiZulu, and this one does not seem to be in one of them. It was not opened."); return false; }
     const s = TD.programmeStart(pages) || 1;
     Object.assign(D, { pages, from: s, to: Math.min(pages.length, s + RANGE - 1) }); D.commits = TD.commitments(pages, D.from, D.to);
   } else {

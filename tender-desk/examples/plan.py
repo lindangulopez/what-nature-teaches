@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Builds the invented example management plan for the commitments mode of Tender Desk, in English, French and Portuguese.
+"""Builds the invented example management plan for the commitments mode of Tender Desk, in English, French, Portuguese, Swahili and isiZulu.
 
-  python3 tender-desk/examples/plan.py                writes plan.pdf, plan.fr.pdf and plan.pt.pdf (needs Google Chrome)
+  python3 tender-desk/examples/plan.py                writes plan.pdf, plan.fr.pdf, plan.pt.pdf, plan.sw.pdf and plan.zu.pdf (needs Google Chrome)
   python3 tender-desk/examples/plan.py plan.fr.pdf    writes only the files named
   python3 tender-desk/examples/plan.py --json         prints what the app should find in each, for plan_check.cjs
 
 The mine, the holder, the places and the numbers are invented; the mine is the one of the land example tender.
-The sources on the last page are real. Chapters 1 and 2 describe the project, with "will" (and its French and
-Portuguese futures) on purpose: the app should start at chapter 3, the programme. In it, C(...) marks a commitment
+The sources on the last page are real. Chapters 1 and 2 describe the project, with "will" (and its futures in the other
+languages) on purpose: the app should start at chapter 3, the programme. In it, C(...) marks a commitment
 the app must find, N(...) a sentence it must leave out, and plain strings are not checked.
-The French and Portuguese were written with AI and still need a check by a fluent speaker."""
+The French, Portuguese, Swahili and isiZulu were written with AI and still need a check by a fluent speaker."""
 import html, json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from build import CSS, LARSSA, LARSSA_U, GNR, GNR_U
@@ -182,7 +182,117 @@ PT = dict(
      ("h2", "5. Fontes"), ("p", "As fontes abaixo são reais. A mina, os números e as metas deste plano são inventados."), ("sources",)]],
   licence="Linda Angulo Lopez, CC BY 4.0.", footer="Documento fictício para aprender. Não é um plano real. Página {n}", title="Plano fictício: mina de cobre encerrada de Motswedira")
 
-VERSIONS = {"plan.pdf": ("en", EN), "plan.fr.pdf": ("fr", FR), "plan.pt.pdf": ("pt", PT)}
+SW = dict(
+  h1="Programu ya Usimamizi wa Mazingira", sub="Mgodi wa shaba uliofungwa wa Motswedira: ukarabati wa ardhi na utunzaji baada ya kazi",
+  box="Hati ya kubuni, imeandikwa kwa ajili ya programu ya Tender Desk. Mgodi, mmiliki na mpango huu havipo.",
+  facts=[("Mmiliki", "Mfuko wa Kurejesha Ardhi wa Motswedira (wa kubuni)"), ("Eneo", "Mgodi wa shaba wa Motswedira, hekta 312"), ("Toleo", "Rasimu ya 2, kwa maoni"), ("Tarehe", "Machi 2027")],
+  contents="Yaliyomo", toc=["1. Maelezo ya mradi", "2. Hali ya mazingira", "3. Programu ya usimamizi wa mazingira", "4. Malengo ya kufunga mgodi", "5. Vyanzo"],
+  pages=[
+    [("h2", "1. Maelezo ya mradi"), ("p",
+      "Mgodi ulifungwa mwaka 2019 baada ya miaka 41 ya uchimbaji wa shaba kwenye shimo la wazi.",
+      "Ukarabati utafanyika kwenye hekta 312: shimo, marundo mawili ya miamba taka, bwawa la mabaki na eneo la kiwanda.",
+      "Miamba taka itasafirishwa kwa malori kutoka rundo la mashariki hadi shimoni, kupitia barabara ya zamani.",
+      "Majengo ya kiwanda yatabomolewa, na saruji itasagwa papo hapo.",
+      "Kazi itachukua takriban miaka mitatu, ikifuatiwa na miaka mitano ya utunzaji."),
+     ("h2", "2. Hali ya mazingira"), ("p",
+      "Wastani wa mvua kwa mwaka ni milimita 480, nyingi ikinyesha kati ya Novemba na Machi. Wastani wa joto kwa mwezi ni kati ya nyuzi 12 mwezi Julai na nyuzi 27 mwezi Januari.",
+      "Uoto unaozunguka mgodi ni pori mchanganyiko lenye nyasi, mishita na miti ya marula. Ng'ombe na mbuzi wa kijiji cha Motswedira hulisha hadi kwenye uzio wa mgodi.",
+      "Mto Motswedira unapita mita 600 kusini mwa bwawa la mabaki. Maji ya chini ya ardhi yanapatikana kwa kina cha mita 18 hadi 25.",
+      "Shaba na salfeti katika mto zilizidi kiwango cha ubora wa maji mwaka 2021 na 2022, upande wa chini wa bwawa la mabaki.")],
+    [("h2", "3. PROGRAMU YA USIMAMIZI WA MAZINGIRA"), ("p", N("Sura hii inaorodhesha hatua za ukarabati na utunzaji, pamoja na nani anazitekeleza na lini.")),
+     ("h2", "3.1 Udongo wa juu na kazi za ardhi"), ("p", N("Sehemu kubwa ya udongo wa juu ilipotea wakati marundo yalipojengwa. Kilichobaki kiko kwenye eneo la kiwanda na kando ya barabara.")),
+     ("table", ["Athari", "Hatua", "Anayehusika", "Muda"],
+      ["Kupotea kwa udongo wa juu", C("Ondoa udongo wa juu uliobaki kwa kina cha milimita 300 kabla ya kazi yoyote ya ardhi."), "Mkandarasi wa kazi za ardhi", "Mwaka 1"],
+      ["Kupotea kwa udongo wa juu", C("Hifadhi udongo wa juu katika marundo yasiyozidi urefu wa mita 2, mbali na njia za maji."), "Mkandarasi wa kazi za ardhi", "Mwaka 1"],
+      ["Mmomonyoko wa miteremko", C("Tengeneza marundo ya miamba taka yawe na miteremko isiyozidi nyuzi 18."), "Mkandarasi wa kazi za ardhi", "Mwaka 1 na 2"],
+      ["Mmomonyoko wa miteremko", C("Tandaza udongo wa juu kwa kina cha angalau milimita 200 kwenye miteremko iliyotengenezwa."), "Mkandarasi wa kazi za ardhi", "Mwaka 1 na 2"]),
+     ("h2", "3.2 Kurejesha mimea"), ("ul",
+      C("Panda mchanganyiko wa nyasi za asili ndani ya mwezi mmoja baada ya kutandaza udongo wa juu."),
+      C("Pandikiza vichaka walezi vya spishi za asili, 400 kwa hekta, kwenye miteremko ya marundo."),
+      C("Kusanya mbegu kutoka porini karibu na mgodi, na usinunue mbegu kutoka nje ya eneo hili."),
+      C("Mmiliki atabadilisha mimea iliyokufa kila msimu wa vuli kwa miaka mitatu ya kwanza."))],
+    [("h2", "3.3 Maji"), ("p", N("Bwawa la mabaki lina ukubwa wa hekta 46 na halina tabaka la kuzuia maji.")),
+     ("ul", C("Elekeza maji safi ya mvua yazunguke bwawa la mabaki."),
+      C("Maji yanayovuja kutoka bwawa la mabaki yatakusanywa kwenye bwawa lenye tabaka na kusukumwa kurudi."),
+      C("Hakuna maji kutoka shimoni yatakayoruhusiwa kuingia mtoni.")),
+     ("h2", "3.4 Ufuatiliaji"), ("p", N("Jedwali linaonyesha kinachopimwa, wapi na mara ngapi.")),
+     ("table", ["Nini", "Wapi", "Mara ngapi"],
+      [C("Ubora wa maji ya mto: pH, salfeti na shaba"), "Sehemu tatu kwenye mto Motswedira", "Kila mwezi"],
+      [C("Kiwango na ubora wa maji ya chini ya ardhi"), "Visima vinne kuzunguka bwawa la mabaki", "Kila robo mwaka"],
+      [C("Mfuniko wa mimea na spishi"), "Viwanja kumi na viwili vya kudumu kwenye maeneo yaliyokarabatiwa", "Kila mwaka, mwishoni mwa msimu wa mvua"],
+      [C("Mmomonyoko wa miteremko ya marundo"), "Miteremko yote iliyotengenezwa", "Kila robo mwaka, na baada ya kila dhoruba ya zaidi ya milimita 40"]),
+     ("p", C("Iwapo matokeo yatazidi kikomo chake, afisa wa mazingira atamjulisha mmiliki ndani ya saa 48, na sampuli itachukuliwa tena ndani ya wiki moja."))],
+    [("h2", "3.5 Watu wanaozunguka eneo"), ("ul",
+      C("Mmiliki atakutana na kamati ya kijiji cha Motswedira kila baada ya miezi mitatu wakati wa kazi."),
+      C("Ajiri watu wa kijiji cha Motswedira kwa angalau asilimia 60 ya kazi za ukarabati."),
+      C("Zuia ng'ombe wasiingie kwenye maeneo yaliyokarabatiwa hadi nyasi zifunike asilimia 50.")),
+     ("h2", "3.6 Majukumu na ripoti"), ("ul",
+      C("Mmiliki lazima ateue afisa huru wa mazingira kabla kazi haijaanza."),
+      C("Afisa wa mazingira atakagua eneo kila wiki wakati wa kazi za ardhi, na kila mwezi baadaye."),
+      C("Fundisha wafanyakazi wote kuhusu programu hii kabla hawajaanza kazi kwenye eneo."),
+      C("Mmiliki atawasilisha ripoti ya mwaka ya ukarabati kwa Wizara kabla ya tarehe 31 Machi kila mwaka."),
+      C("Ukaguzi wa nje wa programu hii utafanyika kila baada ya miaka miwili."))],
+    [("h2", "4. Malengo ya kufunga mgodi"), ("p", "Lengo la ukarabati ni ardhi salama na imara, ambayo kijiji kinaweza kuitumia kwa malisho."),
+     ("table", ["Lengo", "Kiwango"], ["Miteremko imara", "Hakuna korongo lenye kina cha zaidi ya mita 0.5"], ["Mfuniko hai", "Asilimia 60 ya mfuniko wa eneo la marejeo lililo karibu"], ["Maji ya mto", "Shaba na salfeti katika mto chini ya kiwango"]),
+     ("h2", "5. Vyanzo"), ("p", "Vyanzo vilivyo hapa chini ni halisi. Mgodi, takwimu na malengo ya mpango huu ni ya kubuni."), ("sources",)]],
+  licence="Linda Angulo Lopez, CC BY 4.0.", footer="Hati ya kubuni kwa kujifunza. Si mpango halisi. Ukurasa {n}", title="Mpango wa kubuni: mgodi wa shaba uliofungwa wa Motswedira")
+
+ZU = dict(
+  h1="Uhlelo Lokuphathwa Kwemvelo", sub="Imayini yethusi evaliwe yaseMotswedira: ukubuyiselwa komhlaba nokunakekelwa ngemuva komsebenzi",
+  box="Lona ngumbhalo oqanjiwe, obhalelwe uhlelo lokusebenza i-Tender Desk. Imayini, umnikazi nohlelo akukho ngempela.",
+  facts=[("Umnikazi", "Isikhwama Sokubuyiselwa Komhlaba SaseMotswedira (esiqanjiwe)"), ("Indawo", "Imayini yethusi yaseMotswedira, amahektha angu-312"), ("Inguqulo", "Uhlaka 2, lokuphawula"), ("Usuku", "Mashi 2027")],
+  contents="Okuqukethwe", toc=["1. Incazelo yephrojekthi", "2. Isimo semvelo", "3. Uhlelo lokuphathwa kwemvelo", "4. Izinhloso zokuvala", "5. Imithombo"],
+  pages=[
+    [("h2", "1. Incazelo yephrojekthi"), ("p",
+      "Imayini yavalwa ngo-2019 ngemuva kweminyaka engu-41 kumbiwa ithusi emgodini ovulekile.",
+      "Ukubuyiselwa kuzokwenziwa emahektheni angu-312: umgodi, izinqwaba ezimbili zamatshe angasetshenziswa, idamu lezinsalela kanye nendawo yefektri.",
+      "Amatshe azothuthwa ngamaloli esuka enqwabeni esempumalanga aye emgodini, ngomgwaqo omdala.",
+      "Izakhiwo zefektri zizodilizwa, futhi ukhonkolo uzogaywa khona lapho.",
+      "Umsebenzi uzothatha cishe iminyaka emithathu, kulandele iminyaka emihlanu yokunakekela."),
+     ("h2", "2. Isimo semvelo"), ("p",
+      "Isilinganiso semvula yonyaka singamamilimitha angu-480, eminingi yayo ina phakathi kukaNovemba noMashi. Amazinga okushisa aphakathi asukela ku-12 °C ngoJulayi aye ku-27 °C ngoJanuwari.",
+      "Ihlathi elizungeze imayini liyi-bushveld exubile, elinotshani, imitholo nemithi yemarula. Izinkomo nezimbuzi zesigodi saseMotswedira zidla kuze kufike othangweni lwemayini.",
+      "Umfula iMotswedira ugeleza amamitha angu-600 eningizimu yedamu lezinsalela. Amanzi angaphansi komhlaba atholakala ekujuleni kwamamitha angu-18 kuya ku-25.",
+      "Ithusi ne-sulphate emfuleni kwadlula izinga lekhwalithi yamanzi ngo-2021 nango-2022, ngezansi kwedamu lezinsalela.")],
+    [("h2", "3. UHLELO LOKUPHATHWA KWEMVELO"), ("p", N("Lesi sahluko sibala izinyathelo zokubuyisela nokunakekela, nokuthi ngubani ozenzayo nanini.")),
+     ("h2", "3.1 Umhlabathi ongaphezulu nemisebenzi yomhlaba"), ("p", N("Ingxenye enkulu yomhlabathi ongaphezulu yalahleka lapho kwakhiwa izinqwaba. Okusele kusendaweni yefektri nasemaceleni komgwaqo.")),
+     ("table", ["Umthelela", "Isinyathelo", "Obhekele", "Isikhathi"],
+      ["Ukulahleka komhlabathi ongaphezulu", C("Susa umhlabathi ongaphezulu osele ekujuleni kwamamilimitha angu-300 ngaphambi kwanoma yimuphi umsebenzi womhlaba."), "Usonkontileka womsebenzi womhlaba", "Unyaka 1"],
+      ["Ukulahleka komhlabathi ongaphezulu", C("Gcina umhlabathi ongaphezulu ezinqwabeni ezingeqi amamitha angu-2 ukuphakama, kude nemizila yamanzi."), "Usonkontileka womsebenzi womhlaba", "Unyaka 1"],
+      ["Ukuguguleka kwemithambeka", C("Lungisa izinqwaba zamatshe zibe nemithambeka engeqi kumadigri angu-18."), "Usonkontileka womsebenzi womhlaba", "Iminyaka 1 no-2"],
+      ["Ukuguguleka kwemithambeka", C("Sakaza umhlabathi ongaphezulu okungenani ongamamilimitha angu-200 emithambekeni elungisiwe."), "Usonkontileka womsebenzi womhlaba", "Iminyaka 1 no-2"]),
+     ("h2", "3.2 Ukubuyisela izitshalo"), ("ul",
+      C("Hlwanyela ingxube yotshani bendawo phakathi nenyanga eyodwa ngemuva kokusakaza umhlabathi ongaphezulu."),
+      C("Tshala izihlahlana ezivikelayo zezinhlobo zendawo, ezingu-400 ehektheni ngalinye, emithambekeni yezinqwaba."),
+      C("Qoqa imbewu ehlathini elizungeze imayini, futhi ungathengi imbewu evela ngaphandle kwesifunda."),
+      C("Umnikazi uzoshintsha izitshalo ezifile njalo ekwindla eminyakeni emithathu yokuqala."))],
+    [("h2", "3.3 Amanzi"), ("p", N("Idamu lezinsalela lingamahektha angu-46 futhi alinalo ungqimba oluvimba amanzi.")),
+     ("ul", C("Phambukisa amanzi emvula ahlanzekile azungeze idamu lezinsalela."),
+      C("Amanzi avuzayo edamini lezinsalela azoqoqwa echibini elinongqimba bese empompelwa emuva."),
+      C("Akuvunyelwe ukuthi amanzi asemgodini akhishelwe emfuleni.")),
+     ("h2", "3.4 Ukuqapha"), ("p", N("Ithebula libonisa okulinganiswayo, lapho nokuthi kangaki.")),
+     ("table", ["Ini", "Kuphi", "Kangaki"],
+      [C("Ikhwalithi yamanzi omfula: i-pH, i-sulphate nethusi"), "Izindawo ezintathu emfuleni iMotswedira", "Nyanga zonke"],
+      [C("Izinga nekhwalithi yamanzi angaphansi komhlaba"), "Imigodi yamanzi emine ezungeze idamu lezinsalela", "Njalo ngekota"],
+      [C("Ukumbozwa yizitshalo nezinhlobo zazo"), "Iziqephu eziyishumi nambili ezingaguquki ezindaweni ezibuyiselwe", "Minyaka yonke, ekupheleni kwenkathi yemvula"],
+      [C("Ukuguguleka kwemithambeka yezinqwaba"), "Yonke imithambeka elungisiwe", "Njalo ngekota, nangemuva kwesiphepho ngasinye esingaphezu kwamamilimitha angu-40"]),
+     ("p", C("Uma umphumela weqa umkhawulo wawo, isikhulu semvelo sizokwazisa umnikazi kungakapheli amahora angu-48, futhi isampula lizothathwa futhi kungakapheli isonto."))],
+    [("h2", "3.5 Abantu abazungeze indawo"), ("ul",
+      C("Umnikazi uzohlangana nekomiti lesigodi saseMotswedira njalo ezinyangeni ezintathu ngesikhathi somsebenzi."),
+      C("Qasha abantu besigodi saseMotswedira okungenani kumaphesenti angu-60 emisebenzi yokubuyisela."),
+      C("Gcina izinkomo zingangeni ezindaweni ezibuyiselwe kuze kube utshani bumboza amaphesenti angu-50.")),
+     ("h2", "3.6 Izindima nemibiko"), ("ul",
+      C("Umnikazi kufanele aqoke isikhulu semvelo esizimele ngaphambi kokuqala komsebenzi."),
+      C("Isikhulu semvelo sizohlola indawo njalo ngesonto ngesikhathi somsebenzi womhlaba, bese kuba njalo ngenyanga ngemuva kwalokho."),
+      C("Qeqesha bonke abasebenzi ngalolu hlelo ngaphambi kokuthi baqale emsebenzini."),
+      C("Umnikazi uzothumela umbiko wonyaka wokubuyisela eMnyangweni ngaphambi komhla zingu-31 kuMashi unyaka ngamunye."),
+      C("Ukuhlolwa okuzimele kwalolu hlelo kuzokwenziwa njalo eminyakeni emibili."))],
+    [("h2", "4. Izinhloso zokuvala"), ("p", "Inhloso yokubuyisela ngumhlaba ophephile nozinzile, isigodi esingawusebenzisela ukuklabisa."),
+     ("table", ["Inhloso", "Okuhlosiwe"], ["Imithambeka ezinzile", "Ayikho imisele yokuguguleka ejulile ngaphezu kwamamitha angu-0.5"], ["Ukumbozwa okuphilayo", "Amaphesenti angu-60 okumbozwa kwendawo eyisibonelo eseduze"], ["Amanzi omfula", "Ithusi ne-sulphate emfuleni ngaphansi kwezinga"]),
+     ("h2", "5. Imithombo"), ("p", "Imithombo engezansi ingeyangempela. Imayini, izinombolo nezinhloso zalolu hlelo kuqanjiwe."), ("sources",)]],
+  licence="Linda Angulo Lopez, CC BY 4.0.", footer="Umbhalo oqanjiwe wokufunda. Akulona uhlelo lwangempela. Ikhasi {n}", title="Uhlelo oluqanjiwe: imayini yethusi evaliwe yaseMotswedira")
+
+VERSIONS = {"plan.pdf": ("en", EN), "plan.fr.pdf": ("fr", FR), "plan.pt.pdf": ("pt", PT), "plan.sw.pdf": ("sw", SW), "plan.zu.pdf": ("zu", ZU)}
 
 def block(b):
     k, *xs = b
