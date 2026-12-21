@@ -1045,3 +1045,6 @@ Ngendawo yonke, bona <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethu
 
 #b6a87fd8
 Ukuze ubone ubufakazi inkontileka engabucela, vula <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, ku-Tender Desk: u-60% wokumbozwa yizitshalo ezinqwabeni ngenyanga ye-18, umbiko wenqubekelaphambili onamabalazwe endawo etshaliwe njalo ezinyangeni ezintathu, nayo yonke idatha yasensimini ngefomethi evulekile (izigatshana 4.3, 6.1 no-6.2).
+
+#e107616a
+Isibonelo esincane: <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, itholakala ngezilimi eziyisikhombisa, kuhlanganise nesiSwahili, isiZulu nesi-Amharic, futhi icela ukuthi yonke idatha yasensimini inikezwe ngefomethi evulekile (isigatshana 6.2). Ivuleka ku-Tender Desk, ngolimi lwakho.
