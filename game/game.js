@@ -229,6 +229,8 @@ const FR = {
   "See an example tender": "Voir un exemple d'appel d'offres",
   "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "Du jeu au travail réel : chaque lien ouvre un appel d'offres inventé dans Tender Desk, une application gratuite qui vous aide à y répondre. Votre partie reste ouverte ici.",
   "A whole mine site in one tender": "Tout un site minier dans un seul appel d'offres",
+  "The translations of these tenders were made with AI and nobody has checked them yet.": "Les traductions de ces appels d'offres ont été faites avec l'IA, et personne ne les a encore vérifiées.",
+  "Can you help?": "Pouvez-vous aider ?",
   "All five measures at once:": "Les cinq mesures à la fois :",
   "Now try it for real: answer an example tender in Tender Desk.": "Passez à la pratique : répondez à un exemple d'appel d'offres dans Tender Desk."
 };
@@ -699,6 +701,8 @@ function openDialog(title, html, choices) {
 }
 
 /* ---------- Tender Desk: an example tender for each measure ---------- */
+/* The volunteers section of the support page, in the game's language */
+function supportUrl() { return (LANG === "en" ? "../" : "../../") + ({ en: "support/", fr: "fr/soutenir/" }[LANG] || LANG + "/support/") + "#validators"; }
 function tenderUrl(id) {
   const q = [LANG !== "en" && "lang=" + LANG, id && "example=" + id].filter(Boolean).join("&");
   return (LANG === "en" ? "../" : "../../") + "tender-desk/" + (q ? "?" + q : "");
@@ -709,7 +713,7 @@ function tenderLink(id, measure) {
 }
 for (const [k, id, name] of [["Land", "land", "Land health"], ["Water", "water", "Clean water"], ["Trust", "trust", "Community trust"], ["Know", "knowledge", "Shared knowledge"], ["Wealth", "wealth", "Local wealth"]])
   $("v" + k).closest(".meter").insertAdjacentHTML("beforeend", tenderLink(id, name));
-document.querySelector(".meters").insertAdjacentHTML("beforeend", `<p class="tender-note">${tr("From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.")}</p>` + `<p class="tender-note"><a class="tender-link" href="${tenderUrl("site")}" target="_blank" rel="noopener">${tr("A whole mine site in one tender")} ↗</a></p>`);
+document.querySelector(".meters").insertAdjacentHTML("beforeend", `<p class="tender-note">${tr("From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.")}</p>` + `<p class="tender-note"><a class="tender-link" href="${tenderUrl("site")}" target="_blank" rel="noopener">${tr("A whole mine site in one tender")} ↗</a></p>` + (LANG === "en" ? "" : `<p class="tender-note">${tr("The translations of these tenders were made with AI and nobody has checked them yet.")} <a href="${supportUrl()}" target="_blank" rel="noopener">${tr("Can you help?")} ↗</a></p>`));
 
 /* ---------- Start screen ---------- */
 function showStart() {

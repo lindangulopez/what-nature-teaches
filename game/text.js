@@ -199,6 +199,8 @@ const GAME_TEXT = {
   "See an example tender": "Tazama zabuni ya mfano",
   "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "Kutoka mchezoni hadi kazi halisi: kila kiungo kinafungua zabuni ya kubuni katika Tender Desk, programu ya bure inayokusaidia kuijibu. Mchezo wako unabaki wazi hapa.",
   "A whole mine site in one tender": "Eneo zima la mgodi katika zabuni moja",
+  "The translations of these tenders were made with AI and nobody has checked them yet.": "Tafsiri za zabuni hizi zilifanywa kwa AI na bado hakuna aliyezikagua.",
+  "Can you help?": "Unaweza kusaidia?",
   "All five measures at once:": "Vipimo vyote vitano kwa pamoja:",
   "Now try it for real: answer an example tender in Tender Desk.": "Sasa jaribu kwa vitendo: jibu zabuni ya mfano katika Tender Desk."
  },
@@ -401,6 +403,8 @@ const GAME_TEXT = {
   "See an example tender": "Bona isibonelo sethenda",
   "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "Kusuka emdlalweni kuya emsebenzini wangempela: isixhumanisi ngasinye sivula ithenda eqanjiwe ku-Tender Desk, uhlelo lwamahhala olukusiza uliphendule. Umdlalo wakho uhlala uvuliwe lapha.",
   "A whole mine site in one tender": "Indawo yonke yemayini ethendeni eyodwa",
+  "The translations of these tenders were made with AI and nobody has checked them yet.": "Izinguqulo zala mathenda zenziwe nge-AI futhi akekho osezihlolile.",
+  "Can you help?": "Ungasiza?",
   "All five measures at once:": "Zonke izilinganiso ezinhlanu kanyekanye:",
   "Now try it for real: answer an example tender in Tender Desk.": "Manje kuzame ngokwenza: phendula isibonelo sethenda ku-Tender Desk."
  },
@@ -603,6 +607,8 @@ const GAME_TEXT = {
   "See an example tender": "Ver um concurso de exemplo",
   "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "Do jogo ao trabalho real: cada ligação abre um concurso inventado no Tender Desk, uma aplicação gratuita que o ajuda a responder. O seu jogo continua aberto aqui.",
   "A whole mine site in one tender": "Um local mineiro inteiro num só concurso",
+  "The translations of these tenders were made with AI and nobody has checked them yet.": "As traduções destes concursos foram feitas com IA e ninguém as verificou ainda.",
+  "Can you help?": "Pode ajudar?",
   "All five measures at once:": "As cinco medidas de uma vez:",
   "Now try it for real: answer an example tender in Tender Desk.": "Agora experimente a sério: responda a um concurso de exemplo no Tender Desk."
  },
@@ -805,6 +811,8 @@ const GAME_TEXT = {
   "See an example tender": "اطّلع على مناقصة نموذجية",
   "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "من اللعبة إلى العمل الحقيقي: يفتح كل رابط مناقصة مُختلَقة في Tender Desk، تطبيق مجاني يساعدك على الردّ عليها. تبقى لعبتك مفتوحة هنا.",
   "A whole mine site in one tender": "موقع منجم كامل في مناقصة واحدة",
+  "The translations of these tenders were made with AI and nobody has checked them yet.": "تُرجمت هذه المناقصات بالذكاء الاصطناعي، ولم يراجعها أحد بعد.",
+  "Can you help?": "هل يمكنك المساعدة؟",
   "All five measures at once:": "المقاييس الخمسة معًا:",
   "Now try it for real: answer an example tender in Tender Desk.": "جرّبه الآن فعلًا: ردّ على مناقصة نموذجية في Tender Desk."
  },
@@ -1007,6 +1015,8 @@ const GAME_TEXT = {
   "See an example tender": "የናሙና ጨረታ ይመልከቱ",
   "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "ከጨዋታው ወደ እውነተኛ ሥራ፦ እያንዳንዱ ማያያዣ በTender Desk ውስጥ የተፈጠረ ጨረታ ይከፍታል፤ Tender Desk ለመመለስ የሚረዳዎ ነፃ መተግበሪያ ነው። ጨዋታዎ እዚህ ክፍት ሆኖ ይቆያል።",
   "A whole mine site in one tender": "ሙሉ የማዕድን ማውጫ ቦታ በአንድ ጨረታ",
+  "The translations of these tenders were made with AI and nobody has checked them yet.": "የእነዚህ ጨረታዎች ትርጉሞች በAI የተሠሩ ሲሆን እስካሁን ማንም አልፈተሻቸውም።",
+  "Can you help?": "መርዳት ይችላሉ?",
   "All five measures at once:": "አምስቱም መለኪያዎች በአንድ ላይ፦",
   "Now try it for real: answer an example tender in Tender Desk.": "አሁን በእውነት ይሞክሩት፦ በTender Desk ውስጥ ለናሙና ጨረታ መልስ ይስጡ።"
  }
