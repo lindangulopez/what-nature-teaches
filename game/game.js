@@ -620,6 +620,7 @@ function reportHtml(land, total, best, final) {
     <h3>${tr("What you did")}</h3><p>${consent}</p><ul class="cols">${plays}</ul>
     ${choices}${next}
     <p>${tr("All five measures at once:")} <a class="tender-link" href="${tenderUrl("site")}" target="_blank" rel="noopener">${tr("A whole mine site in one tender")} ↗</a></p>
+    ${LANG === "en" ? "" : `<p class="small">${tr("The translations of these tenders were made with AI and nobody has checked them yet.")} <a href="${supportUrl()}" target="_blank" rel="noopener">${tr("Can you help?")} ↗</a></p>`}
     <p class="print-only small">${tr("Ground Truth, a free game by Linda Angulo Lopez:")} https://lindangulopez.github.io/what-nature-teaches/${LANG === "en" ? "game/" : LANG === "fr" ? "fr/jeu/" : LANG + "/game/"}</p>
     <p class="report-tools"><button type="button" class="btn" id="pdfReport">${tr("Save as PDF")}</button> <button type="button" class="btn secondary" id="copyReport">${tr("Copy the report")}</button></p>`;
 }
