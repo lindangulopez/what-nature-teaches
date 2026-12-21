@@ -1041,3 +1041,6 @@ Unaposubiri mihadhara, jaribu mawazo yake kwa <1>zabuni ya Musanza</1>, zabuni y
 
 #971a79b6
 Kabla ya kambi, ona jinsi urejeshaji wa ardhi iliyochimbwa unavyoandikwa katika zabuni: <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, katika Tender Desk, programu ya bure ya zabuni.
+
+#c0599bd1
+Katika Copperbelt, tazama <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa nchini Zambia, katika Tender Desk: angalau asilimia 40 ya wafanyakazi lazima watoke vijiji vinavyozunguka (kifungu 5.2).

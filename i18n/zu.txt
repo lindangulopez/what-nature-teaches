@@ -1036,3 +1036,6 @@ Ngenkathi ulinde izinkulumo, zama imibono yazo <1>ngethenda yaseMusanza</1>, ith
 
 #971a79b6
 Ngaphambi kwekamu, bona ukuthi ukululama komhlaba owembiwe kubhalwa kanjani ethendeni: <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, ku-Tender Desk, uhlelo lwamahhala lwamathenda.
+
+#c0599bd1
+ECopperbelt, bona <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke eZambia, ku-Tender Desk: okungenani u-40% wabasebenzi kumele bavele ezigodini ezizungezile (isigatshana 5.2).
