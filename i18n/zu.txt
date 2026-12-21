@@ -1018,3 +1018,15 @@ Kusuka emdlalweni kuya emsebenzini wangempela: vula <1>indawo yonke yemayini eth
 
 #6f9ddef0
 Kusuka emdlalweni kuya emsebenzini wangempela: <1>indawo yonke yemayini ethendeni eyodwa</1>, enezilinganiso ezinhlanu zomdlalo, ivuleka ku-Tender Desk, uhlelo lwamahhala lwamathenda. Imayini nethenda kuqanjiwe.
+
+#d0293484
+Lowo msebenzi, kuhlanganise namathenda okuvuselela izimayini ezishiywe zingenamuntu, uyisisekelo samathuluzi amahhala akule sayithi: <1>umdlalo i-Ground Truth</1> ne-<2>Tender Desk</2>, uhlelo lokuphendula amathenda okuvuselela izimayini. Luzame <3>ngethenda yaseMusanza</3>, ithenda eqanjiwe yemayini yethusi evaliwe yonke.
+
+#3adbc94c
+Zonke izilimi eziyisithupha
+
+#b3eca0e7
+Amathenda ayizibonelo
+
+#da6cf4d4
+Funda ithenda eyisibonelo ngolimi lwakho, uqale <1>ngethenda yaseMusanza</1>, indawo yonke yemayini ethendeni eyodwa eqanjiwe, bese usho ukuthi ithenda yangempela ezweni lakho ingakubhala kanjani ngendlela ehlukile.

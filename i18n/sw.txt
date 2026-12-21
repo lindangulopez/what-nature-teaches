@@ -1023,3 +1023,15 @@ Kutoka mchezoni hadi kazi halisi: fungua <1>eneo zima la mgodi katika zabuni moj
 
 #6f9ddef0
 Kutoka mchezoni hadi kazi halisi: <1>eneo zima la mgodi katika zabuni moja</1>, lenye vipimo vitano vya mchezo, linafunguka katika Tender Desk, programu ya bure ya zabuni. Mgodi na zabuni ni vya kubuni.
+
+#d0293484
+Kazi hiyo, ikiwemo zabuni za ukarabati wa migodi iliyotelekezwa, ndiyo chanzo cha zana za bure za tovuti hii: <1>mchezo wa Ground Truth</1> na <2>Tender Desk</2>, programu ya kujibu zabuni za ukarabati wa migodi. Ijaribu kwa <3>zabuni ya Musanza</3>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa.
+
+#3adbc94c
+Lugha zote sita
+
+#b3eca0e7
+Zabuni za mfano
+
+#da6cf4d4
+Soma zabuni ya mfano katika lugha yako, ukianza na <1>zabuni ya Musanza</1>, eneo zima la mgodi katika zabuni moja ya kubuni, na useme zabuni halisi katika nchi yako ingeandika nini kwa namna tofauti.

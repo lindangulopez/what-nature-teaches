@@ -9,7 +9,7 @@ Site statique pour GitHub Pages : HTML, CSS et JavaScript simples. Seules les pa
 - `index.html` : page d'accueil courte : les offres (avec un lien vers leurs pages), un tableau des tarifs (tarifs de l'accompagnement individuel et principaux tarifs de chaque offre), une carte « Offres spéciales » (conférences, stage d'été), l'inscription
 - `talks/`, `fr/conferences/` : les trois conférences gratuites, avec deux cartes
 - `summer-camp/`, `fr/stage-ete/` : le stage d'été de Fontainebleau, été 2027
-- `support/`, `fr/soutenir/` : appel aux mécènes et partenaires de financement (conférences gratuites, vérification du swahili et de l'isiZulu, séances avec les communautés) ; en anglais et en français seulement pour l'instant, pas encore dans `i18n/build.py`
+- `support/`, `fr/soutenir/` : appel aux mécènes et partenaires de financement (conférences gratuites, vérification du swahili et de l'isiZulu, séances avec les communautés) ; dans les sept langues, les cinq autres produites par `i18n/build.py`
 - `about/`, `fr/a-propos/` : présentation et cartes des lieux reprises de la page d'accueil de la base de connaissances personnelle (photos créditées sur la page), biographie complète, liens vers https://lindangulopez.github.io/personal_knowledge_base/
 - `privacy.html` : note de confidentialité du formulaire d'inscription
 - Icônes : `favicon.ico` (16, 32, 48), `icon.svg` (la source : une pousse qui sort des gradins d'une ancienne fosse), `apple-touch-icon.png` (180), `site.webmanifest`, et des PNG de 16 à 1024 px dans `img/icons/`. Images pour les réseaux : `img/social-1200x630.png` (aperçus de liens, en `og:image` sur les deux pages d'accueil) et `img/social-1080x1080.png` (publications carrées)

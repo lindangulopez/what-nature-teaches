@@ -1034,3 +1034,15 @@ Do jogo ao trabalho real: abra <1>um local mineiro inteiro num só concurso</1> 
 
 #6f9ddef0
 Do jogo ao trabalho real: <1>um local mineiro inteiro num só concurso</1>, com as cinco medidas do jogo, abre no Tender Desk, a aplicação gratuita para concursos. A mina e o concurso são fictícios.
+
+#d0293484
+Esse trabalho, incluindo os concursos para reabilitar minas abandonadas, está na origem das ferramentas gratuitas deste site: o <1>jogo Ground Truth</1> e o <2>Tender Desk</2>, uma aplicação para responder a concursos de reabilitação mineira. Experimente-a com o <3>concurso de Musanza</3>, um concurso fictício para uma mina de cobre encerrada inteira.
+
+#3adbc94c
+As seis línguas
+
+#b3eca0e7
+Os concursos de exemplo
+
+#da6cf4d4
+Leia um concurso de exemplo na sua língua, começando pelo <1>concurso de Musanza</1>, um local mineiro inteiro num só concurso fictício, e diga o que um concurso real no seu país diria de outra forma.

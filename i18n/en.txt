@@ -185,6 +185,8 @@ Photos: Paris by <1>Yann Caradec</1> (CC BY-SA 2.0) and the forest of Fontainebl
 From mines to open science
 #bbe5ffb0
 From 1997 to 2002, as Environmental Deputy Director at South Africa's Department of Minerals and Energy, I oversaw the environmental side of the Palabora copper mine, on the edge of Kruger National Park, and of mines in the Bushveld platinum complex. I led post-mining land restoration. This work brought me to France: to Mines Paris – PSL, and then to INSEAD, where I conducted interviews on corporate social responsibility in the European RESPONSE project.
+#d0293484
+That work, including the tenders for rehabilitating derelict mines, is behind the free tools on this site: the <1>Ground Truth game</1> and <2>Tender Desk</2>, an app for answering mine rehabilitation tenders. Try it on <3>the Musanza tender</3>, an invented call for a whole closed copper mine.
 #e680ccb1
 From 2011 to 2020 I taught business English to adults. Then I went back to science and technology, learning through online courses, and worked as a research engineer in databases, web development and open science at the Muséum national d'Histoire naturelle, École centrale de Lyon and INRAE.
 #293d9032
@@ -870,6 +872,12 @@ French, Portuguese
 Tender wording, by people who answer tenders
 #8fdb9e22
 The same list in French and Portuguese, checked against the tenders you know, in your country.
+#3adbc94c
+All six languages
+#b3eca0e7
+The example tenders
+#da6cf4d4
+Read an example tender in your language, starting with <1>the Musanza tender</1>, a whole mine site in one invented tender, and say what a real tender in your country would word differently.
 #2c0b5ad5
 <1>Volunteer, ideally on GitHub:</1> contributions are currently volunteer work. Fork the project, correct the texts in your language, and open a pull request. The <2>steps are in the contributor guide</2>.
 #335af501
