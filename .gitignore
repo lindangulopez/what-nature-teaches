@@ -9,3 +9,4 @@ video/
 
 # Private business playbook, never published
 playbook/
+__pycache__/
