@@ -888,8 +888,8 @@ The same list in French and Portuguese, checked against the tenders you know, in
 All six languages
 #b3eca0e7
 The example tenders
-#da6cf4d4
-Read an example tender in your language, starting with <1>the Musanza tender</1>, a whole mine site in one invented tender, and say what a real tender in your country would word differently.
+#1fa60bd0
+Read an example tender in your language, starting with <1>the Musanza tender</1>, a whole mine site in one invented tender, and say what a real tender in your country would word differently. The translations of the example tenders were made with AI and nobody has checked them yet.
 #2c0b5ad5
 <1>Volunteer, ideally on GitHub:</1> contributions are currently volunteer work. Fork the project, correct the texts in your language, and open a pull request. The <2>steps are in the contributor guide</2>.
 #335af501

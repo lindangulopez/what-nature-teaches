@@ -1033,8 +1033,8 @@ Lugha zote sita
 #b3eca0e7
 Zabuni za mfano
 
-#da6cf4d4
-Soma zabuni ya mfano katika lugha yako, ukianza na <1>zabuni ya Musanza</1>, eneo zima la mgodi katika zabuni moja ya kubuni, na useme zabuni halisi katika nchi yako ingeandika nini kwa namna tofauti.
+#1fa60bd0
+Soma zabuni ya mfano katika lugha yako, ukianza na <1>zabuni ya Musanza</1>, eneo zima la mgodi katika zabuni moja ya kubuni, na useme zabuni halisi katika nchi yako ingeandika nini kwa namna tofauti. Tafsiri za zabuni za mfano zilifanywa kwa AI na bado hakuna aliyezikagua.
 
 #9ec839ff
 Unaposubiri mihadhara, jaribu mawazo yake kwa <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, katika Tender Desk, programu ya bure ya zabuni.
