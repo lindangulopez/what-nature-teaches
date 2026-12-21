@@ -130,24 +130,34 @@
      "will" ("the ore will be conveyed"): give the pages of the management programme itself (from, to) to leave those chapters out. */
   const C_MODAL = /\b(?:will|shall|must|is to be|are to be|to be (?:undertaken|implemented|conducted|carried out|done|maintained|monitored|rehabilitated|re-?vegetated|removed|stored|limited)|is required|are required|commit(?:s|ted)? to|undertakes? to|ensure[sd]?|(?:intention|aim|objective|goal) is to)\b/i;
   const C_TIME = /\b(?:daily|weekly|monthly|quarterly|annual(?:ly)?|bi-?annual(?:ly)?|bi-?ennial(?:ly)?)\b(?! (?:mean|average|rainfall|evaporation|precipitation|temperature|minimum|maximum|totals?|run-?off|wind|flow|expenditure|production|output|revenue|income|wages|budget|salar(?:y|ies))\b)|\b(?:every \d+|within \d+ (?:days?|weeks?|months?|years?)|for (?:at least |a minimum (?:period )?of )?\d+ (?:years?|months?)|until (?:self-sustaining|closure|hand-?over|\d))\b/i;
-  const C_ORDER = /^(?:\d+(?:\.\d+)*\.?\s+)?(?:(?:Plant|Undertake|Monitor|Ensure|Implement|Maintain|Rehabilitate|Re-?vegetate|Restore|Shape|Remove|Store|Stockpile|Install|Construct|Conduct|Record|Report|Train|Repair|Fence|Control|Limit|Avoid|Minimi[sz]e|Prevent|Sample|Measure|Inspect|Audit|Appoint|Define|Establish|Re-?establish|Keep|Provide|Develop|Update|Submit|Notify|Consult|Inform|Take|Apply|Demarcate|Backfill|Seal|Cover|Rip|Water|Seed|Comply|Clean|Collect|Dispose|Divert|Separate|Contain|Tidy)|\p{Lu}[\p{Ll}-]+ing|\p{Lu}\p{Ll}+ly \p{Ll}+ing) \p{Ll}/u;
+  const C_VERBS = "Plant|Undertake|Monitor|Ensure|Implement|Maintain|Rehabilitate|Re-?vegetate|Restore|Shape|Remove|Store|Stockpile|Install|Construct|Conduct|Record|Report|Train|Repair|Fence|Control|Limit|Avoid|Minimi[sz]e|Prevent|Sample|Measure|Inspect|Audit|Appoint|Define|Establish|Re-?establish|Keep|Provide|Develop|Update|Submit|Notify|Consult|Inform|Take|Apply|Demarcate|Backfill|Seal|Cover|Rip|Water|Seed|Comply|Clean|Collect|Dispose|Divert|Separate|Contain|Tidy|Strip|Sow|Spread|Employ|Replace|Fill|Mulch|Irrigate|Check|Test|Hire|Meet|Brief";
+  const C_ORDER = new RegExp("^(?:\\d+(?:\\.\\d+)*\\.?\\s+)?(?:(?:" + C_VERBS + ")|\\p{Lu}[\\p{Ll}-]+ing|\\p{Lu}\\p{Ll}+ly \\p{Ll}+ing) \\p{Ll}", "u");
   const C_NOT_ORDER = /^(?:According|Following|Including|Regarding|Concerning|During|Considering|Notwithstanding|Nothing|Something|Anything|Everything|Building|Mining|Morning|Evening|Spring|Bring|King|Ring|Thing)\b/;
   const C_GUESS = /\bwill (?:likely |probably |possibly |also |then )?(?:result in|comprise|consist|be practi[sc]ed|be located|be situated|be about|have (?:a|an)\b|be (?:low|high|moderate|negligible|significant|minimal|limited to the)|occur|increase|decrease|affect|impact|cause|be due to|be (?:visible|audible|heard|felt|seen|noticeable)|experience|generate|create|lead to)/i;
   const C_KINDS = [["monitoring", /monitor|sampl|measur|inspect|audit|borehole|water quality|record|survey/i], ["rehabilitation", /rehabilitat|re-?vegetat|vegetation|topsoil|shap|backfill|closure|self-sustaining|landform|restor/i], ["reporting and roles", /report|responsib|\bECO\b|\bDMR\b|roles?\b|training|awareness|appoint|contractor|manager/i]];
   function commitUnits(page, repeated) {
     const units = [], BULLET = /[\ue000-\uf8ff•▪●◦]/;
     const ls = page.split("\n").filter(l => norm(l).length > 3); page = ls.filter((l, i) => !((i < 3 || i >= ls.length - 3) && repeated.has(norm(l).replace(/\d+/g, "#")))).join("\n");
-    for (const block of page.split(BULLET)) for (const raw of block.split(/(?<=[.;:?!])\s+(?=[\p{Lu}0-9“"(])/u)) {
+    /* in a table, an order starts its own line: cut there, unless the line before runs on */
+    const RUNS = /(?:,|\band|\bor|\bof|\bthe|\bto|\bwith|\bfor|\bin|\bon|\bat|\ba|-)$/i, VERB_LINE = new RegExp("^(?:" + C_VERBS + ") \\p{Ll}", "u");
+    const cells = block => block.split("\n").reduce((a, l) => { const t = l.trim(); if (a.length && VERB_LINE.test(t) && !RUNS.test(a[a.length - 1].trimEnd())) a.push(t); else a[Math.max(0, a.length - 1)] = (a[a.length - 1] ?? "") + "\n" + t; return a; }, [""]);
+    for (const block of page.split(BULLET).flatMap(cells)) for (const raw of block.split(/(?<=[.;:?!])\s+(?=[\p{Lu}0-9“"(])/u)) {
       const s = norm(raw);
       if (s.length <= 300) { units.push(s); continue; }
       /* a long run without a full stop is a table: cut where a line starts with a capital after a line that does not run on */
-      let cur = "";
-      for (const t of raw.split("\n").map(l => l.trim()).filter(Boolean)) {
-        if (cur && /^\p{Lu}/u.test(t) && !/(?:,|\band|\bor|\bof|\bthe|\bto|\bwith|\bfor|\bin|-)$/i.test(cur)) { units.push(norm(cur)); cur = t; } else cur += (cur ? " " : "") + t;
+      /* a monitoring table: when several lines hold how often (Monthly, Quarterly…), a row ends after that cell, so each row stays whole */
+      const FREQ = /(?:^|\s)(?:Daily|Weekly|Monthly|Quarterly|Annual(?:ly)?|Bi-?annual(?:ly)?|Bi-?ennial(?:ly)?|Every|Once|Twice|After each|Continuous(?:ly)?|Ongoing|On-?going)\b/, lines = raw.split("\n").map(l => l.trim()).filter(Boolean), rows = lines.filter(l => FREQ.test(l)).length > 1;
+      let cur = "", freq = false;
+      for (const t of lines) {
+        /* the header of such a table ("What Where How often", "… RESPONSIBILITIES FREQUENCIES") is not part of a row */
+        if (rows && !FREQ.test(t) && !/\.$/.test(t) && /\b(?:how often|frequenc(?:y|ies)|responsibilit(?:y|ies)|timing)\b/i.test(t)) { if (cur) units.push(norm(cur)); cur = ""; continue; }
+        const cut = cur && /^\p{Lu}/u.test(t) && !RUNS.test(cur) && (!rows || freq);
+        if (cut) { units.push(norm(cur)); cur = t; freq = false; } else cur += (cur ? " " : "") + t;
+        if (rows && FREQ.test(t)) freq = true;
       }
       if (cur) units.push(norm(cur));
     }
-    return units.map(u => u.replace(/^[;,.:\s]+/, "")).filter(u => u.length > 20 && /\p{Ll}/u.test(u) && !/\.{5,}|…{3,}/.test(u));
+    return units.map(u => u.replace(/^[;,.:\s]+/, "")).filter(u => u.length > 20 && /\p{Ll}/u.test(u) && !/\.{5,}|…{3,}/.test(u) && (u.match(/\p{Lu}/gu) || []).length < 0.5 * (u.match(/\p{L}/gu) || []).length);
   }
   function commitments(pages, from = 1, to = pages.length) {
     const seen = new Map(), out = [], count = new Map();
