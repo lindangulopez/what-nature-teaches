@@ -1,0 +1,43 @@
+name: Something is broken
+description: A broken link or button, a page that is hard to read, a game or Tender Desk problem
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - A site page
+        - Ground Truth game
+        - Tender Desk
+        - Example tender (PDF)
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      placeholder: https://lindangulopez.github.io/what-nature-teaches/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: The steps that lead to the problem, if you know them.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: For example Android phone, Chrome
+  - type: textarea
+    id: tender
+    attributes:
+      label: For Tender Desk only
+      description: |
+        The language of the tender, and what the app found or missed. Your tender stays on your device: do not upload a tender that is not public. A link to a public tender is welcome.
+  - type: markdown
+    attributes:
+      value: "A screenshot helps: paste it into any box above."

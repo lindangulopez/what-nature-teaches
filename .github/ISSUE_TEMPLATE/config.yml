@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/lindangulopez/what-nature-teaches/discussions
+    about: Questions, ideas and proposals to work together go to the discussions.
+  - name: Not on GitHub? Use the form
+    url: https://arcg.is/ej8ba1
+    about: Write "validator" and your language to check a language, or ask for a talk, a training or a Ground Truth session.

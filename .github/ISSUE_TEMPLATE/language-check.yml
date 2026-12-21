@@ -1,0 +1,67 @@
+name: Language check
+description: Report wrong or missing words in a language you speak well
+title: "<Language>: "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking a language. Most texts outside English and French were written with AI, so every correction helps.
+        You can also fix the words yourself in a pull request: see [CONTRIBUTING.md](https://github.com/lindangulopez/what-nature-teaches/blob/main/CONTRIBUTING.md).
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Portuguese
+        - Swahili
+        - isiZulu
+        - French
+        - Arabic
+        - Amharic
+        - Another language
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Where this language is used, for you
+      description: For example Portuguese from Mozambique, or Swahili from Kenya.
+      placeholder: Country or region
+  - type: checkboxes
+    id: what
+    attributes:
+      label: What you checked
+      options:
+        - label: Site pages
+        - label: Ground Truth game
+        - label: Tender Desk menus
+        - label: Words Tender Desk looks for in tenders
+        - label: Example tenders (PDF)
+  - type: textarea
+    id: pages
+    attributes:
+      label: Pages or files
+      description: Give the page address or the file name, for example https://lindangulopez.github.io/what-nature-teaches/sw/ or i18n/sw.txt.
+    validations:
+      required: true
+  - type: textarea
+    id: corrections
+    attributes:
+      label: Wrong and missing words
+      description: One line each. The text as it is now, then your correction, and why if it helps.
+      placeholder: |
+        Now: ...
+        Better: ...
+    validations:
+      required: true
+  - type: textarea
+    id: unsure
+    attributes:
+      label: What you are unsure about
+      description: A note is better than a guess.
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: How you would like to be named, or "no credit".

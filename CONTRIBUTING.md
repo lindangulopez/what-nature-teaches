@@ -7,7 +7,7 @@ The rule of the game is Ubuntu: nothing about the land without the people who li
 ## Ways to help
 
 - **Check a language you speak well.** Most texts in Portuguese, Swahili, isiZulu, Arabic and Amharic were written with AI and have not been checked yet. This is the most useful help, and the easiest place to start.
-- **Report a problem.** A wrong word, a broken link, a page that is hard to read on a phone, a tender the app reads badly: open an [issue](https://github.com/lindangulopez/what-nature-teaches/issues/new).
+- **Report a problem.** A wrong word, a broken link, a page that is hard to read on a phone, a tender the app reads badly: open an [issue](https://github.com/lindangulopez/what-nature-teaches/issues/new/choose) and pick "Something is broken" or "Language check".
 - **Share an idea or ask a question.** Use the [discussions](https://github.com/lindangulopez/what-nature-teaches/discussions), for example [how to start contributing](https://github.com/lindangulopez/what-nature-teaches/discussions/11) or [which language should come next](https://github.com/lindangulopez/what-nature-teaches/discussions/13).
 - **Work together** on a talk, a workshop or a game session: see [Collaboration](https://github.com/lindangulopez/what-nature-teaches/discussions/12).
 
