@@ -229,6 +229,7 @@ const FR = {
   "See an example tender": "Voir un exemple d'appel d'offres",
   "From the game to real work: each link opens an invented tender in Tender Desk, a free app that helps you answer it. Your game stays open here.": "Du jeu au travail réel : chaque lien ouvre un appel d'offres inventé dans Tender Desk, une application gratuite qui vous aide à y répondre. Votre partie reste ouverte ici.",
   "A whole mine site in one tender": "Tout un site minier dans un seul appel d'offres",
+  "All five measures at once:": "Les cinq mesures à la fois :",
   "Now try it for real: answer an example tender in Tender Desk.": "Passez à la pratique : répondez à un exemple d'appel d'offres dans Tender Desk."
 };
 function tr(s, vars) {
@@ -609,6 +610,7 @@ function reportHtml(land, total, best, final) {
     <h3>${tr("The land")}</h3><ul>${landRows}</ul>
     <h3>${tr("What you did")}</h3><p>${consent}</p><ul class="cols">${plays}</ul>
     ${choices}${next}
+    <p>${tr("All five measures at once:")} <a class="tender-link" href="${tenderUrl("site")}" target="_blank" rel="noopener">${tr("A whole mine site in one tender")} ↗</a></p>
     <p class="print-only small">${tr("Ground Truth, a free game by Linda Angulo Lopez:")} https://lindangulopez.github.io/what-nature-teaches/${({ fr: "fr/jeu/", sw: "sw/game/", zu: "zu/game/" })[LANG] || "game/"}</p>
     <p class="report-tools"><button type="button" class="btn" id="pdfReport">${tr("Save as PDF")}</button> <button type="button" class="btn secondary" id="copyReport">${tr("Copy the report")}</button></p>`;
 }
