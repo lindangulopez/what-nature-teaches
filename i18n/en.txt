@@ -516,6 +516,8 @@ Did anyone ask the villages? One choice in the game, then the same rule in an ex
 Choose a landscape
 #10d86d0b
 The places inspire the maps. Maps, numbers and events are illustrative, for learning: they are not data about these places.
+#be886737
+From the game to real work: open <1>a whole mine site in one tender</1> in Tender Desk, the free bid app. The mine and the tender are invented.
 #4ec00394
 How to play
 #fda431a3
