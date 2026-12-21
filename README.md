@@ -15,7 +15,7 @@ Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Swahili a
 - `emp/index.html` and `fr/pge/index.html`: Environmental Management Plans with GeoAI, offers and fees (EN, FR)
 - `restoration/`, `value-chains/`, `ground-truth-session/`, `decolonising-technology/` and their French versions under `fr/` (`restauration/`, `chaines-de-valeur/`, `seance-ground-truth/`, `decoloniser-la-technologie/`): one page per offer, with fees
 - `game/index.html`: Ground Truth, a strategy game (restoration, consent, local value chains); plain JavaScript, no build
-- `tender-desk/`: Tender Desk, a free app for answering mine rehabilitation tenders in Africa. It runs in the browser, with menus in English, French, Swahili and isiZulu, and keeps the work on the person's device. After a change, raise the `?v=` number in its `index.html`
+- `tender-desk/`: Tender Desk, a free app for answering mine rehabilitation tenders in Africa. It runs in the browser, with menus in English, French, Swahili and isiZulu, and keeps the work on the person's device. Its rules (`core.js`) read tenders in English, French, Portuguese, Arabic, Swahili and Amharic; the site check reads English, French and Portuguese. The Arabic, Swahili and Amharic rules still need a check by a fluent speaker. After a change, raise the `?v=` number in its `index.html`
 - `tender-desk/examples/`: five invented tenders, one for each measure of the game (land, water, trust, knowledge, wealth). The game links to them with `tender-desk/?example=land`. To change a clause, edit `build.py` there and run it
 - `sw/`, `zu/`: the site in Swahili and isiZulu, generated: do not edit by hand
 
