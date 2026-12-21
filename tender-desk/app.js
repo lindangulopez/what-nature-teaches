@@ -89,6 +89,12 @@ const keep = () => `<div class="row"><button data-a="savefile">Save to a file</b
     ${saved().length ? `<div class="box"><h3 style="margin-top:0">Your saved tenders</h3><p>Kept in this browser, on this device. Close the page and come back when you like. Browsers can delete stored data, so also save a file for work you cannot lose, or to continue on another device. On a shared computer, save a file and then delete the tender here.</p>${saved().map(x => `<div class="row"><span style="flex:1 1 220px">${x.kind === "plan" ? '<span class="tag">Plan</span> ' : ""}<strong dir="auto" ${x.title ? 'translate="no"' : ""}>${esc(x.title || "Tender without a title")}</strong><br><span class="small mut">Saved ${esc(new Date(x.saved).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }))}</span></span>${x.id === D.id ? `<span class="tag proven">Open now</span>` : `<button data-a="openone" data-id="${esc(x.id)}">Open</button>`}<button data-a="delone" data-id="${esc(x.id)}">Delete</button></div>`).join("")}</div>` : ""}`;
 const kinds = () => Object.keys(KINDS).map(k => [k, D.commits.filter(c => c.kind === k)]).filter(([, l]) => l.length);
 /* Commitments mode: the views of a management plan review */
+/* The example plan, from step 1 of plan mode or the home page (?example=plan) */
+async function openPlanExample() {
+  let pdf; try { const r = await fetch("examples/plan.pdf"); if (!r.ok) throw 0; pdf = await r.blob(); } catch { say("The example could not be loaded. Download the PDF and choose it yourself."); return; }
+    if (D.title || D.pages.length) { if (D.saved && !save()) return; D = Object.assign(blank(), { id: newId(), myLang: D.myLang, kind: "plan" }); }
+    Object.assign(D, { kind: "plan", example: "plan", exampleLang: "en", title: "Example: closed Motswedira copper mine, management plan (invented)" }); step = 0; await readPdf(pdf);
+}
 const PLAN_VIEWS = [
   () => { const L = D.pages.length, start = L ? TD.programmeStart(D.pages) : 0; return `<h2>1. The plan</h2>${kindPick()}<div class="box">
     <label>Management plan (PDF with text, not a scan)<input type="file" id="pdf" accept="application/pdf"></label>
@@ -214,9 +220,7 @@ document.addEventListener("click", async e => {
   const b = e.target.closest("button"); if (!b) return; const a = b.dataset.a; say("");
   if (b.dataset.step) { step = +b.dataset.step; D.step = step; if (D.saved) save(); draw(true); scrollTo(0, 0); return; }
   if (a === "reset") { const lang = D.myLang; if (D.saved && !save()) return; const kind = D.kind; D = Object.assign(blank(), { id: newId(), myLang: lang, kind }); step = 0; LS.del(CUR); draw(); status(""); say(kind === "plan" ? "New plan. The earlier one stays in your saved work." : "New tender. The earlier one stays in your saved tenders."); }
-  if (a === "exampleplan") { let pdf; try { const r = await fetch("examples/plan.pdf"); if (!r.ok) throw 0; pdf = await r.blob(); } catch { say("The example could not be loaded. Download the PDF and choose it yourself."); return; }
-    if (D.title || D.pages.length) { if (D.saved && !save()) return; D = Object.assign(blank(), { id: newId(), myLang: D.myLang, kind: "plan" }); }
-    Object.assign(D, { example: "plan", exampleLang: "en", title: "Example: closed Motswedira copper mine, management plan (invented)" }); await readPdf(pdf); return; }
+  if (a === "exampleplan") { await openPlanExample(); return; }
   if (a === "example") { const x = EXAMPLES.find(x => x.id === b.dataset.id); if (x) await openExample(x); return; }
   if (a === "openone") { if (D.saved && !save()) return; const x = load(b.dataset.id); if (x) { D = x; step = D.step || 0; LS.set(CUR, D.id); draw(true); status(""); say("Opened where you left it."); } else { draw(); say("This tender could not be opened."); } }
   if (a === "delone" && confirm(tr("Delete this tender from this device? This cannot be undone. Save a file first if you may need it."))) { LS.del(PRE + b.dataset.id); if (b.dataset.id === D.id) { D = Object.assign(blank(), { id: newId() }); LS.del(CUR); status(""); } draw(); say("Deleted from this device."); }
@@ -250,7 +254,11 @@ addEventListener("storage", e => { if (e.key === PRE + D.id && e.newValue) { con
 /* ?mode=plan (the home page button) opens the commitments mode: the plan that is open, or a new one; the tender work is kept in the saved list */
 {
   const q = new URLSearchParams(location.search);
-  if (q.get("mode") === "plan" && !q.get("example") && !q.get("tender")) {
+  if (q.get("example") === "plan") {
+    q.delete("example"); q.delete("mode"); history.replaceState(null, "", location.pathname + (q.size ? "?" + q : ""));
+    const old = saved().find(t => t.example === "plan");
+    if (old) { D = old; step = D.step || 0; LS.set(CUR, D.id); draw(); say("Opened where you left it."); } else openPlanExample();
+  } else if (q.get("mode") === "plan" && !q.get("example") && !q.get("tender")) {
     q.delete("mode"); history.replaceState(null, "", location.pathname + (q.size ? "?" + q : ""));
     if (D.kind !== "plan") { if (D.pages.length || D.title || D.reqs.length || D.evidence.length || D.claims.length) { if (D.saved) save(); D = Object.assign(blank(), { id: newId(), myLang: D.myLang, kind: "plan" }); LS.del(CUR); status(""); } else D.kind = "plan"; step = 0; }
     draw();
