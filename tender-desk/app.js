@@ -1,6 +1,6 @@
 const $ = q => document.querySelector(q), esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const tr = s => I18N.tr(s);
-const KEY = "tender-desk-v1", STEPS = ["Tender", "Requirements", "Site check", "Evidence", "Write", "Bid or pass"], PLAN_STEPS = ["Plan", "Commitments"];
+const KEY = "tender-desk-v1", STEPS = ["Tender", "Requirements", "Site check", "Evidence", "Write", "Bid or pass"], PLAN_STEPS = ["Plan", "Commitments", "Site check"];
 /* Limits for one reading, so that the lists stay useful: a tender of up to 150 pages, a plan of up to 300 pages read 100 pages at a time, files of up to 60 MB */
 const LIMIT = { tender: 150, plan: 300 }, RANGE = 100, MB = 60;
 const KINDS = { monitoring: "Monitoring", rehabilitation: "Rehabilitation", "reporting and roles": "Reporting and roles", "other measures": "Other measures" };
@@ -108,7 +108,10 @@ const PLAN_VIEWS = [
     ${keep()}`; },
   () => `<h2>2. What the plan commits to</h2>${D.pages.length ? `<p>Sentences that promise something: “will” or “shall”, orders such as “Monitor…”, and timing words such as “monthly”. Rules miss things and also catch descriptions: read the plan yourself too. A commitment repeated word for word is listed once, with every page it is on.</p>
     ${kinds().map(([k, l]) => `<h3>${KINDS[k]} (${l.length})</h3>` + l.map(c => `<div class="box"><span class="small mut">${c.pages.length > 1 ? `Pages ${c.pages.join(", ")}` : `Page ${c.page}`}</span> <span class="tag">${BY[c.by]}</span><blockquote dir="auto" translate="no">“${esc(c.quote)}”</blockquote></div>`).join("")).join("") || `<p>No commitment found on pages ${D.from} to ${D.to}. Change the pages in step 1.</p>`}
-    <div class="row noprint"><button class="main" data-a="print">Print or save as PDF</button><button data-a="ccsv">Export the table</button></div>` : "<p>Open a plan in step 1 first.</p>"}`
+    <div class="row noprint"><button class="main" data-a="print">Print or save as PDF</button><button data-a="ccsv">Export the table</button></div>` : "<p>Open a plan in step 1 first.</p>"}`,
+  () => { const s = D.pages.length ? TD.siteCheck(D.pages) : []; return `<h2>3. Site check</h2><p>What mine rehabilitation usually needs, and where the plan speaks of it. If the plan says nothing about a point, ask the holder how it is handled.</p>
+    ${D.pages.length ? `<div class="box"><h3 style="margin-top:0">Not in the plan</h3><ul>${s.filter(x => !x.page).map(x => `<li><strong>${x.name}</strong></li>`).join("") || "<li>The plan mentions every point below.</li>"}</ul></div>
+    <div class="box"><h3 style="margin-top:0">Mentioned in the plan</h3><ul>${s.filter(x => x.page).map(x => `<li><strong>${x.name}</strong>: first on page ${x.page}<blockquote translate="no">… ${esc(x.found)} …</blockquote></li>`).join("")}</ul><p class="small mut">A mention is not an answer. Read that page.</p></div>` : "<p>Open a plan in step 1 first.</p>"}`; }
 ];
 const VIEWS = [
   () => `<h2>1. The tender</h2>${kindPick()}<div class="box">

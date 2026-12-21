@@ -1,7 +1,8 @@
 /* Compares the site check across the languages of each example tender: which of the 14 points it finds, and on which page.
      node tender-desk/examples/site_check.cjs           all examples
      node tender-desk/examples/site_check.cjs -v        also print the words found
-   Every language should find the points English finds (a point the English misses may still be found elsewhere: shown with +). */
+   Every language should find the points English finds (a point the English misses may still be found elsewhere: shown with +),
+   and every example plan should mention all 14 points. */
 const fs = require("fs"), path = require("path");
 const HERE = __dirname, pdfjsLib = require(path.join(HERE, "../vendor/pdf.js")), { TD } = require(path.join(HERE, "../core.js"));
 const app = fs.readFileSync(path.join(HERE, "../app.js"), "utf8"), rtlText = new Function(app.match(/^function rtlText[\s\S]*?^}/m)[0] + "\nreturn rtlText;")();
@@ -24,5 +25,12 @@ const read = async f => { const doc = await pdfjsLib.getDocument({ data: new Uin
       if (verbose) s.forEach((x, i) => x.page && console.log(`             ${base[i].page ? " " : "+"} ${x.name}: ${x.found.slice(0, 110)}`));
     }
   }
-  console.log(bad ? `${bad} version(s) miss a point the English finds` : "Every checked language finds what the English finds."); process.exitCode = bad ? 1 : 0;
+  /* The example plans mention all 14 points, in every language */
+  for (const l of ["", "fr.", "pt.", "sw.", "zu.", "ar.", "am."]) {
+    const pages = await read(path.join(HERE, `plan.${l}pdf`)), s = TD.siteCheck(pages), missed = s.filter(x => !x.page).map(x => x.name);
+    if (missed.length) bad++;
+    console.log(`${`plan.${l}pdf`.padEnd(12)} ${TD.tenderLang(pages).padEnd(10)} ${s.map(x => x.page ? "x" : "!").join("")}${missed.length ? "  missed: " + missed.join(", ") : ""}`);
+    if (verbose) s.forEach(x => x.page && console.log(`               ${x.name}: ${x.found.slice(0, 110)}`));
+  }
+  console.log(bad ? `${bad} version(s) miss a point` : "Every checked language finds what the English finds, and every plan mentions all 14 points."); process.exitCode = bad ? 1 : 0;
 })();
