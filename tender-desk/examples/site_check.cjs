@@ -1,7 +1,8 @@
-/* Compares the site check across the languages of each example tender: which of the 14 points it finds, and on which page.
+/* Compares the site check across the languages of each example tender (the five game tenders and the Musanza tender,
+   ../example-tender.pdf): which of the 14 points it finds, and on which page.
      node tender-desk/examples/site_check.cjs           all examples
      node tender-desk/examples/site_check.cjs -v        also print the words found
-   Every language should find the points English finds (a point the English misses may still be found elsewhere: shown with +),
+   Every language should find the points English finds, on the same page (a point the English misses may still be found elsewhere: shown with +),
    every example plan should mention all 14 points, and its commitments speak of the same points in every language. */
 const fs = require("fs"), path = require("path");
 const HERE = __dirname, pdfjsLib = require(path.join(HERE, "../vendor/pdf.js")), { TD } = require(path.join(HERE, "../core.js"));
@@ -12,16 +13,17 @@ const read = async f => { const doc = await pdfjsLib.getDocument({ data: new Uin
   return pages; };
 (async () => {
   const verbose = process.argv.includes("-v"); let bad = 0;
-  for (const ex of ["land", "water", "trust", "knowledge", "wealth"]) {
-    const base = (await Promise.all([[ex + ".pdf"]].map(async ([f]) => TD.siteCheck(await read(path.join(HERE, f))))))[0];
+  const file = (ex, l) => ex === "musanza" ? `../example-tender${l ? "." + l : ""}.pdf` : `${ex}${l ? "." + l : ""}.pdf`;
+  for (const ex of ["land", "water", "trust", "knowledge", "wealth", "musanza"]) {
+    const base = TD.siteCheck(await read(path.join(HERE, file(ex))));
     console.log(`${ex.padEnd(10)} English    ${base.map(x => x.page ? "x" : ".").join("")}`);
     for (const l of ["fr", "pt", "sw", "zu", "ar", "am"]) {
-      const f = path.join(HERE, `${ex}.${l}.pdf`); if (!fs.existsSync(f)) continue;
+      const f = path.join(HERE, file(ex, l)); if (!fs.existsSync(f)) continue;
       const pages = await read(f), lang = TD.tenderLang(pages);
       if (!TD.canCheckSite(pages)) { console.log(`${"".padEnd(10)} ${lang.padEnd(10)} (not checked)`); continue; }
-      const s = TD.siteCheck(pages), missed = base.filter((b, i) => b.page && !s[i].page).map(b => b.name);
+      const s = TD.siteCheck(pages), missed = base.filter((b, i) => b.page && s[i].page !== b.page).map((b, i) => b.name + (s[base.indexOf(b)].page ? ` (page ${s[base.indexOf(b)].page}, not ${b.page})` : ""));
       if (missed.length) bad++;
-      console.log(`${"".padEnd(10)} ${lang.padEnd(10)} ${s.map((x, i) => x.page ? (base[i].page ? "x" : "+") : base[i].page ? "!" : ".").join("")}${missed.length ? "  missed: " + missed.join(", ") : ""}`);
+      console.log(`${"".padEnd(10)} ${lang.padEnd(10)} ${s.map((x, i) => x.page ? (base[i].page ? (x.page === base[i].page ? "x" : "~") : "+") : base[i].page ? "!" : ".").join("")}${missed.length ? "  missed: " + missed.join(", ") : ""}`);
       if (verbose) s.forEach((x, i) => x.page && console.log(`             ${base[i].page ? " " : "+"} ${x.name}: ${x.found.slice(0, 110)}`));
     }
   }
@@ -38,5 +40,5 @@ const read = async f => { const doc = await pdfjsLib.getDocument({ data: new Uin
     console.log(`${`plan.${l}pdf`.padEnd(12)} ${TD.tenderLang(pages).padEnd(10)} ${s.map(x => x.page ? "x" : "!").join("")}${missed.length ? "  missed: " + missed.join(", ") : ""}  commitments tagged ${tags.filter(t => t[0]).length} of ${tags.length}${differ.length ? `, ${differ.length} unlike English` : ""}`);
     if (verbose) s.forEach(x => x.page && console.log(`               ${x.name}: ${x.found.slice(0, 110)}`));
   }
-  console.log(bad ? `${bad} version(s) miss a point` : "Every checked language finds what the English finds, every plan mentions all 14 points, and every commitment speaks of the same site points as in English."); process.exitCode = bad ? 1 : 0;
+  console.log(bad ? `${bad} version(s) miss a point` : "Every checked language finds what the English finds, on the same page, every plan mentions all 14 points, and every commitment speaks of the same site points as in English."); process.exitCode = bad ? 1 : 0;
 })();
