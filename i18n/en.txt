@@ -206,8 +206,8 @@ Plains zebras grazing in the bushveld of Pilanesberg National Park
 Decolonising technology
 #7fb84691
 Whose knowledge do our digital infrastructures keep, and who reads the ground?
-#5ed592fb
-For universities, research networks and organisations that build digital infrastructure. A talk or workshop on whose knowledge our infrastructures keep, who is credited and who is left out, and what we could build instead, so your team leaves with one concrete change to its own practice.
+#67e1a38a
+For universities, libraries, museums and organisations that build digital infrastructure. A talk or workshop on whose knowledge our infrastructures keep, who is credited and who is left out, and what we could build instead, so your team leaves with one concrete change to its own practice.
 #8a57ee26
 <1>Book a talk or workshop</1> <2>Other offers</2> <3>See the fees</3>
 #6a231a3a

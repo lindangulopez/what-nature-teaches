@@ -164,8 +164,8 @@ Punda milia wakila nyasi katika bushveld ya Hifadhi ya Taifa ya Pilanesberg
 Kuondoa ukoloni katika teknolojia
 #7fb84691
 Miundombinu yetu ya kidijitali inahifadhi maarifa ya nani, na nani anaisoma ardhi?
-#5ed592fb
-Kwa vyuo vikuu, mitandao ya utafiti na mashirika yanayojenga miundombinu ya kidijitali. Mhadhara au warsha kuhusu maarifa ya nani yanahifadhiwa na miundombinu yetu, nani anatambuliwa na nani anaachwa nje, na tungeweza kujenga nini badala yake, ili timu yako iondoke na badiliko moja dhahiri katika kazi yake.
+#67e1a38a
+Kwa vyuo vikuu, maktaba, makumbusho na mashirika yanayojenga miundombinu ya kidijitali. Mhadhara au warsha kuhusu maarifa ya nani yanahifadhiwa na miundombinu yetu, nani anatambuliwa na nani anaachwa nje, na tungeweza kujenga nini badala yake, ili timu yako iondoke na badiliko moja dhahiri katika kazi yake.
 #8a57ee26
 <1>Panga mhadhara au warsha</1> <2>Huduma nyingine</2> <3>Tazama ada</3>
 #6a231a3a

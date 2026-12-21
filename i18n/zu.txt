@@ -164,8 +164,8 @@ Amadube adla utshani ehlanzeni lase-Pilanesberg National Park
 Ukususa ubukoloni kubuchwepheshe
 #7fb84691
 Ingqalasizinda yethu yedijithali igcina ulwazi lukabani, futhi ubani ofunda umhlaba?
-#5ed592fb
-Okwamanyuvesi, amanethiwekhi ocwaningo nezinhlangano ezakha ingqalasizinda yedijithali. Inkulumo noma iwekshophu ngokuthi ingqalasizinda yethu igcina ulwazi lukabani, ubani oqashelwayo nobani oshiywa ngaphandle, nokuthi yini esingayakha esikhundleni salokho, ukuze ithimba lakho lihambe noshintsho olulodwa oluphathekayo emsebenzini walo.
+#67e1a38a
+Okwamanyuvesi, imitapo yolwazi, iminyuziyamu nezinhlangano ezakha ingqalasizinda yedijithali. Inkulumo noma iwekshophu ngokuthi ingqalasizinda yethu igcina ulwazi lukabani, ubani oqashelwayo nobani oshiywa ngaphandle, nokuthi yini esingayakha esikhundleni salokho, ukuze ithimba lakho lihambe noshintsho olulodwa oluphathekayo emsebenzini walo.
 #8a57ee26
 <1>Bhukha inkulumo noma iwekshophu</1> <2>Ezinye izinsizakalo</2> <3>Bona izindleko</3>
 #6a231a3a
