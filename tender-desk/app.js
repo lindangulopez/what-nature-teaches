@@ -4,7 +4,7 @@ const KEY = "tender-desk-v1", STEPS = ["Tender", "Requirements", "Site check", "
 /* Limits for one reading, so that the lists stay useful: a tender of up to 150 pages, a plan of up to 300 pages read 100 pages at a time, files of up to 60 MB */
 const LIMIT = { tender: 150, plan: 300 }, RANGE = 100, MB = 60;
 const KINDS = { monitoring: "Monitoring", rehabilitation: "Rehabilitation", "reporting and roles": "Reporting and roles", "other measures": "Other measures" };
-const BY = { order: "Found by an order", "will or shall": "Found by will or shall", timing: "Found by a timing word" };
+const BY = { order: "Found by an order", "will or shall": "Found by a promise word", timing: "Found by a timing word" };
 const steps = (x = D) => x.kind === "plan" ? PLAN_STEPS : STEPS;
 const LABEL = { proven: "Proven", open: "Proof needed", gap: "Not met", expired: "Proof expires too early", na: "Does not apply" };
 const SECTIONS = { "Ecology": "How you will hold the soil, bring back native species and protect water.", "Monitoring": "What you will measure, how often, and what happens when a result fails.", "Communities": "Who you will work with, how they agree, and who looks after the land afterwards." };
@@ -110,6 +110,9 @@ function ccsvRows() {
     ...TD.siteCheck(D.pages).map(p => { const n = tags.filter(t => t.includes(p.name)).length;
       return [p.page || "", "", tr("Site point"), tr(!p.page ? "Not in the plan" : n ? `Commitments: ${n}` : "Mentioned, no commitment"), p.found, tr(p.name)]; })];
 }
+/* Example words in the plan's own language, for the commitments intro: two promise words, an order, a timing word */
+const TITLE = document.title;
+const PLAN_WORDS = { English: ["will", "shall", "Monitor…", "monthly"], French: ["doit", "remplacera", "Décaper…", "chaque mois"], Portuguese: ["deve", "substituirá", "Decapar…", "mensal"], Swahili: ["lazima", "atabadilisha", "Ondoa…", "kila mwezi"], isiZulu: ["kufanele", "uzoshintsha", "Susa…", "njalo ngenyanga"], Arabic: ["يجب", "لا يجوز", "إزالة…", "شهريا"], Amharic: ["አለበት", "የለበትም", "…መትከል", "በየወሩ"] };
 const PLAN_VIEWS = [
   () => { const L = D.pages.length, start = L ? TD.programmeStart(D.pages) : 0; return `<h2>1. The plan</h2>${kindPick()}<div class="box">
     <label>Management plan (PDF with text, not a scan)<input type="file" id="pdf" accept="application/pdf"></label>
@@ -118,7 +121,7 @@ const PLAN_VIEWS = [
     ${L ? "" : `<div class="box"><h3 style="margin-top:0">Try with an example plan</h3><p>A management plan for a mine that does not exist: the closed Motswedira copper mine of the land example tender. Chapters 1 and 2 describe the project; the commitments are in chapter 3, which starts on page 3. <span>It is in English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic: the app opens the one in the language of the menus.</span></p><div class="row"><button data-a="exampleplan">Open the example plan</button><a class="small" href="${PLAN_EX[planLang()][0]}" download="plan-example${planLang() === "en" ? "" : "." + planLang()}.pdf">Download the PDF</a></div></div>`}
     <div class="box"><label style="margin:0">Title<input data-f="title" value="${esc(D.title)}" dir="auto"></label></div>
     ${keep()}`; },
-  () => `<h2>2. What the plan commits to</h2>${D.pages.length ? `<p>Sentences that promise something: “will” or “shall”, orders such as “Monitor…”, and timing words such as “monthly”. Rules miss things and also catch descriptions: read the plan yourself too. A commitment repeated word for word is listed once, with every page it is on.</p>
+  () => `<h2>2. What the plan commits to</h2>${D.pages.length ? `<p>Sentences that promise something: “${PLAN_WORDS[TD.tenderLang(D.pages)]?.[0] ?? "will"}” or “${PLAN_WORDS[TD.tenderLang(D.pages)]?.[1] ?? "shall"}”, orders such as “${PLAN_WORDS[TD.tenderLang(D.pages)]?.[2] ?? "Monitor…"}”, and timing words such as “${PLAN_WORDS[TD.tenderLang(D.pages)]?.[3] ?? "monthly"}”. Rules miss things and also catch descriptions: read the plan yourself too. A commitment repeated word for word is listed once, with every page it is on.</p>
     ${kinds().map(([k, l]) => `<h3>${KINDS[k]} (${l.length})</h3>` + l.map(c => `<div class="box"><span class="small mut">${c.pages.length > 1 ? `Pages ${c.pages.join(", ")}` : `Page ${c.page}`}</span> <span class="tag">${BY[c.by]}</span><blockquote dir="auto" translate="no">“${esc(c.quote)}”</blockquote></div>`).join("")).join("") || `<p>No commitment found on pages ${D.from} to ${D.to}. Change the pages in step 1.</p>`}
     <div class="row noprint"><button class="main" data-a="print">Print or save as PDF</button><button data-a="ccsv">Export the table</button></div>` : "<p>Open a plan in step 1 first.</p>"}`,
   () => { const s = D.pages.length ? TD.siteCheck(D.pages) : []; return `<h2>3. Site check</h2><p>What mine rehabilitation usually needs, and where the plan speaks of it. If the plan says nothing about a point, ask the holder how it is handled.</p>
@@ -164,7 +167,7 @@ const VIEWS = [
     <p>${many(q.length, "question")} for the buyer in step 3. ${many(D.claims.filter(c => !can(c)).length, "claim")} left out of the export.</p>${!D.country || !D.rules.length ? `<p style="color:#b3261e;font-weight:700">${!D.country ? "Choose the country where the mine is, in step 3." : "No rule of that country noted yet, in step 3."}</p>` : D.rules.some(r => !r.source.trim()) ? `<p style="color:#b3261e;font-weight:700">Some rules have no source yet, in step 3.</p>` : ""}<div class="row noprint"><button class="main" data-a="print">Print or save as PDF</button><button data-a="csv">Export the table</button></div>`; }
 ];
 const many = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
-function draw(focus) { redraw = false; const open = [...document.querySelectorAll("details[data-key][open]")].map(x => x.dataset.key); $("#nav").innerHTML = steps().map((s, i) => `<button class="${i === step ? "on" : ""}" ${i === step ? 'aria-current="step"' : ""} data-step="${i}">${i + 1}. ${s}</button>`).join(""); $("#main").innerHTML = (D.kind === "plan" ? PLAN_VIEWS : VIEWS)[step](); open.forEach(k => { const x = $(`details[data-key="${k}"]`); if (x) x.open = true; }); I18N.page(document.body); if (focus) $("#main").focus(); }
+function draw(focus) { redraw = false; const open = [...document.querySelectorAll("details[data-key][open]")].map(x => x.dataset.key); $("#nav").innerHTML = steps().map((s, i) => `<button class="${i === step ? "on" : ""}" ${i === step ? 'aria-current="step"' : ""} data-step="${i}">${i + 1}. ${s}</button>`).join(""); $("#main").innerHTML = (D.kind === "plan" ? PLAN_VIEWS : VIEWS)[step](); open.forEach(k => { const x = $(`details[data-key="${k}"]`); if (x) x.open = true; }); I18N.page(document.body); document.title = tr(TITLE); if (focus) $("#main").focus(); }
 const copy = async (t, m) => { try { await navigator.clipboard.writeText(t); say(m); } catch { download(tr("tender-desk.txt"), t, "text/plain"); say("Copying is blocked here, so the text was saved as a file."); } };
 
 /* Some PDFs (Chrome's among them) store Arabic as one glyph per item, in visual order and in presentation forms. Rebuild each line right to left,
