@@ -1013,8 +1013,8 @@ Amagatsha angu-5 esizinda ngasinye
 #5b184e51
 <1><2>Indawo yonke yemayini:</2> bhala uhlu lwalokho okufunwa yithenda yokuvuselela imayini</1>
 
-#be886737
-Kusuka emdlalweni kuya emsebenzini wangempela: vula <1>indawo yonke yemayini ethendeni eyodwa</1> ku-Tender Desk, uhlelo lwamahhala lwamathenda. Imayini nethenda kuqanjiwe.
+#a584fa6b
+Kusuka emdlalweni kuya emsebenzini wangempela: vula <1>indawo yonke yemayini ethendeni eyodwa</1> ku-Tender Desk, uhlelo lwamahhala lwamathenda. Imayini nethenda kuqanjiwe. Izinguqulo zayo zenziwe nge-AI futhi akekho osezihlolile: <2>ungasiza?</2>
 
 #6f9ddef0
 Kusuka emdlalweni kuya emsebenzini wangempela: <1>indawo yonke yemayini ethendeni eyodwa</1>, enezilinganiso ezinhlanu zomdlalo, ivuleka ku-Tender Desk, uhlelo lwamahhala lwamathenda. Imayini nethenda kuqanjiwe.

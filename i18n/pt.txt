@@ -1029,8 +1029,8 @@ Os 5 raios de cada polo
 #5b184e51
 <1><2>Um local mineiro inteiro:</2> liste o que exige um concurso de reabilitação mineira</1>
 
-#be886737
-Do jogo ao trabalho real: abra <1>um local mineiro inteiro num só concurso</1> no Tender Desk, a aplicação gratuita para concursos. A mina e o concurso são fictícios.
+#a584fa6b
+Do jogo ao trabalho real: abra <1>um local mineiro inteiro num só concurso</1> no Tender Desk, a aplicação gratuita para concursos. A mina e o concurso são fictícios. As suas traduções foram feitas com IA e ninguém as verificou ainda: <2>pode ajudar?</2>
 
 #6f9ddef0
 Do jogo ao trabalho real: <1>um local mineiro inteiro num só concurso</1>, com as cinco medidas do jogo, abre no Tender Desk, a aplicação gratuita para concursos. A mina e o concurso são fictícios.

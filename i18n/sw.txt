@@ -1018,8 +1018,8 @@ Matawi 5 ya kila kitovu
 #5b184e51
 <1><2>Eneo zima la mgodi:</2> orodhesha kile zabuni ya ukarabati wa mgodi inachotaka</1>
 
-#be886737
-Kutoka mchezoni hadi kazi halisi: fungua <1>eneo zima la mgodi katika zabuni moja</1> katika Tender Desk, programu ya bure ya zabuni. Mgodi na zabuni ni vya kubuni.
+#a584fa6b
+Kutoka mchezoni hadi kazi halisi: fungua <1>eneo zima la mgodi katika zabuni moja</1> katika Tender Desk, programu ya bure ya zabuni. Mgodi na zabuni ni vya kubuni. Tafsiri zake zilifanywa kwa AI na bado hakuna aliyezikagua: <2>unaweza kusaidia?</2>
 
 #6f9ddef0
 Kutoka mchezoni hadi kazi halisi: <1>eneo zima la mgodi katika zabuni moja</1>, lenye vipimo vitano vya mchezo, linafunguka katika Tender Desk, programu ya bure ya zabuni. Mgodi na zabuni ni vya kubuni.
