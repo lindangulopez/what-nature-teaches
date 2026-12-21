@@ -1030,3 +1030,6 @@ Amathenda ayizibonelo
 
 #da6cf4d4
 Funda ithenda eyisibonelo ngolimi lwakho, uqale <1>ngethenda yaseMusanza</1>, indawo yonke yemayini ethendeni eyodwa eqanjiwe, bese usho ukuthi ithenda yangempela ezweni lakho ingakubhala kanjani ngendlela ehlukile.
+
+#9ec839ff
+Ngenkathi ulinde izinkulumo, zama imibono yazo <1>ngethenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, ku-Tender Desk, uhlelo lwamahhala lwamathenda.

@@ -1046,3 +1046,6 @@ Os concursos de exemplo
 
 #da6cf4d4
 Leia um concurso de exemplo na sua língua, começando pelo <1>concurso de Musanza</1>, um local mineiro inteiro num só concurso fictício, e diga o que um concurso real no seu país diria de outra forma.
+
+#9ec839ff
+Enquanto espera pelas palestras, experimente as suas ideias com o <1>concurso de Musanza</1>, um concurso fictício para uma mina de cobre encerrada inteira, no Tender Desk, a aplicação gratuita para concursos.
