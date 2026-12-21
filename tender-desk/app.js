@@ -47,7 +47,6 @@ const say = t => { $("#msg").textContent = t ? tr(t) : ""; };
 const download = (name, text, type) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); };
 const evPick = (o, k, i) => D.evidence.length ? `<details data-key="${k}${i}"><summary>Link evidence (${o.evidence.length})</summary>${D.evidence.map(e => `<label><input type="checkbox" data-link="${k}" data-i="${i}" value="${e.id}" ${o.evidence.includes(e.id) ? "checked" : ""}> <span translate="no">${esc(e.name)}</span></label>`).join("")}</details>` : `<p class="small mut">Add your documents in step 4 to link them here.</p>`;
 
-/* The six languages the rules read come first, each named in its own script */
 /* The languages Tender Desk reads (search rules) and writes (menus or headings). Any other language is typed, and gets a warning. */
 const READS = [["English", "English"], ["French", "Français"], ["Portuguese", "Português"], ["Arabic", "العربية"], ["Swahili", "Kiswahili"], ["Amharic", "አማርኛ"], ["isiZulu", "isiZulu"]];
 const known = l => !l || READS.some(r => r[0].toLowerCase() === l.trim().toLowerCase().replace("kiswahili", "swahili"));

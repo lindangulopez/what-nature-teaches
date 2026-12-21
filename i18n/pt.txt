@@ -3,8 +3,8 @@
 Recuperar a terra depois da mineração
 #7c263dd4
 Ferramentas e eventos
-#4107f9e4
-O <1>Tender Desk</1>, a aplicação gratuita para propostas, lê concursos em seis línguas:
+#06bb8fb9
+O <1>Tender Desk</1>, a aplicação gratuita para propostas, lê concursos em sete línguas:
 #506849ca
 Quando uma mina fecha, quem cura a terra? E quem decide?
 #da2479d2
@@ -867,8 +867,8 @@ Palestras gratuitas para grupos comunitários e de estudantes, e uma remuneraç�
 #47cfb9d7
 Procuram-se: revisores de línguas
 
-#624af338
-Partes deste site foram traduzidas com IA, e o Tender Desk lê agora concursos em seis línguas. Falantes fluentes têm de rever ambos, para que ninguém dependa de uma palavra errada.
+#f4878844
+Partes deste site foram traduzidas com IA, e o Tender Desk lê agora concursos em sete línguas. Falantes fluentes têm de rever ambos, para que ninguém dependa de uma palavra errada.
 
 #ae7c985d
 Suaíli, isiZulu

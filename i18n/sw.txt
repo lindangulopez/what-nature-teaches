@@ -774,8 +774,8 @@ Zana na matukio
 Video inaishia na kifungu cha zabuni ya mfano, ambayo ni ya kubuni, na ada zangu.
 #c799df1d
 Je, kuna mtu aliyewauliza wanavijiji? Chaguo moja katika mchezo, kisha kanuni ileile katika zabuni ya mfano, ambayo ni ya kubuni. Inaishia na huduma zangu na ada zangu. Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Picha: South African Tourism, CC BY 2.0.
-#4107f9e4
-<1>Tender Desk</1>, programu ya bure ya zabuni, inasoma zabuni kwa lugha sita:
+#06bb8fb9
+<1>Tender Desk</1>, programu ya bure ya zabuni, inasoma zabuni kwa lugha saba:
 #71b0e075
 Wito kwa wafadhili na washirika wa ruzuku
 #ebe9a8cc
@@ -856,8 +856,8 @@ Mihadhara ya bure kwa vikundi vya jamii na wanafunzi, na malipo ya haki kwa wawe
 #47cfb9d7
 Wanatafutwa: wahakiki wa lugha
 
-#624af338
-Sehemu za tovuti hii zilitafsiriwa kwa AI, na Tender Desk sasa inasoma zabuni kwa lugha sita. Wazungumzaji fasaha wanahitaji kukagua vyote viwili, ili mtu asitegemee neno lisilo sahihi.
+#f4878844
+Sehemu za tovuti hii zilitafsiriwa kwa AI, na Tender Desk sasa inasoma zabuni kwa lugha saba. Wazungumzaji fasaha wanahitaji kukagua vyote viwili, ili mtu asitegemee neno lisilo sahihi.
 
 #ae7c985d
 Kiswahili, isiZulu

@@ -774,8 +774,8 @@ Amathuluzi nemicimbi
 Ividiyo iphetha ngesigatshana sesibonelo sethenda, esiqanjiwe, nangezindleko zami.
 #c799df1d
 Ingabe ukhona obuzile emizaneni? Ukukhetha okukodwa emdlalweni, bese kuba umthetho ofanayo esibonelweni sethenda, esiqanjiwe. Iphetha ngezinsizakalo zami nezindleko zami. Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Isithombe: South African Tourism, CC BY 2.0.
-#4107f9e4
-I-<1>Tender Desk</1>, uhlelo lwamahhala lokulungisa amabhidi, lufunda amathenda ngezilimi eziyisithupha:
+#06bb8fb9
+I-<1>Tender Desk</1>, uhlelo lwamahhala lokulungisa amabhidi, lufunda amathenda ngezilimi eziyisikhombisa:
 #71b0e075
 Ubizo lwabaxhasi nabalingani bezibonelelo
 #ebe9a8cc
@@ -850,8 +850,8 @@ Izinkulumo zamahhala zamaqembu omphakathi nabafundi, nenkokhelo efanele kubaqhub
 #47cfb9d7
 Kudingeka: abahloli bezilimi
 
-#624af338
-Ezinye izingxenye zaleli sayithi zihunyushwe nge-AI, futhi i-Tender Desk manje ifunda amathenda ngezilimi eziyisithupha. Izikhulumi eziphelele kufanele zihlole kokubili, ukuze kungabikho muntu oncika egameni elingalungile.
+#f4878844
+Ezinye izingxenye zaleli sayithi zihunyushwe nge-AI, futhi i-Tender Desk manje ifunda amathenda ngezilimi eziyisikhombisa. Izikhulumi eziphelele kufanele zihlole kokubili, ukuze kungabikho muntu oncika egameni elingalungile.
 
 #ae7c985d
 IsiSwahili, isiZulu

@@ -5,8 +5,8 @@ Restoring land after mining
 Tools and events
 #aeb709d2
 <1></1>EN
-#4107f9e4
-<1>Tender Desk</1>, the free bid app, reads tenders in six languages:
+#06bb8fb9
+<1>Tender Desk</1>, the free bid app, reads tenders in seven languages:
 #506849ca
 When a mine closes, who heals the land? And who decides?
 #da2479d2
@@ -87,6 +87,10 @@ The form is hosted by Esri ArcGIS Survey123. Read how I use your details in the 
 A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.
 #36b2e77b
 <1>Privacy note</1>
+#6b21fb79
+About
+#f32d5a3b
+Support
 #4222c8ca
 EMPs
 #e3e82846
@@ -97,10 +101,6 @@ Tender app
 Talks
 #4141c2a6
 Summer camp
-#6b21fb79
-About
-#f32d5a3b
-Support
 #649df08a
 English
 #2ca514eb
@@ -848,8 +848,8 @@ Community and student sessions
 Free talks for community and student groups, and a fair fee for the co-facilitators from those communities who run sessions with me.
 #47cfb9d7
 Wanted: language validators
-#624af338
-Parts of this site were translated with AI, and Tender Desk now reads tenders in six languages. Fluent speakers need to check both, so that nobody relies on a wrong word.
+#f4878844
+Parts of this site were translated with AI, and Tender Desk now reads tenders in seven languages. Fluent speakers need to check both, so that nobody relies on a wrong word.
 #ae7c985d
 Swahili, isiZulu
 #88636577
