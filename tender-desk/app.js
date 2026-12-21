@@ -98,14 +98,14 @@ async function openPlanExample(want) {
     if (D.title || D.pages.length) { if (D.saved && !save()) return; D = Object.assign(blank(), { id: newId(), myLang: D.myLang, kind: "plan" }); }
     Object.assign(D, { kind: "plan", example: "plan", exampleLang: l, title: PLAN_EX[l][1] }); step = 0; await readPdf(pdf);
 }
-/* The commitments table: each commitment with the site points it speaks of, then one row per site point:
+/* The commitments table, in the menu language: each commitment with the site points it speaks of, then one row per site point:
    committed to, only mentioned (a gap to ask about), or not in the plan at all */
 function ccsvRows() {
-  const lang = TD.tenderLang(D.pages), tags = D.commits.map(x => TD.siteTags(x.quote, lang));
-  return [["Page", "Also on pages", "Kind", "Found by", "Quote", "Site points"],
-    ...D.commits.map((x, i) => [x.page, x.pages.slice(1).join(" "), KINDS[x.kind], BY[x.by], x.quote, tags[i].join("; ")]),
+  const lang = TD.tenderLang(D.pages), tags = D.commits.map(x => TD.siteTags(x.quote, lang)), names = l => l.map(tr).join("; ");
+  return [["Page", "Also on pages", "Kind", "Found by", "Quote", "Site points"].map(tr),
+    ...D.commits.map((x, i) => [x.page, x.pages.slice(1).join(" "), tr(KINDS[x.kind]), tr(BY[x.by]), x.quote, names(tags[i])]),
     ...TD.siteCheck(D.pages).map(p => { const n = tags.filter(t => t.includes(p.name)).length;
-      return [p.page || "", "", "Site point", !p.page ? "Not in the plan" : n ? `${n} ${n > 1 ? "commitments" : "commitment"}` : "Mentioned, no commitment", p.found, p.name]; })];
+      return [p.page || "", "", tr("Site point"), tr(!p.page ? "Not in the plan" : n ? `Commitments: ${n}` : "Mentioned, no commitment"), p.found, tr(p.name)]; })];
 }
 const PLAN_VIEWS = [
   () => { const L = D.pages.length, start = L ? TD.programmeStart(D.pages) : 0; return `<h2>1. The plan</h2>${kindPick()}<div class="box">
