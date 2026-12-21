@@ -809,3 +809,9 @@ Mapa das cadeias de valor justas entre as regiões mineiras e os países que com
 <1></1>EN
 #43eed589
 isiZulu
+
+#9970632f
+العربية
+
+#91cf5578
+አማርኛ

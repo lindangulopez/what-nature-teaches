@@ -109,6 +109,10 @@ Português
 Kiswahili
 #43eed589
 isiZulu
+#9970632f
+العربية
+#91cf5578
+አማርኛ
 #9acf6d2a
 ↑ Top
 #c57136a2

@@ -306,7 +306,7 @@ const REGIONS = [
     blurb: tr("Copper and cobalt for the world's batteries. Several pits, wide tailings and towns that grew around the mines. How can the people who live with the ground and the people who use the metal both benefit?"),
     map: ["FBTTPBBVVB","BTTPPTBBVB","RRRTTTBRRR","BBRRRRRRBF","VBBTPPTBBF","VVBTTTBBFF","BBBBFBBFFF"],
     events: ["drought","rain","offer","youth","lab","price","contract"] },
-  { id: "sahel", where: "Sahel", name: tr("Regreening the drylands"),
+  { id: "sahel", where: tr("Sahel"), name: tr("Regreening the drylands"),
     blurb: tr("No mine here, but land worn bare by drought and overuse. Farmers across the Sahel have regreened land by protecting the trees that grow back on their own."),
     map: ["BBBBVBBBBB","BBFBBBBSBB","BBBBRRRBBB","VBBRRBRRBV","BBSBBBBBFB","BBBBBBVBBB","BFBBBSBBBB"],
     events: ["drought","drought","offer","youth","lab","rain"] },

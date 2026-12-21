@@ -110,5 +110,5 @@ ul.cols { columns: 2; }
 @media print { .minimap span { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
 .report-cta { font-weight: 600; }
 
-/* On right-to-left pages the game is still in English: keep its cards and board left to right */
-[dir="rtl"] #regions, [dir="rtl"] #play { direction: ltr; text-align: left; }
+/* On right-to-left pages (Arabic) the text reads right to left, but the maps keep their real orientation */
+[dir="rtl"] #map, [dir="rtl"] .minimap { direction: ltr; }
