@@ -267,3 +267,8 @@ details.langs summary::-webkit-details-marker { display: none; }
 details.langs .africa { width: 1.2rem; height: 1.2rem; background: currentColor; -webkit-mask: url(img/icons/africa.svg) center / contain no-repeat; mask: url(img/icons/africa.svg) center / contain no-repeat; }
 details.langs div { min-width: 9rem; }
 details.langs a[aria-current] { font-weight: 700; }
+
+/* right-to-left pages (Arabic): mirror the header */
+[dir="rtl"] header.site .brand { margin-right: 0; margin-left: auto; }
+[dir="rtl"] header.site .lang + .lang { margin-left: 0; margin-right: -0.6rem; }
+@media (min-width: 40.01rem) { [dir="rtl"] details.menu div { left: auto; right: 0; } }

@@ -33,7 +33,7 @@ Every pull request gets a reply. If something needs to change, the reply says wh
 
 | What | Languages | File | How it is written |
 |---|---|---|---|
-| Site pages | Portuguese, Swahili, isiZulu | `i18n/pt.txt`, `i18n/sw.txt`, `i18n/zu.txt` | Blocks of `#id`, then the text. The English text with the same `#id` is in `i18n/en.txt` |
+| Site pages | Portuguese, Swahili, isiZulu, Arabic, Amharic | `i18n/pt.txt`, `i18n/sw.txt`, `i18n/zu.txt`, `i18n/ar.txt`, `i18n/am.txt` | Blocks of `#id`, then the text. The English text with the same `#id` is in `i18n/en.txt` |
 | Site pages in French | French | `fr/` | Ordinary HTML pages, edited by hand |
 | Ground Truth game | French, Portuguese, Swahili, isiZulu | French: `game/game.js` (`FR`); the others: `game/text.js` | `"English text": "translation",` |
 | Tender Desk menus | French, Swahili, isiZulu, Portuguese | `tender-desk/text.js` | One list per text: `["English", "French", "Swahili", "isiZulu", "Portuguese"]` |
@@ -42,7 +42,7 @@ Every pull request gets a reply. If something needs to change, the reply says wh
 
 If the code in `core.js` is hard to read, list the wrong and the missing words in your pull request or in an issue: they will be added for you.
 
-**Do not edit** `pt/`, `sw/` and `zu/` by hand: these pages are generated from the English pages and the files in `i18n/`, and any change there is lost at the next build.
+**Do not edit** `pt/`, `sw/`, `zu/`, `ar/` and `am/` by hand: these pages are generated from the English pages and the files in `i18n/`, and any change there is lost at the next build.
 
 ## When you check a language
 
@@ -65,7 +65,7 @@ After a change to an English page or to a file in `i18n/`:
 
 ```bash
 python3 i18n/build.py list       # texts that still need a translation, and tags or numbers that differ
-python3 i18n/build.py            # writes the pages in pt/, sw/ and zu/
+python3 i18n/build.py            # writes the pages in pt/, sw/, zu/, ar/ and am/
 ```
 
 After a change to an example tender:

@@ -11,8 +11,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = ["index.html", "privacy.html", "about/index.html", "decolonising-technology/index.html", "emp/index.html", "game/index.html", "ground-truth-session/index.html", "restoration/index.html", "summer-camp/index.html", "talks/index.html", "value-chains/index.html"]
 FR = {"index.html": "fr/", "privacy.html": "fr/confidentialite.html", "about/index.html": "fr/a-propos/", "decolonising-technology/index.html": "fr/decoloniser-la-technologie/", "emp/index.html": "fr/pge/", "game/index.html": "fr/jeu/", "ground-truth-session/index.html": "fr/seance-ground-truth/", "restoration/index.html": "fr/restauration/", "summer-camp/index.html": "fr/stage-ete/", "talks/index.html": "fr/conferences/", "value-chains/index.html": "fr/chaines-de-valeur/"}
 SITE = "https://lindangulopez.github.io/what-nature-teaches/"
-NAMES = {"en": "EN", "fr": "FR", "pt": "PT", "sw": "SW", "zu": "ZU"}
-FULL = {"en": "English", "fr": "Français", "pt": "Português", "sw": "Kiswahili", "zu": "isiZulu"}
+NAMES = {"en": "EN", "fr": "FR", "pt": "PT", "sw": "SW", "zu": "ZU", "ar": "AR", "am": "AM"}
+FULL = {"en": "English", "fr": "Français", "pt": "Português", "sw": "Kiswahili", "zu": "isiZulu", "ar": "العربية", "am": "አማርኛ"}
+RTL = {"ar"}
 BLOCK = re.compile(r'(<(title|h[1-6]|p|li|td|th|caption|figcaption|summary|label|button|option|legend)\b[^>]*>|<(div) class="(?:num|label|time)"[^>]*>)(.*?)(</(?:\2|\3)>)', re.S)
 NAVA = re.compile(r'(<a\b[^>]*>)([^<]+)(</a>)')
 ATTR = re.compile(r'((?:alt|aria-label|content)=")([^"]*)(")')
@@ -85,7 +86,7 @@ def relink(s, page):
         return m[1] + "../" * (page.count("/") + 1) + full + ("/" if path.endswith("/") else "") + tail + m[3]
     return re.sub(r'((?:href|src|poster)=")([^"]*)(")', fix, s)
 
-NOTE = {"pt": 'Esta página foi traduzida com IA e ainda não foi verificada por um falante fluente. Os vídeos estão em inglês. Em caso de diferença, vale a <a href="{}" hreflang="en">página em inglês</a>.', "sw": 'Ukurasa huu ulitafsiriwa kwa AI na bado haujakaguliwa na mzungumzaji fasaha. Video ni za Kiingereza. Ikiwa kuna tofauti, <a href="{}" hreflang="en">ukurasa wa Kiingereza</a> ndio unaotumika.', "zu": 'Leli khasi lihunyushwe nge-AI futhi alikahlolwa umuntu okhuluma kahle isiZulu. Amavidiyo angesiNgisi. Uma kukhona umehluko, kusebenza <a href="{}" hreflang="en">ikhasi lesiNgisi</a>.'}
+NOTE = {"ar": 'تُرجمت هذه الصفحة بالذكاء الاصطناعي ولم يراجعها بعد متحدث يتقن العربية. مقاطع الفيديو بالإنجليزية. في حال وجود اختلاف، يُعتمد <a href="{}" hreflang="en">النص الإنجليزي</a>.', "am": 'ይህ ገጽ በAI የተተረጎመ ሲሆን ገና አማርኛን አቀላጥፎ በሚናገር ሰው አልተፈተሸም። ቪዲዮዎቹ በእንግሊዝኛ ናቸው። ልዩነት ካለ <a href="{}" hreflang="en">የእንግሊዝኛው ገጽ</a> ተቀባይነት አለው።', "pt": 'Esta página foi traduzida com IA e ainda não foi verificada por um falante fluente. Os vídeos estão em inglês. Em caso de diferença, vale a <a href="{}" hreflang="en">página em inglês</a>.', "sw": 'Ukurasa huu ulitafsiriwa kwa AI na bado haujakaguliwa na mzungumzaji fasaha. Video ni za Kiingereza. Ikiwa kuna tofauti, <a href="{}" hreflang="en">ukurasa wa Kiingereza</a> ndio unaotumika.', "zu": 'Leli khasi lihunyushwe nge-AI futhi alikahlolwa umuntu okhuluma kahle isiZulu. Amavidiyo angesiNgisi. Uma kukhona umehluko, kusebenza <a href="{}" hreflang="en">ikhasi lesiNgisi</a>.'}
 def main():
     texts, where = {}, {}
     def collect(t): texts.setdefault(ident(t), t); return t
@@ -105,7 +106,7 @@ def main():
     if bad or "list" in sys.argv: print(f"{len(texts)} texts, {bad} problems"); sys.exit(bool(bad))
     for l, d in tr.items():
         for p, s in src.items():
-            s = convert(s, lambda t: d.get(ident(t), t)).replace('<html lang="en">', f'<html lang="{l}">'); s = relink(s, p); s = menus(s, p, l)
+            s = convert(s, lambda t: d.get(ident(t), t)).replace('<html lang="en">', f'<html lang="{l}"' + (' dir="rtl"' if l in RTL else '') + '>'); s = relink(s, p); s = menus(s, p, l)
             s = s.replace("</header>", "</header>\n  <p class=\"tr-note\">" + NOTE[l].format("../" + depth(p) + p.replace("index.html", "")) + "</p>", 1)
             s = s.replace('<script src="../../game/game.js">', '<script src="../../game/text.js"></script>\n<script src="../../game/game.js">')
             s = re.sub(r'(tender-desk/)((?:#video)?")', rf"\1?lang={l}\2", s)
