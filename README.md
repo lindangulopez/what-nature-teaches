@@ -32,7 +32,7 @@ The game's texts are in `game/text.js`, the app's in `tender-desk/text.js`. The 
 
 Volunteers who speak a language fluently can check it now; when sponsorship comes in, a separate call for paid checks will go on the [support page](https://lindangulopez.github.io/what-nature-teaches/support/#validators). Contributions are credited by name if you wish, and are shared under the same terms as the rest of the site (see Licence and metadata).
 
-**How to contribute**
+**How to contribute** (the full steps, for first-time contributors too, are in [CONTRIBUTING.md](CONTRIBUTING.md))
 
 1. Fork this repository on GitHub (the "Fork" button at the top right), then edit the files in your fork, on GitHub or on your computer.
 2. Change only the texts in your language (below). Keep everything inside `<1>…</1>` tags, numbers and names as they are.
@@ -44,7 +44,7 @@ Volunteers who speak a language fluently can check it now; when sponsorship come
 | What | Languages | File | How it is written |
 |---|---|---|---|
 | Site pages | Portuguese, Swahili, isiZulu | `i18n/pt.txt`, `i18n/sw.txt`, `i18n/zu.txt` | Blocks of `#id`, then the text. The English text with the same `#id` is in `i18n/en.txt` |
-| Ground Truth game | Swahili, isiZulu | `game/text.js` | `"English text": "translation",` |
+| Ground Truth game | Portuguese, Swahili, isiZulu | `game/text.js` | `"English text": "translation",` |
 | Tender Desk menus | French, Swahili, isiZulu, Portuguese | `tender-desk/text.js` | One list per text: `["English", "French", "Swahili", "isiZulu", "Portuguese"]` |
 | Words Tender Desk looks for in tenders | French, Portuguese, Arabic, Swahili, Amharic, isiZulu | `tender-desk/core.js`, `PACKS` (requirements) and `SITE_WORDS` (site check, French and Portuguese) | Words separated by `\|`. `rule`: words that mark a requirement ("must", "closing date"); the three `groups`: eligibility, format and deadline, price; `knock`: words for clauses that exclude a bid. If the code is hard to read, list the wrong and the missing words in the pull request or the form, and they will be added for you |
 
