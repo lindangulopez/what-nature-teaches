@@ -1006,3 +1006,5 @@ Amagatsha angu-5 esizinda ngasinye
 #20ad4907
 <1>Sengikhona:</1> ngijoyina zonke izizinda ezingu-10 ngikude, ngisuka eFrance. Ezizindeni zesiNgisi nesiFulentshi ngihlola lezo zilimi; e-Addis Ababa, eLuanda naseMaputo ngisebenza ngesiNgisi nesiFulentshi. Kuze kujoyine abantu bendawo, ngiqhuba izikhathi ku-inthanethi.
 
+#910b4e9c
+<1><2>Imodi yezibophezelo:</2> bhala uhlu lwalokho okuthenjiswa wuhlelo lokuphathwa kwemvelo</1>

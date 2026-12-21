@@ -243,6 +243,15 @@ draw();
 if (D.saved) status("Your saved work is open.");
 /* The same tender changed in another tab: show that version instead of overwriting it later */
 addEventListener("storage", e => { if (e.key === PRE + D.id && e.newValue) { const x = load(D.id); if (x) { D = x; draw(); status("Updated from another tab."); } } });
+/* ?mode=plan (the home page button) opens the commitments mode: the plan that is open, or a new one; the tender work is kept in the saved list */
+{
+  const q = new URLSearchParams(location.search);
+  if (q.get("mode") === "plan" && !q.get("example") && !q.get("tender")) {
+    q.delete("mode"); history.replaceState(null, "", location.pathname + (q.size ? "?" + q : ""));
+    if (D.kind !== "plan") { if (D.pages.length || D.title || D.reqs.length || D.evidence.length || D.claims.length) { if (D.saved) save(); D = Object.assign(blank(), { id: newId(), myLang: D.myLang, kind: "plan" }); LS.del(CUR); status(""); } else D.kind = "plan"; step = 0; }
+    draw();
+  }
+}
 /* A link from the game opens its example; ?tender=pt alone opens the land example in that language. If it was opened before, the player gets that work back. */
 {
   const q = new URLSearchParams(location.search), want = q.get("tender"), x = EXAMPLES.find(x => x.id === (q.get("example") || (want ? "land" : ""))), l = exLang(x || {}, want);

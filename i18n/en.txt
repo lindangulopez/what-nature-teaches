@@ -9,6 +9,8 @@ Tools and events
 <1></1>EN
 #06bb8fb9
 <1>Tender Desk</1>, the free bid app, reads tenders in seven languages:
+#910b4e9c
+<1><2>Commitments mode:</2> list what an environmental management plan promises</1>
 #506849ca
 When a mine closes, who heals the land? And who decides?
 #da2479d2

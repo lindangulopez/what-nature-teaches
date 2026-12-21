@@ -1012,3 +1012,5 @@ Matawi 5 ya kila kitovu
 #20ad4907
 <1>Tayari nimo:</1> ninajiunga kwa mbali, kutoka Ufaransa, na vitovu vyote 10. Katika vitovu vya Kiingereza na Kifaransa ninakagua lugha hizo; Addis Ababa, Luanda na Maputo ninafanya kazi kwa Kiingereza na Kifaransa. Hadi watu wa mashinani watakapojiunga, ninaendesha vikao mtandaoni.
 
+#910b4e9c
+<1><2>Hali ya ahadi:</2> orodhesha kile mpango wa usimamizi wa mazingira unachoahidi</1>
