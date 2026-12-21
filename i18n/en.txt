@@ -13,6 +13,8 @@ Tools and events
 Or open a tender for a whole mine site:
 #910b4e9c
 <1><2>Commitments mode:</2> list what an environmental management plan promises</1>
+#5b184e51
+<1><2>A whole mine site:</2> list what a mine rehabilitation tender requires</1>
 #506849ca
 When a mine closes, who heals the land? And who decides?
 #da2479d2

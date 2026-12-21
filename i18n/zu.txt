@@ -1011,3 +1011,6 @@ Amagatsha angu-5 esizinda ngasinye
 
 #c73068fc
 Noma vula ithenda yendawo yonke yemayini:
+
+#5b184e51
+<1><2>Indawo yonke yemayini:</2> bhala uhlu lwalokho okufunwa yithenda yokuvuselela imayini</1>

@@ -1016,3 +1016,6 @@ Matawi 5 ya kila kitovu
 <1><2>Hali ya ahadi:</2> orodhesha kile mpango wa usimamizi wa mazingira unachoahidi</1>
 #c73068fc
 Au fungua zabuni ya eneo zima la mgodi:
+
+#5b184e51
+<1><2>Eneo zima la mgodi:</2> orodhesha kile zabuni ya ukarabati wa mgodi inachotaka</1>

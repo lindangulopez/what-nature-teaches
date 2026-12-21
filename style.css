@@ -258,6 +258,9 @@ details.menu div a { padding: 0.55rem 0.9rem; }
 .lang-chips a:hover { background: var(--accent); color: var(--bg); }
 .langs .chips-next { margin: 0.9rem 0 0.4rem; }
 .langs .plan-mode { margin: 0.7rem 0 0; }
+.plan-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0 0.6rem; }
+.plan-row .button { flex: 1; white-space: normal; }
+.plan-row .plan-mode { display: flex; margin-bottom: 0; }
 
 /* site icon before the site name in every nav bar */
 header.site .brand { display: inline-flex; align-items: center; gap: 0.5rem; align-self: center; }
