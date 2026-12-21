@@ -272,3 +272,14 @@ details.langs a[aria-current] { font-weight: 700; }
 [dir="rtl"] header.site .brand { margin-right: 0; margin-left: auto; }
 [dir="rtl"] header.site .lang + .lang { margin-left: 0; margin-right: -0.6rem; }
 @media (min-width: 40.01rem) { [dir="rtl"] details.menu div { left: auto; right: 0; } }
+
+/* Hub and spoke diagram on the support pages */
+.hubmap { width: 100%; height: auto; max-width: 40rem; display: block; margin: 0 auto; }
+.hubmap rect { fill: var(--card); stroke: var(--line); stroke-width: 1.5; }
+.hubmap rect.centre { fill: var(--accent-soft); stroke: var(--accent); }
+.hubmap rect.hub { fill: var(--accent-soft); stroke: var(--gold); stroke-width: 2; }
+.hubmap rect.spoke { stroke: var(--accent); }
+.hubmap line, .hubmap path { stroke: var(--accent); stroke-width: 2; fill: none; }
+.hubmap text { text-anchor: middle; fill: var(--text); font-family: inherit; }
+.hubmap .t { font-size: 15px; font-weight: 600; }
+.hubmap .s { font-size: 12px; fill: var(--muted); }
