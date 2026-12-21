@@ -165,7 +165,7 @@ const VIEWS = [
 ];
 const many = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 function draw(focus) { redraw = false; const open = [...document.querySelectorAll("details[data-key][open]")].map(x => x.dataset.key); $("#nav").innerHTML = steps().map((s, i) => `<button class="${i === step ? "on" : ""}" ${i === step ? 'aria-current="step"' : ""} data-step="${i}">${i + 1}. ${s}</button>`).join(""); $("#main").innerHTML = (D.kind === "plan" ? PLAN_VIEWS : VIEWS)[step](); open.forEach(k => { const x = $(`details[data-key="${k}"]`); if (x) x.open = true; }); I18N.page(document.body); if (focus) $("#main").focus(); }
-const copy = async (t, m) => { try { await navigator.clipboard.writeText(t); say(m); } catch { download("tender-desk.txt", t, "text/plain"); say("Copying is blocked here, so the text was saved as a file."); } };
+const copy = async (t, m) => { try { await navigator.clipboard.writeText(t); say(m); } catch { download(tr("tender-desk.txt"), t, "text/plain"); say("Copying is blocked here, so the text was saved as a file."); } };
 
 /* Some PDFs (Chrome's among them) store Arabic as one glyph per item, in visual order and in presentation forms. Rebuild each line right to left,
    put runs of left-to-right text (Latin, numbers) back in their order, attach the vowel marks to their line, and normalise the letters ("ىل" cannot occur inside a word: it is the lam and alif maqsura ligature read backwards). */
