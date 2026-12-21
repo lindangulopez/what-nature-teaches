@@ -69,8 +69,8 @@ Um pequeno campo de verão, pago e presencial, na floresta de Fontainebleau, sob
 <1>Ver o campo de verão</1>
 #71b0e075
 Apelo a patrocinadores e parceiros de financiamento
-#ebe9a8cc
-Ajude a pagar as palestras gratuitas, as traduções em suaíli e isiZulu, e as sessões para grupos comunitários e de estudantes.
+#e3cf9bd3
+Ajude a pagar as palestras gratuitas e as sessões para grupos comunitários e de estudantes.
 #650d45f8
 <1>Ver o apelo</1>
 #0b81497c
@@ -246,8 +246,8 @@ Experimente uma oficina com a sua equipa ou rede, e depois decida se quer ir mai
 <1>Duas medidas:</1> cada equipa sai com uma mudança escrita; faz um acompanhamento no prazo de três meses para ver o que aconteceu.
 #7751f08d
 O que isto não é
-#f589b6c0
-Não falo em nome das comunidades cujo conhecimento está em jogo. Sempre que posso, conduzo as sessões com investigadores dessas comunidades, que recebem a parte que lhes cabe.
+#98f2ad76
+Não falo em nome das comunidades cujo conhecimento está em jogo. Sempre que posso, conduzo as sessões com investigadores dessas comunidades.
 #db5cbe20
 Isto não é uma formação de conformidade. Faz perguntas sobre o seu próprio trabalho, e as respostas são suas.
 #72abbc92
@@ -825,9 +825,8 @@ Apelo a patrocinadores, parceiros de financiamento e revisores de línguas
 #2daf5904
 Quem paga a parte gratuita do trabalho?
 
-#e20331c1
-Parte deste trabalho é gratuita, para que as pessoas que vivem em terras mineiras possam participar: as palestras, as traduções para suaíli e isiZulu, e as sessões para grupos comunitários e de estudantes. Patrocinadores e parceiros de financiamento podem ajudar a pagá-la.
-
+#57e6b674
+Parte deste trabalho é gratuita, para que as pessoas que vivem em terras mineiras possam participar: as palestras e as sessões para grupos comunitários e de estudantes. Patrocinadores e parceiros de financiamento podem ajudar a pagá-la.
 #eb3a0202
 <1>Oferecer apoio ou uma parceria de financiamento</1> <2>O que paga</2> <3>Rever uma língua</3> <4>Juntar-se à rede</4>
 
@@ -846,24 +845,14 @@ De abril a junho de 2027
 #9ab736d8
 Três palestras curtas gravadas, online, gratuitas para qualquer pessoa ver e partilhar.
 
-#102ff3fa
-Suaíli e isiZulu
-
-#261fc624
-Uma revisão por falantes fluentes
-
-#b9338983
-O site, o <1>jogo Ground Truth</1> e o <2>Tender Desk</2> foram traduzidos com IA. Um falante fluente tem de os rever antes de serem partilhados na África Oriental e no KwaZulu-Natal.
-
 #209f2fef
 Gratuito para grupos
 
 #10ee1024
 Sessões para comunidades e estudantes
 
-#8d214f26
-Palestras gratuitas para grupos comunitários e de estudantes, e uma remuneração justa para os co-facilitadores dessas comunidades que conduzem sessões comigo.
-
+#0dcd41f2
+Palestras e sessões gratuitas para grupos comunitários e de estudantes.
 #47cfb9d7
 Procuram-se: revisores de línguas
 
@@ -897,14 +886,10 @@ A linguagem dos concursos, por quem responde a concursos
 #8fdb9e22
 A mesma lista em francês e português, verificada com os concursos que conhece, no seu país.
 
-#6893b5a2
-<1>Por agora, contribua no GitHub:</1> faça um fork do projeto, corrija os textos na sua língua e abra um pull request. Os <2>passos estão no guia de contribuição</2>.
-
+#2c0b5ad5
+<1>Voluntariado, de preferência no GitHub:</1> as contribuições são atualmente voluntárias. Faça um fork do projeto, corrija os textos na sua língua e abra um pull request. Os <2>passos estão no guia de contribuição</2>.
 #335af501
 <1>Sem GitHub?</1> Use o formulário e escreva "revisor" e a sua língua na mensagem. Envio-lhe os textos num documento.
-
-#cc1eafaf
-<1>Revisões pagas mais tarde:</1> quando chegar o patrocínio, publicarei nesta página um apelo separado para revisões pagas.
 
 #b7a6272d
 <1>Crédito:</1> o seu nome no que reviu, se quiser.
@@ -975,18 +960,16 @@ Nairobi <1>sw · en</1>
 #31cbc665
 <1>Ordem:</1> Joanesburgo em 2027; Lusaka, Dakar e Nairobi em 2028; depois os outros. Um polo abre quando a sua língua tiver sido revista.
 
-#c327405c
-<1>Por agora:</1> trabalho voluntário, creditado com o seu nome se quiser. As sessões pagas chegam com o patrocínio.
-
+#6f77a287
+<1>Trabalho voluntário:</1> as contribuições atuais são voluntárias, de preferência no GitHub, e creditadas com o seu nome se quiser.
 #08e8ad4d
 <1>Juntar-se como polo ou raio</1> <2>Sem GitHub? Use o formulário</2>
 
 #82cebd0c
 Patrocinadores
 
-#969fac8c
-Um patrocinador paga um dos itens acima, por exemplo uma palestra ou a revisão de uma língua.
-
+#02321048
+Um patrocinador paga um dos itens acima, por exemplo uma palestra ou uma sessão comunitária.
 #e7060671
 <1>O que recebe:</1> o seu nome na página do que pagou, e nesta página.
 
@@ -1032,9 +1015,8 @@ o site, o jogo, o Tender Desk
 #d81a90e4
 um revisor da língua e um co-facilitador
 
-#93e3c529
-Patrocine as palestras gratuitas, as traduções e as sessões comunitárias de Restaurar a terra depois da mineração, ou inclua Linda Angulo Lopez como formadora ou consultora na sua candidatura.
-
+#b539cb57
+Patrocine as palestras gratuitas e as sessões comunitárias de Restaurar a terra depois da mineração, ou inclua Linda Angulo Lopez como formadora ou consultora na sua candidatura.
 #473543a6
 Os 5 raios de cada polo
 

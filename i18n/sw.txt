@@ -202,8 +202,8 @@ Jaribu warsha moja na timu yako au mtandao wako, kisha amua kama mtaendelea.
 <1>Vipimo viwili:</1> kila timu inaondoka na badiliko moja lililoandikwa; mnafuatilia ndani ya miezi mitatu kuona kilichotokea.
 #7751f08d
 Hii si nini
-#f589b6c0
-Sizungumzi kwa niaba ya jamii ambazo maarifa yao yanahusika. Inapowezekana, ninaendesha vikao pamoja na wasomi kutoka jamii hizo, nao hulipwa sehemu yao.
+#98f2ad76
+Sizungumzi kwa niaba ya jamii ambazo maarifa yao yanahusika. Inapowezekana, ninaendesha vikao pamoja na wasomi kutoka jamii hizo.
 #db5cbe20
 Haya si mafunzo ya kutimiza masharti. Yanauliza maswali kuhusu kazi yako mwenyewe, na majibu ni yako.
 #72abbc92
@@ -778,8 +778,8 @@ Je, kuna mtu aliyewauliza wanavijiji? Chaguo moja katika mchezo, kisha kanuni il
 <1>Tender Desk</1>, programu ya bure ya zabuni, inasoma zabuni kwa lugha saba:
 #71b0e075
 Wito kwa wafadhili na washirika wa ruzuku
-#ebe9a8cc
-Saidia kulipia mihadhara ya bure, tafsiri za Kiswahili na isiZulu, na vikao vya vikundi vya jamii na wanafunzi.
+#e3cf9bd3
+Saidia kulipia mihadhara ya bure na vikao vya vikundi vya jamii na wanafunzi.
 #650d45f8
 <1>Tazama wito</1>
 #649df08a
@@ -814,9 +814,8 @@ Wito kwa wafadhili, washirika wa ruzuku na wahakiki wa lugha
 #2daf5904
 Nani analipia sehemu ya bure ya kazi hii?
 
-#e20331c1
-Sehemu ya kazi hii ni ya bure, ili watu wanaoishi kwenye ardhi iliyochimbwa madini waweze kushiriki: mihadhara, tafsiri za Kiswahili na isiZulu, na vikao vya vikundi vya jamii na wanafunzi. Wafadhili na washirika wa ruzuku wanaweza kusaidia kuilipia.
-
+#57e6b674
+Sehemu ya kazi hii ni ya bure, ili watu wanaoishi kwenye ardhi iliyochimbwa madini waweze kushiriki: mihadhara na vikao vya vikundi vya jamii na wanafunzi. Wafadhili na washirika wa ruzuku wanaweza kusaidia kuilipia.
 #eb3a0202
 <1>Toa msaada au ushirika wa ruzuku</1> <2>Inalipia nini</2> <3>Hakiki lugha</3> <4>Jiunge na mtandao</4>
 
@@ -835,24 +834,14 @@ Aprili hadi Juni 2027
 #9ab736d8
 Mihadhara mitatu mifupi iliyorekodiwa, mtandaoni, bure kwa yeyote kutazama na kushiriki.
 
-#102ff3fa
-Kiswahili na isiZulu
-
-#261fc624
-Ukaguzi na mzungumzaji fasaha
-
-#b9338983
-Tovuti, <1>mchezo wa Ground Truth</1> na <2>Tender Desk</2> vilitafsiriwa kwa AI. Mzungumzaji fasaha anahitaji kuvikagua kabla havijashirikiwa Afrika Mashariki na KwaZulu-Natal.
-
 #209f2fef
 Bure kwa vikundi
 
 #10ee1024
 Vikao vya jamii na wanafunzi
 
-#8d214f26
-Mihadhara ya bure kwa vikundi vya jamii na wanafunzi, na malipo ya haki kwa wawezeshaji-wenza kutoka jamii hizo wanaoendesha vikao pamoja nami.
-
+#0dcd41f2
+Mihadhara na vikao vya bure kwa vikundi vya jamii na wanafunzi.
 #47cfb9d7
 Wanatafutwa: wahakiki wa lugha
 
@@ -886,14 +875,10 @@ Lugha ya zabuni, na watu wanaojibu zabuni
 #8fdb9e22
 Orodha hiyo hiyo kwa Kifaransa na Kireno, ikilinganishwa na zabuni unazozijua, katika nchi yako.
 
-#6893b5a2
-<1>Kwa sasa, changia kwenye GitHub:</1> fanya fork ya mradi, rekebisha maandishi katika lugha yako, na ufungue pull request. <2>Hatua ziko kwenye mwongozo wa wachangiaji</2>.
-
+#2c0b5ad5
+<1>Kujitolea, ikiwezekana kwenye GitHub:</1> michango kwa sasa ni ya kujitolea. Fanya fork ya mradi, rekebisha maandishi katika lugha yako, na ufungue pull request. <2>Hatua ziko kwenye mwongozo wa wachangiaji</2>.
 #335af501
 <1>Huna GitHub?</1> Tumia fomu na uandike "mhakiki" na lugha yako kwenye ujumbe. Nitakutumia maandishi kama hati.
-
-#cc1eafaf
-<1>Ukaguzi wa kulipwa baadaye:</1> ufadhili ukija, nitachapisha wito tofauti wa ukaguzi wa kulipwa kwenye ukurasa huu.
 
 #b7a6272d
 <1>Sifa:</1> jina lako kwenye ulichokagua, ukipenda.
@@ -964,18 +949,16 @@ Nairobi <1>sw · en</1>
 #31cbc665
 <1>Mpangilio:</1> Johannesburg mwaka 2027; Lusaka, Dakar na Nairobi mwaka 2028; kisha vingine. Kitovu kinafunguliwa lugha yake ikishakaguliwa.
 
-#c327405c
-<1>Kwa sasa:</1> kazi ya kujitolea, ikitajwa kwa jina lako ukipenda. Vikao vya kulipwa vitakuja na ufadhili.
-
+#6f77a287
+<1>Kazi ya kujitolea:</1> michango ya sasa ni ya kujitolea, ikiwezekana kwenye GitHub, na inatajwa kwa jina lako ukipenda.
 #08e8ad4d
 <1>Jiunge kama kitovu au tawi</1> <2>Huna GitHub? Tumia fomu</2>
 
 #82cebd0c
 Wafadhili
 
-#969fac8c
-Mfadhili analipia kimoja kati ya vilivyo hapo juu, kwa mfano mhadhara mmoja au ukaguzi wa lugha moja.
-
+#02321048
+Mfadhili analipia kimoja kati ya vilivyo hapo juu, kwa mfano mhadhara mmoja au kikao kimoja cha jamii.
 #e7060671
 <1>Unachopata:</1> jina lako kwenye ukurasa wa ulichokilipia, na kwenye ukurasa huu.
 
@@ -1021,9 +1004,8 @@ Vitovu 10
 #d81a90e4
 mhakiki wa lugha na mwezeshaji-mwenza
 
-#93e3c529
-Fadhili mihadhara ya bure, tafsiri na vikao vya jamii vya Kurejesha ardhi baada ya uchimbaji madini, au mtaje Linda Angulo Lopez kama mkufunzi au mshauri katika ombi lako la ruzuku.
-
+#b539cb57
+Fadhili mihadhara ya bure na vikao vya jamii vya Kurejesha ardhi baada ya uchimbaji madini, au mtaje Linda Angulo Lopez kama mkufunzi au mshauri katika ombi lako la ruzuku.
 #473543a6
 Matawi 5 ya kila kitovu
 

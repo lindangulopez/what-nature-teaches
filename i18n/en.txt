@@ -73,8 +73,8 @@ A small, paid, in-person summer camp in the forest of Fontainebleau, on how land
 <1>See the summer camp</1>
 #71b0e075
 Call for sponsors and grant partners
-#ebe9a8cc
-Help pay for the free talks, the Swahili and isiZulu translations, and the sessions for community and student groups.
+#e3cf9bd3
+Help pay for the free talks and the sessions for community and student groups.
 #650d45f8
 <1>See the call</1>
 #0b81497c
@@ -256,8 +256,8 @@ Try one workshop with your team or network, then decide whether to go further.
 <1>Two measures:</1> every team leaves with one written change; you follow up within three months to see what happened.
 #7751f08d
 What this is not
-#f589b6c0
-I do not speak for the communities whose knowledge is at stake. Where I can, I run sessions with scholars from them, and they are paid their share.
+#98f2ad76
+I do not speak for the communities whose knowledge is at stake. Where I can, I run sessions with scholars from them.
 #db5cbe20
 This is not a compliance training. It asks questions about your own work, and the answers are yours.
 #72abbc92
@@ -820,8 +820,8 @@ Map of fair value chains between mining regions and the countries that buy their
 Call for sponsors, grant partners and language validators
 #2daf5904
 Who pays for the free part of the work?
-#e20331c1
-Some of this work is free, so that people who live on mined land can take part: the talks, the translations into Swahili and isiZulu, and the sessions for community and student groups. Sponsors and grant partners can help pay for it.
+#57e6b674
+Some of this work is free, so that people who live on mined land can take part: the talks and the sessions for community and student groups. Sponsors and grant partners can help pay for it.
 #eb3a0202
 <1>Offer support or a grant partnership</1> <2>What it pays for</2> <3>Check a language</3> <4>Join the network</4>
 #f12b1cb4
@@ -834,18 +834,12 @@ April to June 2027
 <1>Free talks</1>
 #9ab736d8
 Three short recorded talks, online, free for anyone to watch and share.
-#102ff3fa
-Swahili and isiZulu
-#261fc624
-A fluent check
-#b9338983
-The site, the <1>Ground Truth game</1> and <2>Tender Desk</2> were translated with AI. A fluent speaker needs to check them before they are shared in East Africa and KwaZulu-Natal.
 #209f2fef
 Free for groups
 #10ee1024
 Community and student sessions
-#8d214f26
-Free talks for community and student groups, and a fair fee for the co-facilitators from those communities who run sessions with me.
+#0dcd41f2
+Free talks and sessions for community and student groups.
 #47cfb9d7
 Wanted: language validators
 #f4878844
@@ -868,12 +862,10 @@ French, Portuguese
 Tender wording, by people who answer tenders
 #8fdb9e22
 The same list in French and Portuguese, checked against the tenders you know, in your country.
-#6893b5a2
-<1>For now, contribute on GitHub:</1> fork the project, correct the texts in your language, and open a pull request. The <2>steps are in the contributor guide</2>.
+#2c0b5ad5
+<1>Volunteer, ideally on GitHub:</1> contributions are currently volunteer work. Fork the project, correct the texts in your language, and open a pull request. The <2>steps are in the contributor guide</2>.
 #335af501
 <1>No GitHub?</1> Use the form and write "validator" and your language in the message. I will send you the texts as a document.
-#cc1eafaf
-<1>Paid checks later:</1> when sponsorship comes in, I will publish a separate call for paid checks on this page.
 #b7a6272d
 <1>Credit:</1> your name on what you checked, if you wish.
 #cd863290
@@ -922,14 +914,14 @@ Nairobi <1>sw · en</1>
 <1>What comes back:</1> language corrections, local tender examples, and stories shared with consent.
 #31cbc665
 <1>Order:</1> Johannesburg in 2027; Lusaka, Dakar and Nairobi in 2028; then the others. A hub opens once its language has been checked.
-#c327405c
-<1>For now:</1> volunteer work, credited by name if you wish. Paid sessions come with sponsorship.
+#6f77a287
+<1>Volunteer work:</1> current contributions are volunteer work, ideally made on GitHub, and credited by name if you wish.
 #08e8ad4d
 <1>Join as a hub or spoke</1> <2>No GitHub? Use the form</2>
 #82cebd0c
 Sponsors
-#969fac8c
-A sponsor pays for one of the items above, for example one talk or the check of one language.
+#02321048
+A sponsor pays for one of the items above, for example one talk or one community session.
 #e7060671
 <1>What you get:</1> your name on the page of what you paid for, and on this page.
 #78b578ec
@@ -960,7 +952,7 @@ the site, the game, Tender Desk
 10 hubs
 #d81a90e4
 a language checker and a co-facilitator
-#93e3c529
-Sponsor the free talks, the translations and the community sessions of Restoring land after mining, or name Linda Angulo Lopez as trainer or consultant in your grant.
+#b539cb57
+Sponsor the free talks and the community sessions of Restoring land after mining, or name Linda Angulo Lopez as trainer or consultant in your grant.
 #473543a6
 The 5 spokes of every hub

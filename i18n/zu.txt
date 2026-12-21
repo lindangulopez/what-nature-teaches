@@ -202,8 +202,8 @@ Zama iwekshophu eyodwa nethimba lakho noma inethiwekhi yakho, bese unquma ukuthi
 <1>Izilinganiso ezimbili:</1> ithimba ngalinye lihamba noshintsho olulodwa olubhaliwe; niyalandelela zingakapheli izinyanga ezintathu nibone okwenzekile.
 #7751f08d
 Okungeyikho lokhu
-#f589b6c0
-Angiyikhulumeli imiphakathi ulwazi lwayo olukhulunywa ngalo. Lapho ngikwazi, ngenza amaseshini nezazi eziphuma kuyo, futhi zikhokhelwa isabelo sazo.
+#98f2ad76
+Angiyikhulumeli imiphakathi ulwazi lwayo olukhulunywa ngalo. Lapho ngikwazi, ngenza amaseshini nezazi eziphuma kuyo.
 #db5cbe20
 Lokhu akukhona ukuqeqeshelwa ukuthobela imithetho. Kubuza imibuzo ngomsebenzi wakho, futhi izimpendulo ngezakho.
 #72abbc92
@@ -778,8 +778,8 @@ Ingabe ukhona obuzile emizaneni? Ukukhetha okukodwa emdlalweni, bese kuba umthet
 I-<1>Tender Desk</1>, uhlelo lwamahhala lokulungisa amabhidi, lufunda amathenda ngezilimi eziyisikhombisa:
 #71b0e075
 Ubizo lwabaxhasi nabalingani bezibonelelo
-#ebe9a8cc
-Siza ukukhokhela izinkulumo zamahhala, ukuhunyushwa ngesiSwahili nangesiZulu, kanye nezikhathi zamaqembu omphakathi nawabafundi.
+#e3cf9bd3
+Siza ukukhokhela izinkulumo zamahhala kanye nezikhathi zamaqembu omphakathi nawabafundi.
 #650d45f8
 <1>Bona ubizo</1>
 #649df08a
@@ -808,9 +808,8 @@ Isicelo sabaxhasi, abalingani bezibonelelo nabahloli bezilimi
 #2daf5904
 Ubani okhokhela ingxenye yamahhala yalo msebenzi?
 
-#e20331c1
-Enye ingxenye yalo msebenzi iyamahhala, ukuze abantu abahlala emhlabeni owambiwe bakwazi ukubamba iqhaza: izinkulumo, ukuhunyushelwa esiSwahili nesiZulu, nezikhathi zamaqembu omphakathi nabafundi. Abaxhasi nabalingani bezibonelelo bangasiza ukuyikhokhela.
-
+#57e6b674
+Enye ingxenye yalo msebenzi iyamahhala, ukuze abantu abahlala emhlabeni owambiwe bakwazi ukubamba iqhaza: izinkulumo nezikhathi zamaqembu omphakathi nabafundi. Abaxhasi nabalingani bezibonelelo bangasiza ukuyikhokhela.
 #eb3a0202
 <1>Nikeza ukwesekwa noma ubambiswano lwesibonelelo</1> <2>Okukhokhelwayo</2> <3>Hlola ulimi</3> <4>Joyina inethiwekhi</4>
 
@@ -829,24 +828,14 @@ U-Ephreli kuya kuJuni 2027
 #9ab736d8
 Izinkulumo ezintathu ezimfushane eziqoshiwe, ku-inthanethi, zamahhala ukuze noma ubani azibuke futhi azabelane.
 
-#102ff3fa
-IsiSwahili nesiZulu
-
-#261fc624
-Ukuhlolwa yisikhulumi esiphelele
-
-#b9338983
-Isayithi, <1>umdlalo i-Ground Truth</1> ne-<2>Tender Desk</2> kuhunyushwe nge-AI. Isikhulumi esiphelele kufanele sikuhlole ngaphambi kokuba kwabelwane ngakho eMpumalanga Afrika naKwaZulu-Natal.
-
 #209f2fef
 Mahhala emaqenjini
 
 #10ee1024
 Izikhathi zomphakathi nabafundi
 
-#8d214f26
-Izinkulumo zamahhala zamaqembu omphakathi nabafundi, nenkokhelo efanele kubaqhubi abavela kuleyo miphakathi abaqhuba izikhathi nami.
-
+#0dcd41f2
+Izinkulumo nezikhathi zamahhala zamaqembu omphakathi nabafundi.
 #47cfb9d7
 Kudingeka: abahloli bezilimi
 
@@ -880,14 +869,10 @@ Ulimi lwamathenda, ngabantu abaphendula amathenda
 #8fdb9e22
 Uhlu olufanayo ngesiFulentshi nangesiPutukezi, luhlolwe ngamathenda owaziyo, ezweni lakho.
 
-#6893b5a2
-<1>Okwamanje, faka isandla ku-GitHub:</1> yenza i-fork yephrojekthi, ulungise imibhalo ngolimi lwakho, bese uvula i-pull request. <2>Izinyathelo zisemhlahlandleleni wabanikeli</2>.
-
+#2c0b5ad5
+<1>Ukuzithandela, kungcono ku-GitHub:</1> iminikelo okwamanje ingeyokuzithandela. Yenza i-fork yephrojekthi, ulungise imibhalo ngolimi lwakho, bese uvula i-pull request. <2>Izinyathelo zisemhlahlandleleni wabanikeli</2>.
 #335af501
 <1>Awunayo i-GitHub?</1> Sebenzisa ifomu bese ubhala ethi "umhloli" nolimi lwakho kumlayezo. Ngizokuthumelela imibhalo njengedokhumenti.
-
-#cc1eafaf
-<1>Ukuhlola okukhokhelwayo kamuva:</1> lapho ukuxhaswa kufika, ngizoshicilela isicelo esihlukile sokuhlola okukhokhelwayo kuleli khasi.
 
 #b7a6272d
 <1>Udumo:</1> igama lakho kulokho okuhlolile, uma uthanda.
@@ -958,18 +943,16 @@ Nairobi <1>sw · en</1>
 #31cbc665
 <1>Uhlelo:</1> eGoli ngo-2027; iLusaka, iDakar neNairobi ngo-2028; bese kulandela ezinye. Isizinda sivulwa uma ulimi lwaso seluhloliwe.
 
-#c327405c
-<1>Okwamanje:</1> umsebenzi wokuzithandela, onikezwa udumo ngegama lakho uma uthanda. Izikhathi ezikhokhelwayo zizofika nokuxhaswa.
-
+#6f77a287
+<1>Umsebenzi wokuzithandela:</1> iminikelo yamanje ingeyokuzithandela, kungcono ku-GitHub, futhi inikezwa udumo ngegama lakho uma uthanda.
 #08e8ad4d
 <1>Joyina njengesizinda noma igatsha</1> <2>Awunayo i-GitHub? Sebenzisa ifomu</2>
 
 #82cebd0c
 Abaxhasi
 
-#969fac8c
-Umxhasi ukhokhela okukodwa kokungenhla, isibonelo inkulumo eyodwa noma ukuhlolwa kolimi olulodwa.
-
+#02321048
+Umxhasi ukhokhela okukodwa kokungenhla, isibonelo inkulumo eyodwa noma isikhathi esisodwa somphakathi.
 #e7060671
 <1>Okutholayo:</1> igama lakho ekhasini lalokho okukhokhele, nakuleli khasi.
 
@@ -1015,9 +998,8 @@ Izizinda ezingu-10
 #d81a90e4
 umhloli wolimi nomqhubi
 
-#93e3c529
-Xhasa izinkulumo zamahhala, izinguqulo nezikhathi zomphakathi zokuBuyisela umhlaba ngemva kwezimayini, noma ubale u-Linda Angulo Lopez njengomqeqeshi noma umeluleki esicelweni sakho sesibonelelo.
-
+#b539cb57
+Xhasa izinkulumo zamahhala nezikhathi zomphakathi zokuBuyisela umhlaba ngemva kwezimayini, noma ubale u-Linda Angulo Lopez njengomqeqeshi noma umeluleki esicelweni sakho sesibonelelo.
 #473543a6
 Amagatsha angu-5 esizinda ngasinye
 

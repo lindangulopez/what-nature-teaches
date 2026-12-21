@@ -90,4 +90,4 @@ Contributions are credited by name if you wish: say how you would like to be nam
 
 By contributing, you agree that your contribution is shared under the same terms as the rest of the project: code under the [MIT licence](LICENSE), and texts, maps and example tenders under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The videos and the voice in them are not open for reuse: please do not change files in `media/`. See "Licence and metadata" in the [README](README.md#licence-and-metadata).
 
-Paid checks will follow when sponsorship comes in: see the [support page](https://lindangulopez.github.io/what-nature-teaches/support/#validators).
+All contributions are currently volunteer work, ideally made here on GitHub, through an issue or a pull request. If you do not use GitHub, the [form](https://arcg.is/ej8ba1) works too.
