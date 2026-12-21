@@ -3,6 +3,8 @@
 Restoring land after mining
 #7c263dd4
 Tools and events
+#4107f9e4
+<1>Tender Desk</1>, the free bid app, reads tenders in six languages:
 #506849ca
 When a mine closes, who heals the land? And who decides?
 #da2479d2
@@ -97,10 +99,22 @@ Summer camp
 About
 #9acf6d2a
 ↑ Top
+#649df08a
+English
+#2ca514eb
+Français
+#053aa1d8
+Português
+#1fa52793
+Kiswahili
+#c57136a2
+summary_large_image
 #71fbfcbe
 Mine rehabilitation with nature and with the people who live on the land: Environmental Management Plans, talks, trainings and one-to-one support by Linda Angulo Lopez, functional ecologist.
 #62bce942
 Main
+#853d5889
+Tender Desk languages
 #016ae2c3
 Zebras grazing in open savanna
 #d3fc3a18

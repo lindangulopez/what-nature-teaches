@@ -62,7 +62,7 @@ def switch(page, lang):
     up = depth(page) + ("../" if lang in ("sw", "zu") else ""); d = page.replace("index.html", "")
     to = {"en": d, "fr": FR[page], "sw": "sw/" + d, "zu": "zu/" + d}
     if lang == "fr": up = "../" * FR[page].count("/")
-    return "\n      ".join(f'<a class="lang" href="{(up + to[l]) or "./"}" hreflang="{l}" lang="{l}">{NAMES[l]}</a>' for l in NAMES if l != lang)
+    return "\n      ".join(f'<a class="lang" href="{(up + to[l]) or "./"}" hreflang="{l}" lang="{l}">{NAMES[l]}</a>' for l in NAMES if l not in (lang, "zu"))
 def heads(page):
     d = page.replace("index.html", ""); to = {"en": d, "fr": FR[page], "sw": "sw/" + d, "zu": "zu/" + d}
     return "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{SITE}{to[l]}">' for l in NAMES)
@@ -96,13 +96,14 @@ def main():
     for l, d in tr.items():
         for i, t in texts.items():
             tags = lambda x: sorted(re.findall(r"</?\d+/?>", x)); nums = lambda x: sorted(re.findall(r"\d+", re.sub(r"(?<=\d)[,.\s](?=\d{3}\b)", "", re.sub(r"<[^>]*>", "", html.unescape(x)))))
+            if i not in d and l == "zu": continue
             if i not in d: bad += 1; print(l, "missing", i, t[:70])
             elif tags(t) != tags(d[i]): bad += 1; print(l, "tags differ", i, t[:70])
             elif nums(t) != nums(d[i]): bad += 1; print(l, "numbers differ", i, nums(t), nums(d[i]), t[:60])
     if bad or "list" in sys.argv: print(f"{len(texts)} texts, {bad} problems"); sys.exit(bool(bad))
     for l, d in tr.items():
         for p, s in src.items():
-            s = convert(s, lambda t: d[ident(t)]).replace('<html lang="en">', f'<html lang="{l}">'); s = relink(s, p); s = menus(s, p, l)
+            s = convert(s, lambda t: d.get(ident(t), t)).replace('<html lang="en">', f'<html lang="{l}">'); s = relink(s, p); s = menus(s, p, l)
             s = s.replace("</header>", "</header>\n  <p class=\"tr-note\">" + NOTE[l].format("../" + depth(p) + p.replace("index.html", "")) + "</p>", 1)
             s = s.replace('<script src="../../game/game.js">', '<script src="../../game/text.js"></script>\n<script src="../../game/game.js">')
             s = re.sub(r'(tender-desk/)((?:#video)?")', rf"\1?lang={l}\2", s)

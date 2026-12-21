@@ -248,3 +248,10 @@ details.menu summary:hover { color: var(--gold); }
 details.menu div { position: absolute; top: 100%; left: 0; z-index: 30; display: grid; min-width: 11rem; margin-top: 0.4rem; padding: 0.3rem 0; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }
 details.menu div a { padding: 0.55rem 0.9rem; }
 @media (max-width: 40rem) { header.site nav { overflow: visible; } header.site .brand { white-space: normal; } details.menu { position: static; } details.menu div { left: 1rem; right: 1rem; margin: 0; } }
+
+/* Tender Desk languages, at the top of the home pages */
+.langs { padding: 0.9rem 0 0; margin-bottom: 1.6rem; border-bottom: 0; }
+.langs p { margin: 0 0 0.5rem; font-size: 0.95rem; }
+.lang-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.lang-chips a { display: inline-block; padding: 0.3rem 0.8rem; border: 1.5px solid var(--accent); border-radius: 999px; text-decoration: none; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.95rem; color: var(--accent); background: var(--card); }
+.lang-chips a:hover { background: var(--accent); color: var(--bg); }
