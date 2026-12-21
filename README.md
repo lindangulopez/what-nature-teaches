@@ -15,7 +15,7 @@ Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Swahili a
 - `emp/index.html` and `fr/pge/index.html`: Environmental Management Plans with GeoAI, offers and fees (EN, FR)
 - `restoration/`, `value-chains/`, `ground-truth-session/`, `decolonising-technology/` and their French versions under `fr/` (`restauration/`, `chaines-de-valeur/`, `seance-ground-truth/`, `decoloniser-la-technologie/`): one page per offer, with fees
 - `game/index.html`: Ground Truth, a strategy game (restoration, consent, local value chains); plain JavaScript, no build
-- `tender-desk/`: Tender Desk, a free app for answering mine rehabilitation tenders in Africa. It runs in the browser, with menus in English, French, Swahili and isiZulu, and keeps the work on the person's device. Its rules (`core.js`) read tenders in English, French, Portuguese, Arabic, Swahili and Amharic; the site check reads English, French and Portuguese. The Arabic, Swahili and Amharic rules still need a check by a fluent speaker. After a change, raise the `?v=` number in its `index.html`
+- `tender-desk/`: Tender Desk, a free app for answering mine rehabilitation tenders in Africa. It runs in the browser, with menus in English, French, Portuguese, Swahili and isiZulu, and keeps the work on the person's device. Its rules (`core.js`) read tenders in English, French, Portuguese, Arabic, Swahili and Amharic; the site check reads English, French and Portuguese. The Arabic, Swahili and Amharic rules still need a check by a fluent speaker. After a change, raise the `?v=` number in its `index.html`
 - `tender-desk/examples/`: five invented tenders, one for each measure of the game (land, water, trust, knowledge, wealth). The game links to them with `tender-desk/?example=land`. To change a clause, edit `build.py` there and run it
 - `sw/`, `zu/`: the site in Swahili and isiZulu, generated: do not edit by hand
 
@@ -45,7 +45,7 @@ Volunteers who speak a language fluently can check it now; when sponsorship come
 |---|---|---|---|
 | Site pages | Swahili, isiZulu | `i18n/sw.txt`, `i18n/zu.txt` | Blocks of `#id`, then the text. The English text with the same `#id` is in `i18n/en.txt` |
 | Ground Truth game | Swahili, isiZulu | `game/text.js` | `"English text": "translation",` |
-| Tender Desk menus | French, Swahili, isiZulu | `tender-desk/text.js` | One list per text: `["English", "French", "Swahili", "isiZulu"]` |
+| Tender Desk menus | French, Swahili, isiZulu, Portuguese | `tender-desk/text.js` | One list per text: `["English", "French", "Swahili", "isiZulu", "Portuguese"]` |
 | Words Tender Desk looks for in tenders | French, Portuguese, Arabic, Swahili, Amharic | `tender-desk/core.js`, `PACKS` (requirements) and `SITE_WORDS` (site check, French and Portuguese) | Words separated by `\|`. `rule`: words that mark a requirement ("must", "closing date"); the three `groups`: eligibility, format and deadline, price; `knock`: words for clauses that exclude a bid. If the code is hard to read, list the wrong and the missing words in the pull request or the form, and they will be added for you |
 
 After a merge, the Swahili and isiZulu pages are rebuilt with `python3 i18n/build.py` (see Translations).
