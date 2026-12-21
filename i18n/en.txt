@@ -1,8 +1,8 @@
 ; index.html
 #5c6aae95
 Restoring land after mining
-#3878a6d9
-About and support
+#6b21fb79
+About
 #7c263dd4
 Tools and events
 #aeb709d2
@@ -89,8 +89,6 @@ The form is hosted by Esri ArcGIS Survey123. Read how I use your details in the 
 A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.
 #36b2e77b
 <1>Privacy note</1>
-#6b21fb79
-About
 #f32d5a3b
 Support
 #4222c8ca
