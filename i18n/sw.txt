@@ -1038,3 +1038,6 @@ Soma zabuni ya mfano katika lugha yako, ukianza na <1>zabuni ya Musanza</1>, ene
 
 #9ec839ff
 Unaposubiri mihadhara, jaribu mawazo yake kwa <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, katika Tender Desk, programu ya bure ya zabuni.
+
+#971a79b6
+Kabla ya kambi, ona jinsi urejeshaji wa ardhi iliyochimbwa unavyoandikwa katika zabuni: <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, katika Tender Desk, programu ya bure ya zabuni.
