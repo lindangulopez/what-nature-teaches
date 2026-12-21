@@ -3,6 +3,8 @@
 Restoring land after mining
 #7c263dd4
 Tools and events
+#aeb709d2
+<1></1>EN
 #4107f9e4
 <1>Tender Desk</1>, the free bid app, reads tenders in six languages:
 #506849ca
@@ -97,8 +99,6 @@ Talks
 Summer camp
 #6b21fb79
 About
-#9acf6d2a
-↑ Top
 #649df08a
 English
 #2ca514eb
@@ -107,6 +107,10 @@ Français
 Português
 #1fa52793
 Kiswahili
+#43eed589
+isiZulu
+#9acf6d2a
+↑ Top
 #c57136a2
 summary_large_image
 #71fbfcbe

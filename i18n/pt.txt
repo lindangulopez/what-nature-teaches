@@ -513,23 +513,23 @@ Como jogar
 #859e2ef0
 <1>Termine a estação</1> quando tiver usado as suas ações. A natureza continua então a trabalhar sozinha, e pode acontecer algo que lhe pede uma escolha.
 #9f1466d6
-📄 O seu relatório: depois da estação 12, clique em <1>End the game and see my report</1>. Pode também clicar em <2>My report</2> a qualquer momento para ver como está a correr. O relatório mostra a terra antes e depois, e pode guardá-lo em PDF.
+📄 O seu relatório: depois da estação 12, clique em <1>Terminar o jogo e ver o meu relatório</1>. Pode também clicar em <2>O meu relatório</2> a qualquer momento para ver como está a correr. O relatório mostra a terra antes e depois, e pode guardá-lo em PDF.
 #e3950d2f
 Ouvir primeiro
 #54f4ac56
-Faça uma reunião numa aldeia (<1>Listen first</1>) antes de alterar a terra. O consentimento dura esta estação e as duas seguintes. Com consentimento, cada mudança na terra aumenta a confiança; sem ele, cada mudança custa 5 de confiança. Se nenhuma aldeia for ouvida durante mais de três estações, a confiança desce em cada estação.
+Faça uma reunião numa aldeia (<1>Ouvir primeiro</1>) antes de alterar a terra. O consentimento dura esta estação e as duas seguintes. Com consentimento, cada mudança na terra aumenta a confiança; sem ele, cada mudança custa 5 de confiança. Se nenhuma aldeia for ouvida durante mais de três estações, a confiança desce em cada estação.
 #4211404c
 Curar a terra, passo a passo
 #fc2a2f62
-Rejeitados ou solo nu → <1>Pioneer grasses</1> → solo estabilizado → <2>Nurse plants</2> → mato jovem → bushveld, que cresce sozinho. Uma <3>Fungal network</3> faz crescer um quadrado e os seus vizinhos. Os <4>Perches for birds</4> semeiam o solo nu à volta durante três estações. O <5>Local knowledge</5> (a partir de 30 de conhecimento partilhado) faz um quadrado avançar dois passos de uma vez.
+Rejeitados ou solo nu → <1>Gramíneas pioneiras</1> → solo estabilizado → <2>Plantas ama</2> → mato jovem → bushveld, que cresce sozinho. Uma <3>Rede de fungos</3> faz crescer um quadrado e os seus vizinhos. Os <4>Poleiros para aves</4> semeiam o solo nu à volta durante três estações. O <5>Conhecimento local</5> (a partir de 30 de conhecimento partilhado) faz um quadrado avançar dois passos de uma vez.
 #32908c2b
 Manter a água limpa
 #bd1b1f34
-Em cada estação, os rejeitados junto ao rio sujam a água e cada zona húmida limpa-a. Transforme uma cava ou um quadrado de rio num <1>Wetland filter</1>. Uma unidade de processamento junto ao rio precisa de uma zona húmida perto.
+Em cada estação, os rejeitados junto ao rio sujam a água e cada zona húmida limpa-a. Transforme uma cava ou um quadrado de rio num <1>Filtro de zona húmida</1>. Uma unidade de processamento junto ao rio precisa de uma zona húmida perto.
 #4f8a902f
 Manter o valor em casa
 #3eee16c1
-A riqueza local desce um pouco em cada estação. <1>Export raw ore</1> traz dinheiro rápido uma vez, e custa alguma confiança. <2>Build local processing</2> junto a uma aldeia rende em cada estação. Depois uma <3>Community share</3> cria confiança, e <4>Trade across Africa</4> (uma vez por estação) acrescenta riqueza e conhecimento.
+A riqueza local desce um pouco em cada estação. <1>Exportar minério em bruto</1> traz dinheiro rápido uma vez, e custa alguma confiança. <2>Construir processamento local</2> junto a uma aldeia rende em cada estação. Depois uma <3>Participação da comunidade</3> cria confiança, e <4>Comerciar por África</4> (uma vez por estação) acrescenta riqueza e conhecimento.
 #05449b3e
 <1>Saúde da terra</1><2></2>
 #4443dea1
@@ -805,3 +805,7 @@ As cadeias de valor justas são o mapa 13 de <1>Descolonizar a tecnologia</1>, u
 Como as regiões mineiras e as empresas e países que compram os seus metais podem ganhar ambos: palestras, relatórios regionais e oficinas por Linda Angulo Lopez.
 #fba1af08
 Mapa das cadeias de valor justas entre as regiões mineiras e os países que compram os seus metais
+#aeb709d2
+<1></1>EN
+#43eed589
+isiZulu
