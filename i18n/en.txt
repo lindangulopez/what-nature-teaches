@@ -1,6 +1,8 @@
 ; index.html
 #5c6aae95
 Restoring land after mining
+#3878a6d9
+About and support
 #7c263dd4
 Tools and events
 #aeb709d2
