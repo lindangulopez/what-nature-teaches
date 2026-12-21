@@ -44,6 +44,15 @@
         W("bei|gharama|bajeti|vat\\b|ongezeko la thamani|sarafu|ada\\b|malipo|dhamana|bima|kiasi|shilingi|tzs")],
       knock: W("lazima|hazitapokelewa|haitapokelewa|hatapokelewa|zitakataliwa|itakataliwa|atakataliwa|ataondolewa|haitazingatiwa|hazitazingatiwa")
     },
+    /* isiZulu: a first draft, not yet checked by a fluent speaker (see the issue on GitHub). isiZulu joins small words to the
+       front of the next word, so a few rules also match after the prefixes ku-, o-, a-, ka-, nga-. */
+    isiZulu: {
+      rule: W("(?:a|ka|o)?kumele|(?:a|ka|o)?kufanele|(?:o)?kudingekayo|kuyadingeka|kudingeka|kuyimpoqo|okuyimpoqo|okungenani|okungaphezu|okungeqi|engeqile|ezingeqile|engadluli|ezingadluli|angeke|ngeke|usuku lokuvala|usuku lokugcina|isikhathi sokuvala|ngaphambi kosuku|zizolahlwa|izolahlwa|azolahlwa|uzolahlwa|bazolahlwa|kuzolahlwa|zizokhishwa|uzokhishwa|bazokhishwa|ukwehluleka|imibandela yokuhlola|isipiliyoni|iminyaka engu"),
+      groups: [W("\\p{L}{0,5}bhalis|isitifiketi|izitifiketi|ilayisensi|imvume|iziqu|isipiliyoni|iminyaka|intela|i-?csd\\b|i-?sars\\b|i-?pin\\b|ubuchwepheshe"),
+        W("ikhasi|amakhasi|usuku lokuvala|usuku lokugcina|isikhathi sokuvala|ukuthumela|ukuhambisa|ukuletha|ulimi|imvilophu|amakhophi|ikhophi|\\p{L}{0,5}sayin|isiginesha|isitembu"),
+        W("intengo|amanani|inani|izindleko|isabelomali|i-?vat\\b|inkokhelo|izinkokhelo|\\p{L}{0,5}khokh|isiqinisekiso|umshwalense|amarandi|irandi\\b")],
+      knock: W("kuyimpoqo|okuyimpoqo|angeke|ngeke|zizolahlwa|izolahlwa|azolahlwa|uzolahlwa|bazolahlwa|kuzolahlwa|zizokhishwa|uzokhishwa|bazokhishwa|ukwehluleka")
+    },
     Amharic: {
       rule: A("አለበት|አለባቸው|ይኖርበታል|ይኖርባቸዋል|ግዴታ|የግድ|ቢያንስ|መብለጥ የለበትም|የለበትም|መጨረሻ ቀን|ውድቅ|ተቀባይነት (?:የለውም|አይኖረውም)|የግምገማ መስፈርት|የሥራ ልምድ|የስራ ልምድ"),
       groups: [A("የንግድ ፈቃድ|ንግድ ፈቃድ|ምዝገባ|ግብር|የምስክር ወረቀት|ፈቃድ|ልምድ|ዓመት|አመት|ብቃት"),
@@ -59,11 +68,11 @@
     if (isArabic(pages)) return "Arabic";
     if (isEnglish(pages)) return "English";
     const w = low(all).split(" "), share = re => w.filter(x => re.test(x)).length / w.length;
-    const s = { French: share(/^(le|la|les|des|du|une?|et|est|dans|pour|doit|sont|aux?)$/), Portuguese: share(/^(o|os|da|do|das|dos|uma?|e|em|para|deve|não|ao|à)$/), Swahili: share(/^(na|ya|wa|za|kwa|katika|cha|la|ni|hii|au|kama)$/) };
+    const s = { French: share(/^(le|la|les|des|du|une?|et|est|dans|pour|doit|sont|aux?)$/), Portuguese: share(/^(o|os|da|do|das|dos|uma?|e|em|para|deve|não|ao|à)$/), Swahili: share(/^(na|ya|wa|za|kwa|katika|cha|la|ni|hii|au|kama)$/), isiZulu: share(/^(futhi|noma|uma|ukuthi|nokuthi|kanye|kanti|kodwa|ngoba|lokhu|leli|lezi|kumele|kufanele|okungenani|ngaphambi|ngemuva|ngokwe\p{L}*|kwe\p{L}+|nge\p{L}{3,})$/u) };
     const [best, n] = Object.entries(s).sort((a, b) => b[1] - a[1])[0];
     return n < 0.1 ? "" : best;
   }
-  const RULES_KNOW = ["English", "French", "Portuguese", "Arabic", "Swahili", "Amharic"];
+  const RULES_KNOW = ["English", "French", "Portuguese", "Arabic", "Swahili", "Amharic", "isiZulu"];
   const canRead = pages => !!tenderLang(pages);
 
   function sentences(page) {
