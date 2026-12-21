@@ -1021,5 +1021,5 @@ Xhasa izinkulumo zamahhala, izinguqulo nezikhathi zomphakathi zokuBuyisela umhla
 #473543a6
 Amagatsha angu-5 esizinda ngasinye
 
-#ab65c37e
-<1>Sengikhona:</1> ngijoyina izizinda zesiNgisi nesiFulentshi ngikude, ngisuka eFrance: iDakar, i-Accra, iRabat, iCairo, iLusaka, eGoli neNairobi. Ngihlola lezo zilimi futhi ngiqhuba izikhathi ku-inthanethi kuze kujoyine abantu bendawo.
+#20ad4907
+<1>Sengikhona:</1> ngijoyina zonke izizinda ezingu-10 ngikude, ngisuka eFrance. Ezizindeni zesiNgisi nesiFulentshi ngihlola lezo zilimi; e-Addis Ababa, eLuanda naseMaputo ngisebenza ngesiNgisi nesiFulentshi. Kuze kujoyine abantu bendawo, ngiqhuba izikhathi ku-inthanethi.

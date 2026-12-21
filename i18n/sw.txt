@@ -1027,5 +1027,5 @@ Fadhili mihadhara ya bure, tafsiri na vikao vya jamii vya Kurejesha ardhi baada 
 #473543a6
 Matawi 5 ya kila kitovu
 
-#ab65c37e
-<1>Tayari nimo:</1> ninajiunga kwa mbali, kutoka Ufaransa, na vitovu vya Kiingereza na Kifaransa: Dakar, Accra, Rabat, Cairo, Lusaka, Johannesburg na Nairobi. Ninakagua lugha hizo na kuendesha vikao mtandaoni hadi watu wa mashinani watakapojiunga.
+#20ad4907
+<1>Tayari nimo:</1> ninajiunga kwa mbali, kutoka Ufaransa, na vitovu vyote 10. Katika vitovu vya Kiingereza na Kifaransa ninakagua lugha hizo; Addis Ababa, Luanda na Maputo ninafanya kazi kwa Kiingereza na Kifaransa. Hadi watu wa mashinani watakapojiunga, ninaendesha vikao mtandaoni.
