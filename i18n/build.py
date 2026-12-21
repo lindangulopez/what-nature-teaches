@@ -108,6 +108,7 @@ def main():
         for p, s in src.items():
             s = convert(s, lambda t: d.get(ident(t), t)).replace('<html lang="en">', f'<html lang="{l}"' + (' dir="rtl"' if l in RTL else '') + '>'); s = relink(s, p); s = menus(s, p, l)
             s = s.replace("</header>", "</header>\n  <p class=\"tr-note\">" + NOTE[l].format("../" + depth(p) + p.replace("index.html", "")) + "</p>", 1)
+            s = s.replace('img/ground-truth-game.jpg"', f'img/ground-truth-game.{l}.jpg"')  # the game board as the game shows it in that language
             s = s.replace('<script src="../../game/game.js">', '<script src="../../game/text.js"></script>\n<script src="../../game/game.js">')
             s = re.sub(r'(tender-desk/)(\?[^"#]*)?((?:#video)?")', lambda m: m[0] if m[2] and "lang=" in m[2] else m[1] + (m[2] + "&amp;" if m[2] else "?") + f"lang={l}" + m[3], s)
             out = os.path.join(ROOT, l, p); os.makedirs(os.path.dirname(out), exist_ok=True); open(out, "w", encoding="utf-8").write(s)
