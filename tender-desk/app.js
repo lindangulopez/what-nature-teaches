@@ -1,10 +1,15 @@
 const $ = q => document.querySelector(q), esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const tr = s => I18N.tr(s);
-const KEY = "tender-desk-v1", STEPS = ["Tender", "Requirements", "Site check", "Evidence", "Write", "Bid or pass"];
+const KEY = "tender-desk-v1", STEPS = ["Tender", "Requirements", "Site check", "Evidence", "Write", "Bid or pass"], PLAN_STEPS = ["Plan", "Commitments"];
+/* Limits for one reading, so that the lists stay useful: a tender of up to 150 pages, a plan of up to 300 pages read 100 pages at a time, files of up to 60 MB */
+const LIMIT = { tender: 150, plan: 300 }, RANGE = 100, MB = 60;
+const KINDS = { monitoring: "Monitoring", rehabilitation: "Rehabilitation", "reporting and roles": "Reporting and roles", "other measures": "Other measures" };
+const BY = { order: "Found by an order", "will or shall": "Found by will or shall", timing: "Found by a timing word" };
+const steps = (x = D) => x.kind === "plan" ? PLAN_STEPS : STEPS;
 const LABEL = { proven: "Proven", open: "Proof needed", gap: "Not met", expired: "Proof expires too early", na: "Does not apply" };
 const SECTIONS = { "Ecology": "How you will hold the soil, bring back native species and protect water.", "Monitoring": "What you will measure, how often, and what happens when a result fails.", "Communities": "Who you will work with, how they agree, and who looks after the land afterwards." };
 let pressing = false, redraw = false;
-const blank = () => ({ title: "", buyer: "", country: "", rules: [], closing: "", pages: [], reqs: [], evidence: [], claims: [], n: 1, myLang: "", bidLang: "", bidLangSet: false, heads: [], draft: {} });
+const blank = () => ({ kind: "tender", commits: [], from: 0, to: 0, title: "", buyer: "", country: "", rules: [], closing: "", pages: [], reqs: [], evidence: [], claims: [], n: 1, myLang: "", bidLang: "", bidLangSet: false, heads: [], draft: {} });
 const needTr = () => !!D.myLang.trim() && !!D.bidLang.trim() &&  D.myLang.trim().toLowerCase() !== D.bidLang.trim().toLowerCase();
 const can = c => !!D.bidLang.trim() && !!D.myLang.trim() && TD.canExport(c, D.evidence, needTr());
 const why = c => !D.bidLang.trim() || !D.myLang.trim() ? "Choose both languages in step 1" : can(c) ? "In the export" : !c.text.trim() ? "Left out: empty" : !TD.canExport(c, D.evidence) ? "Left out: no proof" : !(c.tr || "").trim() ? "Left out: not translated" : "Left out: translation not checked";
@@ -26,7 +31,10 @@ const clean = x => {
   x.evidence = x.evidence.map(e => ({ id: Number(e.id) || 0, name: String(e.name ?? ""), proves: String(e.proves ?? ""), expires: day(e.expires) })); x.n = Math.max(0, ...x.evidence.map(e => e.id)) + 1;
   x.reqs = x.reqs.map(r => ({ ...r, item: String(r.item ?? ""), quote: String(r.quote ?? ""), page: Number(r.page) || 0, evidence: ids(r.evidence) }));
   x.claims = x.claims.map(c => ({ section: String(c.section), text: String(c.text ?? ""), tr: String(c.tr ?? ""), checked: c.checked === true, evidence: ids(c.evidence) }));
-  x.step = STEPS[x.step] ? Number(x.step) : 0; return x;
+  x.kind = x.kind === "plan" ? "plan" : "tender"; const L = x.pages.length;
+  x.commits = (Array.isArray(x.commits) ? x.commits : []).map(c => ({ page: Number(c.page) || 0, pages: ids(c.pages), quote: String(c.quote ?? ""), kind: KINDS[c.kind] ? c.kind : "other measures", by: BY[c.by] ? c.by : "will or shall" }));
+  x.from = Math.max(1, Math.min(Math.round(Number(x.from)) || 1, L || 1)); x.to = Math.max(x.from, Math.min(Math.round(Number(x.to)) || L, L || 1, x.from + RANGE - 1));
+  x.step = steps(x)[x.step] ? Number(x.step) : 0; return x;
 };
 const load = id => { try { const x = JSON.parse(LS.get(PRE + id)); return valid(x) ? clean(Object.assign(blank(), x, { id })) : null; } catch { return null; } };
 let D = blank(), step = 0;
@@ -72,22 +80,37 @@ async function openExample(x, want) {
   let pdf; try { const r = await fetch(exFile(x, want)); if (!r.ok) throw 0; pdf = await r.blob(); } catch { say("The example could not be loaded. Download the PDF and choose it yourself."); return; }
   if (D.title || D.buyer || D.pages.length || D.reqs.length || D.evidence.length || D.claims.length || D.rules.length) { if (!save()) return; D = Object.assign(blank(), { id: newId(), myLang: D.myLang }); }
   step = 0; const l = exLang(x, want), [ex, inv] = EX_WORDS[l], [title, buyer] = l === "en" ? [x.title, x.buyer] : x.t[l];
-  Object.assign(D, { example: x.id, exampleLang: l, title: `${ex}: ${title} (${inv})`, buyer: `${buyer} (${inv})`, closing: x.closing, country: x.country });
+  Object.assign(D, { kind: "tender", example: x.id, exampleLang: l, title: `${ex}: ${title} (${inv})`, buyer: `${buyer} (${inv})`, closing: x.closing, country: x.country });
   try { await readPdf(pdf); } catch (e) { say("The PDF could not be read: " + e.message); }
 }
 const exampleList = () => `<div class="box"><h3 style="margin-top:0">Try with an example tender</h3><p>Mines, buyers and tenders that do not exist. The first five follow the measures of the game <a href="../${{ fr: "fr/jeu/", pt: "pt/game/", sw: "sw/game/", zu: "zu/game/" }[I18N.lang] || "game/"}" translate="no">Ground Truth</a>: each shows what its actions look like in a tender. They are in English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic: the app opens the one in the language of the menus.</p>${EXAMPLES.map(x => `<div class="row"><span style="flex:1 1 260px"><strong>${x.name}</strong>${x.actions.length ? `<br><span class="small mut">${x.actions.map(a => `<span>${a}</span>`).join(", ")}</span>` : ""}</span><button data-a="example" data-id="${x.id}" aria-label="${esc(tr("Open this example") + ": " + tr(x.name))}">Open this example</button><a class="small" href="${exFile(x)}" download="tender-example-${x.id}${exLang(x) === "en" ? "" : "." + exLang(x)}.pdf" aria-label="${esc(tr("Download the PDF") + ": " + tr(x.name))}">Download the PDF</a></div>`).join("")}</div>`;
+const kindPick = () => `<div class="box noprint"><label style="margin:0">What are you reading?<select data-kind><option value="tender" ${D.kind === "plan" ? "" : "selected"}>A tender: what the buyer requires</option><option value="plan" ${D.kind === "plan" ? "selected" : ""}>An environmental management plan: what the mine commits to</option></select></label></div>`;
+const keep = () => `<div class="row"><button data-a="savefile">Save to a file</button><label style="margin:0"><span class="small">Open a saved file</span><input type="file" id="open" accept=".json"></label><button data-a="reset">${D.kind === "plan" ? "Start a new plan" : "Start a new tender"}</button></div>
+    ${saved().length ? `<div class="box"><h3 style="margin-top:0">Your saved tenders</h3><p>Kept in this browser, on this device. Close the page and come back when you like. Browsers can delete stored data, so also save a file for work you cannot lose, or to continue on another device. On a shared computer, save a file and then delete the tender here.</p>${saved().map(x => `<div class="row"><span style="flex:1 1 220px">${x.kind === "plan" ? '<span class="tag">Plan</span> ' : ""}<strong dir="auto" ${x.title ? 'translate="no"' : ""}>${esc(x.title || "Tender without a title")}</strong><br><span class="small mut">Saved ${esc(new Date(x.saved).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }))}</span></span>${x.id === D.id ? `<span class="tag proven">Open now</span>` : `<button data-a="openone" data-id="${esc(x.id)}">Open</button>`}<button data-a="delone" data-id="${esc(x.id)}">Delete</button></div>`).join("")}</div>` : ""}`;
+const kinds = () => Object.keys(KINDS).map(k => [k, D.commits.filter(c => c.kind === k)]).filter(([, l]) => l.length);
+/* Commitments mode: the views of a management plan review */
+const PLAN_VIEWS = [
+  () => { const L = D.pages.length, start = L ? TD.programmeStart(D.pages) : 0; return `<h2>1. The plan</h2>${kindPick()}<div class="box">
+    <label>Management plan (PDF with text, not a scan)<input type="file" id="pdf" accept="application/pdf"></label>
+    <p>${L ? `<strong>${L} pages read, ${D.commits.length} possible commitments found on pages ${D.from} to ${D.to}.</strong>` : `Choose the PDF. The app reads it here, on your device. <span>Plans in English, of up to ${LIMIT.plan} pages.</span>`}</p>
+    ${L ? `<div class="grid"><label>From page<input type="number" data-range="from" min="1" max="${L}" value="${D.from}"></label><label>To page<input type="number" data-range="to" min="1" max="${L}" value="${D.to}"></label></div><p class="small mut">At most ${RANGE} pages at a time. Give the pages of the management programme itself: plans also describe the project with “will”, and those chapters bring noise.${start ? ` <span>The management programme seems to start on page ${start}.</span>` : ""}</p>` : ""}</div>
+    <div class="box"><label style="margin:0">Title<input data-f="title" value="${esc(D.title)}" dir="auto"></label></div>
+    ${keep()}`; },
+  () => `<h2>2. What the plan commits to</h2>${D.pages.length ? `<p>Sentences that promise something: “will” or “shall”, orders such as “Monitor…”, and timing words such as “monthly”. Rules miss things and also catch descriptions: read the plan yourself too. A commitment repeated word for word is listed once, with every page it is on.</p>
+    ${kinds().map(([k, l]) => `<h3>${KINDS[k]} (${l.length})</h3>` + l.map(c => `<div class="box"><span class="small mut">${c.pages.length > 1 ? `Pages ${c.pages.join(", ")}` : `Page ${c.page}`}</span> <span class="tag">${BY[c.by]}</span><blockquote dir="auto" translate="no">“${esc(c.quote)}”</blockquote></div>`).join("")).join("") || `<p>No commitment found on pages ${D.from} to ${D.to}. Change the pages in step 1.</p>`}
+    <div class="row noprint"><button class="main" data-a="print">Print or save as PDF</button><button data-a="ccsv">Export the table</button></div>` : "<p>Open a plan in step 1 first.</p>"}`
+];
 const VIEWS = [
-  () => `<h2>1. The tender</h2><div class="box">
+  () => `<h2>1. The tender</h2>${kindPick()}<div class="box">
     <label>Tender document (PDF with text, not a scan)<input type="file" id="pdf" accept="application/pdf"></label>
-    <p>${D.pages.length ? `<strong>${D.pages.length} pages read, ${D.reqs.length} possible requirements found.</strong>${TD.canRead(D.pages) ? "" : ` <span>The search rules read English, French, Portuguese, Arabic, Swahili, Amharic and isiZulu, and this tender does not seem to be in one of them. Add the requirements yourself or with an AI tool in step 2.</span>`}${TD.isArabic(D.pages) ? " In Arabic PDFs the app cannot check quotes or copy the text reliably: compare each sentence with the page yourself." : ""}` : "Choose the PDF. The app reads it here, on your device."}</p></div>${D.pages.length ? "" : exampleList()}
+    <p>${D.pages.length ? `<strong>${D.pages.length} pages read, ${D.reqs.length} possible requirements found.</strong>${TD.canRead(D.pages) ? "" : ` <span>The search rules read English, French, Portuguese, Arabic, Swahili, Amharic and isiZulu, and this tender does not seem to be in one of them. Add the requirements yourself or with an AI tool in step 2.</span>`}${TD.isArabic(D.pages) ? " In Arabic PDFs the app cannot check quotes or copy the text reliably: compare each sentence with the page yourself." : ""}` : `Choose the PDF. The app reads it here, on your device. <span>Up to ${LIMIT.tender} pages, in English, French, Portuguese, Arabic, Swahili, Amharic or isiZulu.</span>`}</p></div>${D.pages.length ? "" : exampleList()}
     <div class="box"><div class="grid"><label>Language you write in${langPick("myLang")}</label><label>Language the buyer requires for the bid${langPick("bidLang")}</label></div>${langWarn()}
     <div class="grid">
     <label>Title, as the buyer writes it<input data-f="title" value="${esc(D.title)}" dir="auto"></label><label>Buyer<input data-f="buyer" value="${esc(D.buyer)}" dir="auto"></label>
     <label>Country where the mine is${countryPick()}</label>
     <label>Closing date<input type="date" data-f="closing" value="${esc(D.closing)}"></label></div>
     <p class="small mut">You can type everything in your own language. If the buyer requires another one, step 5 adds a translation next to each claim.${D.bidLang && !D.bidLangSet ? ` <span>${esc(D.bidLang)} is a guess from the tender: confirm it.</span>` : !D.bidLang ? " <strong>Choose the language of the bid: nothing can be exported before that.</strong>" : ""}</p></div>
-    <div class="row"><button data-a="savefile">Save to a file</button><label style="margin:0"><span class="small">Open a saved file</span><input type="file" id="open" accept=".json"></label><button data-a="reset">Start a new tender</button></div>
-    ${saved().length ? `<div class="box"><h3 style="margin-top:0">Your saved tenders</h3><p>Kept in this browser, on this device. Close the page and come back when you like. Browsers can delete stored data, so also save a file for work you cannot lose, or to continue on another device. On a shared computer, save a file and then delete the tender here.</p>${saved().map(x => `<div class="row"><span style="flex:1 1 220px"><strong dir="auto" ${x.title ? 'translate="no"' : ""}>${esc(x.title || "Tender without a title")}</strong><br><span class="small mut">Saved ${esc(new Date(x.saved).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }))}</span></span>${x.id === D.id ? `<span class="tag proven">Open now</span>` : `<button data-a="openone" data-id="${esc(x.id)}">Open</button>`}<button data-a="delone" data-id="${esc(x.id)}">Delete</button></div>`).join("")}</div>` : ""}`,
+    ${keep()}`,
   () => `<h2>2. What the tender asks</h2><p>${!D.pages.length || TD.canRead(D.pages) ? "These sentences were found by rules, such as “must”, “at least” or “disqualified”. Rules miss things: read the tender yourself too. Mark what does not apply." + (["Arabic", "Swahili", "Amharic", "isiZulu"].includes(TD.tenderLang(D.pages)) ? ` <span>The rules for Arabic, Swahili, Amharic and isiZulu have not yet been checked by a fluent speaker: read the tender yourself too.</span>` : "") : "The search rules read English, French, Portuguese, Arabic, Swahili, Amharic and isiZulu. This tender does not seem to be in one of them, so nothing was found automatically. Add each requirement below, in the language of the tender."}</p>
     <details class="box" data-key="add"><summary><strong>Add a requirement yourself</strong></summary><label style="margin-top:10px">Copy the sentence from the tender<textarea id="rq" rows="2" dir="auto" data-draft="rq">${esc(D.draft.rq)}</textarea></label><label>What it means, in your language (optional)<input id="ri" dir="auto" data-draft="ri" value="${esc(D.draft.ri)}"></label><div class="grid"><label>Page<input id="rp" type="number" min="1" max="${D.pages.length}"></label><label>Can it exclude you?<select id="rk"><option value="">No</option><option value="1">Yes</option></select></label></div><button data-a="addreq">Add</button></details>
     <details class="box" data-key="ai"><summary><strong>Find more with an AI tool</strong></summary><p>The text you copy contains the tender. Check that the tender and your client allow an AI tool.</p>
@@ -116,7 +139,7 @@ const VIEWS = [
     <p>${many(q.length, "question")} for the buyer in step 3. ${many(D.claims.filter(c => !can(c)).length, "claim")} left out of the export.</p>${!D.country || !D.rules.length ? `<p style="color:#b3261e;font-weight:700">${!D.country ? "Choose the country where the mine is, in step 3." : "No rule of that country noted yet, in step 3."}</p>` : D.rules.some(r => !r.source.trim()) ? `<p style="color:#b3261e;font-weight:700">Some rules have no source yet, in step 3.</p>` : ""}<div class="row noprint"><button class="main" data-a="print">Print or save as PDF</button><button data-a="csv">Export the table</button></div>`; }
 ];
 const many = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
-function draw(focus) { redraw = false; const open = [...document.querySelectorAll("details[data-key][open]")].map(x => x.dataset.key); $("#nav").innerHTML = STEPS.map((s, i) => `<button class="${i === step ? "on" : ""}" ${i === step ? 'aria-current="step"' : ""} data-step="${i}">${i + 1}. ${s}</button>`).join(""); $("#main").innerHTML = VIEWS[step](); open.forEach(k => { const x = $(`details[data-key="${k}"]`); if (x) x.open = true; }); I18N.page(document.body); if (focus) $("#main").focus(); }
+function draw(focus) { redraw = false; const open = [...document.querySelectorAll("details[data-key][open]")].map(x => x.dataset.key); $("#nav").innerHTML = steps().map((s, i) => `<button class="${i === step ? "on" : ""}" ${i === step ? 'aria-current="step"' : ""} data-step="${i}">${i + 1}. ${s}</button>`).join(""); $("#main").innerHTML = (D.kind === "plan" ? PLAN_VIEWS : VIEWS)[step](); open.forEach(k => { const x = $(`details[data-key="${k}"]`); if (x) x.open = true; }); I18N.page(document.body); if (focus) $("#main").focus(); }
 const copy = async (t, m) => { try { await navigator.clipboard.writeText(t); say(m); } catch { download("tender-desk.txt", t, "text/plain"); say("Copying is blocked here, so the text was saved as a file."); } };
 
 /* Some PDFs (Chrome's among them) store Arabic as one glyph per item, in visual order and in presentation forms. Rebuild each line right to left,
@@ -141,20 +164,41 @@ function rtlText(items) {
   }).join("\n") + "\n";
 }
 const arabicItems = items => { const t = items.map(x => x.str).join("").replace(/\s/g, ""); return t && (t.match(/[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefc]/g) || []).length > 0.3 * t.length; };
+/* Reads a PDF into D, or says why not and leaves the open work as it was. Returns true when read. */
+let reading = false;
 async function readPdf(file) {
-  say("Reading the PDF…");
-  const doc = await pdfjsLib.getDocument({ data: await file.arrayBuffer(), isEvalSupported: false }).promise, pages = [];
-  for (let i = 1; i <= doc.numPages; i++) { const items = (await (await doc.getPage(i)).getTextContent()).items; pages.push(arabicItems(items) ? rtlText(items) : items.map(x => x.str + (x.hasEOL ? "\n" : "")).join("").replace(/[ \t]+/g, " ")); }
-  if (pages.join("").trim().length < 40 * pages.length) { say("This PDF has almost no text. It is probably a scan: run text recognition first."); return; }
-  D.pages = pages; D.reqs = TD.extract(pages); if (!D.bidLangSet) D.bidLang = TD.guessLanguage(pages); if (!D.title) D.title = file.name.replace(/\.pdf$/i, "");
-  save(); draw(); say(`${pages.length} pages read.`);
+  if (reading) { say("A PDF is already being read. Wait for it to finish."); return false; }
+  const plan = D.kind === "plan", max = LIMIT[plan ? "plan" : "tender"];
+  if (file.type !== "application/pdf" && !/\.pdf$/i.test(file.name)) { say("This is not a PDF. Choose a PDF file."); return false; }
+  if (file.size > MB * 1048576) { say(`This file is ${Math.ceil(file.size / 1048576)} MB. Tender Desk reads PDFs of up to ${MB} MB.`); return false; }
+  reading = true; say("Reading the PDF…");
+  let doc; const pages = [];
+  try {
+    doc = await pdfjsLib.getDocument({ data: await file.arrayBuffer(), isEvalSupported: false }).promise;
+    if (doc.numPages > max) { say(plan ? `This plan has ${doc.numPages} pages. Tender Desk reads plans of up to ${max} pages: keep the management programme in one PDF.` : `This tender has ${doc.numPages} pages. Tender Desk reads tenders of up to ${max} pages, so that the list of requirements stays useful: keep the parts that set the requirements (instructions to bidders, terms of reference, evaluation) in one PDF.`); return false; }
+    for (let i = 1; i <= doc.numPages; i++) { if (i % 20 === 0) say(`Reading page ${i} of ${doc.numPages}…`); const items = (await (await doc.getPage(i)).getTextContent()).items; pages.push(arabicItems(items) ? rtlText(items) : items.map(x => x.str + (x.hasEOL ? "\n" : "")).join("").replace(/[ \t]+/g, " ")); }
+  } catch (e) { say(e && e.name === "PasswordException" ? "This PDF is protected by a password. Remove the password, or ask for an open copy." : "This file could not be read as a PDF. Check that it opens on your computer."); return false; }
+  finally { reading = false; if (doc) doc.destroy(); }
+  if (pages.join("").trim().length < 40 * pages.length) { say("This PDF has almost no text. It is probably a scan: run text recognition first."); return false; }
+  if (plan) {
+    if (!TD.isEnglish(pages)) { say("Commitments mode reads plans in English only, and this one does not seem to be in English. It was not opened."); return false; }
+    const s = TD.programmeStart(pages) || 1;
+    Object.assign(D, { pages, from: s, to: Math.min(pages.length, s + RANGE - 1) }); D.commits = TD.commitments(pages, D.from, D.to);
+  } else {
+    if (!TD.canRead(pages)) { say("This tender does not seem to be in a language Tender Desk reads (English, French, Portuguese, Arabic, Swahili, Amharic or isiZulu), so it was not opened. Ask the buyer whether a version in one of them exists."); return false; }
+    D.pages = pages; D.reqs = TD.extract(pages); if (!D.bidLangSet) D.bidLang = TD.guessLanguage(pages);
+  }
+  if (!D.title) D.title = file.name.replace(/\.pdf$/i, "");
+  save(); draw(); say(plan ? `${pages.length} pages read. ${D.commits.length} possible commitments on pages ${D.from} to ${D.to}.` : `${pages.length} pages read.`); return true;
 }
 $("#ui").innerHTML = Object.entries(I18N.names).map(([k, v]) => `<option value="${k}">${v}</option>`).join(""); $("#ui").value = I18N.lang;
 $("#ui").addEventListener("change", e => { I18N.set(e.target.value); LS.set(I18N.KEY, I18N.lang); say(""); status(""); draw(); });
 document.addEventListener("change", async e => {
   const t = e.target, d = t.dataset, other = t.value === "__other" ? (prompt(tr("Which language?"), "") || "").trim().slice(0, 60) : null;
-  if (t.id === "pdf" && t.files[0]) { if (D.reqs.length && !confirm(tr("Replace the current requirements and their links?"))) return; try { await readPdf(t.files[0]); } catch (x) { say("The PDF could not be read: " + x.message); } return; }
-  if (t.id === "open" && t.files[0]) { try { const x = JSON.parse(await t.files[0].text()); if (!valid(x)) throw 0; save(); x.id = newId(); D = clean(Object.assign(blank(), x)); step = 0; if (save()) { draw(); say("File opened."); } else draw(); } catch { say("This is not a Tender Desk file."); } return; }
+  if (t.id === "pdf" && t.files[0]) { const f = t.files[0]; t.value = ""; if (D.kind !== "plan" && D.reqs.length && !confirm(tr("Replace the current requirements and their links?"))) return; try { await readPdf(f); } catch { say("This file could not be read as a PDF. Check that it opens on your computer."); } return; }
+  if (d.kind !== undefined) { const k = t.value === "plan" ? "plan" : "tender"; if (k === D.kind) return; if (D.pages.length || D.title || D.reqs.length || D.evidence.length || D.claims.length) { if (D.saved && !save()) { t.value = D.kind; return; } D = Object.assign(blank(), { id: newId(), myLang: D.myLang, kind: k }); LS.del(CUR); status(""); say("The earlier work stays in your saved work."); } else D.kind = k; step = 0; D.step = 0; draw(); return; }
+  if (d.range) { const L = D.pages.length, n = Math.max(1, Math.min(Math.round(+t.value) || 1, L)); let { from, to } = D; if (d.range === "from") { from = n; to = Math.max(to, from); if (to - from >= RANGE) to = from + RANGE - 1; } else { to = n; from = Math.min(from, to); if (to - from >= RANGE) from = to - RANGE + 1; } Object.assign(D, { from, to, commits: TD.commitments(D.pages, from, to) }); save(); draw(); say(`${D.commits.length} possible commitments on pages ${from} to ${to}.`); return; }
+  if (t.id === "open" && t.files[0]) { const f = t.files[0]; t.value = ""; try { const x = JSON.parse(await f.text()); if (!valid(x)) throw 0; save(); x.id = newId(); D = clean(Object.assign(blank(), x)); step = 0; if (save()) { draw(); say("File opened."); } else draw(); } catch { say("This is not a Tender Desk file."); } return; }
   if (d.f) { if (t.value === "__other") t.value = ""; D[d.f] = other ?? t.value; if (d.f === "bidLang") { D.bidLangSet = !!t.value.trim(); D.heads = []; D.claims.forEach(c => c.checked = false); } if (d.f === "myLang") { D.claims.forEach(c => c.checked = false); const l = I18N.of(D.myLang); if (l) { I18N.set(l); LS.set(I18N.KEY, l); $("#ui").value = l; } } save(); if (d.f === "title" && pressing) { redraw = true; return; } if (d.lang !== undefined || d.f === "title" || d.f === "country") { const n = document.activeElement?.dataset?.f, y = t.getBoundingClientRect().top; draw(); const same = $(`[data-f="${d.f}"]`); if (same) scrollBy(0, same.getBoundingClientRect().top - y); if (n) $(`[data-f="${n}"]`)?.focus(); } return; }
   if (d.r) { D.reqs[d.r][d.k] = d.k === "knockout" ? !!t.value : t.value; save(); const y = scrollY; draw(); scrollTo(0, y); return; }
   if (d.chk) { D.claims[d.chk].checked = t.checked; save(); const y = scrollY; draw(); scrollTo(0, y); return; }
@@ -168,7 +212,7 @@ document.addEventListener("pointerdown", () => { pressing = true; }, true);
 document.addEventListener("click", async e => {
   const b = e.target.closest("button"); if (!b) return; const a = b.dataset.a; say("");
   if (b.dataset.step) { step = +b.dataset.step; D.step = step; if (D.saved) save(); draw(true); scrollTo(0, 0); return; }
-  if (a === "reset") { const lang = D.myLang; if (D.saved && !save()) return; D = Object.assign(blank(), { id: newId(), myLang: lang }); step = 0; LS.del(CUR); draw(); status(""); say("New tender. The earlier one stays in your saved tenders."); }
+  if (a === "reset") { const lang = D.myLang; if (D.saved && !save()) return; const kind = D.kind; D = Object.assign(blank(), { id: newId(), myLang: lang, kind }); step = 0; LS.del(CUR); draw(); status(""); say(kind === "plan" ? "New plan. The earlier one stays in your saved work." : "New tender. The earlier one stays in your saved tenders."); }
   if (a === "example") { const x = EXAMPLES.find(x => x.id === b.dataset.id); if (x) await openExample(x); return; }
   if (a === "openone") { if (D.saved && !save()) return; const x = load(b.dataset.id); if (x) { D = x; step = D.step || 0; LS.set(CUR, D.id); draw(true); status(""); say("Opened where you left it."); } else { draw(); say("This tender could not be opened."); } }
   if (a === "delone" && confirm(tr("Delete this tender from this device? This cannot be undone. Save a file first if you may need it."))) { LS.del(PRE + b.dataset.id); if (b.dataset.id === D.id) { D = Object.assign(blank(), { id: newId() }); LS.del(CUR); status(""); } draw(); say("Deleted from this device."); }
@@ -192,6 +236,7 @@ document.addEventListener("click", async e => {
   if (a === "delclaim") { D.claims.splice(+b.dataset.i, 1); save(); draw(); }
   if (a === "export") { const ok = D.claims.filter(can), out = c => (needTr() ? c.tr : c.text).trim(), refs = c => c.evidence.map(i => D.evidence.find(e => e.id === i)?.name).filter(Boolean).join("; "); download("working-copy.txt", "\ufeff" + Object.keys(SECTIONS).map(s => s.toUpperCase() + "\n\n" + (ok.filter(c => c.section === s).map(c => `${out(c)} [${refs(c)}]`).join("\n\n") || "No claim ready yet.")).join("\n\n\n") + (needTr() && ok.length ? `\n\n\nFOR YOUR FILE: THE ORIGINAL, IN ${D.myLang.toUpperCase()}\n\n` + ok.map(c => c.text.trim()).join("\n\n") : ""), "text/plain;charset=utf-8"); say(`${many(ok.length, "claim")} exported, ${D.claims.length - ok.length} left out. This is for your own files, not for the buyer.`); }
   if (a === "print") print();
+  if (a === "ccsv") { const c = s => { s = String(s); if (/^[=+\-@\t]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; }; download("commitments.csv", "\ufeff" + [["Page", "Also on pages", "Kind", "Found by", "Quote"], ...D.commits.map(x => [x.page, x.pages.slice(1).join(" "), KINDS[x.kind], BY[x.by], x.quote])].map(r => r.map(c).join(",")).join("\r\n"), "text/csv"); }
   if (a === "csv") { const c = s => { s = String(s); if (/^[=+\-@\t]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; }; download("requirements.csv", "\ufeff" + [["Group", "Requirement", "Page", "Quote", "Can exclude", "Status", "Evidence"], ...D.reqs.map(r => [r.group, r.item, r.page, r.quote, r.knockout ? "yes" : "no", LABEL[TD.ready(r, D.evidence, D.closing)], r.evidence.map(i => D.evidence.find(e => e.id === i)?.name).join("; ")]), ...D.rules.map(r => ["Rule: " + place(D.country), r.topic + ": " + r.text, "", "", "", r.source ? "" : "Source missing", r.source])].map(r => r.map(c).join(",")).join("\r\n"), "text/csv"); }
 });
 draw();
