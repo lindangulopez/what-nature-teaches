@@ -1058,3 +1058,6 @@ Na Copperbelt, veja o <1>concurso de Musanza</1>, um concurso fictício para uma
 
 #39648141
 Para um local inteiro, veja o <1>concurso de Musanza</1>, um concurso fictício para uma mina de cobre encerrada, no Tender Desk: solo superficial guardado à parte e reutilizado, apenas espécies nativas, 60% de cobertura vegetal no mês 18, e uma reunião com a aldeia de três em três meses (cláusulas 4.1 a 4.3 e 5.1).
+
+#b6a87fd8
+Para ver as provas que um contrato pode pedir, abra o <1>concurso de Musanza</1>, um concurso fictício para uma mina de cobre encerrada inteira, no Tender Desk: 60% de cobertura vegetal nas escombreiras no mês 18, um relatório de progresso com mapas da área plantada de três em três meses, e todos os dados de campo num formato aberto (cláusulas 4.3, 6.1 e 6.2).

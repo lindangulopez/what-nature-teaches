@@ -1047,3 +1047,6 @@ Katika Copperbelt, tazama <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mz
 
 #39648141
 Kwa eneo zima, tazama <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi wa shaba uliofungwa, katika Tender Desk: udongo wa juu uhifadhiwe mbali na utumike tena, spishi za asili tu, asilimia 60 ya mfuniko wa mimea ifikapo mwezi wa 18, na mkutano na kijiji kila baada ya miezi mitatu (vifungu 4.1 hadi 4.3 na 5.1).
+
+#b6a87fd8
+Kuona ushahidi ambao mkataba unaweza kudai, fungua <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, katika Tender Desk: asilimia 60 ya mfuniko wa mimea kwenye marundo ifikapo mwezi wa 18, ripoti ya maendeleo yenye ramani za eneo lililopandwa kila baada ya miezi mitatu, na data zote za uwandani katika muundo wazi (vifungu 4.3, 6.1 na 6.2).

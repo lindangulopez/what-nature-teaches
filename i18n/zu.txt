@@ -1042,3 +1042,6 @@ ECopperbelt, bona <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi 
 
 #39648141
 Ngendawo yonke, bona <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe, ku-Tender Desk: inhlabathi engaphezulu igcinwe ngokwehlukile futhi isetshenziswe futhi, izinhlobo zomdabu kuphela, u-60% wokumbozwa yizitshalo ngenyanga ye-18, nomhlangano nesigodi njalo ezinyangeni ezintathu (izigatshana 4.1 kuya ku-4.3 no-5.1).
+
+#b6a87fd8
+Ukuze ubone ubufakazi inkontileka engabucela, vula <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, ku-Tender Desk: u-60% wokumbozwa yizitshalo ezinqwabeni ngenyanga ye-18, umbiko wenqubekelaphambili onamabalazwe endawo etshaliwe njalo ezinyangeni ezintathu, nayo yonke idatha yasensimini ngefomethi evulekile (izigatshana 4.3, 6.1 no-6.2).
