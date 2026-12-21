@@ -65,6 +65,12 @@ Summer camp, Fontainebleau, summer 2027
 A small, paid, in-person summer camp in the forest of Fontainebleau, on how land recovers after it has been dug.
 #732c60ce
 <1>See the summer camp</1>
+#71b0e075
+Call for sponsors and grant partners
+#ebe9a8cc
+Help pay for the free talks, the Swahili and isiZulu translations, and the sessions for community and student groups.
+#650d45f8
+<1>See the call</1>
 #0b81497c
 Sign up
 #5f1a9b12

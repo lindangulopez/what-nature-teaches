@@ -10,6 +10,7 @@ Static site for GitHub Pages: plain HTML, CSS and JavaScript. Only the Swahili a
 - `support/`, `fr/soutenir/`: call for sponsors and grant partners (free talks, the Swahili and isiZulu check, community sessions); English and French only for now, not yet in `i18n/build.py`
 - `about/`, `fr/a-propos/`: intro and place cards from the personal knowledge base home page (photos credited on the page), the full biography, links back to https://lindangulopez.github.io/personal_knowledge_base/
 - `privacy.html`: privacy note for the sign-up form
+- Icons: `favicon.ico` (16, 32, 48), `icon.svg` (the source: a sprout growing from the benches of an old pit), `apple-touch-icon.png` (180), `site.webmanifest`, and PNGs from 16 to 1024 px in `img/icons/`. Social images: `img/social-1200x630.png` (link previews, set as `og:image` on the two home pages) and `img/social-1080x1080.png` (square posts)
 - `style.css`: styles (light and dark)
 - `emp/index.html` and `fr/pge/index.html`: Environmental Management Plans with GeoAI, offers and fees (EN, FR)
 - `restoration/`, `value-chains/`, `ground-truth-session/`, `decolonising-technology/` and their French versions under `fr/` (`restauration/`, `chaines-de-valeur/`, `seance-ground-truth/`, `decoloniser-la-technologie/`): one page per offer, with fees
