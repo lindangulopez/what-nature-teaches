@@ -3,7 +3,7 @@
   const norm = s => String(s).normalize("NFC").replace(/\s+/g, " ").trim();
   const low = s => norm(s).toLowerCase();
 
-  const RULE = /\b(must|shall|required to|is required|are required|mandatory|compulsory|minimum of|at least|not exceed|no later than|closing date|disqualif\w*|will (?:also |then )?not be (?:considered|accepted|included|evaluated)|failure to|(?:not|is|are) (?:contractually )?entitled|degree in|diploma in|evaluation criteria|assessment grid|\d+ years['’]? (?:of |working |project |experience)\w*)/i;
+  const RULE = /\b(must|shall|required to|is required|are required|mandatory|compulsory|minimum of|at least|not exceed|no later than|closing date|(?:send|submit|ask|questions?|clarifications?|received|deliver)[^.]{0,40}until \d{1,2} [A-Za-z]+ \d{4}|no more than|not more than|at most \d|disqualif\w*|will (?:also |then )?not be (?:considered|accepted|included|evaluated)|failure to|(?:not|is|are) (?:contractually )?entitled|degree in|diploma in|evaluation criteria|assessment grid|\d+ years['’]? (?:of |working |project |experience)\w*)/i;
   const GROUPS = [
     ["Can we bid?", /regist|certificate|tax|licen[cs]e|permit|eligib|qualif|degree|years|experience|disqualif|database|director|shareholder/i],
     ["Format and deadline", /page|font|format|closing|deadline|submit|submission|language|envelope|portal|copies|signed|\blinks?\b/i],
@@ -17,28 +17,28 @@
   const W = s => new RegExp("(?<![\\p{L}\\p{M}])(?:" + s + ")", "iu"), A = s => new RegExp(s, "u");
   const PACKS = {
     French: {
-      rule: W("doi(?:t|vent)|devr(?:a|ont)|(?:est|sont) tenu|obligatoire|exigée?s?|requise?s?|au moins|au minimum|minimum de|ne (?:doit|doivent|peut|peuvent) (?:pas )?(?:dépasser|excéder)|au plus tard|date limite|date (?:et heure )?de (?:clôture|dépôt|remise)|sous peine|ser(?:a|ont) (?:rejetée?s?|écartée?s?|éliminée?s?|déclarée?s? (?:non conformes?|irrecevables?))|éliminatoire|disqualifi|irrecevable|non recevable|critères d['’]évaluation|grille d['’]évaluation|diplôme|\\d+ (?:ans|années) d['’]expérience|il est exigé|il est demandé"),
+      rule: W("doi(?:t|vent)|devr(?:a|ont)|(?:est|sont) tenu|obligatoire|exigée?s?|requise?s?|au moins|au minimum|minimum de|ne (?:doit|doivent|peut|peuvent) (?:pas )?(?:dépasser|excéder)|au plus tard|au plus \\d|jusqu['’]au \\d|ne (?:\\p{L}+ ){1,2}(?:avant|qu['’])|il est interdit|(?:est|sont) interdite?s?|date limite|date (?:et heure )?de (?:clôture|dépôt|remise)|sous peine|ser(?:a|ont) (?:rejetée?s?|écartée?s?|éliminée?s?|déclarée?s? (?:non conformes?|irrecevables?))|éliminatoire|disqualifi|irrecevable|non recevable|critères d['’]évaluation|grille d['’]évaluation|diplôme|\\d+ (?:ans|années) d['’]expérience|il est exigé|il est demandé"),
       groups: [W("registre|rccm|immatricul|attestation|certificat|fiscal|impôt|quitus|licence|agrément|permis|éligib|qualif|diplôme|expérience|ans\\b|années|disqualif|casier|nif\\b|cnss|sécurité sociale"),
         W("page|police|format|date limite|clôture|dépôt|déposer|soumission|soumettre|remise|langue|enveloppe|plateforme|exemplaires|copies|signée?s?|paraph|cachet"),
         W("prix|coût|budget|tva|devise|monnaie|honoraires|paiement|caution|garantie|assurance|montant|bordereau|fcfa")],
       knock: W("sous peine|éliminatoire|obligatoire|disqualifi|irrecevable|non recevable|ser(?:a|ont) (?:rejetée?s?|écartée?s?|éliminée?s?)")
     },
     Portuguese: {
-      rule: W("deve(?:m|rá|rão)?\\b|é obrigatóri|obrigatóri|exigid|requerid|no mínimo|pelo menos|mínimo de|não (?:pode|deve|podem|devem) (?:exceder|ultrapassar)|até (?:ao|o) dia|prazo|data limite|sob pena|ser(?:á|ão) (?:excluíd|rejeitad|desclassificad)|eliminatóri|desclassific|critérios de avaliação|grelha de avaliação|licenciatura|diploma|\\d+ anos de experiência"),
+      rule: W("deve(?:m|rá|rão)?\\b|é obrigatóri|obrigatóri|exigid|requerid|no mínimo|pelo menos|mínimo de|não (?:pode|deve|podem|devem) (?:exceder|ultrapassar)|até (?:ao|o) dia|até \\d{1,2} de|não pode(?:m)?\\b|só (?:será|serão|pode|podem)(?!\\p{L})|nenhum (?:\\p{L}+ ){1,5}(?:começará|será|poderá)|proibid|prazo|data limite|sob pena|ser(?:á|ão) (?:excluíd|rejeitad|desclassificad)|eliminatóri|desclassific|critérios de avaliação|grelha de avaliação|licenciatura|diploma|\\d+ anos de experiência"),
       groups: [W("alvará|registo|registro|certidão|certificado|fiscal|imposto|nuit|segurança social|inss|licença|elegib|qualific|licenciatura|diploma|experiência|anos\\b|desclassific"),
         W("página|fonte|formato|prazo|data limite|entrega|submissão|submeter|língua|idioma|envelope|plataforma|cópias|exemplares|assinad|rubric|carimbo"),
         W("preço|custo|orçamento|iva\\b|moeda|honorários|pagamento|caução|garantia|seguro|montante|kwanza|metica")],
       knock: W("sob pena|eliminatóri|obrigatóri|desclassific|ser(?:á|ão) (?:excluíd|rejeitad)|não ser(?:á|ão) (?:aceit|considerad)")
     },
     Arabic: {
-      rule: A("يجب|يتعين|يلتزم|ملزم|إلزامي|الزامي|مطلوب|يشترط|على الأقل|لا يقل عن|لا تقل عن|لا يتجاوز|لا تتجاوز|في موعد أقصاه|آخر موعد|الموعد النهائي|تاريخ الإغلاق|سيتم استبعاد|يستبعد|تستبعد|لن يتم قبول|لن تقبل|لن يقبل|معايير التقييم|سنوات من الخبرة|سنوات خبرة"),
+      rule: A("يجب|يتعين|حتى ?\\d|لا يجوز|لا يبدأ|لا تبدأ|إلا ب|يحظر|ممنوع|لا يزيد|لا تزيد|يلتزم|ملزم|إلزامي|الزامي|مطلوب|يشترط|على الأقل|لا يقل عن|لا تقل عن|لا يتجاوز|لا تتجاوز|في موعد أقصاه|آخر موعد|الموعد النهائي|تاريخ الإغلاق|سيتم استبعاد|يستبعد|تستبعد|لن يتم قبول|لن تقبل|لن يقبل|معايير التقييم|سنوات من الخبرة|سنوات خبرة"),
       groups: [A("سجل تجاري|السجل التجاري|شهادة|البطاقة الضريبية|شهادة ضريبية|التسجيل الضريبي|رخصة|ترخيص|تصريح|أهلية|مؤهل|خبرة|سنوات|استبعاد|الضمان الاجتماعي"),
         A("صفحة|صفحات|تنسيق|الموعد|موعد|تقديم|تسليم|اللغة|لغة|ظرف|مظروف|منصة|نسخ|توقيع|ختم"),
         A("سعر|أسعار|تكلفة|ميزانية|القيمة المضافة|عملة|أتعاب|دفع|سداد|كفالة|ضمان|تأمين|مبلغ")],
       knock: A("استبعاد|يستبعد|تستبعد|إلزامي|الزامي|لن يتم قبول|لن تقبل|لن يقبل|مرفوض|ترفض|يرفض")
     },
     Swahili: {
-      rule: W("lazima|anapaswa|wanapaswa|inapaswa|zinapaswa|atatakiwa|watatakiwa|inatakiwa|zinatakiwa|anatakiwa|wanatakiwa|angalau|isiyopungua|kisichopungua|yasiyopungua|zisizopungua|isiyozidi|kisichozidi|zisizozidi|isizidi|kabla ya tarehe|tarehe ya mwisho|hazitapokelewa|haitapokelewa|hatapokelewa|zitakataliwa|itakataliwa|atakataliwa|ataondolewa|vigezo vya tathmini|uzoefu wa (?:angalau )?miaka|shahada"),
+      rule: W("lazima|anapaswa|wanapaswa|inapaswa|zinapaswa|atatakiwa|watatakiwa|inatakiwa|zinatakiwa|anatakiwa|wanatakiwa|angalau|isiyopungua|kisichopungua|yasiyopungua|zisizopungua|isiyozidi|kisichozidi|zisizozidi|isizidi|kabla ya tarehe|hadi \\d{1,2} \\p{L}+ \\d{4}|ha\\p{L}{1,2}ruhusiwi|hakuna \\p{L}+ (?:\\p{L}+ ){0,4}\\p{L}*takayoanza|tu kwa ridhaa|marufuku|tarehe ya mwisho|hazitapokelewa|haitapokelewa|hatapokelewa|zitakataliwa|itakataliwa|atakataliwa|ataondolewa|vigezo vya tathmini|uzoefu wa (?:angalau )?miaka|shahada"),
       groups: [W("usajili|cheti|leseni|kibali|sifa|shahada|uzoefu|miaka|brela|tin\\b|mlipa kodi"),
         W("ukurasa|kurasa|muundo|tarehe ya mwisho|kuwasilisha|kuwasilishwa|lugha|bahasha|mfumo|nakala|kusainiwa|sahihi|muhuri"),
         W("bei|gharama|bajeti|vat\\b|ongezeko la thamani|sarafu|ada\\b|malipo|dhamana|bima|kiasi|shilingi|tzs")],
@@ -47,14 +47,14 @@
     /* isiZulu: a first draft, not yet checked by a fluent speaker (see the issue on GitHub). isiZulu joins small words to the
        front of the next word, so a few rules also match after the prefixes ku-, o-, a-, ka-, nga-. */
     isiZulu: {
-      rule: W("(?:a|ka|o)?kumele|(?:a|ka|o)?kufanele|(?:o)?kudingekayo|kuyadingeka|kudingeka|kuyimpoqo|okuyimpoqo|okungenani|okungaphezu|okungeqi|engeqile|ezingeqile|engadluli|ezingadluli|angeke|ngeke|usuku lokuvala|usuku lokugcina|isikhathi sokuvala|ngaphambi kosuku|zizolahlwa|izolahlwa|azolahlwa|uzolahlwa|bazolahlwa|kuzolahlwa|zizokhishwa|uzokhishwa|bazokhishwa|ukwehluleka|imibandela yokuhlola|isipiliyoni|iminyaka engu"),
+      rule: W("(?:a|ka|o)?kumele|(?:a|ka|o)?kufanele|(?:o)?kudingekayo|kuyadingeka|kudingeka|kuyimpoqo|okuyimpoqo|okungenani|okungaphezu|okungeqi|engeqile|ezingeqile|engadluli|ezingadluli|angeke|ngeke|usuku lokuvala|usuku lokugcina|isikhathi sokuvala|ngaphambi kosuku|zizolahlwa|izolahlwa|azolahlwa|uzolahlwa|bazolahlwa|kuzolahlwa|zizokhishwa|uzokhishwa|bazokhishwa|ukwehluleka|imibandela yokuhlola|iminyaka engu|kuze kube ngu-?\\d|kuze kube yilapho|kuphela nge\\p{L}+|akuvunyelwe|akuvumelekile|angeqi"),
       groups: [W("\\p{L}{0,5}bhalis|isitifiketi|izitifiketi|ilayisensi|imvume|iziqu|isipiliyoni|iminyaka|intela|i-?csd\\b|i-?sars\\b|i-?pin\\b|ubuchwepheshe"),
         W("ikhasi|amakhasi|usuku lokuvala|usuku lokugcina|isikhathi sokuvala|ukuthumela|ukuhambisa|ukuletha|ulimi|imvilophu|amakhophi|ikhophi|\\p{L}{0,5}sayin|isiginesha|isitembu"),
         W("intengo|amanani|inani|izindleko|isabelomali|i-?vat\\b|inkokhelo|izinkokhelo|\\p{L}{0,5}khokh|isiqinisekiso|umshwalense|amarandi|irandi\\b")],
       knock: W("kuyimpoqo|okuyimpoqo|angeke|ngeke|zizolahlwa|izolahlwa|azolahlwa|uzolahlwa|bazolahlwa|kuzolahlwa|zizokhishwa|uzokhishwa|bazokhishwa|ukwehluleka")
     },
     Amharic: {
-      rule: A("አለበት|አለባቸው|ይኖርበታል|ይኖርባቸዋል|ግዴታ|የግድ|ቢያንስ|መብለጥ የለበትም|የለበትም|መጨረሻ ቀን|ውድቅ|ተቀባይነት (?:የለውም|አይኖረውም)|የግምገማ መስፈርት|የሥራ ልምድ|የስራ ልምድ"),
+      rule: A("አለበት|አለባቸው|ይኖርበታል|ይኖርባቸዋል|ግዴታ|የግድ|ቢያንስ|መብለጥ የለበትም|የለበትም|መጨረሻ ቀን|ውድቅ|ተቀባይነት (?:የለውም|የላቸውም|አይኖረውም)|ይገባል|ይገባዋል|ይገባቸዋል|አይጀመርም|አይፈቀድም|የተከለከለ|ብቻ ነው|እስከ [^።]{0,25}\\d{4}[^።]{0,6}ድረስ|የግምገማ መስፈርት|የሥራ ልምድ|የስራ ልምድ"),
       groups: [A("የንግድ ፈቃድ|ንግድ ፈቃድ|ምዝገባ|ግብር|የምስክር ወረቀት|ፈቃድ|ልምድ|ዓመት|አመት|ብቃት"),
         A("ገጽ|መጨረሻ ቀን|ማስገባት|ማቅረብ|ቋንቋ|ኤንቨሎፕ|ፖስታ|ቅጂ|ፊርማ|ማህተም|ማኅተም"),
         A("ዋጋ|ወጪ|በጀት|ተጨማሪ እሴት ታክስ|ክፍያ|ዋስትና|መድን|ብር")],
@@ -77,7 +77,7 @@
 
   function sentences(page) {
     const ethiopic = /[\u1200-\u137f]/.test(page);
-    return norm(page).split(/(?<=[.;:?!።؛؟])\s+(?=[\p{Lu}0-9•“"«(]|[^\p{Script=Latin}\s])|(?<=።)(?=\S)|\s[•▪●]\s/u).map(norm).filter(s => s.length > (ethiopic ? 12 : 25));
+    return norm(page).split(/(?<=[.;:?!።؛؟])\s+(?=[\p{Lu}0-9•“"«(]|[^\p{Script=Latin}\s])|(?<=።)(?=\S)|\s[•▪●]\s|(?<=\d)\s(?=\d{1,2}\.\s(?:\p{Lu}|[^\p{Script=Latin}\s\d\p{P}]))|(?<=\p{L})\s(?=\d{1,2}\.\d{1,2}\s\p{Lu})|\s(?=\d{1,2}\.\d{1,2} ?[\u0600-\u06ff])/u).map(norm).filter(s => s.length > (ethiopic ? 12 : 25));
   }
   /* The rules below only know English. On any other language they would stay silent and look like "nothing found". */
   function isEnglish(pages) {
@@ -112,11 +112,25 @@
     return n;
   }
 
+  /* A numbered clause (2.1, 4.10) keeps the sentences that follow it, until the next number or heading: "The families choose the order"
+     belongs to the "must" before it. Only short sentences that end like a sentence are added, and never one that repeats on other pages
+     (a header or footer). Pages without numbers are unchanged. */
+  function clauses(list, repeated) {
+    const out = []; let open = false, n = 0;
+    for (const s of list) {
+      if (open && n < 3 && s.length <= 200 && !repeated.has(low(s)) && !/^\.?\d/.test(s) && /[.;!?።؛؟)]$/.test(s) && (out[out.length - 1] + " " + s).length <= 320) { out[out.length - 1] += " " + s; n++; continue; }
+      out.push(s); open = /^\.?\d+\.\d+/.test(s); n = 0;
+    }
+    return out;
+  }
   function extract(pages) {
     const lang = tenderLang(pages); if (!lang) return [];
     const P = lang === "English" ? { rule: RULE, groups: GROUPS.slice(0, 3).map(g => g[1]), knock: KNOCK } : PACKS[lang];
     const seen = new Set(), out = [];
-    pages.forEach((p, i) => sentences(p).forEach(s => {
+    const per = pages.map(sentences), count = new Map();
+    per.forEach(list => new Set(list.map(low)).forEach(k => count.set(k, (count.get(k) || 0) + 1)));
+    const repeated = new Set([...count].filter(([, c]) => c > 1).map(([k]) => k));
+    per.forEach((list, i) => clauses(list, repeated).forEach(s => {
       if (!P.rule.test(s) || seen.has(low(s))) return;
       seen.add(low(s));
       const quote = s.length > 320 ? s.slice(0, s.lastIndexOf(" ", 320)) : s;
