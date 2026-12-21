@@ -77,7 +77,7 @@
 
   function sentences(page) {
     const ethiopic = /[\u1200-\u137f]/.test(page);
-    return norm(page).split(/(?<=[.;:?!።؛؟])\s+(?=[\p{Lu}0-9•“"«(]|[^\p{Script=Latin}\s])|(?<=።)(?=\S)|\s[•▪●]\s|(?<=\d)\s(?=\d{1,2}\.\s(?:\p{Lu}|[^\p{Script=Latin}\s\d\p{P}]))|(?<=\p{L})\s(?=\d{1,2}\.\d{1,2}\s\p{Lu})|\s(?=\d{1,2}\.\d{1,2} ?[\u0600-\u06ff])/u).map(norm).filter(s => s.length > (ethiopic ? 12 : 25));
+    return norm(page).split(/(?<=[.;:?!።؛؟])(?<!።\s\d{1,2}\.)\s+(?=[\p{Lu}0-9•“"«(]|[^\p{Script=Latin}\s])|(?<=።)(?=\S)|\s[•▪●]\s|(?<=\d)\s(?=\d{1,2}\.\s(?:\p{Lu}|[^\p{Script=Latin}\s\d\p{P}]))|(?<=\p{L})\s(?=\d{1,2}\.\d{1,2}\s\p{Lu})|\s(?=\d{1,2}\.\d{1,2} ?[\u0600-\u06ff\u1200-\u137f])/u).map(norm).filter(s => s.length > (ethiopic ? 12 : 25));
   }
   /* The rules below only know English. On any other language they would stay silent and look like "nothing found". */
   function isEnglish(pages) {
