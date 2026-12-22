@@ -50,7 +50,8 @@ header.site {
 
 /* anchors land below the sticky menu */
 section[id], h2[id], h3[id] { scroll-margin-top: 4.5rem; }
-.headerlink { margin-inline-start: 0.35em; color: var(--muted); text-decoration: none; opacity: 0; }
+h2:has(> .headerlink), h3:has(> .headerlink) { position: relative; }
+.headerlink { position: absolute; inset-inline-start: -1.1rem; width: 1rem; font-size: 1rem; text-align: center; color: var(--muted); text-decoration: none; opacity: 0; }
 h2:hover .headerlink, h3:hover .headerlink, .headerlink:focus { opacity: 1; }
 
 .to-top {
