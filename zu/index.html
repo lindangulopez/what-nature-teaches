@@ -64,27 +64,28 @@
   <script>document.addEventListener("click", e => document.querySelectorAll("details.menu").forEach(m => { if (!m.contains(e.target)) m.open = false; })); document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll("details.menu[open]").forEach(m => { m.open = false; m.firstElementChild.focus(); }); });</script>
 
   <main>
-    <section class="langs" aria-label="Izilimi ze-Tender Desk">
-      <p>I-<a href="../tender-desk/?lang=zu">Tender Desk</a>, uhlelo lwamahhala lokulungisa amabhidi, lufunda amathenda ngezilimi eziyisikhombisa:</p>
-      <div class="lang-chips"><a href="../tender-desk/?example=land&amp;tender=en&amp;lang=zu" lang="en">English</a><a href="../tender-desk/?example=land&amp;tender=fr&amp;lang=zu" lang="fr">Français</a><a href="../tender-desk/?example=land&amp;tender=pt&amp;lang=zu" lang="pt">Português</a><a href="../tender-desk/?example=land&amp;tender=ar&amp;lang=zu" lang="ar" dir="rtl">العربية</a><a href="../tender-desk/?example=land&amp;tender=sw&amp;lang=zu" lang="sw">Kiswahili</a><a href="../tender-desk/?example=land&amp;tender=am&amp;lang=zu" lang="am">አማርኛ</a><a href="../tender-desk/?example=land&amp;tender=zu&amp;lang=zu" lang="zu">isiZulu</a></div>
-      <div class="plan-row"><p class="plan-mode"><a class="button ghost" href="../tender-desk/?example=plan&amp;lang=zu"><strong>Imodi yezibophezelo:</strong> bhala uhlu lwalokho okuthenjiswa wuhlelo lokuphathwa kwemvelo</a></p><p class="plan-mode"><a class="button ghost" href="../tender-desk/?example=site&amp;lang=zu"><strong>Indawo yonke yemayini:</strong> bhala uhlu lwalokho okufunwa yithenda yokuvuselela imayini</a></p></div>
-    </section>
-
     <section class="hero">
       <h1>Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini</h1>
       <p class="question">Uma imayini ivalwa, ubani owelapha umhlaba? Futhi ubani onqumayo?</p>
+      <video id="video" class="promo" controls preload="metadata" poster="../media/partners-23dec-poster.jpg">
+        <source src="../media/partners-23dec.mp4" type="video/mp4">
+        <track kind="captions" src="../media/partners-23dec.en.vtt" srclang="en" label="English" default>
+        Isiphequluli sakho asikwazi ukudlala le vidiyo. <a href="../media/partners-23dec.mp4">Yilande</a>.
+      </video>
+      <p class="small">I-Ground Truth ne-Tender Desk: sibheke umkhankaso wase-Afrika yonke, inkulumo yemizuzu eyi-15 ngesiNgisi, enemibhalo engezansi yesiNgisi (23 Disemba 2026). Ukulandisa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. I-Pilanesberg National Park, eNingizimu Afrika. Isithombe: South African Tourism, CC BY 2.0. <a href="../news/">Linganisa futhi uphawule</a>.</p>
       <p class="lead">Bhukha iseshini noLinda Angulo Lopez, isazi se-ikholoji yokusebenza: Izinhlelo Zokuphathwa Kwemvelo nge-GeoAI, ukuvuselela nemiphakathi, uchungechunge lwenani olunobulungiswa, izinkulumo nokuqeqeshwa. Ku-inthanethi noma ubuso nobuso, ngesiNgisi noma ngesiFulentshi.</p>
       <p class="cta"><a class="button big" href="https://arcg.is/ej8ba1">Bhukha iseshini</a> <a class="button ghost" href="#book">Bona izinsizakalo nezindleko</a></p>
       <p class="small">Qala ngengxoxo yokuqala yehora elilodwa, €50.</p>
-      <figure class="wide">
-        <img src="../img/savanna-zebras.jpg" width="1024" height="650" alt="Amadube adla utshani ethafeni elivulekile">
-        <figcaption>I-Pilanesberg National Park, eNingizimu Afrika. Isithombe: South African Tourism, CC BY 2.0.</figcaption>
-      </figure>
     </section>
 
     <section id="book">
       <h2 id="sebenza-nami"><a class="headerlink" href="#sebenza-nami" title="Isixhumanisi esihlala njalo">¶</a>Sebenza nami</h2>
       <p>Kusukela ngo-1997 kuya ku-2002 ngengamele ezemvelo ezimayini zethusi neplatinamu eNingizimu Afrika, okuhlanganisa ukuvuselelwa komhlaba ngemva kokumbiwa. Ngisiza izinkampani zezimayini, abeluleki, izikhungo zomphakathi nemiphakathi ukuvuselela umhlaba owambiwa, ngokusebenzisana nemvelo nabantu abahlala kuwo.</p>
+      <div class="langs" aria-label="Izilimi ze-Tender Desk">
+        <p>I-<a href="../tender-desk/?lang=zu">Tender Desk</a>, uhlelo lwamahhala lokulungisa amabhidi, lufunda amathenda ngezilimi eziyisikhombisa:</p>
+        <div class="lang-chips"><a href="../tender-desk/?example=land&amp;tender=en&amp;lang=zu" lang="en">English</a><a href="../tender-desk/?example=land&amp;tender=fr&amp;lang=zu" lang="fr">Français</a><a href="../tender-desk/?example=land&amp;tender=pt&amp;lang=zu" lang="pt">Português</a><a href="../tender-desk/?example=land&amp;tender=ar&amp;lang=zu" lang="ar" dir="rtl">العربية</a><a href="../tender-desk/?example=land&amp;tender=sw&amp;lang=zu" lang="sw">Kiswahili</a><a href="../tender-desk/?example=land&amp;tender=am&amp;lang=zu" lang="am">አማርኛ</a><a href="../tender-desk/?example=land&amp;tender=zu&amp;lang=zu" lang="zu">isiZulu</a></div>
+        <div class="plan-row"><p class="plan-mode"><a class="button ghost" href="../tender-desk/?example=plan&amp;lang=zu"><strong>Imodi yezibophezelo:</strong> bhala uhlu lwalokho okuthenjiswa wuhlelo lokuphathwa kwemvelo</a></p><p class="plan-mode"><a class="button ghost" href="../tender-desk/?example=site&amp;lang=zu"><strong>Indawo yonke yemayini:</strong> bhala uhlu lwalokho okufunwa yithenda yokuvuselela imayini</a></p></div>
+      </div>
       <div class="offer-card" id="fees">
       <table class="fees offers">
         <caption>Izinsizakalo nezindleko</caption>

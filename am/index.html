@@ -64,27 +64,28 @@
   <script>document.addEventListener("click", e => document.querySelectorAll("details.menu").forEach(m => { if (!m.contains(e.target)) m.open = false; })); document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll("details.menu[open]").forEach(m => { m.open = false; m.firstElementChild.focus(); }); });</script>
 
   <main>
-    <section class="langs" aria-label="የTender Desk ቋንቋዎች">
-      <p><a href="../tender-desk/?lang=am">Tender Desk</a>፣ ነፃው የጨረታ መተግበሪያ፣ ጨረታዎችን በሰባት ቋንቋዎች ያነባል፦</p>
-      <div class="lang-chips"><a href="../tender-desk/?example=land&amp;tender=en&amp;lang=am" lang="en">English</a><a href="../tender-desk/?example=land&amp;tender=fr&amp;lang=am" lang="fr">Français</a><a href="../tender-desk/?example=land&amp;tender=pt&amp;lang=am" lang="pt">Português</a><a href="../tender-desk/?example=land&amp;tender=ar&amp;lang=am" lang="ar" dir="rtl">العربية</a><a href="../tender-desk/?example=land&amp;tender=sw&amp;lang=am" lang="sw">Kiswahili</a><a href="../tender-desk/?example=land&amp;tender=am&amp;lang=am" lang="am">አማርኛ</a><a href="../tender-desk/?example=land&amp;tender=zu&amp;lang=am" lang="zu">isiZulu</a></div>
-      <div class="plan-row"><p class="plan-mode"><a class="button ghost" href="../tender-desk/?example=plan&amp;lang=am"><strong>የቃል ኪዳኖች ሁነታ:</strong> የአካባቢ አስተዳደር ዕቅድ ምን ቃል እንደሚገባ ይዘርዝሩ</a></p><p class="plan-mode"><a class="button ghost" href="../tender-desk/?example=site&amp;lang=am"><strong>ሙሉ የማዕድን ማውጫ ቦታ፦</strong> የማዕድን ማውጫ መልሶ ማቋቋሚያ ጨረታ የሚጠይቀውን ይዘርዝሩ</a></p></div>
-    </section>
-
     <section class="hero">
       <h1>ከማዕድን ቁፋሮ በኋላ መሬትን መመለስ</h1>
       <p class="question">ማዕድን ማውጫ ሲዘጋ መሬቱን ማን ያክመዋል? ማንስ ይወስናል?</p>
+      <video id="video" class="promo" controls preload="metadata" poster="../media/partners-23dec-poster.jpg">
+        <source src="../media/partners-23dec.mp4" type="video/mp4">
+        <track kind="captions" src="../media/partners-23dec.en.vtt" srclang="en" label="English" default>
+        አሳሽዎ ይህን ቪዲዮ ማጫወት አይችልም። <a href="../media/partners-23dec.mp4">ያውርዱት</a>.
+      </video>
+      <p class="small">Ground Truth እና Tender Desk፦ ወደ መላው አፍሪካ ተነሳሽነት፣ በእንግሊዝኛ የ15 ደቂቃ ንግግር፣ የእንግሊዝኛ ጽሑፍ ትርጉም ያለው (23 ዲሴምበር 2026)። ትረካው በሊንዳ ድምፅ ሲሆን በከፊል በAI የተፈጠረ ነው። ፒላንስበርግ ብሔራዊ ፓርክ፣ ደቡብ አፍሪካ። ፎቶ፦ South African Tourism፣ CC BY 2.0። <a href="../news/">ደረጃ ይስጡ እና አስተያየት ይስጡ</a>.</p>
       <p class="lead">ከተግባራዊ ሥነ-ምህዳር ባለሙያዋ ሊንዳ አንጉሎ ሎፔዝ ጋር ቀጠሮ ይያዙ፦ በGeoAI የአካባቢ አስተዳደር ዕቅዶች፣ ከማኅበረሰቦች ጋር መሬትን መመለስ፣ ፍትሐዊ የእሴት ሰንሰለቶች፣ ንግግሮችና ሥልጠናዎች። በኦንላይን ወይም በአካል፣ በእንግሊዝኛ ወይም በፈረንሳይኛ።</p>
       <p class="cta"><a class="button big" href="https://arcg.is/ej8ba1">ቀጠሮ ይያዙ</a> <a class="button ghost" href="#book">አቅርቦቱንና ዋጋዎቹን ይመልከቱ</a></p>
       <p class="small">በአንድ ሰዓት የመነሻ ውይይት ይጀምሩ፣ 50 ዩሮ።</p>
-      <figure class="wide">
-        <img src="../img/savanna-zebras.jpg" width="1024" height="650" alt="ክፍት በሆነ ሳቫና ውስጥ የሚግጡ የሜዳ አህዮች">
-        <figcaption>ፒላንስበርግ ብሔራዊ ፓርክ፣ ደቡብ አፍሪካ። ፎቶ፦ South African Tourism፣ CC BY 2.0።</figcaption>
-      </figure>
     </section>
 
     <section id="book">
       <h2 id="ከእኔ-ጋር-ይሥሩ"><a class="headerlink" href="#ከእኔ-ጋር-ይሥሩ" title="ቋሚ አገናኝ">¶</a>ከእኔ ጋር ይሥሩ</h2>
       <p>ከ1997 እስከ 2002 በደቡብ አፍሪካ የመዳብና የፕላቲኒየም ማዕድን ማውጫዎችን የአካባቢ ጉዳይ በበላይነት ተቆጣጥሬያለሁ፣ ከማዕድን ቁፋሮ በኋላ መሬትን መመለስንም ጨምሮ። የማዕድን ኩባንያዎች፣ አማካሪ ድርጅቶች፣ የመንግሥት ተቋማትና ማኅበረሰቦች የተቆፈረን መሬት በተፈጥሮና በላዩ ላይ ከሚኖሩ ሰዎች ጋር እንዲያገግሙ እረዳለሁ።</p>
+      <div class="langs" aria-label="የTender Desk ቋንቋዎች">
+        <p><a href="../tender-desk/?lang=am">Tender Desk</a>፣ ነፃው የጨረታ መተግበሪያ፣ ጨረታዎችን በሰባት ቋንቋዎች ያነባል፦</p>
+        <div class="lang-chips"><a href="../tender-desk/?example=land&amp;tender=en&amp;lang=am" lang="en">English</a><a href="../tender-desk/?example=land&amp;tender=fr&amp;lang=am" lang="fr">Français</a><a href="../tender-desk/?example=land&amp;tender=pt&amp;lang=am" lang="pt">Português</a><a href="../tender-desk/?example=land&amp;tender=ar&amp;lang=am" lang="ar" dir="rtl">العربية</a><a href="../tender-desk/?example=land&amp;tender=sw&amp;lang=am" lang="sw">Kiswahili</a><a href="../tender-desk/?example=land&amp;tender=am&amp;lang=am" lang="am">አማርኛ</a><a href="../tender-desk/?example=land&amp;tender=zu&amp;lang=am" lang="zu">isiZulu</a></div>
+        <div class="plan-row"><p class="plan-mode"><a class="button ghost" href="../tender-desk/?example=plan&amp;lang=am"><strong>የቃል ኪዳኖች ሁነታ:</strong> የአካባቢ አስተዳደር ዕቅድ ምን ቃል እንደሚገባ ይዘርዝሩ</a></p><p class="plan-mode"><a class="button ghost" href="../tender-desk/?example=site&amp;lang=am"><strong>ሙሉ የማዕድን ማውጫ ቦታ፦</strong> የማዕድን ማውጫ መልሶ ማቋቋሚያ ጨረታ የሚጠይቀውን ይዘርዝሩ</a></p></div>
+      </div>
       <div class="offer-card" id="fees">
       <table class="fees offers">
         <caption>አቅርቦቶችና ዋጋዎች</caption>
