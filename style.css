@@ -289,8 +289,6 @@ details.langs a[aria-current] { font-weight: 700; }
 .net-spokes li { background: var(--card); border: 1px solid var(--line); border-inline-start: 4px solid var(--accent); border-radius: 6px; padding: 0.35rem 0.6rem; line-height: 1.3; }
 .net-spokes a { color: inherit; text-decoration: none; display: block; }
 .net-spokes a:hover strong, .net-spokes a:focus strong { text-decoration: underline; }
-.anchor { font-size: 0.8em; color: var(--muted); text-decoration: none; }
-.anchor:hover, .anchor:focus { color: var(--accent); }
 .net-spokes .k1 { border-inline-start-color: #6b8e23; }
 .net-spokes .k2 { border-inline-start-color: #2f7fb5; }
 .net-spokes .k3 { border-inline-start-color: var(--gold); }
