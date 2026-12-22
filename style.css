@@ -49,7 +49,9 @@ header.site {
 }
 
 /* anchors land below the sticky menu */
-section[id], h2[id] { scroll-margin-top: 4.5rem; }
+section[id], h2[id], h3[id] { scroll-margin-top: 4.5rem; }
+.headerlink { margin-inline-start: 0.35em; color: var(--muted); text-decoration: none; opacity: 0; }
+h2:hover .headerlink, h3:hover .headerlink, .headerlink:focus { opacity: 1; }
 
 .to-top {
   position: fixed;
