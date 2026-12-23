@@ -1,10 +1,14 @@
 # Restoring land after mining
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25578077.svg)](https://doi.org/10.5281/zenodo.25578077)
+
 *En français : [README.fr.md](README.fr.md).*
 
 Mine rehabilitation with nature and with the people who live on the land, by Linda Angulo Lopez, functional ecologist.
 
 **The site:** https://lindangulopez.github.io/what-nature-teaches/
+
+**Cite:** Angulo Lopez, L. (2026). *What nature teaches: restoring land after mining* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25578078
 
 ## What is here
 

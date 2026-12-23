@@ -1,10 +1,14 @@
 # Restaurer la terre après la mine
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25578077.svg)](https://doi.org/10.5281/zenodo.25578077)
+
 *In English: [README.md](README.md).*
 
 La réhabilitation minière avec la nature et avec les personnes qui vivent sur la terre, par Linda Angulo Lopez, écologue fonctionnelle.
 
 **Le site :** https://lindangulopez.github.io/what-nature-teaches/fr/
+
+**Citer :** Angulo Lopez, L. (2026). *What nature teaches: restoring land after mining* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25578078
 
 ## Ce qu'il y a ici
 

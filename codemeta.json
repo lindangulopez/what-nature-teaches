@@ -79,5 +79,6 @@
     "https://github.com/lindangulopez/what-nature-teaches/issues/14",
     "https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/lindangulopez/what-nature-teaches"
   ],
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "identifier": "https://doi.org/10.5281/zenodo.25578078"
 }
