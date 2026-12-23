@@ -1048,3 +1048,6 @@ Ukuze ubone ubufakazi inkontileka engabucela, vula <1>ithenda yaseMusanza</1>, i
 
 #71549f1f
 Isibonelo esincane: <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, itholakala ngezilimi eziyisikhombisa, kuhlanganise nesiSwahili, isiZulu nesi-Amharic, futhi icela ukuthi yonke idatha yasensimini inikezwe ngefomethi evulekile (isigatshana 6.2). Ivuleka ku-Tender Desk, ngolimi lwakho. Izinguqulo zayo zenziwe nge-AI futhi zisadinga ukuhlolwa yizikhulumi ezisazi kahle lezi zilimi: <2>ungasiza?</2>
+
+#1e100a6e
+Abuja <1>en</1>
