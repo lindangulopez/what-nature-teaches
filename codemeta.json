@@ -2,7 +2,7 @@
   "@context": "https://w3id.org/codemeta/4.0",
   "type": "SoftwareSourceCode",
   "name": "What nature teaches: restoring land after mining",
-  "description": "A static website on mine rehabilitation with nature and with the people who live on the land, with two free tools that run in the browser. Ground Truth is a strategy game: twelve seasons to restore land after mining, with the community's consent and a choice on fair value chains. Tender Desk helps teams answer mine rehabilitation tenders in Africa: it reads the tender PDF on the person's own device, lists the requirements with their page, checks what the tender leaves out, and exports the bid in the language required. The site, the game and the menus of the app are in English, French, Swahili and isiZulu; the Swahili and isiZulu were translated with AI and still need a check by a fluent speaker.",
+  "description": "A static website on mine rehabilitation with nature and with the people who live on the land, with two free tools that run in the browser. Ground Truth is a strategy game: twelve seasons to restore land after mining, with the community's consent and a choice on fair value chains. Tender Desk helps teams answer mine rehabilitation tenders in Africa: it reads the tender PDF on the person's own device, lists the requirements with their page, checks what the tender leaves out, and exports the bid in the language required. The site, the game and the menus of the app are in English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic; all but English and French were translated with AI and still need a check by a fluent speaker. The site also plans a volunteer Pan-African network of 20 hubs, each with five spokes, opening two a year from 2027 to 2036 (issue #14).",
   "author": [
     {
       "type": "Person",
@@ -27,12 +27,19 @@
   "readme": "https://github.com/lindangulopez/what-nature-teaches/blob/main/README.md",
   "issueTracker": "https://github.com/lindangulopez/what-nature-teaches/issues",
   "dateCreated": "2026-12-16",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-23",
   "developmentStatus": "https://www.repostatus.org/#active",
   "applicationCategory": "Web application",
-  "programmingLanguage": ["HTML", "CSS", "JavaScript", "Python"],
+  "programmingLanguage": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python"
+  ],
   "runtimePlatform": "Web browser",
-  "softwareRequirements": ["PDF.js 3.11.174 (included, Apache-2.0)"],
+  "softwareRequirements": [
+    "PDF.js 3.11.174 (included, Apache-2.0)"
+  ],
   "isAccessibleForFree": true,
   "keywords": [
     "mine rehabilitation",
@@ -45,6 +52,11 @@
     "community consent",
     "Africa",
     "Swahili",
-    "isiZulu"
+    "isiZulu",
+    "Portuguese",
+    "Arabic",
+    "Amharic",
+    "Earth observation",
+    "Pan-African network"
   ]
 }
