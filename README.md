@@ -68,7 +68,7 @@ Copyright (c) 2026 Linda Angulo Lopez. From 19 December 2026, three sets of term
 | Texts in all languages, the maps and game board in `img/`, `tender-desk/example-tender.pdf` and `tender-desk/examples/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Linda Angulo Lopez and a link to the site |
 | Videos, their captions and poster images in `media/`, and the narration and voice in them | All rights reserved. You may link to them. Ask before you copy, edit or publish them elsewhere, or use the voice in any way, including to train or clone a voice |
 
-`codemeta.json` describes the software (CodeMeta 4.0).
+`codemeta.json` describes the software (CodeMeta 4.0), and `CITATION.cff` gives the citation (GitHub's "Cite this repository"; Zenodo reads it for each release).
 
 These parts are by other people and keep their own licences:
 

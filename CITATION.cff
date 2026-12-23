@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use or cite this work, please cite it as below."
+type: software
+title: "What nature teaches: restoring land after mining"
+version: 1.0.0
+date-released: 2026-12-23
+abstract: >-
+  A static website on mine rehabilitation with nature and with the people who
+  live on the land, with two free tools that run in the browser: Ground Truth, a
+  strategy game (twelve seasons to restore land after mining, with the
+  community's consent and a choice on fair value chains), and Tender Desk, an
+  app that reads mine rehabilitation tenders and plans on the user's own device.
+  In seven languages: English, French, Portuguese, Swahili, isiZulu, Arabic and
+  Amharic (all but English and French translated with AI, still to be checked by
+  fluent speakers). It also plans a volunteer Pan-African network of 20 hubs,
+  each with five spokes, opening two a year from 2027 to 2036.
+authors:
+  - given-names: Linda
+    family-names: Angulo Lopez
+    orcid: "https://orcid.org/0009-0009-5689-7148"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/lindangulopez/what-nature-teaches"
+url: "https://lindangulopez.github.io/what-nature-teaches/"
+keywords:
+  - mine rehabilitation
+  - ecological restoration
+  - functional ecology
+  - Environmental Management Plan
+  - tenders
+  - serious games
+  - fair value chains
+  - community consent
+  - Africa
+  - Earth observation
+  - GeoAI
+  - multilingual
+  - open science
