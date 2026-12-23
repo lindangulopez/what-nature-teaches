@@ -149,7 +149,7 @@ Pode pedir para ver, corrigir ou apagar os seus dados a qualquer momento, ou ret
 #36f80078
 Este sítio
 #e1005261
-Este sítio está alojado no GitHub Pages. Não usa cookies. Conta as visitas com o <1>GoatCounter</1>, que não guarda dados pessoais nem endereços IP: apenas a página, o sítio de origem, o navegador, o tamanho do ecrã e o país. O GitHub pode registar os endereços IP dos visitantes por razões de segurança, como descrito na <2>declaração de privacidade do GitHub</2>.
+Este sítio está alojado no GitHub Pages. Não usa cookies. Conta as visitas com o <1>GoatCounter</1>, que não guarda dados pessoais nem endereços IP: apenas a página, o sítio de origem, o navegador, o idioma do navegador, o tamanho do ecrã e o país. O GitHub pode registar os endereços IP dos visitantes por razões de segurança, como descrito na <2>declaração de privacidade do GitHub</2>.
 #946dc0af
 A aplicação Tender Desk lê o seu concurso no seu navegador e guarda o seu trabalho aí, no seu dispositivo. Nada me é enviado. Para o apagar, escolha «Delete» ao lado do concurso na aplicação ou limpe os dados deste sítio no seu navegador.
 #9bcba4a8

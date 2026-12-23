@@ -125,7 +125,7 @@ Ungacela ukubona, ukulungisa noma ukusula imininingwane yakho noma nini, noma uh
 #36f80078
 Le webhusayithi
 #e1005261
-Le webhusayithi isingathwa ku-GitHub Pages. Ayibeki amakhukhi. Ibala ukuvakashelwa nge-<1>GoatCounter</1>, engagcini lutho lomuntu siqu namakheli e-IP: ikhasi kuphela, iwebhusayithi oqhamuke kuyo, isiphequluli, ubukhulu besikrini nezwe. I-GitHub ingarekhoda amakheli e-IP ezivakashi ngenxa yokuphepha, njengoba kuchaziwe <2>esitatimendeni sobumfihlo se-GitHub</2>.
+Le webhusayithi isingathwa ku-GitHub Pages. Ayibeki amakhukhi. Ibala ukuvakashelwa nge-<1>GoatCounter</1>, engagcini lutho lomuntu siqu namakheli e-IP: ikhasi kuphela, iwebhusayithi oqhamuke kuyo, isiphequluli, ulimi lwesiphequluli, ubukhulu besikrini nezwe. I-GitHub ingarekhoda amakheli e-IP ezivakashi ngenxa yokuphepha, njengoba kuchaziwe <2>esitatimendeni sobumfihlo se-GitHub</2>.
 #946dc0af
 Uhlelo lwe-Tender Desk lufunda ithenda lakho kusiphequluli sakho futhi lugcina umsebenzi wakho lapho, kudivayisi yakho. Akukho okuthunyelwa kimi. Ukuze uwusule, khetha “Sula” eduze kwethenda ohlelweni, noma usule idatha yale webhusayithi kusiphequluli sakho.
 #9bcba4a8

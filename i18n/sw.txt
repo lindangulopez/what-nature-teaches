@@ -125,7 +125,7 @@ Unaweza kuomba kuona, kusahihisha au kufuta taarifa zako wakati wowote, au kuond
 #36f80078
 Tovuti hii
 #e1005261
-Tovuti hii inahifadhiwa kwenye GitHub Pages. Haiweki vidakuzi. Inahesabu ziara kwa <1>GoatCounter</1>, ambayo haihifadhi taarifa binafsi wala anwani za IP: ukurasa tu, tovuti uliyotoka, kivinjari, ukubwa wa skrini na nchi. GitHub inaweza kurekodi anwani za IP za wageni kwa ajili ya usalama, kama ilivyoelezwa katika <2>taarifa ya faragha ya GitHub</2>.
+Tovuti hii inahifadhiwa kwenye GitHub Pages. Haiweki vidakuzi. Inahesabu ziara kwa <1>GoatCounter</1>, ambayo haihifadhi taarifa binafsi wala anwani za IP: ukurasa tu, tovuti uliyotoka, kivinjari, lugha ya kivinjari, ukubwa wa skrini na nchi. GitHub inaweza kurekodi anwani za IP za wageni kwa ajili ya usalama, kama ilivyoelezwa katika <2>taarifa ya faragha ya GitHub</2>.
 #946dc0af
 Programu ya Tender Desk inasoma zabuni yako kwenye kivinjari chako na kuhifadhi kazi yako hapo, kwenye kifaa chako. Hakuna kinachotumwa kwangu. Ili kuifuta, chagua “Futa” karibu na zabuni kwenye programu, au futa data ya tovuti hii kwenye kivinjari chako.
 #9bcba4a8
