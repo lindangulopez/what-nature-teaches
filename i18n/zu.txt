@@ -124,12 +124,12 @@ Amalungelo akho
 Ungacela ukubona, ukulungisa noma ukusula imininingwane yakho noma nini, noma uhoxise imvume yakho. Ngithumelele umyalezo ku-<1>LinkedIn</1>, ngizokwenza lokho kungakapheli inyanga. Ungaphinda ukhalaze kwisiphathimandla saseFulansi sokuvikelwa kwedatha, i-<2>CNIL</2>.
 #36f80078
 Le webhusayithi
-#ccb71dad
-Le webhusayithi isingathwa ku-GitHub Pages. Ayibeki amakhukhi futhi ayisebenzisi amathuluzi okulandela izivakashi. I-GitHub ingarekhoda amakheli e-IP ezivakashi ngenxa yokuphepha, njengoba kuchaziwe <1>esitatimendeni sobumfihlo se-GitHub</1>.
+#e1005261
+Le webhusayithi isingathwa ku-GitHub Pages. Ayibeki amakhukhi. Ibala ukuvakashelwa nge-<1>GoatCounter</1>, engagcini lutho lomuntu siqu namakheli e-IP: ikhasi kuphela, iwebhusayithi oqhamuke kuyo, isiphequluli, ubukhulu besikrini nezwe. I-GitHub ingarekhoda amakheli e-IP ezivakashi ngenxa yokuphepha, njengoba kuchaziwe <2>esitatimendeni sobumfihlo se-GitHub</2>.
 #946dc0af
 Uhlelo lwe-Tender Desk lufunda ithenda lakho kusiphequluli sakho futhi lugcina umsebenzi wakho lapho, kudivayisi yakho. Akukho okuthunyelwa kimi. Ukuze uwusule, khetha “Sula” eduze kwethenda ohlelweni, noma usule idatha yale webhusayithi kusiphequluli sakho.
-#68f2cd46
-Igcine ukubuyekezwa: 19 uDisemba 2026.
+#9bcba4a8
+Igcine ukubuyekezwa: 23 uDisemba 2026.
 #78acdd20
 Mayelana noLinda Angulo Lopez
 #286e477a
