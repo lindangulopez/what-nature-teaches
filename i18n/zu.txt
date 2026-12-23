@@ -1051,3 +1051,21 @@ Isibonelo esincane: <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethus
 
 #1e100a6e
 Abuja <1>en</1>
+
+#ff348f79
+Bamako <1>fr</1>
+
+#b46bd7a8
+Niamey <1>fr</1>
+
+#67ea8667
+Algiers <1>ar · fr</1>
+
+#8c7f3286
+Kinshasa <1>fr</1>
+
+#3bb1c9f4
+Kigali <1>en · fr</1>
+
+#b5c73373
+Antananarivo <1>fr</1>

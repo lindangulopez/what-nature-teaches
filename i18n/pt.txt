@@ -1067,3 +1067,21 @@ Um pequeno exemplo: o <1>concurso de Musanza</1>, um concurso fictício para uma
 
 #1e100a6e
 Abuja <1>en</1>
+
+#ff348f79
+Bamako <1>fr</1>
+
+#b46bd7a8
+Niamei <1>fr</1>
+
+#67ea8667
+Argel <1>ar · fr</1>
+
+#8c7f3286
+Kinshasa <1>fr</1>
+
+#3bb1c9f4
+Kigali <1>en · fr</1>
+
+#b5c73373
+Antananarivo <1>fr</1>
