@@ -1068,11 +1068,11 @@ Um pequeno exemplo: o <1>concurso de Musanza</1>, um concurso fictício para uma
 #1e100a6e
 Abuja <1>en</1>
 
-#ff348f79
-Bamako <1>fr</1>
+#004e38b6
+Conacri <1>fr</1>
 
-#b46bd7a8
-Niamei <1>fr</1>
+#3dfd7061
+Abidjan <1>fr</1>
 
 #67ea8667
 Argel <1>ar · fr</1>

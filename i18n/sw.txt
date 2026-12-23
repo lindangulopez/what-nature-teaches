@@ -1057,11 +1057,11 @@ Mfano mdogo: <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba 
 #1e100a6e
 Abuja <1>en</1>
 
-#ff348f79
-Bamako <1>fr</1>
+#004e38b6
+Conakry <1>fr</1>
 
-#b46bd7a8
-Niamey <1>fr</1>
+#3dfd7061
+Abidjan <1>fr</1>
 
 #67ea8667
 Algiers <1>ar · fr</1>
