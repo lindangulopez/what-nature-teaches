@@ -57,6 +57,26 @@
     "Arabic",
     "Amharic",
     "Earth observation",
-    "Pan-African network"
+    "Pan-African network",
+    "serious games",
+    "GeoAI",
+    "GIS",
+    "remote sensing",
+    "sustainable mining",
+    "community engagement",
+    "multilingual",
+    "open science"
+  ],
+  "maintainer": {
+    "type": "Person",
+    "id": "https://orcid.org/0009-0009-5689-7148",
+    "givenName": "Linda",
+    "familyName": "Angulo Lopez"
+  },
+  "relatedLink": [
+    "https://lindangulopez.github.io/what-nature-teaches/news/",
+    "https://lindangulopez.github.io/what-nature-teaches/support/",
+    "https://github.com/lindangulopez/what-nature-teaches/issues/14",
+    "https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/lindangulopez/what-nature-teaches"
   ]
 }
