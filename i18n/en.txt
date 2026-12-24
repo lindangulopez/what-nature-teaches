@@ -908,6 +908,8 @@ Some of this work is free, so that people who live on mined land can take part: 
 <1>Offer support or a grant partnership</1> <2>What it pays for</2> <3>Check a language</3> <4>Join the network</4>
 #f12b1cb4
 Use the form and write "sponsor", "grant" or "validator" in the message. I will reply with a short proposal.
+#db36b876
+The 20 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
 #9eba3a66
 <1>¶</1>What your support pays for
 #cada1479
@@ -976,8 +978,6 @@ To reach people across Africa in their own languages, the game, Tender Desk and 
 Export raw ore has no spoke: it is the choice the game argues against.
 #084de403
 <1>¶</1>The 20 hubs
-#db36b876
-The 20 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
 #6923d82a
 <1>Dakar <2>fr</2></1>
 #fed40f53
@@ -1060,8 +1060,6 @@ the site, the game, Tender Desk
 a language checker and a co-facilitator
 #b539cb57
 Sponsor the free talks and the community sessions of Restoring land after mining, or name Linda Angulo Lopez as trainer or consultant in your grant.
-#473543a6
-The 5 spokes of every hub
 #a54e2f58
 Map of Africa with the 20 planned hubs and the year each one opens.
 #251478a5
@@ -1104,3 +1102,5 @@ Abidjan
 Algiers
 #7eb134df
 Antananarivo
+#473543a6
+The 5 spokes of every hub
