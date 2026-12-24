@@ -13,8 +13,6 @@ Tools and events
 <1></1>EN
 #506849ca
 When a mine closes, who heals the land? And who decides?
-#cd7d04c6
-Ground Truth and Tender Desk: towards a Pan-African initiative, a 15-minute talk (23 December 2026). Narration in Linda's voice, partly generated with AI. <1>Rate and comment</1>.
 #da2479d2
 Book a session with Linda Angulo Lopez, functional ecologist: Environmental Management Plans with GeoAI, restoration with communities, fair value chains, talks and trainings. Online or in person, in English or French.
 #01d1815f
@@ -27,6 +25,8 @@ Start with a one-hour scoping call, €50.
 From 1997 to 2002 I oversaw the environmental side of copper and platinum mines in South Africa, including post-mining land restoration. I help mining companies, consultancies, public bodies and communities rehabilitate mined land with nature and with the people who live on it.
 #db36b876
 The 20 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
+#cd7d04c6
+Ground Truth and Tender Desk: towards a Pan-African initiative, a 15-minute talk (23 December 2026). Narration in Linda's voice, partly generated with AI. <1>Rate and comment</1>.
 #06bb8fb9
 <1>Tender Desk</1>, the free bid app, reads tenders in seven languages:
 #910b4e9c
