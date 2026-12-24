@@ -13,12 +13,6 @@ Tools and events
 <1></1>EN
 #506849ca
 When a mine closes, who heals the land? And who decides?
-#da2479d2
-Book a session with Linda Angulo Lopez, functional ecologist: Environmental Management Plans with GeoAI, restoration with communities, fair value chains, talks and trainings. Online or in person, in English or French.
-#01d1815f
-<1>Book a session</1> <2>See the offer and fees</2>
-#b4772809
-Start with a one-hour scoping call, €50.
 #b1def223
 <1>¶</1>Work with me
 #c253a7d8
@@ -27,6 +21,12 @@ From 1997 to 2002 I oversaw the environmental side of copper and platinum mines 
 The 20 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
 #cd7d04c6
 Ground Truth and Tender Desk: towards a Pan-African initiative, a 15-minute talk (23 December 2026). Narration in Linda's voice, partly generated with AI. <1>Rate and comment</1>.
+#da2479d2
+Book a session with Linda Angulo Lopez, functional ecologist: Environmental Management Plans with GeoAI, restoration with communities, fair value chains, talks and trainings. Online or in person, in English or French.
+#01d1815f
+<1>Book a session</1> <2>See the offer and fees</2>
+#b4772809
+Start with a one-hour scoping call, €50.
 #06bb8fb9
 <1>Tender Desk</1>, the free bid app, reads tenders in seven languages:
 #910b4e9c
