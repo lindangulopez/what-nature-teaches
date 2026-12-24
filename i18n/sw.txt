@@ -1074,3 +1074,15 @@ Kigali <1>en · fr</1>
 
 #b5c73373
 Antananarivo <1>fr</1>
+
+#862c92da
+<1>¶</1>Kwa nini chipukizi?
+
+#3c481c9b
+Ikoni ya tovuti: chipukizi lenye majani mawili linaloota kutoka sakafu ya mgodi wa zamani
+
+#343fc811
+Chipukizi katika ikoni ya tovuti hii linarudi nilipoanzia, katika ukuzaji wa tishu za mimea. Kwa shahada yangu ya BSc Honours ya Botania (fiziolojia ya mimea) katika Chuo Kikuu cha Witwatersrand, Johannesburg (1995-1996), mradi wangu wa utafiti ulihusu uundaji wa viinitete kutoka seli za kawaida za muhogo (somatic embryogenesis): kuziwezesha seli za kawaida za mmea kuunda viinitete, ambavyo vinaweza kukua kuwa mimea kamili bila mbegu. Muhogo ni chakula kikuu cha mamia ya mamilioni ya watu, wengi wao barani Afrika.
+
+#746f1b35
+Seli chache zilizo hai zinaweza kuwa mmea kamili tena hali zinapofaa. Katika ikoni, chipukizi linaota kutoka sakafu ya mgodi wa zamani. Swali ni lile lile, kwa kiwango cha ardhi: ni hali zipi zinazoruhusu uhai kurudi, na nani anazitunza?

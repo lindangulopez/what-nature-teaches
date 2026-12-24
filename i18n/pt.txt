@@ -1085,3 +1085,15 @@ Kigali <1>en · fr</1>
 
 #b5c73373
 Antananarivo <1>fr</1>
+
+#862c92da
+<1>¶</1>Porquê um rebento?
+
+#3c481c9b
+O ícone do site: um rebento com duas folhas que cresce no fundo de uma antiga mina
+
+#343fc811
+O rebento do ícone deste site remete para o meu início, na cultura de tecidos vegetais. No meu BSc Honours em Botânica (fisiologia vegetal), na Universidade de Witwatersrand, em Joanesburgo (1995-1996), o meu projeto de investigação foi sobre a embriogénese somática da mandioca: levar células comuns da planta a formar embriões, que podem dar plantas inteiras sem passar por uma semente. A mandioca é um alimento básico para centenas de milhões de pessoas, muitas delas em África.
+
+#746f1b35
+Algumas células vivas podem voltar a ser uma planta inteira quando as condições são as certas. No ícone, o rebento cresce no fundo de uma antiga mina. A pergunta é a mesma, à escala da terra: que condições deixam a vida voltar, e quem cuida delas?

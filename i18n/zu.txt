@@ -1069,3 +1069,15 @@ Kigali <1>en · fr</1>
 
 #b5c73373
 Antananarivo <1>fr</1>
+
+#862c92da
+<1>¶</1>Kungani ihlumela?
+
+#3c481c9b
+Isithonjana sesayithi: ihlumela elinamaqabunga amabili elikhula phansi emayini endala
+
+#343fc811
+Ihlumela elisesithonjaneni salesi sayithi libuyela lapho ngaqala khona, ekukhuliseni izicubu zezitshalo elebhu. Eziqwini zami ze-BSc Honours ku-Botany (i-plant physiology) eNyuvesi yase-Witwatersrand, eGoli (1995-1996), iphrojekthi yami yocwaningo yayimayelana ne-somatic embryogenesis yomdumbula: ukwenza amangqamuzana avamile esitshalo akhe imibungu, engakhula ibe yizitshalo eziphelele ngaphandle kwembewu. Umdumbula uwukudla okuyisisekelo kwabantu abayizigidi ezingamakhulu, abaningi babo base-Afrika.
+
+#746f1b35
+Amangqamuzana ambalwa aphilayo angaphinde abe yisitshalo esiphelele uma izimo zifanele. Esithonjaneni, ihlumela likhula phansi emayini endala. Umbuzo uyafana, ngezinga lomhlaba: yiziphi izimo ezivumela impilo ibuye, futhi ubani ozinakekelayo?
