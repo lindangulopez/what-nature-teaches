@@ -311,7 +311,8 @@
    "special-offers": "عروض-خاصة",
    "free-talks-spring-2027": "2027",
    "call-for-sponsors-and-grant-partners": "دعوة-للرعاة-وشركاء-التمويل",
-   "sign-up": "سجل"
+   "sign-up": "سجل",
+   "summer-camp-fontainebleau-summer-2027": "مخيم-صيفي-فونتينبلو-صيف-2027"
   },
   "privacy.html": {
    "who-is-responsible": "المسؤول",
@@ -402,7 +403,8 @@
    "hubs-and-spokes-across-africa": "محاور-وفروع-في-أنحاء-أفريقيا",
    "the-20-hubs": "المحاور-الـ-20",
    "sponsors": "الرعاة",
-   "grant-partners": "شركاء-المنح"
+   "grant-partners": "شركاء-المنح",
+   "the-words-tender-desk-looks-for": "الكلمات-التي-يبحث-عنها-tender-desk"
   }
  },
  "am": {
@@ -411,7 +413,8 @@
    "special-offers": "ልዩ-አቅርቦቶች",
    "free-talks-spring-2027": "2027",
    "call-for-sponsors-and-grant-partners": "ለስፖንሰሮችና-ለድጋፍ-አጋሮች-የቀረበ-ጥሪ",
-   "sign-up": "ይመዝገቡ"
+   "sign-up": "ይመዝገቡ",
+   "summer-camp-fontainebleau-summer-2027": "የበጋ-ካምፕ-ፎንቴንብሎ-የ2027-በጋ"
   },
   "privacy.html": {
    "who-is-responsible": "ኃላፊው-ማን-ነው",
@@ -502,7 +505,8 @@
    "hubs-and-spokes-across-africa": "በመላው-አፍሪካ-ማዕከሎችና-ቅርንጫፎች",
    "the-20-hubs": "20ዎቹ-ማዕከሎች",
    "sponsors": "ስፖንሰሮች",
-   "grant-partners": "የእርዳታ-አጋሮች"
+   "grant-partners": "የእርዳታ-አጋሮች",
+   "the-words-tender-desk-looks-for": "tender-desk-የሚፈልጋቸው-ቃላት"
   }
  }
 }
