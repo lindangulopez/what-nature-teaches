@@ -1334,3 +1334,9 @@ Harare <1>en</1>
 
 #e3b98f1d
 Notícias e blogue
+
+#0882600e
+O seu navegador não consegue reproduzir este vídeo. <1>Descarregue-o</1>.
+
+#d88301d9
+Ligação permanente

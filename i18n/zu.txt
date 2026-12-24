@@ -1324,3 +1324,9 @@ Izindaba nebhulogi
 
 #91cf5578
 አማርኛ
+
+#0882600e
+Isiphequluli sakho asikwazi ukudlala le vidiyo. <1>Yilande</1>.
+
+#d88301d9
+Isixhumanisi esihlala njalo

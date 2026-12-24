@@ -1,0 +1,508 @@
+{
+ "pt": {
+  "index.html": {
+   "work-with-me": "trabalhe-comigo",
+   "special-offers": "ofertas-especiais",
+   "free-talks-spring-2027": "palestras-gratuitas-primavera-de-2027",
+   "summer-camp-fontainebleau-summer-2027": "campo-de-verao-fontainebleau-verao-de-2027",
+   "call-for-sponsors-and-grant-partners": "apelo-a-patrocinadores-e-parceiros-de-financiamento",
+   "sign-up": "inscrever-se"
+  },
+  "privacy.html": {
+   "who-is-responsible": "quem-e-responsavel",
+   "what-i-collect-and-why": "o-que-recolho-e-porque",
+   "where-your-details-are-kept": "onde-ficam-os-seus-dados",
+   "how-long-i-keep-them": "durante-quanto-tempo-os-guardo",
+   "your-rights": "os-seus-direitos",
+   "this-website": "este-sitio"
+  },
+  "about/index.html": {
+   "why-a-sprout": "porque-um-rebento",
+   "from-mines-to-open-science": "das-minas-a-ciencia-aberta"
+  },
+  "decolonising-technology/index.html": {
+   "what-you-get": "o-que-recebe",
+   "talk": "palestra",
+   "workshop": "oficina",
+   "reading-group": "grupo-de-leitura",
+   "start-small-one-workshop": "comecar-pequeno-uma-oficina",
+   "what-this-is-not": "o-que-isto-nao-e",
+   "fees": "precos",
+   "why-me": "porque-eu"
+  },
+  "emp/index.html": {
+   "who-it-is-for": "para-quem-e",
+   "what-you-get": "o-que-recebe",
+   "baseline-brief": "relatorio-de-referencia",
+   "plan-review": "revisao-do-plano",
+   "rehabilitation-record": "registo-de-reabilitacao",
+   "footprint-watch": "footprint-watch",
+   "ground-motion-screening": "rastreio-de-movimentos-do-terreno",
+   "writing-the-plan": "redigir-o-plano",
+   "tender-desk": "tender-desk",
+   "how-i-check-and-what-geoai-means-here": "como-verifico-e-o-que-geoai-significa-aqui",
+   "start-small-one-site-eight-weeks": "comecar-pequeno-um-local-oito-semanas",
+   "what-this-is-not": "o-que-isto-nao-e",
+   "fees": "precos",
+   "why-me": "porque-eu",
+   "where-i-can-work": "onde-posso-trabalhar"
+  },
+  "game/index.html": {},
+  "ground-truth-session/index.html": {
+   "what-you-get": "o-que-recebe",
+   "play-and-debrief": "jogo-e-debate",
+   "talk-play-and-debrief": "palestra-jogo-e-debate",
+   "conference-workshop": "oficina-em-conferencia",
+   "fees": "fees",
+   "play-ground-truth": "jogar-ground-truth",
+   "start-small-one-session": "comecar-pequeno-uma-sessao",
+   "what-this-is-not": "o-que-isto-nao-e",
+   "why-me": "porque-eu"
+  },
+  "restoration/index.html": {
+   "what-you-get": "o-que-recebe",
+   "restoration-workshop": "oficina-de-recuperacao",
+   "restoration-co-design": "co-concecao-da-recuperacao",
+   "one-to-one-follow-up": "acompanhamento-individual",
+   "start-small-one-community-one-site": "comecar-pequeno-uma-comunidade-um-local",
+   "what-this-is-not": "o-que-isto-nao-e",
+   "fees": "precos",
+   "why-me": "porque-eu"
+  },
+  "summer-camp/index.html": {},
+  "talks/index.html": {
+   "the-three-talks": "as-tres-palestras",
+   "how-nature-heals-a-mine": "como-a-natureza-cura-uma-mina",
+   "who-decides-how-the-land-heals": "quem-decide-como-a-terra-se-cura",
+   "fair-value-chains": "cadeias-de-valor-justas"
+  },
+  "value-chains/index.html": {
+   "what-you-get": "o-que-recebe",
+   "session-or-talk": "sessao-ou-palestra",
+   "regional-brief": "relatorio-regional",
+   "workshop": "oficina",
+   "start-small-one-region-one-metal-eight-weeks": "comecar-pequeno-uma-regiao-um-metal-oito-semanas",
+   "what-this-is-not": "o-que-isto-nao-e",
+   "fees": "precos",
+   "why-me": "porque-eu"
+  },
+  "support/index.html": {
+   "what-your-support-pays-for": "o-que-o-seu-apoio-paga",
+   "free-talks": "palestras-gratuitas",
+   "community-and-student-sessions": "sessoes-para-comunidades-e-estudantes",
+   "wanted-language-validators": "procuram-se-revisores-de-linguas",
+   "the-site-the-game-and-tender-desk": "o-site-o-jogo-e-o-tender-desk",
+   "the-words-tender-desk-looks-for": "as-palavras-que-o-tender-desk-procura",
+   "tender-wording-by-people-who-answer-tenders": "a-linguagem-dos-concursos-por-quem-responde-a-concursos",
+   "the-example-tenders": "os-concursos-de-exemplo",
+   "hubs-and-spokes-across-africa": "polos-e-raios-em-toda-a-africa",
+   "the-20-hubs": "os-20-polos",
+   "sponsors": "patrocinadores",
+   "grant-partners": "parceiros-de-financiamento"
+  }
+ },
+ "sw": {
+  "index.html": {
+   "work-with-me": "fanya-kazi-nami",
+   "special-offers": "matukio-maalum",
+   "free-talks-spring-2027": "mihadhara-ya-bure-aprili-hadi-juni-2027",
+   "summer-camp-fontainebleau-summer-2027": "kambi-ya-kiangazi-fontainebleau-juni-hadi-agosti-2027",
+   "call-for-sponsors-and-grant-partners": "wito-kwa-wafadhili-na-washirika-wa-ruzuku",
+   "sign-up": "jiandikishe"
+  },
+  "privacy.html": {
+   "who-is-responsible": "nani-anawajibika",
+   "what-i-collect-and-why": "ninachokusanya-na-kwa-nini",
+   "where-your-details-are-kept": "taarifa-zako-zinahifadhiwa-wapi",
+   "how-long-i-keep-them": "ninazihifadhi-kwa-muda-gani",
+   "your-rights": "haki-zako",
+   "this-website": "tovuti-hii"
+  },
+  "about/index.html": {
+   "why-a-sprout": "kwa-nini-chipukizi",
+   "from-mines-to-open-science": "kutoka-migodini-hadi-sayansi-huria"
+  },
+  "decolonising-technology/index.html": {
+   "what-you-get": "unachopata",
+   "talk": "mhadhara",
+   "workshop": "warsha",
+   "reading-group": "kikundi-cha-kusoma",
+   "start-small-one-workshop": "anza-kidogo-warsha-moja",
+   "what-this-is-not": "hii-si-nini",
+   "fees": "ada",
+   "why-me": "kwa-nini-mimi"
+  },
+  "emp/index.html": {
+   "who-it-is-for": "ni-kwa-ajili-ya-nani",
+   "what-you-get": "unachopata",
+   "baseline-brief": "muhtasari-wa-hali-ya-awali",
+   "plan-review": "ukaguzi-wa-mpango",
+   "rehabilitation-record": "rekodi-ya-urejeshaji",
+   "footprint-watch": "footprint-watch",
+   "ground-motion-screening": "uchunguzi-wa-kusogea-kwa-ardhi",
+   "writing-the-plan": "kuandika-mpango",
+   "tender-desk": "tender-desk",
+   "how-i-check-and-what-geoai-means-here": "jinsi-ninavyokagua-na-maana-ya-geoai-hapa",
+   "start-small-one-site-eight-weeks": "anza-kidogo-eneo-moja-wiki-nane",
+   "what-this-is-not": "hii-si-nini",
+   "fees": "ada",
+   "why-me": "kwa-nini-mimi",
+   "where-i-can-work": "ninakoweza-kufanya-kazi"
+  },
+  "game/index.html": {},
+  "ground-truth-session/index.html": {
+   "what-you-get": "unachopata",
+   "play-and-debrief": "mchezo-na-mjadala",
+   "talk-play-and-debrief": "mhadhara-mchezo-na-mjadala",
+   "conference-workshop": "warsha-ya-mkutano",
+   "fees": "fees",
+   "play-ground-truth": "cheza-ground-truth",
+   "start-small-one-session": "anza-kidogo-kikao-kimoja",
+   "what-this-is-not": "hii-si-nini",
+   "why-me": "kwa-nini-mimi"
+  },
+  "restoration/index.html": {
+   "what-you-get": "unachopata",
+   "restoration-workshop": "warsha-ya-urejeshaji",
+   "restoration-co-design": "upangaji-wa-pamoja-wa-urejeshaji",
+   "one-to-one-follow-up": "ufuatiliaji-wa-ana-kwa-ana",
+   "start-small-one-community-one-site": "anza-kidogo-jamii-moja-eneo-moja",
+   "what-this-is-not": "hii-si-nini",
+   "fees": "ada",
+   "why-me": "kwa-nini-mimi"
+  },
+  "summer-camp/index.html": {},
+  "talks/index.html": {
+   "the-three-talks": "mihadhara-mitatu",
+   "how-nature-heals-a-mine": "jinsi-asili-inavyoponya-mgodi",
+   "who-decides-how-the-land-heals": "nani-anaamua-jinsi-ardhi-inavyopona",
+   "fair-value-chains": "minyororo-ya-thamani-yenye-haki"
+  },
+  "value-chains/index.html": {
+   "what-you-get": "unachopata",
+   "session-or-talk": "kikao-au-mhadhara",
+   "regional-brief": "muhtasari-wa-eneo",
+   "workshop": "warsha",
+   "start-small-one-region-one-metal-eight-weeks": "anza-kidogo-eneo-moja-metali-moja-wiki-nane",
+   "what-this-is-not": "hii-si-nini",
+   "fees": "ada",
+   "why-me": "kwa-nini-mimi"
+  },
+  "support/index.html": {
+   "what-your-support-pays-for": "msaada-wako-unalipia-nini",
+   "free-talks": "mihadhara-ya-bure",
+   "community-and-student-sessions": "vikao-vya-jamii-na-wanafunzi",
+   "wanted-language-validators": "wanatafutwa-wahakiki-wa-lugha",
+   "the-site-the-game-and-tender-desk": "tovuti-mchezo-na-tender-desk",
+   "the-words-tender-desk-looks-for": "maneno-ambayo-tender-desk-inatafuta",
+   "tender-wording-by-people-who-answer-tenders": "lugha-ya-zabuni-na-watu-wanaojibu-zabuni",
+   "the-example-tenders": "zabuni-za-mfano",
+   "hubs-and-spokes-across-africa": "vitovu-na-matawi-kote-afrika",
+   "the-20-hubs": "vitovu-20",
+   "sponsors": "wafadhili",
+   "grant-partners": "washirika-wa-ruzuku"
+  }
+ },
+ "zu": {
+  "index.html": {
+   "work-with-me": "sebenza-nami",
+   "special-offers": "okukhethekile",
+   "free-talks-spring-2027": "izinkulumo-zamahhala-ngo-ephreli-kuya-kujuni-2027",
+   "summer-camp-fontainebleau-summer-2027": "ikamu-yasehlobo-efontainebleau-ihlobo-lika-2027",
+   "call-for-sponsors-and-grant-partners": "ubizo-lwabaxhasi-nabalingani-bezibonelelo",
+   "sign-up": "bhalisa"
+  },
+  "privacy.html": {
+   "who-is-responsible": "ubani-obhekene-nalokhu",
+   "what-i-collect-and-why": "engikuqoqayo-nesizathu",
+   "where-your-details-are-kept": "lapho-imininingwane-yakho-igcinwa-khona",
+   "how-long-i-keep-them": "ngiyigcina-isikhathi-esingakanani",
+   "your-rights": "amalungelo-akho",
+   "this-website": "le-webhusayithi"
+  },
+  "about/index.html": {
+   "why-a-sprout": "kungani-ihlumela",
+   "from-mines-to-open-science": "ukusuka-ezimayini-kuya-kwisayensi-evulekile"
+  },
+  "decolonising-technology/index.html": {
+   "what-you-get": "okutholayo",
+   "talk": "inkulumo",
+   "workshop": "iwekshophu",
+   "reading-group": "iqembu-lokufunda",
+   "start-small-one-workshop": "qala-kancane-iwekshophu-eyodwa",
+   "what-this-is-not": "okungeyikho-lokhu",
+   "fees": "izindleko",
+   "why-me": "kungani-kuyimi"
+  },
+  "emp/index.html": {
+   "who-it-is-for": "okwabobani",
+   "what-you-get": "okutholayo",
+   "baseline-brief": "umbiko-wesimo-sokuqala",
+   "plan-review": "ukubuyekezwa-kohlelo",
+   "rehabilitation-record": "irekhodi-lokuvuselela",
+   "footprint-watch": "footprint-watch",
+   "ground-motion-screening": "ukuhlola-ukunyakaza-komhlaba",
+   "writing-the-plan": "ukubhala-uhlelo",
+   "tender-desk": "i-tender-desk",
+   "how-i-check-and-what-geoai-means-here": "indlela-engihlola-ngayo-nokushiwo-yi-geoai-lapha",
+   "start-small-one-site-eight-weeks": "qala-kancane-indawo-eyodwa-amasonto-ayisishiyagalombili",
+   "what-this-is-not": "okungeyikho-lokhu",
+   "fees": "izindleko",
+   "why-me": "kungani-kuyimi",
+   "where-i-can-work": "lapho-ngingasebenza-khona"
+  },
+  "game/index.html": {},
+  "ground-truth-session/index.html": {
+   "what-you-get": "okutholayo",
+   "play-and-debrief": "ukudlala-nengxoxo",
+   "talk-play-and-debrief": "inkulumo-ukudlala-nengxoxo",
+   "conference-workshop": "iwekshophu-yenkomfa",
+   "fees": "fees",
+   "play-ground-truth": "dlala-i-ground-truth",
+   "start-small-one-session": "qala-kancane-iseshini-eyodwa",
+   "what-this-is-not": "okungeyikho-lokhu",
+   "why-me": "kungani-kuyimi"
+  },
+  "restoration/index.html": {
+   "what-you-get": "okutholayo",
+   "restoration-workshop": "iwekshophu-yokuvuselela",
+   "restoration-co-design": "ukuhlela-ukuvuselela-ndawonye",
+   "one-to-one-follow-up": "ukulandelela-kwababili",
+   "start-small-one-community-one-site": "qala-kancane-umphakathi-owodwa-indawo-eyodwa",
+   "what-this-is-not": "okungeyikho-lokhu",
+   "fees": "izindleko",
+   "why-me": "kungani-kuyimi"
+  },
+  "summer-camp/index.html": {},
+  "talks/index.html": {
+   "the-three-talks": "izinkulumo-ezintathu",
+   "how-nature-heals-a-mine": "indlela-imvelo-eyelapha-ngayo-imayini",
+   "who-decides-how-the-land-heals": "ubani-onqumayo-ukuthi-umhlaba-welapheka-kanjani",
+   "fair-value-chains": "uchungechunge-lwenani-olunobulungiswa"
+  },
+  "value-chains/index.html": {
+   "what-you-get": "okutholayo",
+   "session-or-talk": "iseshini-noma-inkulumo",
+   "regional-brief": "umbiko-wesifunda",
+   "workshop": "iwekshophu",
+   "start-small-one-region-one-metal-eight-weeks": "qala-kancane-isifunda-esisodwa-insimbi-eyodwa-amasonto-ayisishiyagalombili",
+   "what-this-is-not": "okungeyikho-lokhu",
+   "fees": "izindleko",
+   "why-me": "kungani-kuyimi"
+  },
+  "support/index.html": {
+   "what-your-support-pays-for": "okukhokhelwa-ukwesekwa-kwakho",
+   "free-talks": "izinkulumo-zamahhala",
+   "community-and-student-sessions": "izikhathi-zomphakathi-nabafundi",
+   "wanted-language-validators": "kudingeka-abahloli-bezilimi",
+   "the-site-the-game-and-tender-desk": "isayithi-umdlalo-ne-tender-desk",
+   "the-words-tender-desk-looks-for": "amagama-i-tender-desk-ewafunayo",
+   "tender-wording-by-people-who-answer-tenders": "ulimi-lwamathenda-ngabantu-abaphendula-amathenda",
+   "the-example-tenders": "amathenda-ayizibonelo",
+   "hubs-and-spokes-across-africa": "izizinda-namagatsha-kulo-lonke-elase-afrika",
+   "the-20-hubs": "izizinda-ezingu-20",
+   "sponsors": "abaxhasi",
+   "grant-partners": "abalingani-bezibonelelo"
+  }
+ },
+ "ar": {
+  "index.html": {
+   "work-with-me": "اعمل-معي",
+   "special-offers": "عروض-خاصة",
+   "free-talks-spring-2027": "2027",
+   "call-for-sponsors-and-grant-partners": "دعوة-للرعاة-وشركاء-التمويل",
+   "sign-up": "سجل"
+  },
+  "privacy.html": {
+   "who-is-responsible": "المسؤول",
+   "what-i-collect-and-why": "ما-أجمعه-ولماذا",
+   "where-your-details-are-kept": "أين-تحفظ-بياناتك",
+   "how-long-i-keep-them": "مدة-الاحتفاظ-بها",
+   "your-rights": "حقوقك",
+   "this-website": "هذا-الموقع"
+  },
+  "about/index.html": {
+   "why-a-sprout": "لماذا-نبتة",
+   "from-mines-to-open-science": "من-المناجم-إلى-العلم-المفتوح"
+  },
+  "decolonising-technology/index.html": {
+   "what-you-get": "ما-تحصل-عليه",
+   "talk": "محاضرة",
+   "workshop": "ورشة",
+   "reading-group": "حلقة-قراءة",
+   "start-small-one-workshop": "ابدأ-صغيرا-ورشة-واحدة",
+   "what-this-is-not": "ما-ليس-هذا",
+   "fees": "الأسعار",
+   "why-me": "لماذا-أنا"
+  },
+  "emp/index.html": {
+   "who-it-is-for": "لمن-هذا",
+   "what-you-get": "ما-تحصل-عليه",
+   "baseline-brief": "تقرير-مرجعي",
+   "plan-review": "مراجعة-الخطة",
+   "rehabilitation-record": "سجل-إعادة-التأهيل",
+   "footprint-watch": "footprint-watch",
+   "ground-motion-screening": "فحص-حركة-الأرض",
+   "writing-the-plan": "كتابة-الخطة",
+   "tender-desk": "tender-desk",
+   "how-i-check-and-what-geoai-means-here": "geoai",
+   "start-small-one-site-eight-weeks": "ابدأ-صغيرا-موقع-واحد-ثمانية-أسابيع",
+   "what-this-is-not": "ما-ليس-هذا",
+   "fees": "الأسعار",
+   "why-me": "لماذا-أنا",
+   "where-i-can-work": "أين-يمكنني-العمل"
+  },
+  "game/index.html": {},
+  "ground-truth-session/index.html": {
+   "what-you-get": "ما-تحصل-عليه",
+   "play-and-debrief": "لعب-ونقاش",
+   "talk-play-and-debrief": "محاضرة-ولعب-ونقاش",
+   "conference-workshop": "ورشة-في-مؤتمر",
+   "fees": "fees",
+   "play-ground-truth": "ground-truth",
+   "start-small-one-session": "ابدأ-صغيرا-جلسة-واحدة",
+   "what-this-is-not": "ما-ليس-هذا",
+   "why-me": "لماذا-أنا"
+  },
+  "restoration/index.html": {
+   "what-you-get": "ما-تحصل-عليه",
+   "restoration-workshop": "ورشة-استصلاح",
+   "restoration-co-design": "تصميم-مشترك-للاستصلاح",
+   "one-to-one-follow-up": "متابعة-فردية",
+   "start-small-one-community-one-site": "ابدأ-صغيرا-مجتمع-واحد-موقع-واحد",
+   "what-this-is-not": "ما-ليس-هذا",
+   "fees": "الأسعار",
+   "why-me": "لماذا-أنا"
+  },
+  "summer-camp/index.html": {},
+  "talks/index.html": {
+   "the-three-talks": "المحاضرات-الثلاث",
+   "how-nature-heals-a-mine": "كيف-تداوي-الطبيعة-منجما",
+   "who-decides-how-the-land-heals": "من-يقرر-كيف-تشفى-الأرض",
+   "fair-value-chains": "سلاسل-قيمة-عادلة"
+  },
+  "value-chains/index.html": {
+   "what-you-get": "ما-تحصل-عليه",
+   "session-or-talk": "جلسة-أو-محاضرة",
+   "regional-brief": "تقرير-إقليمي",
+   "workshop": "ورشة",
+   "start-small-one-region-one-metal-eight-weeks": "ابدأ-صغيرا-منطقة-واحدة-معدن-واحد-ثمانية-أسابيع",
+   "what-this-is-not": "ما-ليس-هذا",
+   "fees": "الأسعار",
+   "why-me": "لماذا-أنا"
+  },
+  "support/index.html": {
+   "what-your-support-pays-for": "ما-الذي-يموله-دعمك",
+   "free-talks": "محاضرات-مجانية",
+   "community-and-student-sessions": "جلسات-للمجتمعات-والطلاب",
+   "wanted-language-validators": "مطلوب-مراجعو-لغات",
+   "the-site-the-game-and-tender-desk": "tender-desk",
+   "tender-wording-by-people-who-answer-tenders": "لغة-المناقصات-يراجعها-من-يردون-على-المناقصات",
+   "the-example-tenders": "المناقصات-النموذجية",
+   "hubs-and-spokes-across-africa": "محاور-وفروع-في-أنحاء-أفريقيا",
+   "the-20-hubs": "المحاور-الـ-20",
+   "sponsors": "الرعاة",
+   "grant-partners": "شركاء-المنح"
+  }
+ },
+ "am": {
+  "index.html": {
+   "work-with-me": "ከእኔ-ጋር-ይሥሩ",
+   "special-offers": "ልዩ-አቅርቦቶች",
+   "free-talks-spring-2027": "2027",
+   "call-for-sponsors-and-grant-partners": "ለስፖንሰሮችና-ለድጋፍ-አጋሮች-የቀረበ-ጥሪ",
+   "sign-up": "ይመዝገቡ"
+  },
+  "privacy.html": {
+   "who-is-responsible": "ኃላፊው-ማን-ነው",
+   "what-i-collect-and-why": "የምሰበስበው-ምንድን-ነው-ለምንስ",
+   "where-your-details-are-kept": "መረጃዎ-የሚቀመጥበት-ቦታ",
+   "how-long-i-keep-them": "ለምን-ያህል-ጊዜ-አቆየዋለሁ",
+   "your-rights": "መብቶችዎ",
+   "this-website": "ይህ-ድረ-ገጽ"
+  },
+  "about/index.html": {
+   "why-a-sprout": "ለምን-ቡቃያ",
+   "from-mines-to-open-science": "ከማዕድን-ማውጫዎች-ወደ-ክፍት-ሳይንስ"
+  },
+  "decolonising-technology/index.html": {
+   "what-you-get": "የሚያገኙት",
+   "talk": "ንግግር",
+   "workshop": "ዎርክሾፕ",
+   "reading-group": "የንባብ-ቡድን",
+   "start-small-one-workshop": "በትንሹ-ይጀምሩ-አንድ-ዎርክሾፕ",
+   "what-this-is-not": "ይህ-ያልሆነው",
+   "fees": "ዋጋዎች",
+   "why-me": "ለምን-እኔ"
+  },
+  "emp/index.html": {
+   "who-it-is-for": "ለማን-ነው",
+   "what-you-get": "የሚያገኙት",
+   "baseline-brief": "የመነሻ-ሪፖርት",
+   "plan-review": "የዕቅድ-ግምገማ",
+   "rehabilitation-record": "የመልሶ-ማቋቋም-መዝገብ",
+   "footprint-watch": "footprint-watch",
+   "ground-motion-screening": "የመሬት-እንቅስቃሴ-ማጣሪያ",
+   "writing-the-plan": "ዕቅዱን-መጻፍ",
+   "tender-desk": "tender-desk",
+   "how-i-check-and-what-geoai-means-here": "geoai",
+   "start-small-one-site-eight-weeks": "በትንሹ-ይጀምሩ-አንድ-ቦታ-ስምንት-ሳምንታት",
+   "what-this-is-not": "ይህ-ያልሆነው",
+   "fees": "ዋጋዎች",
+   "why-me": "ለምን-እኔ",
+   "where-i-can-work": "የምሠራባቸው-ቦታዎች"
+  },
+  "game/index.html": {},
+  "ground-truth-session/index.html": {
+   "what-you-get": "የሚያገኙት",
+   "play-and-debrief": "ጨዋታና-ውይይት",
+   "talk-play-and-debrief": "ንግግር-ጨዋታና-ውይይት",
+   "conference-workshop": "የጉባኤ-ዎርክሾፕ",
+   "fees": "fees",
+   "play-ground-truth": "ground-truth",
+   "start-small-one-session": "በትንሹ-ይጀምሩ-አንድ-ክፍለ-ጊዜ",
+   "what-this-is-not": "ይህ-ያልሆነው",
+   "why-me": "ለምን-እኔ"
+  },
+  "restoration/index.html": {
+   "what-you-get": "የሚያገኙት",
+   "restoration-workshop": "የመሬት-መመለስ-ዎርክሾፕ",
+   "restoration-co-design": "የመሬት-መመለስ-የጋራ-ንድፍ",
+   "one-to-one-follow-up": "የግል-ክትትል",
+   "start-small-one-community-one-site": "በትንሹ-ይጀምሩ-አንድ-ማኅበረሰብ-አንድ-ቦታ",
+   "what-this-is-not": "ይህ-ያልሆነው",
+   "fees": "ዋጋዎች",
+   "why-me": "ለምን-እኔ"
+  },
+  "summer-camp/index.html": {},
+  "talks/index.html": {
+   "the-three-talks": "ሦስቱ-ንግግሮች",
+   "how-nature-heals-a-mine": "ተፈጥሮ-የማዕድን-ማውጫን-እንዴት-ታክማለች",
+   "who-decides-how-the-land-heals": "መሬቱ-እንዴት-እንደሚፈወስ-ማን-ይወስናል",
+   "fair-value-chains": "ፍትሐዊ-የእሴት-ሰንሰለቶች"
+  },
+  "value-chains/index.html": {
+   "what-you-get": "የሚያገኙት",
+   "session-or-talk": "ክፍለ-ጊዜ-ወይም-ንግግር",
+   "regional-brief": "የክልል-ሪፖርት",
+   "workshop": "ዎርክሾፕ",
+   "start-small-one-region-one-metal-eight-weeks": "በትንሹ-ይጀምሩ-አንድ-ክልል-አንድ-ብረት-ስምንት-ሳምንታት",
+   "what-this-is-not": "ይህ-ያልሆነው",
+   "fees": "ዋጋዎች",
+   "why-me": "ለምን-እኔ"
+  },
+  "support/index.html": {
+   "what-your-support-pays-for": "ድጋፍዎ-የሚከፍለው",
+   "free-talks": "ነፃ-ንግግሮች",
+   "community-and-student-sessions": "የማኅበረሰብና-የተማሪ-ክፍለ-ጊዜዎች",
+   "wanted-language-validators": "ይፈለጋሉ-የቋንቋ-ገምጋሚዎች",
+   "the-site-the-game-and-tender-desk": "tender-desk",
+   "tender-wording-by-people-who-answer-tenders": "የጨረታ-አገላለጽ-ጨረታዎችን-በሚመልሱ-ሰዎች",
+   "the-example-tenders": "የናሙና-ጨረታዎች",
+   "hubs-and-spokes-across-africa": "በመላው-አፍሪካ-ማዕከሎችና-ቅርንጫፎች",
+   "the-20-hubs": "20ዎቹ-ማዕከሎች",
+   "sponsors": "ስፖንሰሮች",
+   "grant-partners": "የእርዳታ-አጋሮች"
+  }
+ }
+}

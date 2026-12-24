@@ -48,7 +48,7 @@ Volunteer work, ideally on GitHub, credited by name if you wish. See the [suppor
 
 ## For the maintainer
 
-- **Generated pages**: after editing an English page, run `python3 i18n/build.py list` to see the missing texts, add them to `i18n/*.txt`, then run `python3 i18n/build.py`.
+- **Generated pages**: after editing an English page, run `python3 i18n/build.py list` to see the missing texts, add them to `i18n/*.txt`, then run `python3 i18n/build.py`. It writes nothing if a text is missing or a shared anchor would disappear. The translated heading anchors are in `i18n/anchors.json`: don't change them by hand.
 - **Tender Desk**: after a change, raise the `?v=` number in `tender-desk/index.html`.
 - **Publish**: Settings, Pages, "Deploy from a branch", branch `main`, folder `/ (root)`.
 - **Form**: sign-up and booking both use one Survey123 form, https://arcg.is/ej8ba1.

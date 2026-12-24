@@ -1,4 +1,8 @@
 ; index.html
+#0882600e
+Your browser cannot play this video. <1>Download it</1>.
+#d88301d9
+Permanent link
 #5c6aae95
 Restoring land after mining
 #6b21fb79
