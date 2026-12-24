@@ -1097,3 +1097,240 @@ O rebento do ícone deste site remete para o meu início, na cultura de tecidos 
 
 #746f1b35
 Algumas células vivas podem voltar a ser uma planta inteira quando as condições são as certas. No ícone, o rebento cresce no fundo de uma antiga mina. A pergunta é a mesma, à escala da terra: que condições deixam a vida voltar, e quem cuida delas?
+
+#cd7d04c6
+Ground Truth e Tender Desk: rumo a uma iniciativa pan-africana, uma palestra de 15 minutos em inglês, com legendas em inglês (23 de dezembro de 2026). Narração com a voz de Linda, em parte gerada com IA. <1>Avaliar e comentar</1>.
+
+#b1def223
+<1>¶</1>Trabalhe comigo
+
+#ebacca50
+<1>¶</1>Ofertas especiais
+
+#a6da3ade
+<1>¶</1>Palestras gratuitas, primavera de 2027
+
+#0a5a015b
+<1>¶</1>Campo de verão, Fontainebleau, verão de 2027
+
+#83a3c708
+<1>¶</1>Apelo a patrocinadores e parceiros de financiamento
+
+#60399b61
+<1>¶</1>Inscrever-se
+
+#6e135dd9
+<1>Nota de privacidade</1> · <2>Termos de utilização</2> · Contacte-me no <3>LinkedIn</3> ou através <4>do formulário de contacto</4>.
+
+#95e9846f
+<1>¶</1>Quem é responsável
+
+#7a68d1ed
+Linda Angulo Lopez, Fontainebleau, França (SIREN 511 680 068). Este é um projeto pessoal, não gerido pelo meu empregador.
+
+#ac7fbc88
+<1>¶</1>O que recolho, e porquê
+
+#53954e88
+Apenas o que introduz no formulário: o seu nome e endereço de email e, se pedir uma palestra ou formação, a sua organização e os pormenores do pedido. Uso-os apenas para três coisas: avisá-lo quando sai uma nova palestra da série, anunciar o campo de verão (datas, programa e preço) e responder se pedir uma palestra ou formação (nesse caso uso também a sua organização e os pormenores do pedido). Se avaliar ou comentar uma publicação na página <1>Notícias e blogue</1>, guardo também o tema, a sua avaliação, o seu comentário e se quer que seja tornado público. Só publico um comentário se mo pedir, após moderação, e nunca com o seu email. A base jurídica é o seu consentimento, dado quando envia o formulário.
+
+#659235bc
+<1>¶</1>Onde ficam os seus dados
+
+#ba943e3b
+<1>¶</1>Durante quanto tempo os guardo
+
+#cbbc62d4
+<1>¶</1>Os seus direitos
+
+#63c10a78
+<1>¶</1>Este sítio
+
+#946b7b52
+Este sítio está alojado no GitHub Pages. Não usa cookies. Conta as visitas com o <1>GoatCounter</1>, que não guarda dados pessoais nem endereços IP: apenas a página, o sítio de origem, o navegador, o idioma do navegador, o tamanho do ecrã e o país. O GitHub pode registar os endereços IP dos visitantes por razões de segurança, como descrito na <2>declaração de privacidade do GitHub</2>.
+
+#cc51c035
+<1>¶</1>Das minas à ciência aberta
+
+#a9491f4b
+<1>¶</1>O que recebe
+
+#6bd66598
+<1>¶</1>Palestra
+
+#b4681f15
+<1>¶</1>Oficina
+
+#ae4f4aef
+<1>¶</1>Grupo de leitura
+
+#59a21d86
+<1>¶</1>Começar pequeno: uma oficina
+
+#7c10d9c9
+<1>¶</1>O que isto não é
+
+#1931cd81
+<1>¶</1>Preços
+
+#a4c65461
+<1>¶</1>Porquê eu
+
+#5c7257a2
+<1>¶</1>Para quem é
+
+#9c997691
+<1>¶</1>Relatório de referência
+
+#593c2ed9
+<1>¶</1>Revisão do plano
+
+#b13375d8
+<1>¶</1>Registo de reabilitação
+
+#a7d265ca
+<1>¶</1>Footprint Watch
+
+#701ce1ea
+<1>¶</1>Rastreio de movimentos do terreno
+
+#f6033d7a
+<1>¶</1>Redigir o plano
+
+#5e3c4c46
+<1>¶</1><2>Tender Desk</2>
+
+#2c98b096
+<1>¶</1>Como verifico, e o que GeoAI significa aqui
+
+#5830a258
+<1>¶</1>Começar pequeno: um local, oito semanas
+
+#8dd33f92
+<1>¶</1>Onde posso trabalhar
+
+#f6fbdcc1
+<1>¶</1>Jogo e debate
+
+#50f619e2
+<1>¶</1>Palestra, jogo e debate
+
+#2b60f838
+<1>¶</1>Oficina em conferência
+
+#d6249d1b
+<1>¶</1>Jogar: Ground Truth
+
+#06a912d4
+<1>¶</1>Começar pequeno: uma sessão
+
+#6e8ea559
+<1>¶</1>Oficina de recuperação
+
+#4819b99b
+<1>¶</1>Co-conceção da recuperação
+
+#9e62eccb
+<1>¶</1>Acompanhamento individual
+
+#3aa1cfcd
+<1>¶</1>Começar pequeno: uma comunidade, um local
+
+#5ec5a9af
+<1>¶</1>As três palestras
+
+#b298294a
+<1>¶</1>Como a natureza cura uma mina
+
+#bc82f8e6
+<1>¶</1>Quem decide como a terra se cura?
+
+#bb25335b
+<1>¶</1>Cadeias de valor justas
+
+#242f32dc
+<1>¶</1>Sessão ou palestra
+
+#67742195
+<1>¶</1>Relatório regional
+
+#47c1070c
+<1>¶</1>Começar pequeno: uma região, um metal, oito semanas
+
+#9eba3a66
+<1>¶</1>O que o seu apoio paga
+
+#bb6c387e
+<1>¶</1><2>Palestras gratuitas</2>
+
+#27295be1
+<1>¶</1>Sessões para comunidades e estudantes
+
+#f1f780ca
+<1>¶</1>Procuram-se: revisores de línguas
+
+#d16b8840
+<1>¶</1>O site, o jogo e o Tender Desk
+
+#cf086bbe
+<1>¶</1>As palavras que o Tender Desk procura
+
+#c473a949
+<1>¶</1>A linguagem dos concursos, por quem responde a concursos
+
+#e102ff81
+<1>¶</1>Os concursos de exemplo
+
+#d2583a68
+<1>¶</1>Polos e raios em toda a África
+
+#ac3734a6
+Para chegar às pessoas em toda a África nas suas próprias línguas, o jogo, o Tender Desk e o site precisam de pessoas no terreno: <1>20 polos regionais</1>, cada um num país que fala uma língua do Tender Desk, e <2>5 raios por polo</2>, um para cada pontuação do <3>jogo Ground Truth</3>.
+
+#487bf47e
+<1><2>Ouvir primeiro</2> <3>confiança da comunidade</3></1>
+
+#1e8f9ba8
+<1><2>Gramíneas pioneiras</2> <3>saúde da terra</3></1>
+
+#b744f1fe
+<1><2>Filtro de zona húmida</2> <3>água limpa</3></1>
+
+#f8ab54f2
+<1><2>Conhecimento local</2> <3>conhecimento partilhado</3></1>
+
+#e10719ae
+<1><2>Construir processamento local</2> <3>riqueza local</3></1>
+
+#084de403
+<1>¶</1>Os 20 polos
+
+#4c176af4
+Windhoek <1>en</1>
+
+#8d9c98fc
+Gaborone <1>en</1>
+
+#dfecd23d
+Harare <1>en</1>
+
+#fed0c5e2
+<1>Já presente:</1> junto-me à distância, a partir de França, aos 20 polos. Nos polos de língua inglesa e francesa reviso essas línguas; em Adis Abeba, Luanda e Maputo trabalho em inglês e francês. Até se juntarem pessoas no terreno, conduzo sessões online.
+
+#df164e2d
+<1>Ordem:</1> Joanesburgo e Acra em 2027; Kinshasa e Nairobi em 2028; Gaborone e Dakar em 2029; Adis Abeba e Antananarivo em 2030; Abuja e Lusaka em 2031; Windhoek e Harare em 2032; Kigali e Abidjan em 2033; Conacri e Rabat em 2034; Argel e Cairo em 2035; Maputo e Luanda em 2036. Um polo abre quando a sua língua tiver sido revista.
+
+#616194d5
+<1>¶</1>Patrocinadores
+
+#b9975e5b
+<1>Quem pode patrocinar:</1> qualquer pessoa ou entidade com interesse na terra ou afetada pelo que nela acontece, incluindo empresas mineiras.
+
+#17d2939e
+<1>¶</1>Parceiros de financiamento
+
+#5304acb7
+20 polos
+
+#e3b98f1d
+Notícias e blogue

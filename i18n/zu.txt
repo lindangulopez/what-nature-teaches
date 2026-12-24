@@ -1081,3 +1081,246 @@ Ihlumela elisesithonjaneni salesi sayithi libuyela lapho ngaqala khona, ekukhuli
 
 #746f1b35
 Amangqamuzana ambalwa aphilayo angaphinde abe yisitshalo esiphelele uma izimo zifanele. Esithonjaneni, ihlumela likhula phansi emayini endala. Umbuzo uyafana, ngezinga lomhlaba: yiziphi izimo ezivumela impilo ibuye, futhi ubani ozinakekelayo?
+
+#cd7d04c6
+I-Ground Truth ne-Tender Desk: sibheke umkhankaso wase-Afrika yonke, inkulumo yemizuzu eyi-15 ngesiNgisi, enemibhalo engezansi yesiNgisi (23 Disemba 2026). Ukulandisa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. <1>Linganisa futhi uphawule</1>.
+
+#b1def223
+<1>¶</1>Sebenza nami
+
+#ebacca50
+<1>¶</1>Okukhethekile
+
+#a6da3ade
+<1>¶</1>Izinkulumo zamahhala, ngo-Ephreli kuya kuJuni 2027
+
+#0a5a015b
+<1>¶</1>Ikamu yasehlobo, eFontainebleau, ihlobo lika-2027
+
+#83a3c708
+<1>¶</1>Ubizo lwabaxhasi nabalingani bezibonelelo
+
+#60399b61
+<1>¶</1>Bhalisa
+
+#6e135dd9
+<1>Isaziso sobumfihlo</1> · <2>Imigomo yokusebenzisa</2> · Xhumana nami ku-<3>LinkedIn</3> noma <4>ngefomu lokuxhumana</4>.
+
+#95e9846f
+<1>¶</1>Ubani obhekene nalokhu
+
+#7a68d1ed
+ULinda Angulo Lopez, eFontainebleau, eFulansi (SIREN 511 680 068). Le yiphrojekthi yomuntu siqu, ayiqhutshwa umqashi wami.
+
+#ac7fbc88
+<1>¶</1>Engikuqoqayo, nesizathu
+
+#53954e88
+Yilokho kuphela okufaka efomini: igama lakho nekheli le-imeyili, futhi, uma ucela inkulumo noma ukuqeqeshwa, inhlangano yakho nemininingwane yesicelo sakho. Ngikusebenzisela izinto ezintathu kuphela: ukukwazisa lapho inkulumo entsha yochungechunge isiphumile, ukumemezela ikamu yasehlobo (izinsuku, uhlelo nentengo), nokukuphendula uma ucela inkulumo noma ukuqeqeshwa (lapho ngisebenzisa nenhlangano yakho nemininingwane yesicelo sakho). Uma ulinganisa noma uphawula ngokuthunyelwe ekhasini elithi <1>Izindaba nebhulogi</1>, ngigcina nesihloko, isilinganiso sakho, umbono wakho nokuthi uyafuna yini ukuthi ushicilelwe obala. Ngishicilela umbono kuphela uma ungicela, ngemva kokuwuhlola, futhi angilokothi ngiwushicilele ne-imeyili yakho. Isisekelo somthetho yimvume yakho, oyinikeza lapho uthumela ifomu.
+
+#659235bc
+<1>¶</1>Lapho imininingwane yakho igcinwa khona
+
+#ba943e3b
+<1>¶</1>Ngiyigcina isikhathi esingakanani
+
+#cbbc62d4
+<1>¶</1>Amalungelo akho
+
+#63c10a78
+<1>¶</1>Le webhusayithi
+
+#946b7b52
+Le webhusayithi isingathwa ku-GitHub Pages. Ayibeki amakhukhi. Ibala ukuvakashelwa nge-<1>GoatCounter</1>, engagcini lutho lomuntu siqu namakheli e-IP: ikhasi kuphela, iwebhusayithi oqhamuke kuyo, isiphequluli, ulimi lwesiphequluli, ubukhulu besikrini nezwe. I-GitHub ingarekhoda amakheli e-IP ezivakashi ngenxa yokuphepha, njengoba kuchaziwe <2>esitatimendeni sobumfihlo se-GitHub</2>.
+
+#cc51c035
+<1>¶</1>Ukusuka ezimayini kuya kwisayensi evulekile
+
+#a9491f4b
+<1>¶</1>Okutholayo
+
+#6bd66598
+<1>¶</1>Inkulumo
+
+#b4681f15
+<1>¶</1>Iwekshophu
+
+#ae4f4aef
+<1>¶</1>Iqembu lokufunda
+
+#59a21d86
+<1>¶</1>Qala kancane: iwekshophu eyodwa
+
+#7c10d9c9
+<1>¶</1>Okungeyikho lokhu
+
+#1931cd81
+<1>¶</1>Izindleko
+
+#a4c65461
+<1>¶</1>Kungani kuyimi
+
+#5c7257a2
+<1>¶</1>Okwabobani
+
+#9c997691
+<1>¶</1>Umbiko wesimo sokuqala
+
+#593c2ed9
+<1>¶</1>Ukubuyekezwa kohlelo
+
+#b13375d8
+<1>¶</1>Irekhodi lokuvuselela
+
+#a7d265ca
+<1>¶</1>Footprint Watch
+
+#701ce1ea
+<1>¶</1>Ukuhlola ukunyakaza komhlaba
+
+#f6033d7a
+<1>¶</1>Ukubhala uhlelo
+
+#5e3c4c46
+<1>¶</1><2>I-Tender Desk</2>
+
+#2c98b096
+<1>¶</1>Indlela engihlola ngayo, nokushiwo yi-GeoAI lapha
+
+#5830a258
+<1>¶</1>Qala kancane: indawo eyodwa, amasonto ayisishiyagalombili
+
+#8dd33f92
+<1>¶</1>Lapho ngingasebenza khona
+
+#f6fbdcc1
+<1>¶</1>Ukudlala nengxoxo
+
+#50f619e2
+<1>¶</1>Inkulumo, ukudlala nengxoxo
+
+#2b60f838
+<1>¶</1>Iwekshophu yenkomfa
+
+#d6249d1b
+<1>¶</1>Dlala: I-Ground Truth
+
+#06a912d4
+<1>¶</1>Qala kancane: iseshini eyodwa
+
+#6e8ea559
+<1>¶</1>Iwekshophu yokuvuselela
+
+#4819b99b
+<1>¶</1>Ukuhlela ukuvuselela ndawonye
+
+#9e62eccb
+<1>¶</1>Ukulandelela kwababili
+
+#3aa1cfcd
+<1>¶</1>Qala kancane: umphakathi owodwa, indawo eyodwa
+
+#5ec5a9af
+<1>¶</1>Izinkulumo ezintathu
+
+#b298294a
+<1>¶</1>Indlela imvelo eyelapha ngayo imayini
+
+#bc82f8e6
+<1>¶</1>Ubani onqumayo ukuthi umhlaba welapheka kanjani?
+
+#bb25335b
+<1>¶</1>Uchungechunge lwenani olunobulungiswa
+
+#242f32dc
+<1>¶</1>Iseshini noma inkulumo
+
+#67742195
+<1>¶</1>Umbiko wesifunda
+
+#47c1070c
+<1>¶</1>Qala kancane: isifunda esisodwa, insimbi eyodwa, amasonto ayisishiyagalombili
+
+#9eba3a66
+<1>¶</1>Okukhokhelwa ukwesekwa kwakho
+
+#bb6c387e
+<1>¶</1><2>Izinkulumo zamahhala</2>
+
+#27295be1
+<1>¶</1>Izikhathi zomphakathi nabafundi
+
+#f1f780ca
+<1>¶</1>Kudingeka: abahloli bezilimi
+
+#d16b8840
+<1>¶</1>Isayithi, umdlalo ne-Tender Desk
+
+#cf086bbe
+<1>¶</1>Amagama i-Tender Desk ewafunayo
+
+#c473a949
+<1>¶</1>Ulimi lwamathenda, ngabantu abaphendula amathenda
+
+#e102ff81
+<1>¶</1>Amathenda ayizibonelo
+
+#d2583a68
+<1>¶</1>Izizinda namagatsha kulo lonke elase-Afrika
+
+#ac3734a6
+Ukuze kufinyelelwe kubantu kulo lonke elase-Afrika ngezilimi zabo, umdlalo, i-Tender Desk nesayithi kudinga abantu abasendaweni: <1>izizinda zesifunda ezingu-20</1>, ngasinye ezweni elikhuluma ulimi lwe-Tender Desk, kanye <2>namagatsha angu-5 esizindeni ngasinye</2>, elilodwa kumaphuzu ngamunye <3>omdlalo i-Ground Truth</3>.
+
+#487bf47e
+<1><2>Lalela kuqala</2> <3>ukwethembana komphakathi</3></1>
+
+#1e8f9ba8
+<1><2>Utshani bokuqala</2> <3>impilo yomhlaba</3></1>
+
+#b744f1fe
+<1><2>Isihlungi sexhaphozi</2> <3>amanzi ahlanzekile</3></1>
+
+#f8ab54f2
+<1><2>Ulwazi lwendawo</2> <3>ulwazi olwabiwayo</3></1>
+
+#e10719ae
+<1><2>Yakha ukucubungula kwendawo</2> <3>umcebo wendawo</3></1>
+
+#084de403
+<1>¶</1>Izizinda ezingu-20
+
+#4c176af4
+Windhoek <1>en</1>
+
+#8d9c98fc
+Gaborone <1>en</1>
+
+#dfecd23d
+Harare <1>en</1>
+
+#fed0c5e2
+<1>Sengikhona:</1> ngijoyina zonke izizinda ezingu-20 ngikude, ngisuka eFrance. Ezizindeni zesiNgisi nesiFulentshi ngihlola lezo zilimi; e-Addis Ababa, eLuanda naseMaputo ngisebenza ngesiNgisi nesiFulentshi. Kuze kujoyine abantu bendawo, ngiqhuba izikhathi ku-inthanethi.
+
+#df164e2d
+<1>Uhlelo:</1> eGoli ne-Accra ngo-2027; iKinshasa neNairobi ngo-2028; iGaborone neDakar ngo-2029; i-Addis Ababa ne-Antananarivo ngo-2030; i-Abuja neLusaka ngo-2031; iWindhoek neHarare ngo-2032; iKigali ne-Abidjan ngo-2033; iConakry neRabat ngo-2034; i-Algiers neCairo ngo-2035; iMaputo neLuanda ngo-2036. Isizinda sivulwa uma ulimi lwaso seluhloliwe.
+
+#616194d5
+<1>¶</1>Abaxhasi
+
+#b9975e5b
+<1>Ubani ongaxhasa:</1> noma ubani onentshisekelo emhlabeni noma othintwa yilokho okwenzeka kuwo, kuhlanganise nezinkampani zezimayini.
+
+#17d2939e
+<1>¶</1>Abalingani bezibonelelo
+
+#5304acb7
+Izizinda ezingu-20
+
+#e3b98f1d
+Izindaba nebhulogi
+
+#9970632f
+العربية
+
+#91cf5578
+አማርኛ

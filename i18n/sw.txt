@@ -1086,3 +1086,240 @@ Chipukizi katika ikoni ya tovuti hii linarudi nilipoanzia, katika ukuzaji wa tis
 
 #746f1b35
 Seli chache zilizo hai zinaweza kuwa mmea kamili tena hali zinapofaa. Katika ikoni, chipukizi linaota kutoka sakafu ya mgodi wa zamani. Swali ni lile lile, kwa kiwango cha ardhi: ni hali zipi zinazoruhusu uhai kurudi, na nani anazitunza?
+
+#cd7d04c6
+Ground Truth na Tender Desk: kuelekea mpango wa Afrika nzima, hotuba ya dakika 15 kwa Kiingereza, yenye manukuu ya Kiingereza (23 Desemba 2026). Usimulizi kwa sauti ya Linda, sehemu yake imetengenezwa kwa AI. <1>Toa alama na maoni</1>.
+
+#b1def223
+<1>¶</1>Fanya kazi nami
+
+#ebacca50
+<1>¶</1>Matukio maalum
+
+#a6da3ade
+<1>¶</1>Mihadhara ya bure, Aprili hadi Juni 2027
+
+#0a5a015b
+<1>¶</1>Kambi ya kiangazi, Fontainebleau, Juni hadi Agosti 2027
+
+#83a3c708
+<1>¶</1>Wito kwa wafadhili na washirika wa ruzuku
+
+#60399b61
+<1>¶</1>Jiandikishe
+
+#6e135dd9
+<1>Taarifa ya faragha</1> · <2>Masharti ya matumizi</2> · Wasiliana nami kupitia <3>LinkedIn</3> au <4>fomu ya mawasiliano</4>.
+
+#95e9846f
+<1>¶</1>Nani anawajibika
+
+#7a68d1ed
+Linda Angulo Lopez, Fontainebleau, Ufaransa (SIREN 511 680 068). Huu ni mradi binafsi, hauendeshwi na mwajiri wangu.
+
+#ac7fbc88
+<1>¶</1>Ninachokusanya, na kwa nini
+
+#53954e88
+Ni yale tu unayoandika kwenye fomu: jina lako na barua pepe, na, ukiomba mhadhara au mafunzo, shirika lako na maelezo ya ombi lako. Ninayatumia kwa mambo matatu tu: kukuambia mhadhara mpya wa mfululizo unapotoka, kutangaza kambi ya kiangazi (tarehe, ratiba na bei), na kukujibu ukiomba mhadhara au mafunzo (hapo pia natumia shirika lako na maelezo ya ombi lako). Ukikadiria au kutoa maoni kuhusu chapisho kwenye ukurasa wa <1>Habari na blogu</1>, pia ninahifadhi mada, ukadiriaji wako, maoni yako na kama ungependa yachapishwe hadharani. Ninachapisha maoni ukiniomba tu, baada ya kuyapitia, na kamwe si pamoja na barua pepe yako. Msingi wa kisheria ni ridhaa yako, unayotoa unapotuma fomu.
+
+#659235bc
+<1>¶</1>Taarifa zako zinahifadhiwa wapi
+
+#ba943e3b
+<1>¶</1>Ninazihifadhi kwa muda gani
+
+#cbbc62d4
+<1>¶</1>Haki zako
+
+#63c10a78
+<1>¶</1>Tovuti hii
+
+#946b7b52
+Tovuti hii inahifadhiwa kwenye GitHub Pages. Haiweki vidakuzi. Inahesabu ziara kwa <1>GoatCounter</1>, ambayo haihifadhi taarifa binafsi wala anwani za IP: ukurasa tu, tovuti uliyotoka, kivinjari, lugha ya kivinjari, ukubwa wa skrini na nchi. GitHub inaweza kurekodi anwani za IP za wageni kwa ajili ya usalama, kama ilivyoelezwa katika <2>taarifa ya faragha ya GitHub</2>.
+
+#cc51c035
+<1>¶</1>Kutoka migodini hadi sayansi huria
+
+#a9491f4b
+<1>¶</1>Unachopata
+
+#6bd66598
+<1>¶</1>Mhadhara
+
+#b4681f15
+<1>¶</1>Warsha
+
+#ae4f4aef
+<1>¶</1>Kikundi cha kusoma
+
+#59a21d86
+<1>¶</1>Anza kidogo: warsha moja
+
+#7c10d9c9
+<1>¶</1>Hii si nini
+
+#1931cd81
+<1>¶</1>Ada
+
+#a4c65461
+<1>¶</1>Kwa nini mimi
+
+#5c7257a2
+<1>¶</1>Ni kwa ajili ya nani
+
+#9c997691
+<1>¶</1>Muhtasari wa hali ya awali
+
+#593c2ed9
+<1>¶</1>Ukaguzi wa mpango
+
+#b13375d8
+<1>¶</1>Rekodi ya urejeshaji
+
+#a7d265ca
+<1>¶</1>Footprint Watch
+
+#701ce1ea
+<1>¶</1>Uchunguzi wa kusogea kwa ardhi
+
+#f6033d7a
+<1>¶</1>Kuandika mpango
+
+#5e3c4c46
+<1>¶</1><2>Tender Desk</2>
+
+#2c98b096
+<1>¶</1>Jinsi ninavyokagua, na maana ya GeoAI hapa
+
+#5830a258
+<1>¶</1>Anza kidogo: eneo moja, wiki nane
+
+#8dd33f92
+<1>¶</1>Ninakoweza kufanya kazi
+
+#f6fbdcc1
+<1>¶</1>Mchezo na mjadala
+
+#50f619e2
+<1>¶</1>Mhadhara, mchezo na mjadala
+
+#2b60f838
+<1>¶</1>Warsha ya mkutano
+
+#d6249d1b
+<1>¶</1>Cheza: Ground Truth
+
+#06a912d4
+<1>¶</1>Anza kidogo: kikao kimoja
+
+#6e8ea559
+<1>¶</1>Warsha ya urejeshaji
+
+#4819b99b
+<1>¶</1>Upangaji wa pamoja wa urejeshaji
+
+#9e62eccb
+<1>¶</1>Ufuatiliaji wa ana kwa ana
+
+#3aa1cfcd
+<1>¶</1>Anza kidogo: jamii moja, eneo moja
+
+#5ec5a9af
+<1>¶</1>Mihadhara mitatu
+
+#b298294a
+<1>¶</1>Jinsi asili inavyoponya mgodi
+
+#bc82f8e6
+<1>¶</1>Nani anaamua jinsi ardhi inavyopona?
+
+#bb25335b
+<1>¶</1>Minyororo ya thamani yenye haki
+
+#242f32dc
+<1>¶</1>Kikao au mhadhara
+
+#67742195
+<1>¶</1>Muhtasari wa eneo
+
+#47c1070c
+<1>¶</1>Anza kidogo: eneo moja, metali moja, wiki nane
+
+#9eba3a66
+<1>¶</1>Msaada wako unalipia nini
+
+#bb6c387e
+<1>¶</1><2>Mihadhara ya bure</2>
+
+#27295be1
+<1>¶</1>Vikao vya jamii na wanafunzi
+
+#f1f780ca
+<1>¶</1>Wanatafutwa: wahakiki wa lugha
+
+#d16b8840
+<1>¶</1>Tovuti, mchezo na Tender Desk
+
+#cf086bbe
+<1>¶</1>Maneno ambayo Tender Desk inatafuta
+
+#c473a949
+<1>¶</1>Lugha ya zabuni, na watu wanaojibu zabuni
+
+#e102ff81
+<1>¶</1>Zabuni za mfano
+
+#d2583a68
+<1>¶</1>Vitovu na matawi kote Afrika
+
+#ac3734a6
+Ili kuwafikia watu kote Afrika kwa lugha zao wenyewe, mchezo, Tender Desk na tovuti vinahitaji watu mashinani: <1>vitovu 20 vya kikanda</1>, kila kimoja katika nchi inayozungumza lugha ya Tender Desk, na <2>matawi 5 kwa kila kitovu</2>, moja kwa kila alama katika <3>mchezo wa Ground Truth</3>.
+
+#487bf47e
+<1><2>Sikiliza kwanza</2> <3>imani ya jamii</3></1>
+
+#1e8f9ba8
+<1><2>Nyasi tangulizi</2> <3>afya ya ardhi</3></1>
+
+#b744f1fe
+<1><2>Kichujio cha eneo oevu</2> <3>maji safi</3></1>
+
+#f8ab54f2
+<1><2>Maarifa ya wenyeji</2> <3>maarifa ya pamoja</3></1>
+
+#e10719ae
+<1><2>Jenga uchakataji wa ndani</2> <3>utajiri wa wenyeji</3></1>
+
+#084de403
+<1>¶</1>Vitovu 20
+
+#4c176af4
+Windhoek <1>en</1>
+
+#8d9c98fc
+Gaborone <1>en</1>
+
+#dfecd23d
+Harare <1>en</1>
+
+#fed0c5e2
+<1>Tayari nimo:</1> ninajiunga kwa mbali, kutoka Ufaransa, na vitovu vyote 20. Katika vitovu vya Kiingereza na Kifaransa ninakagua lugha hizo; Addis Ababa, Luanda na Maputo ninafanya kazi kwa Kiingereza na Kifaransa. Hadi watu wa mashinani watakapojiunga, ninaendesha vikao mtandaoni.
+
+#df164e2d
+<1>Mpangilio:</1> Johannesburg na Accra mwaka 2027; Kinshasa na Nairobi mwaka 2028; Gaborone na Dakar mwaka 2029; Addis Ababa na Antananarivo mwaka 2030; Abuja na Lusaka mwaka 2031; Windhoek na Harare mwaka 2032; Kigali na Abidjan mwaka 2033; Conakry na Rabat mwaka 2034; Algiers na Cairo mwaka 2035; Maputo na Luanda mwaka 2036. Kitovu kinafunguliwa lugha yake ikishakaguliwa.
+
+#616194d5
+<1>¶</1>Wafadhili
+
+#b9975e5b
+<1>Nani anaweza kufadhili:</1> yeyote mwenye maslahi katika ardhi au anayeathiriwa na kinachotokea juu yake, ikiwemo kampuni za madini.
+
+#17d2939e
+<1>¶</1>Washirika wa ruzuku
+
+#5304acb7
+Vitovu 20
+
+#e3b98f1d
+Habari na blogu
