@@ -924,35 +924,35 @@ Exportar minério em bruto não tem raio: é a escolha que o jogo desaconselha.
 #43566f50
 Os 10 polos
 
-#315a5293
-Dakar <1>fr</1>
+#6923d82a
+<1>Dakar <2>fr</2></1>
 
-#84af72a6
-Acra <1>en</1>
+#a4b5486b
+<1>Acra <2>en</2></1>
 
-#62dd63a6
-Rabat <1>ar · fr</1>
+#deef8b99
+<1>Rabat <2>ar · fr</2></1>
 
-#79dc1f69
-Cairo <1>ar · en</1>
+#1316e049
+<1>Cairo <2>ar · en</2></1>
 
-#ed61cf40
-Adis Abeba <1>am</1>
+#c6cb969b
+<1>Adis Abeba <2>am</2></1>
 
-#758ba2db
-Luanda <1>pt</1>
+#f36dd8a1
+<1>Luanda <2>pt</2></1>
 
-#e62d4907
-Lusaka <1>en</1>
+#e191e42f
+<1>Lusaka <2>en</2></1>
 
-#4caba924
-Joanesburgo <1>en · zu</1>
+#35fccdb5
+<1>Joanesburgo <2>en · zu</2></1>
 
-#ee04b4f5
-Maputo <1>pt</1>
+#0b95b266
+<1>Maputo <2>pt</2></1>
 
-#6f554678
-Nairobi <1>sw · en</1>
+#e6153297
+<1>Nairobi <2>sw · en</2></1>
 
 #4353deea
 <1>O que volta:</1> correções de língua, exemplos de concursos locais e histórias partilhadas com consentimento.
@@ -1065,26 +1065,26 @@ Para ver as provas que um contrato pode pedir, abra o <1>concurso de Musanza</1>
 #71549f1f
 Um pequeno exemplo: o <1>concurso de Musanza</1>, um concurso fictício para uma mina de cobre encerrada inteira, existe em sete línguas, entre elas o suaíli, o isiZulu e o amárico, e pede que todos os dados de campo sejam entregues num formato aberto (cláusula 6.2). Abre no Tender Desk, na sua língua. As suas traduções foram feitas com IA e ainda precisam de ser verificadas por falantes fluentes: <2>pode ajudar?</2>
 
-#1e100a6e
-Abuja <1>en</1>
+#4d3ad495
+<1>Abuja <2>en</2></1>
 
-#004e38b6
-Conacri <1>fr</1>
+#fed40f53
+<1>Conacri <2>fr</2></1>
 
-#3dfd7061
-Abidjan <1>fr</1>
+#bfd52eb1
+<1>Abidjan <2>fr</2></1>
 
-#67ea8667
-Argel <1>ar · fr</1>
+#b70edff5
+<1>Argel <2>ar · fr</2></1>
 
-#8c7f3286
-Kinshasa <1>fr</1>
+#0f57ec11
+<1>Kinshasa <2>fr</2></1>
 
-#3bb1c9f4
-Kigali <1>en · fr</1>
+#4365c0e4
+<1>Kigali <2>en · fr</2></1>
 
-#b5c73373
-Antananarivo <1>fr</1>
+#375bc98b
+<1>Antananarivo <2>fr</2></1>
 
 #862c92da
 <1>¶</1>Porquê um rebento?
@@ -1305,14 +1305,14 @@ Para chegar às pessoas em toda a África nas suas próprias línguas, o jogo, o
 #084de403
 <1>¶</1>Os 20 polos
 
-#4c176af4
-Windhoek <1>en</1>
+#6c0bb540
+<1>Windhoek <2>en</2></1>
 
-#8d9c98fc
-Gaborone <1>en</1>
+#546f4864
+<1>Gaborone <2>en</2></1>
 
-#dfecd23d
-Harare <1>en</1>
+#5d655d04
+<1>Harare <2>en</2></1>
 
 #fed0c5e2
 <1>Já presente:</1> junto-me à distância, a partir de França, aos 20 polos. Nos polos de língua inglesa e francesa reviso essas línguas; em Adis Abeba, Luanda e Maputo trabalho em inglês e francês. Até se juntarem pessoas no terreno, conduzo sessões online.
@@ -1340,3 +1340,47 @@ O seu navegador não consegue reproduzir este vídeo. <1>Descarregue-o</1>.
 
 #d88301d9
 Ligação permanente
+#a54e2f58
+Mapa de África com os 20 polos previstos e o ano de abertura de cada um.
+#db36b876
+Os 20 polos previstos e o ano de abertura de cada um. Para se voluntariar, escolha um polo e escreva o nome dele na caixa de mensagem do formulário. Mapa da autora; fronteiras: Natural Earth.
+#251478a5
+Dakar
+#e04c070c
+Acra
+#62635eb0
+Abuja
+#b24f5797
+Rabat
+#2022c1fd
+Cairo
+#f49e5d90
+Adis Abeba
+#d0253c96
+Luanda
+#a700049e
+Lusaka
+#fdead345
+Joanesburgo
+#77960f96
+Maputo
+#8c0c8385
+Nairobi
+#76cc28ac
+Windhoek
+#f4d96d51
+Gaborone
+#f0d262c4
+Harare
+#7532d867
+Kinshasa
+#bcd44d48
+Kigali
+#720f11a2
+Conacri
+#97f0dbc8
+Abidjan
+#a2f37f38
+Argel
+#7eb134df
+Antananarivo

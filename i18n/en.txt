@@ -976,46 +976,48 @@ To reach people across Africa in their own languages, the game, Tender Desk and 
 Export raw ore has no spoke: it is the choice the game argues against.
 #084de403
 <1>¶</1>The 20 hubs
-#315a5293
-Dakar <1>fr</1>
-#004e38b6
-Conakry <1>fr</1>
-#3dfd7061
-Abidjan <1>fr</1>
-#84af72a6
-Accra <1>en</1>
-#1e100a6e
-Abuja <1>en</1>
-#62dd63a6
-Rabat <1>ar · fr</1>
-#67ea8667
-Algiers <1>ar · fr</1>
-#79dc1f69
-Cairo <1>ar · en</1>
-#ed61cf40
-Addis Ababa <1>am</1>
-#8c7f3286
-Kinshasa <1>fr</1>
-#3bb1c9f4
-Kigali <1>en · fr</1>
-#758ba2db
-Luanda <1>pt</1>
-#e62d4907
-Lusaka <1>en</1>
-#4caba924
-Johannesburg <1>en · zu</1>
-#ee04b4f5
-Maputo <1>pt</1>
-#b5c73373
-Antananarivo <1>fr</1>
-#6f554678
-Nairobi <1>sw · en</1>
-#4c176af4
-Windhoek <1>en</1>
-#8d9c98fc
-Gaborone <1>en</1>
-#dfecd23d
-Harare <1>en</1>
+#db36b876
+The 20 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
+#6923d82a
+<1>Dakar <2>fr</2></1>
+#fed40f53
+<1>Conakry <2>fr</2></1>
+#bfd52eb1
+<1>Abidjan <2>fr</2></1>
+#a4b5486b
+<1>Accra <2>en</2></1>
+#4d3ad495
+<1>Abuja <2>en</2></1>
+#deef8b99
+<1>Rabat <2>ar · fr</2></1>
+#b70edff5
+<1>Algiers <2>ar · fr</2></1>
+#1316e049
+<1>Cairo <2>ar · en</2></1>
+#c6cb969b
+<1>Addis Ababa <2>am</2></1>
+#0f57ec11
+<1>Kinshasa <2>fr</2></1>
+#4365c0e4
+<1>Kigali <2>en · fr</2></1>
+#f36dd8a1
+<1>Luanda <2>pt</2></1>
+#e191e42f
+<1>Lusaka <2>en</2></1>
+#35fccdb5
+<1>Johannesburg <2>en · zu</2></1>
+#0b95b266
+<1>Maputo <2>pt</2></1>
+#375bc98b
+<1>Antananarivo <2>fr</2></1>
+#e6153297
+<1>Nairobi <2>sw · en</2></1>
+#6c0bb540
+<1>Windhoek <2>en</2></1>
+#546f4864
+<1>Gaborone <2>en</2></1>
+#5d655d04
+<1>Harare <2>en</2></1>
 #fed0c5e2
 <1>Already in:</1> I join all 20 hubs remotely, from France. In the English and French hubs I check those languages; in Addis Ababa, Luanda and Maputo I work in English and French. Until local people join, I run sessions online.
 #4353deea
@@ -1060,3 +1062,45 @@ a language checker and a co-facilitator
 Sponsor the free talks and the community sessions of Restoring land after mining, or name Linda Angulo Lopez as trainer or consultant in your grant.
 #473543a6
 The 5 spokes of every hub
+#a54e2f58
+Map of Africa with the 20 planned hubs and the year each one opens.
+#251478a5
+Dakar
+#e04c070c
+Accra
+#62635eb0
+Abuja
+#b24f5797
+Rabat
+#2022c1fd
+Cairo
+#f49e5d90
+Addis Ababa
+#d0253c96
+Luanda
+#a700049e
+Lusaka
+#fdead345
+Johannesburg
+#77960f96
+Maputo
+#8c0c8385
+Nairobi
+#76cc28ac
+Windhoek
+#f4d96d51
+Gaborone
+#f0d262c4
+Harare
+#7532d867
+Kinshasa
+#bcd44d48
+Kigali
+#720f11a2
+Conakry
+#97f0dbc8
+Abidjan
+#a2f37f38
+Algiers
+#7eb134df
+Antananarivo
