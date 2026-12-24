@@ -34,13 +34,49 @@
     </nav>
   </header>
 
-  <main>
+  <main class="news">
     <section class="hero">
       <h1>News and blog</h1>
       <p class="lead">Recorded talks and short posts. Tell me how useful this site was to you, from one to five stars, and leave a comment.</p>
     </section>
 
-    <section id="towards-a-pan-african-initiative">
+    <aside class="posts-panel" aria-label="Posts, newest first">
+      <div class="posts-search" hidden>
+        <label for="post-search">Search the posts</label>
+        <input type="search" id="post-search" autocomplete="off">
+        <p id="post-count" class="small" role="status" data-none="No post found" data-one="1 post found" data-many="{n} posts found"></p>
+      </div>
+      <h2>Posts, newest first</h2>
+      <ol class="posts-list">
+          <li><a href="#ai-decolonising-technology">Can AI help decolonise technology?</a><time datetime="2026-12-24">24 December 2026</time></li>
+          <li><a href="#towards-a-pan-african-initiative">Ground Truth and Tender Desk: towards a Pan-African initiative</a><time datetime="2026-12-23">23 December 2026</time></li>
+          <li><a href="#partners-call-report">The partners call was held on 23 December 2026</a><time datetime="2026-12-23">23 December 2026</time></li>
+          <li><a href="#citable">The site and its tools can now be cited</a><time datetime="2026-12-23">23 December 2026</time></li>
+      </ol>
+    </aside>
+
+    <div class="posts">
+    <section id="ai-decolonising-technology" class="post">
+      <h2 id="can-ai-help-decolonise-technology"><a class="headerlink" href="#can-ai-help-decolonise-technology" title="Permanent link">¶</a>Can AI help decolonise technology?</h2>
+      <p class="small">24 December 2026 · post, 3 minutes</p>
+      <p>This site speaks seven languages. English and French are mine. AI translated the other five, among them Swahili, isiZulu and Amharic, and they still need a check by fluent speakers. So AI opened a door, and nobody has yet checked the sign on it.</p>
+      <p>That is the whole question in one example. AI can carry knowledge further than ever before. It can also speak for people who were never asked.</p>
+      <h3>Who does AI listen to?</h3>
+      <p>In a study presented at a NeurIPS workshop in 2025, researchers ran mapping workshops with 24 community members, then put questions based on their stories to a leading AI model. Without that local context, <a href="https://arxiv.org/abs/2601.04201">it answered fewer than 21% correctly</a>. The knowledge existed. It was held by people, in stories, and the machine had never heard them.</p>
+      <p>Mining has the same problem. From 1997 to 2002 I worked for South Africa's Department of Minerals and Energy, and I saw plans that worked on paper and failed on the land, because nobody nearby owned them. An AI trained on those plans would repeat them, faster.</p>
+      <h3>What would it take?</h3>
+      <p>(i) <strong>Ask before you record.</strong> People choose what is kept, what is shared and what stays unsaid. A sacred place or a medicinal plant may not belong in a database. The IUCN asks for <a href="https://iucn.org/sites/default/files/2026-07/Final%20Tech%20note%20AI%20restoration%20IUCN%20WCPA_20260629.pdf">explicit consent before any recording</a>.</p>
+      <p>(ii) <strong>Let the community hold the knowledge.</strong> In Aotearoa New Zealand, <a href="https://blogs.nvidia.com/blog/te-hiku-media-maori-speech-ai/">Te Hiku Media</a> built speech recognition for te reo Māori with recordings from its own community. Its licence keeps the benefit with Māori people.</p>
+      <p>(iii) <strong>Turn the roles around.</strong> We ask AI for answers. What if it asked the questions? "Where did the water stand before the mine?" "Which grass comes back first after fire?" The elder answers, the group corrects, and AI writes it down.</p>
+      <p>(iv) <strong>Make the words count.</strong> "The cattle must reach the river in winter" can become a clause in a mine closure tender, with the speaker's own words beside it. Then a company has to answer it.</p>
+      <p>This last idea is the one I would like to test first, with paper cards and no recording, in a <a href="../ground-truth-session/">Ground Truth session</a>. It succeeds if people recognise their own words in the clause.</p>
+      <p>AI will not decolonise technology. People can, when they decide what is recorded, who holds it and who benefits. Which question about your land has no one ever asked you?</p>
+      <p>Go further: <a href="../decolonising-technology/">Decolonising technology</a>, a talk or workshop for your team, or <a href="../support/#validators">help check a language</a>.</p>
+      <p class="small">Written with the help of AI. The example clause is invented.</p>
+      <p class="cta"><a class="button" href="https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Comment%20about%20the%20website">Answer or comment</a></p>
+    </section>
+
+    <section id="towards-a-pan-african-initiative" class="post">
       <h2 id="ground-truth-and-tender-desk-towards-a-pan-african-initiative"><a class="headerlink" href="#ground-truth-and-tender-desk-towards-a-pan-african-initiative" title="Permanent link">¶</a>Ground Truth and Tender Desk: towards a Pan-African initiative</h2>
       <p class="small">23 December 2026 · talk, 15 minutes, in English with captions</p>
       <video id="video" class="promo" controls preload="metadata" poster="../media/partners-23dec-poster.jpg">
@@ -56,7 +92,7 @@
       <p class="cta"><a class="button" href="https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Comment%20about%20the%20website">Rate this site (★ 1 to 5) and comment</a></p>
     </section>
 
-    <section id="partners-call-report">
+    <section id="partners-call-report" class="post">
       <h2 id="the-partners-call-was-held-on-23-december-2026"><a class="headerlink" href="#the-partners-call-was-held-on-23-december-2026" title="Permanent link">¶</a>The partners call was held on 23 December 2026</h2>
       <p class="small">23 December 2026 · meeting report</p>
       <p>The call to find partners took place on 23 December 2026, around the talk above. Five people took part in the end. We had to switch between Google Meet, WhatsApp and the video link to keep everyone connected.</p>
@@ -74,7 +110,7 @@
       <p class="cta"><a class="button" href="https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate">Volunteer for a hub or a spoke</a></p>
     </section>
 
-    <section id="citable">
+    <section id="citable" class="post">
       <h2 id="the-site-and-its-tools-can-now-be-cited"><a class="headerlink" href="#the-site-and-its-tools-can-now-be-cited" title="Permanent link">¶</a>The site and its tools can now be cited</h2>
       <p class="small">23 December 2026 · release</p>
       <p>Version 1.0.0 of this site, with Ground Truth, Tender Desk and the seven languages, is archived on Zenodo with a DOI: <a href="https://doi.org/10.5281/zenodo.25578078">10.5281/zenodo.25578078</a>. The code is also on <a href="https://github.com/lindangulopez/what-nature-teaches">GitHub</a>.</p>
@@ -85,6 +121,7 @@
       <h2 id="how-feedback-works"><a class="headerlink" href="#how-feedback-works" title="Permanent link">¶</a>How feedback works</h2>
       <p>Please fill out the form: how useful this site was to you (one to five stars), your comment, your email, and whether you want your comment made public. Comments are moderated before they go on this page. Your email is never published. See the <a href="../privacy.html">privacy note</a>.</p>
     </section>
+    </div>
   </main>
 
   <footer>
@@ -92,6 +129,7 @@
     <p class="foot-links"><a href="../privacy.html">Privacy note</a> · <a href="../terms.html">Terms of use</a> · Contact me on <a href="https://www.linkedin.com/in/lindangulopez">LinkedIn</a> or through <a href="https://arcg.is/ej8ba1">the contact form</a>.</p>
   </footer>
   <a class="to-top" href="#top" aria-label="Back to the top">↑ Top</a>
+<script src="../news/news.js"></script>
 <script data-goatcounter="https://whatnatureteaches.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

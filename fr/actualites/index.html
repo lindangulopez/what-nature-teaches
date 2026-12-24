@@ -34,13 +34,49 @@
     </nav>
   </header>
 
-  <main>
+  <main class="news">
     <section class="hero">
       <h1>Actualités et blog</h1>
       <p class="lead">Conférences enregistrées et billets courts. Dites-moi à quel point ce site vous a été utile, de une à cinq étoiles, et laissez un commentaire.</p>
     </section>
 
-    <section id="vers-une-initiative-panafricaine">
+    <aside class="posts-panel" aria-label="Billets, du plus récent au plus ancien">
+      <div class="posts-search" hidden>
+        <label for="post-search">Chercher dans les billets</label>
+        <input type="search" id="post-search" autocomplete="off">
+        <p id="post-count" class="small" role="status" data-none="Aucun billet trouvé" data-one="1 billet trouvé" data-many="{n} billets trouvés"></p>
+      </div>
+      <h2>Billets, du plus récent au plus ancien</h2>
+      <ol class="posts-list">
+          <li><a href="#ia-decoloniser-la-technologie">L'IA peut-elle aider à décoloniser la technologie ?</a><time datetime="2026-12-24">24 décembre 2026</time></li>
+          <li><a href="#vers-une-initiative-panafricaine">Ground Truth et Tender Desk : vers une initiative panafricaine</a><time datetime="2026-12-23">23 décembre 2026</time></li>
+          <li><a href="#compte-rendu-appel-partenaires">L'appel aux partenaires a eu lieu le 23 décembre 2026</a><time datetime="2026-12-23">23 décembre 2026</time></li>
+          <li><a href="#citable">Le site et ses outils peuvent désormais être cités</a><time datetime="2026-12-23">23 décembre 2026</time></li>
+      </ol>
+    </aside>
+
+    <div class="posts">
+    <section id="ia-decoloniser-la-technologie" class="post">
+      <h2 id="l-ia-peut-elle-aider-a-decoloniser-la-technologie"><a class="headerlink" href="#l-ia-peut-elle-aider-a-decoloniser-la-technologie" title="Lien permanent">¶</a>L'IA peut-elle aider à décoloniser la technologie ?</h2>
+      <p class="small">24 décembre 2026 · billet, 3 minutes</p>
+      <p>Ce site parle sept langues. L'anglais et le français sont les miens. L'IA a traduit les cinq autres, dont le swahili, l'isiZulu et l'amharique, et elles attendent encore la relecture de personnes qui les parlent couramment. L'IA a donc ouvert une porte, et personne n'a encore vérifié ce qui est écrit dessus.</p>
+      <p>Toute la question tient dans cet exemple. L'IA peut porter les savoirs plus loin que jamais. Elle peut aussi parler à la place de personnes à qui l'on n'a rien demandé.</p>
+      <h3>Qui l'IA écoute-t-elle ?</h3>
+      <p>Dans une étude présentée à un atelier de NeurIPS en 2025, des chercheurs ont organisé des ateliers de cartographie avec 24 membres d'une communauté, puis ont posé à un grand modèle d'IA des questions tirées de leurs récits. Sans ce contexte local, <a href="https://arxiv.org/abs/2601.04201" hreflang="en">il a répondu juste à moins de 21 % des questions</a>. Le savoir existait. Des personnes le portaient, dans leurs récits, et la machine ne les avait jamais entendues.</p>
+      <p>Les mines ont le même problème. De 1997 à 2002, j'ai travaillé au ministère sud-africain des Mines et de l'Énergie, et j'ai vu des plans qui marchaient sur le papier et échouaient sur le terrain, parce que personne sur place ne se les était appropriés. Une IA entraînée sur ces plans les répéterait, plus vite.</p>
+      <h3>Que faudrait-il ?</h3>
+      <p>(i) <strong>Demander avant d'enregistrer.</strong> Les personnes choisissent ce qui est gardé, ce qui est partagé et ce qui reste tu. Un lieu sacré ou une plante médicinale n'a peut-être pas sa place dans une base de données. L'UICN demande <a href="https://iucn.org/sites/default/files/2026-07/Final%20Tech%20note%20AI%20restoration%20IUCN%20WCPA_20260629.pdf" hreflang="en">un consentement explicite avant tout enregistrement</a>.</p>
+      <p>(ii) <strong>Laisser le savoir à la communauté.</strong> En Aotearoa Nouvelle-Zélande, <a href="https://blogs.nvidia.com/blog/te-hiku-media-maori-speech-ai/" hreflang="en">Te Hiku Media</a> a créé une reconnaissance vocale du te reo māori avec des enregistrements de sa propre communauté. Sa licence réserve les bénéfices au peuple māori.</p>
+      <p>(iii) <strong>Inverser les rôles.</strong> Nous demandons des réponses à l'IA. Et si c'était elle qui posait les questions ? « Où l'eau restait-elle avant la mine ? » « Quelle herbe revient la première après le feu ? » L'ancien répond, le groupe corrige, et l'IA note.</p>
+      <p>(iv) <strong>Donner du poids aux mots.</strong> « Le bétail doit pouvoir atteindre la rivière en hiver » peut devenir une clause dans un appel d'offres de fermeture de mine, avec les mots de la personne à côté. L'entreprise doit alors y répondre.</p>
+      <p>C'est cette dernière idée que j'aimerais tester en premier, avec des cartes en papier et sans enregistrement, dans une <a href="../seance-ground-truth/">séance Ground Truth</a>. Le test est réussi si les personnes reconnaissent leurs propres mots dans la clause.</p>
+      <p>L'IA ne décolonisera pas la technologie. Les personnes le peuvent, quand elles décident de ce qui est enregistré, de qui le garde et de qui en bénéficie. Quelle question sur votre terre ne vous a-t-on jamais posée ?</p>
+      <p>Pour aller plus loin : <a href="../decoloniser-la-technologie/">Décoloniser la technologie</a>, une conférence ou un atelier pour votre équipe, ou <a href="../soutenir/#validators">aidez à relire une langue</a>.</p>
+      <p class="small">Écrit avec l'aide de l'IA. La clause donnée en exemple est inventée.</p>
+      <p class="cta"><a class="button" href="https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Comment%20about%20the%20website">Répondre ou commenter</a></p>
+    </section>
+
+    <section id="vers-une-initiative-panafricaine" class="post">
       <h2 id="ground-truth-et-tender-desk-vers-une-initiative-panafricaine"><a class="headerlink" href="#ground-truth-et-tender-desk-vers-une-initiative-panafricaine" title="Lien permanent">¶</a>Ground Truth et Tender Desk : vers une initiative panafricaine</h2>
       <p class="small">23 décembre 2026 · conférence, 15 minutes, en anglais, sous-titres en anglais</p>
       <video id="video" class="promo" controls preload="metadata" poster="../../media/partners-23dec-poster.jpg">
@@ -56,7 +92,7 @@
       <p class="cta"><a class="button" href="https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Comment%20about%20the%20website">Noter ce site (★ 1 à 5) et commenter</a></p>
     </section>
 
-    <section id="compte-rendu-appel-partenaires">
+    <section id="compte-rendu-appel-partenaires" class="post">
       <h2 id="l-appel-aux-partenaires-a-eu-lieu-le-23-decembre-2026"><a class="headerlink" href="#l-appel-aux-partenaires-a-eu-lieu-le-23-decembre-2026" title="Lien permanent">¶</a>L'appel aux partenaires a eu lieu le 23 décembre 2026</h2>
       <p class="small">23 décembre 2026 · compte rendu</p>
       <p>L'appel pour trouver des partenaires a eu lieu le 23 décembre 2026, autour de la conférence ci-dessus. Cinq personnes y ont finalement participé. Nous avons dû passer de Google Meet à WhatsApp et au lien vidéo pour garder tout le monde connecté.</p>
@@ -75,7 +111,7 @@
       <p class="cta"><a class="button" href="https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate">Se porter volontaire</a></p>
     </section>
 
-    <section id="citable">
+    <section id="citable" class="post">
       <h2 id="le-site-et-ses-outils-peuvent-desormais-etre-cites"><a class="headerlink" href="#le-site-et-ses-outils-peuvent-desormais-etre-cites" title="Lien permanent">¶</a>Le site et ses outils peuvent désormais être cités</h2>
       <p class="small">23 décembre 2026 · version publiée</p>
       <p>La version 1.0.0 de ce site, avec Ground Truth, Tender Desk et les sept langues, est archivée sur Zenodo avec un DOI : <a href="https://doi.org/10.5281/zenodo.25578078">10.5281/zenodo.25578078</a>. Le code est aussi sur <a href="https://github.com/lindangulopez/what-nature-teaches">GitHub</a>.</p>
@@ -86,6 +122,7 @@
       <h2 id="comment-fonctionnent-les-avis"><a class="headerlink" href="#comment-fonctionnent-les-avis" title="Lien permanent">¶</a>Comment fonctionnent les avis</h2>
       <p>Merci de remplir le formulaire : à quel point ce site vous a été utile (de une à cinq étoiles), votre commentaire, votre e-mail, et si vous souhaitez que votre commentaire soit rendu public. Les commentaires sont modérés avant d'être mis en ligne sur cette page. Votre e-mail n'est jamais publié. Voir la <a href="../confidentialite.html">note de confidentialité</a>.</p>
     </section>
+    </div>
   </main>
 
   <footer>
@@ -93,6 +130,7 @@
     <p class="foot-links"><a href="../confidentialite.html">Note de confidentialité</a> · <a href="../conditions.html">Conditions d'utilisation</a> · Me contacter sur <a href="https://www.linkedin.com/in/lindangulopez">LinkedIn</a> ou via <a href="https://arcg.is/ej8ba1">le formulaire de contact</a>.</p>
   </footer>
   <a class="to-top" href="#top" aria-label="Retour en haut">↑ Haut</a>
+<script src="../../news/news.js"></script>
 <script data-goatcounter="https://whatnatureteaches.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
