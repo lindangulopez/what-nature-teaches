@@ -25,6 +25,8 @@ Start with a one-hour scoping call, €50.
 <1>¶</1>Work with me
 #c253a7d8
 From 1997 to 2002 I oversaw the environmental side of copper and platinum mines in South Africa, including post-mining land restoration. I help mining companies, consultancies, public bodies and communities rehabilitate mined land with nature and with the people who live on it.
+#db36b876
+The 20 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
 #06bb8fb9
 <1>Tender Desk</1>, the free bid app, reads tenders in seven languages:
 #910b4e9c
@@ -137,6 +139,48 @@ summary_large_image
 Mine rehabilitation with nature and with the people who live on the land: Environmental Management Plans, talks, trainings and one-to-one support by Linda Angulo Lopez, functional ecologist.
 #62bce942
 Main
+#a54e2f58
+Map of Africa with the 20 planned hubs and the year each one opens.
+#251478a5
+Dakar
+#e04c070c
+Accra
+#62635eb0
+Abuja
+#b24f5797
+Rabat
+#2022c1fd
+Cairo
+#f49e5d90
+Addis Ababa
+#d0253c96
+Luanda
+#a700049e
+Lusaka
+#fdead345
+Johannesburg
+#77960f96
+Maputo
+#8c0c8385
+Nairobi
+#76cc28ac
+Windhoek
+#f4d96d51
+Gaborone
+#f0d262c4
+Harare
+#7532d867
+Kinshasa
+#bcd44d48
+Kigali
+#720f11a2
+Conakry
+#97f0dbc8
+Abidjan
+#a2f37f38
+Algiers
+#7eb134df
+Antananarivo
 #853d5889
 Tender Desk languages
 #d3fc3a18
@@ -908,8 +952,6 @@ Some of this work is free, so that people who live on mined land can take part: 
 <1>Offer support or a grant partnership</1> <2>What it pays for</2> <3>Check a language</3> <4>Join the network</4>
 #f12b1cb4
 Use the form and write "sponsor", "grant" or "validator" in the message. I will reply with a short proposal.
-#db36b876
-The 20 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
 #9eba3a66
 <1>¶</1>What your support pays for
 #cada1479
@@ -1060,47 +1102,5 @@ the site, the game, Tender Desk
 a language checker and a co-facilitator
 #b539cb57
 Sponsor the free talks and the community sessions of Restoring land after mining, or name Linda Angulo Lopez as trainer or consultant in your grant.
-#a54e2f58
-Map of Africa with the 20 planned hubs and the year each one opens.
-#251478a5
-Dakar
-#e04c070c
-Accra
-#62635eb0
-Abuja
-#b24f5797
-Rabat
-#2022c1fd
-Cairo
-#f49e5d90
-Addis Ababa
-#d0253c96
-Luanda
-#a700049e
-Lusaka
-#fdead345
-Johannesburg
-#77960f96
-Maputo
-#8c0c8385
-Nairobi
-#76cc28ac
-Windhoek
-#f4d96d51
-Gaborone
-#f0d262c4
-Harare
-#7532d867
-Kinshasa
-#bcd44d48
-Kigali
-#720f11a2
-Conakry
-#97f0dbc8
-Abidjan
-#a2f37f38
-Algiers
-#7eb134df
-Antananarivo
 #473543a6
 The 5 spokes of every hub

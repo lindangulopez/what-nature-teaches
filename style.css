@@ -191,6 +191,7 @@ figure.wide { margin-left: -1.25rem; margin-right: -1.25rem; }
 @media (min-width: 52rem) { figure.wide { margin-left: -4rem; margin-right: -4rem; } }
 figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
 #book figure { max-width: 26rem; }
+#book figure#hub-map { max-width: none; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .pair figure { margin: 0 0 1.5rem; }
 @media (max-width: 34rem) { .pair { grid-template-columns: 1fr; } }
