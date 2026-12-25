@@ -9,6 +9,12 @@ body:
       value: |
         **Everyone can see this request as soon as you send it.** Do not write a phone number, home address, email address, date of birth or identity number. If you prefer a private way, use [the form](https://arcg.is/ej8ba1).
   - type: input
+    id: place
+    attributes:
+      label: The place you would like
+      description: Filled in when you click a blank profile on the site. If it is empty, use the lists below.
+      placeholder: "Volunteer: water (Wetland filter), Accra, Ghana"
+  - type: input
     id: person
     attributes:
       label: Name to publish
@@ -18,7 +24,7 @@ body:
     id: hub
     attributes:
       label: "Your hubs, one or several"
-      description: "Choose one or several from the list."
+      description: "Choose one or several, unless the line at the top already names your hub."
       multiple: true
       options:
         - "Johannesburg (South Africa)"
@@ -42,8 +48,6 @@ body:
         - "Cairo (Egypt)"
         - "Maputo (Mozambique)"
         - "Luanda (Angola)"
-    validations:
-      required: true
   - type: dropdown
     id: role
     attributes:

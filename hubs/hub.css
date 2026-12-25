@@ -72,3 +72,5 @@ button.button.ghost { border: 2px solid var(--accent); }
 .lead-card { display: flex; align-items: center; gap: 1.2rem; }
 .lead-card .avatar { flex: 0 0 96px; }
 .lead-card p { margin: 0; }
+.slot.free { cursor: pointer; }
+.slot.free:hover .avatar svg { outline-style: solid; outline-width: 3px; }

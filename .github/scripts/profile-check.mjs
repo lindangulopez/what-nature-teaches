@@ -17,7 +17,7 @@ export function check(body,user,others=0,now=Date.now()){
   add(others===0,'This is the only open request from this account.','This account has other open requests.');
   add((get('Your agreement').match(/^- \[x\]/gim)||[]).length===3,'The three boxes are ticked: adult, consent, right to change or remove.','The three agreement boxes are not all ticked.');
   add(name.length>1&&name.length<=60&&!/https?:|www\.|[<>\n]/i.test(name),'The name looks like a name.','The name is empty, too long, or contains a link or code.');
-  add(hubs.some(h=>plain(get('Your hubs')).includes(plain(h.name.en.split(',')[0])))||/\ball\b/i.test(get('Your hubs')),'At least one hub is on the list of 21.','No hub on the list of 21 was recognised.');
+  add(hubs.some(h=>plain(get('The place')+' '+get('Your hubs')).includes(plain(h.name.en.split(',')[0])))||/\ball\b/i.test(get('Your hubs')),'At least one hub is on the list of 21.','No hub on the list of 21 was recognised.');
   if(link)add(/^https:\/\/[^\s]+$/.test(link),'There is one public link, in https. Open it with care.','The public link is not a single https address.');
   if(code)add(WNTAvatar.parse(code),'The avatar code is valid.','The avatar code is not valid.');
   if(certs){

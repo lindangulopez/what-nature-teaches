@@ -185,12 +185,12 @@ ${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../cer
 const SHAPE='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="blank" viewBox="0 0 200 200"><rect width="200" height="200" fill="#e4dfd0"/><circle cx="100" cy="84" r="36" fill="#b9b29d"/><path d="M28 200C28 156 62 138 100 138S172 156 172 200Z" fill="#b9b29d"/></symbol></svg>',BLANK='<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#blank"/></svg>';
 const DUTY={'Listen first':'Meet people, run village and neighbourhood meetings, build trust.','Pioneer grasses':'Native seed, nurseries, planting and soil.','Wetland filter':'Streams, wetlands and water testing.','Local knowledge':'Elders, teachers, languages and heritage.','Local processing':'Local firms, cooperatives and tenders.'};
 const places=(r,h,s)=>{const a=held[[r,h.slug,s].filter(Boolean).join(', ')]||[];return [...a,...Array(MAX[r]-a.length).fill(null)]};
-// the title says it all, in case GitHub does not fill in the lists
-const ask=(field,title,s,h,part)=>`${REPO}/issues/new?`+new URLSearchParams({template:'graduate.yml',title:`${title}: ${s?`${topic(s)}, `:''}${h.name.en}`,hub:option(h),role:part,[field]:s?topic(s):option(h)});
+// the title and the text line "place" say it all: GitHub may not fill in the lists from a link
+const ask=(field,title,s,h,part)=>`${REPO}/issues/new?`+new URLSearchParams({template:'graduate.yml',title:`${title}: ${s?`${topic(s)}, `:''}${h.name.en}`,place:`${title}: ${s?`${topic(s)}, `:''}${h.name.en}`,hub:option(h),role:part,[field]:s?topic(s):option(h)});
 const slot=(p,name)=>p?`<li class="slot"><span class="avatar">${p.avatar?WNTAvatar.draw(p.avatar):BLANK}</span><a href="../${p.slug}/">${e(p.name)}</a></li>`:`<li class="slot free"><span class="avatar">${BLANK}</span>${name}</li>`;
-const row=(r,h,s,name)=>`<ul class="slots ${r}">${places(r,h,s).map(p=>slot(p,name)).join('')}</ul>`;
+const row=(r,h,s,name)=>`<ul class="slots ${r}" data-role="${r}">${places(r,h,s).map(p=>slot(p,name)).join('')}</ul>`;
 const free=(r,h,s)=>places(r,h,s).filter(p=>!p).length;
-const btn=(r,h,s,field,title,label)=>free(r,h,s)?`<a class="button" href="${e(ask(field,title,s,h,{'co-leader':'Co-leader of a hub','spoke-leader':'Spoke leader',contributor:'Volunteer in a spoke'}[r]))}">${label}</a>`:'<span class="small">All places are taken.</span>';
+const btn=(r,h,s,field,title,label)=>free(r,h,s)?`<a class="button" data-role="${r}" href="${e(ask(field,title,s,h,{'co-leader':'Co-leader of a hub','spoke-leader':'Spoke leader',contributor:'Volunteer in a spoke'}[r]))}">${label}</a>`:'<span class="small">All places are taken.</span>';
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
 writeFileSync(join(OUT,'open','index.html'),page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
@@ -204,7 +204,7 @@ main:`${SHAPE}<section class="hero">
     <section id="how">
       <h2>How it works</h2>
       <ol>
-        <li>Find your hub and press the button of the place you would like.</li>
+        <li>Find your hub and click a blank profile, or the button below it. The request form opens with your choice filled in.</li>
         <li>Fill in the request on GitHub. Everyone can see it, so leave out your phone number, address and email. No GitHub account? <a href="https://arcg.is/ej8ba1">Use the private form</a>: write "role", then the role, the topic, the hub and your languages.</li>
         <li>I read your request, we talk, and I designate the roles. Your name then takes the place of a blank profile, if you agree.</li>
       </ol>
@@ -237,6 +237,11 @@ ${SPOKES.map(s=>`        <div class="place">
 // opens the hub named in the address, for example #accra
 const show=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
 addEventListener('hashchange',show);show();
+// a click on a blank profile opens the same request form as the button of its role; the buttons serve the keyboard
+document.getElementById('hubs').addEventListener('click',ev=>{
+  const s=ev.target.closest('.slot.free');if(!s)return;
+  const b=[...s.closest('.place').querySelectorAll('a.button')].find(a=>a.dataset.role===s.parentNode.dataset.role);if(b)b.click();
+});
 </script>
 `}));
 mkdirSync(join(OUT,'avatar'),{recursive:true});

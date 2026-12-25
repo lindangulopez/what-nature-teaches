@@ -12,7 +12,7 @@
     const issue = document.getElementById('issue'), url = new URL(issue.href);
     url.searchParams.set('number', number);
     const hub = JSON.parse(issue.dataset.hubs)[number.split('-')[2]];
-    if (hub) url.searchParams.set('hub', hub);
+    if (hub) { url.searchParams.set('hub', hub); url.searchParams.set('place', 'Member: ' + hub); }
     if (ask.get('grade')) url.searchParams.set('grade', ask.get('grade'));
     issue.href = url;
     if (location.hash === '#publish') box.hidden = !card;
