@@ -1,0 +1,161 @@
+// Builds hubs/index.html and one page per hub: node hubs/src/build.mjs
+// Lessons: lessons/<lang>.mjs. Questions: quiz.mjs. Hints and certificate words: extra.mjs. Hubs and laws: hubs.mjs.
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {dirname,join} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {hubs} from './hubs.mjs';
+import {quiz,KEY} from './quiz.mjs';
+import {extra,PASS} from './extra.mjs';
+import {more,MORE_KEY} from './more.mjs';
+// Five questions per part: two from quiz.mjs, then three from more.mjs. Each: [question, options, explanation, first hint, second hint, key].
+const questions=l=>L[l].parts.flatMap((_,p)=>[
+  ...[2*p,2*p+1].map(i=>[...quiz[l].q[i],extra[l].h[i],more[l].h2[i],KEY[i]]),
+  ...[3*p,3*p+1,3*p+2].map(i=>[...more[l].q[i],MORE_KEY[i]])]);
+const OUT=dirname(dirname(fileURLToPath(import.meta.url)));
+const SITE='https://lindangulopez.github.io/what-nature-teaches/';
+const L={};for(const l of ['en','fr','pt','sw','zu','ar','am'])L[l]=(await import(`./lessons/${l}.mjs`)).default;
+const FORM='https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate';
+const JOIN={en:'Join this hub',fr:'Rejoindre ce pôle',pt:'Juntar-se a este polo',sw:'Jiunge na kitovu hiki',zu:'Joyina lesi sizinda',ar:'انضم إلى هذا المحور',am:'ይህን ማዕከል ይቀላቀሉ'};
+const e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const li=(a,tag='ul')=>`<${tag}>\n${a.map(x=>`          <li>${e(x)}</li>`).join('\n')}\n        </${tag}>`;
+const T=['land','water',null,'trust','knowledge','wealth'];
+const suf=l=>l==='en'?'':'.'+l;
+const game=l=>l==='en'?'../../game/':l==='fr'?'../../fr/jeu/':`../../${l}/game/`;
+const voc=l=>l==='en'?'../../vocational-training/':l==='fr'?'../../fr/formation-professionnelle/':`../../${l}/vocational-training/`;
+
+function tools(i,l,u){
+  const a=[];
+  if(T[i]){a.push(`<a href="../../tender-desk/?example=${T[i]}&amp;tender=${l}&amp;lang=${l}">${e(u.desk)}</a>`,`<a href="../../tender-desk/examples/${T[i]}${suf(l)}.pdf">${e(u.pdf)}</a>`)}
+  if(i===2||i===5)a.push(`<a href="../../tender-desk/example-tender${suf(l)}.pdf">${e(u.tender)}</a>`);
+  if(i===4)a.push(`<a href="https://browser.dataspace.copernicus.eu/">${e(u.sat)}</a>`);
+  return `<p class="hub-tools"><strong>${e(u.tools)}:</strong> ${a.join(' · ')}</p>`;
+}
+function test(h,l){
+  const q=quiz[l],x=extra[l],m=more[l];
+  return `<section class="hub-test" id="${l}-test" data-lang="${l}">
+        <h2>${e(q.title)}</h2>
+        <p>${e(m.intro)} ${e(m.how)}</p>
+        <form class="quiz">
+${questions(l).map(([t,o,why,h1,h2,key],i)=>`${i%5?'':`        <h3>${e(L[l].ui.part)} ${i/5+1}. ${e(L[l].parts[i/5].t)}</h3>\n`}        <fieldset data-key="${key}">
+          <legend>${i+1}. ${e(t)}</legend>
+          <p class="hint"><strong>${e(x.hint)}:</strong> ${e(h1)}</p>
+${o.map((s,j)=>`          <label><input type="radio" name="${l}-q${i}" value="${j}"> <span>${e(s)}</span></label>`).join('\n')}
+          <p class="mark" role="status"></p>
+          <p class="hint" hidden><strong>${e(x.hint)} 2:</strong> ${e(h2)}</p>
+          <p class="why" hidden>${e(why)}</p>
+        </fieldset>`).join('\n')}
+        </form>
+        <div class="result" role="status" hidden><p class="score"></p><p class="verdict"></p></div>
+        <form class="cert-form" hidden>
+          <label>${e(x.name)} <input type="text" name="person" maxlength="60" required autocomplete="name"></label>
+          <label>${e(x.hub)} <select name="hub" required>
+${hubs.map(k=>`            <option value="${k.slug.slice(0,3).toUpperCase()}"${k.slug===h.slug?' selected':''}>${e(k.name[l]||k.name.en)}</option>`).join('\n')}
+          </select></label>
+          <button class="button" type="submit">${e(x.make)}</button>
+          <p class="small">${e(x.priv)}</p>
+        </form>
+        <div class="cert" hidden><canvas width="2000" height="1414" role="img" aria-label="${e(x.ct)}"></canvas><p><a class="button" download="certificate.png">${e(x.save)}</a></p></div>
+        <p><button class="button ghost again" type="button">${e(q.again)}</button></p>
+      </section>`;
+}
+function body(h,l){
+  const d=L[l],u=d.ui;
+  return `<div class="hub-lang" id="${l}" lang="${l}" dir="${d.dir}">
+      ${d.note?`<p class="tr-note">${e(d.note)}</p>\n      `:''}<h1>${e(h.name[l])}</h1>
+      <p class="question">${e(u.training)}</p>
+      <p>${e(u.intro)}</p>
+      <p><button class="button print" type="button">${e(u.print)}</button> <a class="button ghost" href="${e(FORM)}">${e(JOIN[l])}</a></p>
+      <nav class="hub-toc" aria-label="${e(u.contents)}"><strong>${e(u.contents)}</strong>
+        <ol>
+${d.parts.map((p,i)=>`          <li><a href="#${l}-part-${i+1}">${e(p.t)}</a></li>`).join('\n')}
+          <li><a href="#${l}-test">${e(quiz[l].title)}</a></li>
+        </ol>
+      </nav>
+      <section>
+        <h2>${e(u.hub)}</h2>
+        <p><strong>${e(u.opens)}:</strong> ${h.year}. ${e(u.opensNote)}</p>
+        <p>${e(u.spokes)} <a href="${game(l)}">${e(u.game)}</a></p>
+        <h3>${e(u.law)}</h3>
+        <p>${e(h.law[l])}</p>
+        <p class="small">${e(u.source)}: ${h.src.map(([t,x])=>`<a href="${e(x)}">${e(t)}</a>`).join(' · ')}. ${e(u.lawNote)}</p>
+      </section>
+      <section>
+        <h2>${e(u.before)}</h2>
+        ${li(d.safety)}
+      </section>
+${d.parts.map((p,i)=>`      <section id="${l}-part-${i+1}">
+        <h2>${e(u.part)} ${i+1}. ${e(p.t)}</h2>
+        <p class="lead">${e(p.aim)}</p>
+        <h3>${e(u.know)}</h3>
+        ${li(p.know)}
+        <h3>${e(u.doit)}</h3>
+        ${li(p.doit,'ol')}
+        <h3>${e(u.check)}</h3>
+        ${li(p.check).replace('<ul>','<ul class="ticks">')}
+        <p class="tr-note"><strong>${e(u.trainer)}:</strong> ${e(p.trainer)}</p>
+        ${tools(i,l,u)}
+      </section>`).join('\n')}
+      ${test(h,l)}
+      <section>
+        <h2>${e(u.end)}</h2>
+        ${li(d.end)}
+        <p><a class="button ghost" href="https://arcg.is/ej8ba1">${l==='en'?'Contact form':{fr:'Formulaire de contact',pt:'Formulário de contacto',sw:'Fomu ya mawasiliano',zu:'Ifomu lokuxhumana',ar:'نموذج الاتصال',am:'የመገናኛ ቅጽ'}[l]}</a> <a class="button ghost" href="${voc(l)}">${e(u.training)}</a></p>
+      </section>
+    </div>`;
+}
+function page({path,up,lang,title,desc,main,script=''}){
+  return `<!DOCTYPE html>
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <link rel="canonical" href="${SITE}${path}">
+  <link rel="icon" href="${up}favicon.ico" sizes="any">
+  <link rel="icon" href="${up}icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="${up}apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${e(title)}</title>
+  <meta name="description" content="${e(desc)}">
+  <link rel="stylesheet" href="${up}style.css">
+  <link rel="stylesheet" href="${up}hubs/hub.css">
+</head>
+<body id="top">
+  <header class="site">
+    <nav aria-label="Main">
+      <a class="brand" href="${up}">Restoring land after mining</a>
+      <a href="${up}vocational-training/">Vocational training</a>
+      <a href="${up}hubs/">Hubs</a>
+    </nav>
+  </header>
+
+  <main>
+    ${main}
+  </main>
+
+  <footer dir="ltr" lang="en">
+    <p>A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.</p>
+    <p class="foot-links"><a href="${up}privacy.html">Privacy note</a> · <a href="${up}terms.html">Terms of use</a> · Contact me on <a href="https://www.linkedin.com/in/lindangulopez">LinkedIn</a> or through <a href="https://arcg.is/ej8ba1">the contact form</a>.</p>
+  </footer>
+  <a class="to-top" href="#top" aria-label="Back to the top">↑ Top</a>
+${script}<script data-goatcounter="https://whatnatureteaches.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
+`;}
+for(const h of hubs){
+  const words={};for(const l of h.langs){const {h:_,...x}=extra[l],q=quiz[l];words[l]={...x,fail:more[l].fail,right:q.right,wrong:q.wrong,score:q.score,topics:L[l].parts.map(p=>p.t),dir:L[l].dir}}
+  words.en??={ct:extra.en.ct};
+  const tabs=h.langs.length>1?`<p class="hub-tabs">${h.langs.map(l=>`<a class="button ghost" href="#${l}" data-to="${l}" lang="${l}">${L[l].name}</a>`).join(' ')}</p>\n    `:'';
+  mkdirSync(join(OUT,h.slug),{recursive:true});
+  writeFileSync(join(OUT,h.slug,'index.html'),page({path:`hubs/${h.slug}/`,up:'../../',lang:h.langs[0],title:`${h.name[h.langs[0]]}: ${L[h.langs[0]].ui.training}`,desc:`Free training material in mine rehabilitation for the ${h.name.en} hub: six parts, a knowledge test and a certificate.`,
+    main:tabs+h.langs.map(l=>body(h,l)).join('\n    '),script:`<script type="application/json" id="words">${JSON.stringify({pass:PASS,words}).replace(/</g,'\\u003c')}</script>\n<script src="../hub.js"></script>\n`}));
+}
+writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title:'Training material for the 20 hubs',desc:'Free training material in mine rehabilitation for 20 hubs across Africa, each in its best-matching language and in English.',
+  main:`<section class="hero">
+      <h1>Training material for the 20 hubs</h1>
+      <p class="lead">Free lessons in mine rehabilitation: soil, water, plants, people, records and work. Choose a hub to read them in its language and in English, test your knowledge and make a certificate.</p>
+      <p lang="fr">Leçons gratuites sur la réhabilitation minière. Choisissez un pôle pour les lire dans sa langue et en anglais, tester vos connaissances et créer un certificat.</p>
+    </section>
+    <ul class="hub-list">
+${hubs.map(h=>`      <li><a href="${h.slug}/"><strong>${e(h.name.en)}</strong></a> <span>${h.langs.map(l=>`<span lang="${l}">${L[l].name}</span>`).join(' · ')} · ${h.year}</span></li>`).join('\n')}
+    </ul>
+    <p class="small">The year is the planned opening. The Portuguese, Swahili, Zulu, Arabic and Amharic lessons were translated by AI and have not been checked yet by a speaker of the language: <a href="../support/#validators">help to check one</a>.</p>`}));
+console.log(hubs.length,'hub pages');

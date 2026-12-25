@@ -1477,3 +1477,17 @@ Shule za ufundi, vituo vya mafunzo, mashirika ya kijamii, migodi na taasisi za u
 <1>Kuwa mshirika wa mafunzo</1>
 #c6279fac
 Mafunzo ya ufundi ya ukarabati wa migodi, kwa watu wanaoishi na kufanya kazi karibu na migodi kote Afrika. Yanaandaliwa, na yanatafuta wafadhili na washirika wa mafunzo.
+#04093c42
+Panga kikao na Linda Angulo Lopez, mwanaikolojia wa utendaji: Mipango ya Usimamizi wa Mazingira kwa GeoAI, urejeshaji wa ardhi pamoja na jamii, minyororo ya thamani yenye haki, mihadhara, warsha na mafunzo ya ufundi. Mtandaoni au ana kwa ana, kwa Kiingereza au Kifaransa.
+#633e7bd4
+<1><2>Mafunzo ya ufundi ya ukarabati wa migodi</2></1><3>Kwa watu wanaoishi na kufanya kazi karibu na migodi kote Afrika. <4>Masomo ya bure mtandaoni na jaribio lenye cheti</4>, kwa vitovu 20. Kozi za kwenye eneo zinaandaliwa: wafadhili na washirika wa mafunzo wanahitajika.</3>
+#691455ba
+<1>Tazama mafunzo</1> <2>Anza masomo ya bure</2>
+#1c787b4a
+Kwenye kurasa za vitovu, jaribio hufanyika katika kivinjari chako. Jina unaloandika kwa ajili ya cheti hubaki kwenye kifaa chako: halitumwi kwangu wala halihifadhiwi.
+#05da4da6
+Ilisasishwa mwisho: 25 Desemba 2026.
+#ca85254b
+Masomo tayari yako mtandaoni na ni ya bure: <1>chagua kimoja cha vitovu 20</1> uyasome katika lugha yake na kwa Kiingereza.
+#0f4c5ef6
+<1>Mtandaoni, sasa:</1> kila ukurasa wa kitovu una jaribio la maswali 30. Ukipata 80% au zaidi, unatengeneza cheti cha jaribio mwenyewe. Sikitii saini, kwa sababu jaribio halina usimamizi.
