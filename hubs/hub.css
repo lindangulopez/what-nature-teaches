@@ -69,3 +69,6 @@ button.button.ghost { border: 2px solid var(--accent); }
 .slots.contributor { gap: .5rem; }
 .slots.contributor .slot { width: 62px; font-size: .72rem; }
 .slots.contributor .avatar { width: 40px; }
+.lead-card { display: flex; align-items: center; gap: 1.2rem; }
+.lead-card .avatar { flex: 0 0 96px; }
+.lead-card p { margin: 0; }

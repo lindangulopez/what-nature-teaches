@@ -212,7 +212,11 @@ main:`${SHAPE}<section class="hero">
     </section>
     <section id="hubs">
       <h2>Choose your hub</h2>
-${hubs.map((h,i)=>`      <details class="hub-open" id="${h.slug}"${i<2?' open':''}>
+${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class="hub-open lead-card">
+        <span class="avatar">${p.avatar?WNTAvatar.draw(p.avatar,`Avatar of ${p.name}`):BLANK}</span>
+        <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>Leader, all ${hubs.length} hubs. I will be working with you, whichever hub you choose.</p>
+      </div>
+`).join('')}${hubs.map((h,i)=>`      <details class="hub-open" id="${h.slug}"${i<2?' open':''}>
         <summary><strong>${e(h.name.en)}</strong> <span>opens in ${h.year} · ${count(h)} places open</span></summary>
         <div class="place">
           <h3>Co-leaders</h3>
