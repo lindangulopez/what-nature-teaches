@@ -1627,3 +1627,15 @@ Uma pessoa pode ter várias funções, em vários polos, com ou sem certificado.
 <1>Para mudar estas regras:</1> proponha-o nas <2>discussões</2>. Cada mudança desta página fica no histórico público do projeto no GitHub.
 #5a2cfecd
 A rede de 21 polos precisa de pessoas: a <1>página da governação</1> explica as funções, como se decide e como pedir uma função.
+#f2f0b9cb
+<1>¶</1>Pessoas e funções
+#356a5d36
+<1>Líder:</1> <2>Linda Angulo Lopez</2>, para os 21 polos.
+#ce9fcef6
+<1>Colíderes:</1> um por polo, para o liderar comigo.
+#f560458c
+<1>Líderes de núcleo local:</1> um por tema em cada polo. Os temas são a confiança, a terra, a água, os saberes e a riqueza local.
+#131ffbae
+<1>Voluntários:</1> todos os que quiserem participar, em qualquer tema e em qualquer polo.
+#f2bc2b06
+Contribuidor voluntário

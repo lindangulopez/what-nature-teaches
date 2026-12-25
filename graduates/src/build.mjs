@@ -4,6 +4,7 @@ import {existsSync,mkdirSync,readFileSync,writeFileSync} from 'node:fs';
 import {dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
 import {hubs} from '../../hubs/src/hubs.mjs';
 import {e,page} from '../../hubs/src/page.mjs';
 const SRC=dirname(fileURLToPath(import.meta.url)),OUT=process.env.OUT||dirname(SRC);
@@ -16,7 +17,7 @@ const ROLES={
 leader:['Leader','Opens the hubs, prepares the training, designates the roles, and answers for the site and the money.'],
 'co-leader':['Co-leader','Leads a hub with the Leader: plans its sessions and supports its spoke leaders. One per hub.'],
 'spoke-leader':['Spoke leader','Looks after one spoke of a hub: welcomes its contributors and shares out the work. One per spoke.'],
-contributor:['Contributor','Brings a skill, a story or some time to one spoke or several. No limit.'],
+contributor:['Volunteer contributor','Brings a skill, a story or some time to one spoke or several. No limit.'],
 language:['Language checker','Speaks a language of the hub fluently, and checks its lessons, test and game.'],
 facilitator:['Co-facilitator','Runs the sessions in a hub, on site or online.'],
 member:['Member','Belongs to a hub, takes part and meets the others.']};
@@ -49,9 +50,16 @@ for(const p of people){
   if(bad.length)throw new Error(`${p.slug||p.name}: ${bad.join(', ')}`);
   p.hubs=hubs.filter(h=>p.roles.some(r=>r.hubs==='all'||r.hubs.includes(h.slug))||p.certificates.some(c=>c.hub===h.slug));
 }
+// The git commit that added the certificate: the public record. Commit the certificate first, then build.
+const commit=n=>{try{return execFileSync('git',['log','--diff-filter=A','--format=%H','-1','--',`certificates/${n}.png`],{cwd:dirname(SRC),encoding:'utf8'}).trim()}catch{return ''}};
 const hubName=s=>hubs.find(h=>h.slug===s).name.en;
 const where=a=>a==='all'||a.length===hubs.length?`all ${hubs.length} hubs`:a.map(hubName).join('; ');
-const role=r=>`${ROLES[r.role][0]}${r.spoke?` (${r.spoke})`:''}, ${where(r.hubs)}`;
+const role=r=>`${ROLES[r.role][0]}${r.spoke?`: ${topic(r.spoke)}`:''}, ${where(r.hubs)}`;
+const TOPIC={'Listen first':'trust','Pioneer grasses':'land','Wetland filter':'water','Local knowledge':'knowledge','Local processing':'local wealth'};
+const topic=s=>`${TOPIC[s]} (${s})`;
+// the lines of a profile, one per role: what the person does, the topic of the spoke, the hubs
+const DOES={leader:'Leads','co-leader':'Co-leads the hub','spoke-leader':'Leads the spoke',contributor:'Volunteers in the spoke',language:'Checks the language in',facilitator:'Runs sessions in',member:'Member of'};
+const line=r=>`<strong>${DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}`;
 const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{dateStyle:'long'});
 const REPO='https://github.com/lindangulopez/what-nature-teaches';
 const list=a=>(a||[]).join(', ');
@@ -83,7 +91,7 @@ ${people.map(card).join('\n')}
       <ul>
 ${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li>`).join('\n')}
       </ul>
-      <p>The five spokes of each hub are ${SPOKES.join(', ')}.</p>
+      <p>Each hub has five spokes, one per topic: ${SPOKES.map(topic).join(', ')}.</p>
       <p><strong>Still open:</strong> ${hubs.length-Object.keys(held).filter(k=>k.startsWith('co-leader')).length} of ${hubs.length} co-leaders and ${hubs.length*5-Object.keys(held).filter(k=>k.startsWith('spoke-leader')).length} of ${hubs.length*5} spoke leaders. The <a href="../governance/">governance page</a> explains who decides what.</p>
       <p>You can ask for any role except Leader, for one hub or several. I read each request and designate the roles myself, after we have talked. A role can change or end at any time, if you or I ask.</p>
       <p>For now, the roles are voluntary. When <a href="../support/">sponsorship</a> comes in, co-facilitators will be paid a fair fee per session.</p>
@@ -117,7 +125,7 @@ ${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li
         <button class="button" type="submit">Check</button>
       </form>
       <p id="checked" class="tr-note" role="status" hidden></p>
-      <p class="small">What you type stays on your device. The strongest proof is a certificate published in this folder: I add each one myself, and the project's public history on GitHub records it.</p>
+      <p class="small">What you type stays on your device. The strongest proof is a certificate published in this folder: I add each one myself, and its page shows the hash of the git commit that recorded it. I record no IP address.</p>
     </section>
     <section id="cooperate">
       <h2>Work together</h2>
@@ -136,16 +144,27 @@ main:`<section class="hero">
 ${p.roles.map(r=>`      <p class="question">${e(role(r))}</p>\n`).join('')}${p.about?`      <p class="lead">${e(p.about)}</p>\n`:''}${p.link?`      <p class="cta"><a class="button" rel="nofollow ugc noopener" href="${e(p.link)}">Get in touch</a></p>\n`:''}    </section>
     <section>
       <ul>
-${p.skills?.length?`        <li><strong>Can do:</strong> ${e(list(p.skills))}</li>\n`:''}${p.languages?.length?`        <li><strong>Speaks:</strong> ${e(list(p.languages))}</li>\n`:''}${p.looking?`        <li><strong>Looking for:</strong> ${e(p.looking)}</li>\n`:''}        <li><strong>Hubs:</strong> ${p.hubs.map(h=>`<a href="../../hubs/${h.slug}/">${e(h.name.en)}</a>`).join(' · ')}</li>
+${p.roles.map(r=>`        <li>${line(r)}</li>\n`).join('')}${p.skills?.length?`        <li><strong>Can do:</strong> ${e(list(p.skills))}</li>\n`:''}${p.languages?.length?`        <li><strong>Speaks:</strong> ${e(list(p.languages))}</li>\n`:''}${p.looking?`        <li><strong>Looking for:</strong> ${e(p.looking)}</li>\n`:''}        <li><strong>Hubs:</strong> ${p.hubs.map(h=>`<a href="../../hubs/${h.slug}/">${e(h.name.en)}</a>`).join(' · ')}</li>
       </ul>
     </section>
-${p.certificates.length?`    <section>
+${p.roles.some(r=>r.role==='leader')?`    <section>
+      <h2>Work with me</h2>
+      <ul>
+        <li><strong>Co-lead a hub:</strong> choose one of the ${hubs.length} hubs.</li>
+        <li><strong>Lead a spoke:</strong> choose a topic and a hub.</li>
+        <li><strong>Volunteer in a spoke:</strong> choose one topic or several, in one hub or many.</li>
+      </ul>
+      <p>The topics are ${SPOKES.map(topic).join(', ')}.</p>
+      <p class="cta"><a class="button" href="../#roles">Ask for a role</a></p>
+    </section>
+`:''}${p.certificates.length?`    <section>
       <h2>Certificates</h2>
 ${p.certificates.map(c=>`      <h3>${e(hubName(c.hub))}</h3>
       <ul>
         <li><strong>Knowledge test in mine rehabilitation:</strong> ${c.grade}%, ${day(c.date)}</li>
         <li><strong>Certificate number:</strong> ${c.number}</li>${c.fingerprint?`
-        <li><strong>Fingerprint:</strong> ${print(c)}</li>`:''}
+        <li><strong>Fingerprint:</strong> ${print(c)}</li>`:''}${(k=>k?`
+        <li><strong>Recorded in commit:</strong> <a href="${REPO}/commit/${k}"><code>${k.slice(0,10)}</code></a></li>`:'')(commit(c.number))}
       </ul>
 ${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../certificates/${c.number}.png"><img src="../certificates/${c.number}.png" alt="Certificate of ${e(c.name)}" style="width:100%;height:auto"></a></p>\n`:''}`).join('')}      <p class="small">The test is taken online, without supervision.</p>
     </section>

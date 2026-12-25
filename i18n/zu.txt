@@ -1617,3 +1617,15 @@ Umuntu oyedwa angaba nezikhundla ezimbalwa, ezizindeni ezimbalwa, enesitifiketi 
 <1>Ukushintsha le mithetho:</1> kuphakamise <2>ezingxoxweni</2>. Ushintsho ngalunye lwaleli khasi lugcinwa emlandweni osobala wephrojekthi ku-GitHub.
 #5a2cfecd
 Inethiwekhi yezizinda ezingu-21 idinga abantu: <1>ikhasi lokuphatha</1> lichaza izikhundla, ukuthi izinqumo zenziwa kanjani nokuthi isikhundla sicelwa kanjani.
+#f2f0b9cb
+<1>¶</1>Abantu nezikhundla
+#356a5d36
+<1>Umholi:</1> <2>Linda Angulo Lopez</2>, wazo zonke izizinda ezingu-21.
+#ce9fcef6
+<1>Abaholi abangabalekeleli:</1> oyedwa esizindeni ngasinye, ukusihola kanye nami.
+#f560458c
+<1>Abaholi bamagatsha:</1> oyedwa ngesihloko ngasinye esizindeni ngasinye. Izihloko yithemba, umhlaba, amanzi, ulwazi nomcebo wendawo.
+#131ffbae
+<1>Amavolontiya:</1> bonke abafisa ukujoyina, kunoma yisiphi isihloko nakunoma yisiphi isizinda.
+#f2bc2b06
+Obambe iqhaza ngokuvolontiya

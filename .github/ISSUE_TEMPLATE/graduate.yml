@@ -29,21 +29,27 @@ body:
       options:
         - Co-leader of a hub
         - Spoke leader
-        - Contributor to a spoke
+        - Volunteer in a spoke
         - Language checker
         - Co-facilitator
         - Member
-  - type: dropdown
-    id: spoke
+  - type: input
+    id: colead
     attributes:
-      label: Spokes, for a spoke leader or a contributor
-      multiple: true
-      options:
-        - Listen first
-        - Pioneer grasses
-        - Wetland filter
-        - Local knowledge
-        - Local processing
+      label: "To co-lead a hub: which hub?"
+      placeholder: Accra, Ghana
+  - type: textarea
+    id: lead
+    attributes:
+      label: "To lead a spoke: which topic, in which hub?"
+      description: "Topics: Listen first (trust), Pioneer grasses (land), Wetland filter (water), Local knowledge (knowledge), Local processing (local wealth). One per line."
+      placeholder: Wetland filter (water), Accra
+  - type: textarea
+    id: volunteer
+    attributes:
+      label: "To volunteer in a spoke: which topics, in which hubs?"
+      description: The same topics, as many as you like, one per line.
+      placeholder: Local knowledge (knowledge), Nairobi
   - type: textarea
     id: number
     attributes:

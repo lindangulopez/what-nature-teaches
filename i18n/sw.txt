@@ -1616,3 +1616,15 @@ Mtu mmoja anaweza kuwa na majukumu kadhaa, katika vitovu kadhaa, akiwa na cheti 
 <1>Kubadilisha kanuni hizi:</1> pendekeza katika <2>majadiliano</2>. Kila badiliko la ukurasa huu huhifadhiwa katika historia ya umma ya mradi kwenye GitHub.
 #5a2cfecd
 Mtandao wa vitovu 21 unahitaji watu: <1>ukurasa wa utawala</1> unaeleza majukumu, jinsi maamuzi yanavyofanywa na jinsi ya kuomba jukumu.
+#f2f0b9cb
+<1>¶</1>Watu na majukumu
+#356a5d36
+<1>Kiongozi:</1> <2>Linda Angulo Lopez</2>, kwa vitovu vyote 21.
+#ce9fcef6
+<1>Viongozi wenza:</1> mmoja kwa kila kitovu, kukiongoza pamoja nami.
+#f560458c
+<1>Viongozi wa matawi:</1> mmoja kwa kila mada katika kila kitovu. Mada ni uaminifu, ardhi, maji, maarifa na utajiri wa eneo.
+#131ffbae
+<1>Wanaojitolea:</1> wengi kadiri wanavyotaka kujiunga, katika mada yoyote na kitovu chochote.
+#f2bc2b06
+Mchangiaji wa kujitolea

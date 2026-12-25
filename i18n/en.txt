@@ -117,6 +117,8 @@ EMPs
 Support
 #823619e0
 Governance
+#b37554f6
+People
 #ba1bc45c
 Work with me
 #e3e82846
@@ -269,10 +271,22 @@ That work, including the tenders for rehabilitating derelict mines, is behind th
 From 2011 to 2020 I taught business English to adults. Then I went back to science and technology, learning through online courses, and worked as a research engineer in databases, web development and open science at the Muséum national d'Histoire naturelle, École centrale de Lyon and INRAE.
 #4c9c8595
 Next, I am preparing Pan-African <1>vocational training in mine rehabilitation</1>, for people who live and work near mines. It needs <2>sponsors</2> and training partners to start.
-#5a2cfecd
-The network of 21 hubs needs people: the <1>governance page</1> explains the roles, how decisions are made and how to ask for a role.
 #293d9032
 <1>More about me and my work</1> · <2>Work with me</2> · <3>Follow me on LinkedIn</3>
+#f2f0b9cb
+<1>¶</1>People and roles
+#5a2cfecd
+The network of 21 hubs needs people: the <1>governance page</1> explains the roles, how decisions are made and how to ask for a role.
+#356a5d36
+<1>Leader:</1> <2>Linda Angulo Lopez</2>, for all 21 hubs.
+#ce9fcef6
+<1>Co-leaders:</1> one per hub, to lead it with me.
+#f560458c
+<1>Spoke leaders:</1> one per topic in each hub. The topics are trust, land, water, knowledge and local wealth.
+#131ffbae
+<1>Volunteers:</1> as many as want to join, in any topic and any hub.
+#6ca3040c
+<1>Ask for a role</1> <2>See the people</2>
 #ad53d536
 Where I work
 #22390ad1
@@ -1171,8 +1185,6 @@ Plants
 Collect native seed, run a nursery, then plant and look after the site.
 #2f6b91ad
 Part 4
-#b37554f6
-People
 #b27cc5ed
 Listen first, ask for consent, and agree on who will look after the land.
 #8d2bb6f6
@@ -1234,8 +1246,6 @@ Who decides, and who looks after what?
 One leader, a co-leader in each hub, a leader for each spoke, and as many contributors as want to join.
 #d0187718
 The network is starting: today I am the only one with a role, and all the others are open.
-#6ca3040c
-<1>Ask for a role</1> <2>See the people</2>
 #451964a6
 <1>¶</1>The roles
 #e819c9ec
@@ -1258,8 +1268,8 @@ Spoke leader
 Looks after one of the hub's <1>5 spokes</1>: welcomes its contributors, shares out the work and keeps the co-leader informed.
 #10850b93
 No limit
-#eab0e952
-Contributor
+#f2bc2b06
+Volunteer contributor
 #de9acfd0
 Brings a skill, a story or some time to one spoke or several, in one hub or many.
 #cb683902

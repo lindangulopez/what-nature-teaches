@@ -9,7 +9,7 @@ Public profiles of the people of the 21 hubs who asked to be published. A person
 **To add a profile (maintainer):**
 
 1. Check that the person is an adult, agrees to be published, and left out phone numbers, addresses and emails.
-2. Save each certificate as `certificates/<number>.png`.
+2. Save each certificate as `certificates/<number>.png` and commit it. The profile shows the hash of that commit, as the public record.
 3. Add the profile to `src/graduates.json`. Only `slug` (the folder name), `name` and at least one role or certificate are required. `hubs` is a list, or `"all"`. Copy each `fingerprint` from the certificate: the build stops if it does not match the number, the name and the grade (`certName` holds the name on the certificate if the profile shows another one).
    `{"slug": "ama-example", "name": "", "roles": [{"role": "contributor", "spoke": "Wetland filter", "hubs": ["accra", "nairobi"]}], "certificates": [{"number": "", "hub": "accra", "grade": 80, "date": "2027-01-31", "fingerprint": ""}], "languages": [], "skills": [], "about": "", "looking": "", "link": "https://"}`
 4. Run `node graduates/src/build.mjs`, then commit.
