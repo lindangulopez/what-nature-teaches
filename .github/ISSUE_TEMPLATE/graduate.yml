@@ -14,11 +14,34 @@ body:
       label: Name to publish
     validations:
       required: true
-  - type: input
+  - type: dropdown
     id: hub
     attributes:
-      label: Your hubs, one or several
-      placeholder: Accra, Ghana; Nairobi, Kenya
+      label: "Your hubs, one or several"
+      description: "Choose one or several from the list."
+      multiple: true
+      options:
+        - "Johannesburg (South Africa)"
+        - "Accra (Ghana)"
+        - "Kinshasa (Democratic Republic of the Congo)"
+        - "Nairobi (Kenya)"
+        - "Gaborone (Botswana)"
+        - "Kingston (Jamaica)"
+        - "Dakar (Senegal)"
+        - "Addis Ababa (Ethiopia)"
+        - "Antananarivo (Madagascar)"
+        - "Abuja (Nigeria)"
+        - "Lusaka (Zambia)"
+        - "Windhoek (Namibia)"
+        - "Harare (Zimbabwe)"
+        - "Kigali (Rwanda)"
+        - "Abidjan (Côte d’Ivoire)"
+        - "Conakry (Guinea)"
+        - "Rabat (Morocco)"
+        - "Algiers (Algeria)"
+        - "Cairo (Egypt)"
+        - "Maputo (Mozambique)"
+        - "Luanda (Angola)"
     validations:
       required: true
   - type: dropdown
@@ -34,23 +57,58 @@ body:
         - Language checker
         - Co-facilitator
         - Member
-  - type: input
+  - type: dropdown
     id: colead
     attributes:
       label: "To co-lead a hub: which hub?"
-      placeholder: Accra, Ghana
-  - type: textarea
+      description: "Leave empty if you do not want to co-lead."
+      multiple: true
+      options:
+        - "Johannesburg (South Africa)"
+        - "Accra (Ghana)"
+        - "Kinshasa (Democratic Republic of the Congo)"
+        - "Nairobi (Kenya)"
+        - "Gaborone (Botswana)"
+        - "Kingston (Jamaica)"
+        - "Dakar (Senegal)"
+        - "Addis Ababa (Ethiopia)"
+        - "Antananarivo (Madagascar)"
+        - "Abuja (Nigeria)"
+        - "Lusaka (Zambia)"
+        - "Windhoek (Namibia)"
+        - "Harare (Zimbabwe)"
+        - "Kigali (Rwanda)"
+        - "Abidjan (Côte d’Ivoire)"
+        - "Conakry (Guinea)"
+        - "Rabat (Morocco)"
+        - "Algiers (Algeria)"
+        - "Cairo (Egypt)"
+        - "Maputo (Mozambique)"
+        - "Luanda (Angola)"
+  - type: dropdown
     id: lead
     attributes:
-      label: "To lead a spoke: which topic, in which hub?"
-      description: "Topics: Listen first (trust), Pioneer grasses (land), Wetland filter (water), Local knowledge (knowledge), Local processing (local wealth). One per line."
-      placeholder: Wetland filter (water), Accra
-  - type: textarea
+      label: "To lead a topic: which one?"
+      description: "For the hubs you chose above."
+      multiple: true
+      options:
+        - "trust (Listen first)"
+        - "land (Pioneer grasses)"
+        - "water (Wetland filter)"
+        - "knowledge (Local knowledge)"
+        - "local wealth (Local processing)"
+  - type: dropdown
     id: volunteer
     attributes:
-      label: "To volunteer in a spoke: which topics, in which hubs?"
-      description: The same topics, as many as you like, one per line.
-      placeholder: Local knowledge (knowledge), Nairobi
+      label: "To volunteer: in which topics?"
+      description: "For the hubs you chose above, as many as you like."
+      multiple: true
+      options:
+        - "trust (Listen first)"
+        - "land (Pioneer grasses)"
+        - "water (Wetland filter)"
+        - "knowledge (Local knowledge)"
+        - "local wealth (Local processing)"
   - type: textarea
     id: number
     attributes:

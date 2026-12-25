@@ -24,6 +24,7 @@ const OUT=dirname(dirname(fileURLToPath(import.meta.url)));
 const L={};for(const l of ['en','fr','pt','sw','zu','ar','am'])L[l]=(await import(`./lessons/${l}.mjs`)).default;
 const FORM='https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate';
 const JOIN={en:'Join this hub',fr:'Rejoindre ce pôle',pt:'Juntar-se a este polo',sw:'Jiunge na kitovu hiki',zu:'Joyina lesi sizinda',ar:'انضم إلى هذا المحور',am:'ይህን ማዕከል ይቀላቀሉ'};
+const OPEN={en:'Open positions in this hub',fr:'Places à prendre dans ce pôle',pt:'Lugares abertos neste polo',sw:'Nafasi zilizo wazi katika kitovu hiki',zu:'Izikhundla ezivulekile kulesi sizinda',ar:'الأماكن المتاحة في هذا المحور',am:'በዚህ ማዕከል ክፍት ቦታዎች'};
 const li=(a,tag='ul')=>`<${tag}>\n${a.map(x=>`          <li>${e(x)}</li>`).join('\n')}\n        </${tag}>`;
 const T=['land','water',null,'trust','knowledge','wealth'];
 const suf=l=>l==='en'?'':'.'+l;
@@ -72,7 +73,7 @@ function body(h,l){
       ${d.note?`<p class="tr-note">${e(d.note)}</p>\n      `:''}<h1>${e(h.name[l])}</h1>
       <p class="question">${e(u.training)}</p>
       <p>${e(u.intro)}</p>
-      <p><button class="button print" type="button">${e(u.print)}</button> <a class="button ghost" href="${e(FORM)}">${e(JOIN[l])}</a></p>
+      <p><button class="button print" type="button">${e(u.print)}</button> <a class="button ghost" href="${e(FORM)}">${e(JOIN[l])}</a> <a class="button ghost" href="../../graduates/open/#${h.slug}">${e(OPEN[l])}</a></p>
       <nav class="hub-toc" aria-label="${e(u.contents)}"><strong>${e(u.contents)}</strong>
         <ol>
 ${d.parts.map((p,i)=>`          <li><a href="#${l}-part-${i+1}">${e(p.t)}</a></li>`).join('\n')}

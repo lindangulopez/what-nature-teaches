@@ -29,7 +29,7 @@ const approved=n=>{try{return JSON.parse(execFileSync('gh',['issue','view',Strin
 const seen=new Set();
 for(const p of people){
   const bad=[];p.certificates??=[];p.roles??=[];
-  if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug||'')||['src','certificates','avatar'].includes(p.slug))bad.push('slug');
+  if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug||'')||['src','certificates','avatar','open'].includes(p.slug))bad.push('slug');
   if(seen.has(p.slug))bad.push('slug used twice');seen.add(p.slug);
   if(!p.name)bad.push('name');
   if(!(p.request==='owner'||p.request==='form'||Number.isInteger(p.request)))bad.push('request: the issue number, or "form"');
@@ -40,7 +40,7 @@ for(const p of people){
   for(const r of p.roles){
     if(!ROLES[r.role])bad.push(`role ${r.role}`);
     if(['spoke-leader','contributor'].includes(r.role)&&!SPOKES.includes(r.spoke))bad.push(`spoke of ${r.role}`);
-    if(MAX[r.role]&&Array.isArray(r.hubs))for(const h of r.hubs){const k=[r.role,h,r.spoke].filter(Boolean).join(', ');(held[k]??=[]).push(p.name);if(held[k].length>MAX[r.role])bad.push(`${k}: already ${held[k].slice(0,-1).join(', ')}`)}
+    if(MAX[r.role]&&Array.isArray(r.hubs))for(const h of r.hubs){const k=[r.role,h,r.spoke].filter(Boolean).join(', ');(held[k]??=[]).push(p);if(held[k].length>MAX[r.role])bad.push(`${k}: already ${held[k].slice(0,-1).map(x=>x.name).join(', ')}`)}
     if(r.hubs!=='all'&&!(r.hubs?.length&&r.hubs.every(s=>hubs.some(h=>h.slug===s))))bad.push(`hubs of ${r.role}`);
     if(r.hubs==='all'&&MAX[r.role])bad.push(`name the hubs of ${r.role}`);
   }
@@ -58,6 +58,7 @@ for(const p of people){
 }
 // The git commit that added the certificate: the public record. Commit the certificate first, then build.
 const commit=n=>{try{return execFileSync('git',['log','--diff-filter=A','--format=%H','-1','--',`certificates/${n}.png`],{cwd:dirname(SRC),encoding:'utf8'}).trim()}catch{return ''}};
+const option=h=>h.name.en.replace(/, (.*)/,' ($1)');// as in the lists of .github/ISSUE_TEMPLATE/graduate.yml
 const hubName=s=>hubs.find(h=>h.slug===s).name.en;
 const where=a=>a==='all'||a.length===hubs.length?`all ${hubs.length} hubs`:a.map(hubName).join('; ');
 const role=r=>`${ROLES[r.role][0]}${r.spoke?`: ${topic(r.spoke)}`:''}, ${where(r.hubs)}`;
@@ -68,6 +69,7 @@ const DOES={leader:'Leads','co-leader':'Co-leads the hub','spoke-leader':'Leads 
 const line=r=>`<strong>${DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}`;
 const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{dateStyle:'long'});
 const REPO='https://github.com/lindangulopez/what-nature-teaches';
+const cap=s=>s[0].toUpperCase()+s.slice(1);
 const taken=role=>Object.entries(held).filter(([k])=>k.startsWith(role)).reduce((n,[,a])=>n+a.length,0);
 const list=a=>(a||[]).join(', ');
 const face=p=>p.avatar?`<div class="avatar">${WNTAvatar.draw(p.avatar,`Avatar of ${p.name}`)}</div>`:'';
@@ -80,7 +82,7 @@ desc:'Public profiles of the people of the 21 hubs in Africa and the Caribbean: 
 main:`<section class="hero">
       <h1>People and graduates</h1>
       <p class="lead">The people of the 21 hubs who chose to make their profile public, to find each other and work together. You can belong to several hubs, with no certificate, one or many.</p>
-      <p class="cta"><a class="button" href="#publish">Publish my profile</a> <a class="button ghost" href="#roles">Ask for a role</a> <a class="button ghost" href="avatar/">Make my avatar</a> <a class="button ghost" href="../hubs/">Take the training</a></p>
+      <p class="cta"><a class="button" href="#publish">Publish my profile</a> <a class="button ghost" href="#roles">Ask for a role</a> <a class="button ghost" href="open/">See the open positions</a> <a class="button ghost" href="avatar/">Make my avatar</a> <a class="button ghost" href="../hubs/">Take the training</a></p>
       <div id="lookup" class="tr-note" role="status" hidden></div>
     </section>
     <section id="profiles">
@@ -100,7 +102,7 @@ ${people.map(card).join('\n')}
 ${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li>`).join('\n')}
       </ul>
       <p>Each hub has five spokes, one per topic: ${SPOKES.map(topic).join(', ')}.</p>
-      <p><strong>Still open:</strong> ${hubs.length*2-taken('co-leader')} of ${hubs.length*2} co-leaders, ${hubs.length*15-taken('spoke-leader')} of ${hubs.length*15} spoke leaders and ${(hubs.length*50-taken('contributor')).toLocaleString('en-GB')} of ${(hubs.length*50).toLocaleString('en-GB')} volunteers. The <a href="../governance/">governance page</a> explains who decides what.</p>
+      <p><strong>Still open:</strong> ${hubs.length*2-taken('co-leader')} of ${hubs.length*2} co-leaders, ${hubs.length*15-taken('spoke-leader')} of ${hubs.length*15} spoke leaders and ${(hubs.length*50-taken('contributor')).toLocaleString('en-GB')} of ${(hubs.length*50).toLocaleString('en-GB')} volunteers. <a href="open/">See each open position</a>. The <a href="../governance/">governance page</a> explains who decides what.</p>
       <p>You can ask for any role except Leader, for one hub or several. I read each request and designate the roles myself, after we have talked. A role can change or end at any time, if you or I ask.</p>
       <p>For now, the roles are voluntary. When <a href="../support/">sponsorship</a> comes in, co-facilitators will be paid a fair fee per session.</p>
       <p><a class="button" href="${REPO}/issues/new?template=graduate.yml">Ask for a role on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>
@@ -114,7 +116,7 @@ ${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li
         <li>Send your profile: your hubs, the role you would like, your certificates and avatar code if you have any, what you can do, the languages you speak and the people you would like to work with.</li>
         <li>An automatic check looks for bots, personal details and altered certificates. Then I read your request myself. Nothing is published before I approve it, and if you edit your request after that, I read it again.</li>
       </ol>
-      <p><a class="button" id="issue" href="${REPO}/issues/new?template=graduate.yml">Send my profile on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>
+      <p><a class="button" id="issue" data-hubs="${e(JSON.stringify(Object.fromEntries(hubs.map(h=>[h.code||h.slug.slice(0,3).toUpperCase(),option(h)]))))}" href="${REPO}/issues/new?template=graduate.yml">Send my profile on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>
       <p>On GitHub, everyone can see your request as soon as you send it. The form is private: write "profile", your hubs and your text in the message box, with your certificate numbers if you have any. I will ask you for the certificates.</p>
       <ul>
         <li><strong>What everyone can see:</strong> your name, avatar, hubs, roles, certificates with their grades, and the words you send. Search engines can find them too.</li>
@@ -179,6 +181,60 @@ ${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../cer
     </section>
 `:''}    <p class="small">Published at the person's request. <a href="../">Everyone</a>.</p>`}));
 }
+// graduates/open/: one blank profile for each free place, filled with the person once the request is approved
+const SHAPE='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="blank" viewBox="0 0 200 200"><rect width="200" height="200" fill="#e4dfd0"/><circle cx="100" cy="84" r="36" fill="#b9b29d"/><path d="M28 200C28 156 62 138 100 138S172 156 172 200Z" fill="#b9b29d"/></symbol></svg>',BLANK='<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#blank"/></svg>';
+const DUTY={'Listen first':'Meet people, run village and neighbourhood meetings, build trust.','Pioneer grasses':'Native seed, nurseries, planting and soil.','Wetland filter':'Streams, wetlands and water testing.','Local knowledge':'Elders, teachers, languages and heritage.','Local processing':'Local firms, cooperatives and tenders.'};
+const places=(r,h,s)=>{const a=held[[r,h.slug,s].filter(Boolean).join(', ')]||[];return [...a,...Array(MAX[r]-a.length).fill(null)]};
+// the title says it all, in case GitHub does not fill in the lists
+const ask=(field,title,s,h,part)=>`${REPO}/issues/new?`+new URLSearchParams({template:'graduate.yml',title:`${title}: ${s?`${topic(s)}, `:''}${h.name.en}`,hub:option(h),role:part,[field]:s?topic(s):option(h)});
+const slot=(p,name)=>p?`<li class="slot"><span class="avatar">${p.avatar?WNTAvatar.draw(p.avatar):BLANK}</span><a href="../${p.slug}/">${e(p.name)}</a></li>`:`<li class="slot free"><span class="avatar">${BLANK}</span>${name}</li>`;
+const row=(r,h,s,name)=>`<ul class="slots ${r}">${places(r,h,s).map(p=>slot(p,name)).join('')}</ul>`;
+const free=(r,h,s)=>places(r,h,s).filter(p=>!p).length;
+const btn=(r,h,s,field,title,label)=>free(r,h,s)?`<a class="button" href="${e(ask(field,title,s,h,{'co-leader':'Co-leader of a hub','spoke-leader':'Spoke leader',contributor:'Volunteer in a spoke'}[r]))}">${label}</a>`:'<span class="small">All places are taken.</span>';
+const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
+mkdirSync(join(OUT,'open'),{recursive:true});
+writeFileSync(join(OUT,'open','index.html'),page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
+main:`${SHAPE}<section class="hero">
+      <h1>Could this be you?</h1>
+      <p class="question">${hubs.reduce((n,h)=>n+count(h),0).toLocaleString('en-GB')} places are open in 21 hubs.</p>
+      <p class="lead">Each blank profile below is waiting for a person. Choose your hub, choose a topic, and volunteer to help people heal land after mining.</p>
+      <p>You don't need a certificate or a diploma. You need to be 18 or over, to know the place or its people, and to have a little time. You can live anywhere in the country or region.</p>
+      <p lang="fr">Chaque profil vide attend une personne. Choisissez un pôle et un thème, puis proposez-vous comme bénévole. Aucun certificat n'est demandé ; il faut avoir 18 ans ou plus.</p>
+    </section>
+    <section id="how">
+      <h2>How it works</h2>
+      <ol>
+        <li>Find your hub and press the button of the place you would like.</li>
+        <li>Fill in the request on GitHub. Everyone can see it, so leave out your phone number, address and email. No GitHub account? <a href="https://arcg.is/ej8ba1">Use the private form</a>: write "role", then the role, the topic, the hub and your languages.</li>
+        <li>I read your request, we talk, and I designate the roles. Your name then takes the place of a blank profile, if you agree.</li>
+      </ol>
+      <p>All the roles are voluntary for now, and nobody pays to join. A hub opens in the year shown, but you can volunteer today and help to prepare it. The <a href="../../governance/">governance page</a> explains who decides what.</p>
+    </section>
+    <section id="hubs">
+      <h2>Choose your hub</h2>
+${hubs.map((h,i)=>`      <details class="hub-open" id="${h.slug}"${i<2?' open':''}>
+        <summary><strong>${e(h.name.en)}</strong> <span>opens in ${h.year} · ${count(h)} places open</span></summary>
+        <div class="place">
+          <h3>Co-leaders</h3>
+          <p>Lead the hub with me: plan its sessions and support its spoke leaders.</p>
+          ${row('co-leader',h,'','Co-leader')}
+          <p>${btn('co-leader',h,'','colead','Co-leader','Co-lead this hub')}</p>
+        </div>
+${SPOKES.map(s=>`        <div class="place">
+          <h3>${cap(TOPIC[s])} <span class="small">${s}</span></h3>
+          <p>${DUTY[s]}</p>
+          ${row('spoke-leader',h,s,'Leader')}
+          ${row('contributor',h,s,'Volunteer')}
+          <p>${btn('spoke-leader',h,s,'lead','Spoke leader','Lead this topic')} ${btn('contributor',h,s,'volunteer','Volunteer','Volunteer')}</p>
+        </div>`).join('\n')}
+        <p class="small"><a href="../../hubs/${h.slug}/">Free training for this hub</a></p>
+      </details>`).join('\n')}
+    </section>`,script:`<script>
+// opens the hub named in the address, for example #accra
+const show=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
+addEventListener('hashchange',show);show();
+</script>
+`}));
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',
 main:`<section class="hero">
