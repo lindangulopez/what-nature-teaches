@@ -1647,3 +1647,15 @@ Até 3 por polo, 63 no total
 <1>Num polo:</1> os colíderes decidem juntos sobre o programa, com os líderes dos núcleos locais.
 #1825e78d
 <1>Colíderes:</1> até três por polo, para o liderar comigo.
+#e3041b13
+Uma líder, até três colíderes em cada polo, e até três líderes e dez voluntários em cada núcleo local.
+#a3074404
+Até 3 por núcleo local, 15 por polo, 315 no total
+#5460934d
+Até 10 por núcleo local, 50 por polo, 1.050 no total
+#a9507e5b
+<1>Num núcleo local:</1> os líderes do núcleo decidem juntos sobre o trabalho diário, com os contribuidores.
+#a56401e5
+<1>Líderes de núcleo local:</1> até três por tema em cada polo. Os temas são a confiança, a terra, a água, os saberes e a riqueza local.
+#720f52ca
+<1>Voluntários:</1> até dez por tema em cada polo.

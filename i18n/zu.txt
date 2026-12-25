@@ -1637,3 +1637,15 @@ Abafika ku-3 esizindeni ngasinye, 63 sebebonke
 <1>Esizindeni:</1> abaholi abangabalekeleli banquma ndawonye ngohlelo, kanye nabaholi bamagatsha.
 #1825e78d
 <1>Abaholi abangabalekeleli:</1> abafika kwabathathu esizindeni ngasinye, ukusihola kanye nami.
+#e3041b13
+Umholi oyedwa, abaholi abangabalekeleli abafika kwabathathu esizindeni ngasinye, nabaholi abafika kwabathathu namavolontiya afika kwayishumi egatsheni ngalinye.
+#a3074404
+Abafika ku-3 egatsheni ngalinye, 15 esizindeni ngasinye, 315 sebebonke
+#5460934d
+Abafika ku-10 egatsheni ngalinye, 50 esizindeni ngasinye, 1,050 sebebonke
+#a9507e5b
+<1>Egatsheni:</1> abaholi begatsha banquma ndawonye ngomsebenzi wansuku zonke, kanye nababambe iqhaza.
+#a56401e5
+<1>Abaholi bamagatsha:</1> abafika kwabathathu ngesihloko ngasinye esizindeni ngasinye. Izihloko yithemba, umhlaba, amanzi, ulwazi nomcebo wendawo.
+#720f52ca
+<1>Amavolontiya:</1> afika kwayishumi ngesihloko ngasinye esizindeni ngasinye.

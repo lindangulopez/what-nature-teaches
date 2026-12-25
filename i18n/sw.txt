@@ -1636,3 +1636,15 @@ Hadi 3 kwa kila kitovu, 63 kwa jumla
 <1>Katika kitovu:</1> viongozi wenza wanaamua pamoja kuhusu programu, pamoja na viongozi wa matawi.
 #1825e78d
 <1>Viongozi wenza:</1> hadi watatu kwa kila kitovu, kukiongoza pamoja nami.
+#e3041b13
+Kiongozi mmoja, hadi viongozi wenza watatu katika kila kitovu, na hadi viongozi watatu na wanaojitolea kumi kwa kila tawi.
+#a3074404
+Hadi 3 kwa kila tawi, 15 kwa kila kitovu, 315 kwa jumla
+#5460934d
+Hadi 10 kwa kila tawi, 50 kwa kila kitovu, 1,050 kwa jumla
+#a9507e5b
+<1>Katika tawi:</1> viongozi wa tawi wanaamua pamoja kuhusu kazi za kila siku, pamoja na wachangiaji.
+#a56401e5
+<1>Viongozi wa matawi:</1> hadi watatu kwa kila mada katika kila kitovu. Mada ni uaminifu, ardhi, maji, maarifa na utajiri wa eneo.
+#720f52ca
+<1>Wanaojitolea:</1> hadi kumi kwa kila mada katika kila kitovu.
