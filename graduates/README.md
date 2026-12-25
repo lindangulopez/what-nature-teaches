@@ -1,15 +1,17 @@
-# Graduates
+# People and graduates
 
-Public profiles of people who passed the mine rehabilitation test and asked to be published.
+Public profiles of the people of the 21 hubs who asked to be published. A person can belong to several hubs, have several roles, and have no certificate, one or many.
 
-**To publish yours:** start from the [graduates page](https://lindangulopez.github.io/what-nature-teaches/graduates/#publish).
+**To publish yours or ask for a role:** start from the [people page](https://lindangulopez.github.io/what-nature-teaches/graduates/#publish).
+
+**Roles:** `leader`, `co-leader` (one per hub), `spoke-leader` (one per spoke of a hub), `contributor` (no limit), `language`, `facilitator`, `member`. They are defined in `src/build.mjs`, which refuses a second co-leader or spoke leader, and designated by Linda. See the [governance page](https://lindangulopez.github.io/what-nature-teaches/governance/).
 
 **To add a profile (maintainer):**
 
 1. Check that the person is an adult, agrees to be published, and left out phone numbers, addresses and emails.
-2. Save the certificate as `certificates/<number>.png`.
-3. Add the profile to `src/graduates.json`. Copy the `fingerprint` from the certificate: the build stops if it does not match the number, the name and the grade (`certName` holds the name on the certificate if the profile shows another one). Only `number`, `name`, `hub`, `grade` and `date` are required:
-   `{"number": "", "name": "", "hub": "accra", "grade": 80, "date": "2027-01-31", "fingerprint": "", "languages": [], "skills": [], "about": "", "looking": "", "link": "https://"}`
+2. Save each certificate as `certificates/<number>.png`.
+3. Add the profile to `src/graduates.json`. Only `slug` (the folder name), `name` and at least one role or certificate are required. `hubs` is a list, or `"all"`. Copy each `fingerprint` from the certificate: the build stops if it does not match the number, the name and the grade (`certName` holds the name on the certificate if the profile shows another one).
+   `{"slug": "ama-example", "name": "", "roles": [{"role": "contributor", "spoke": "Wetland filter", "hubs": ["accra", "nairobi"]}], "certificates": [{"number": "", "hub": "accra", "grade": 80, "date": "2027-01-31", "fingerprint": ""}], "languages": [], "skills": [], "about": "", "looking": "", "link": "https://"}`
 4. Run `node graduates/src/build.mjs`, then commit.
 
-**To remove a profile:** delete its entry, its certificate and its folder, then run the build again. The page `index.html` and the profile folders are generated: do not edit them by hand.
+**To remove a profile:** delete its entry, its certificates and its folder, then run the build again. The page `index.html` and the profile folders are generated: do not edit them by hand.

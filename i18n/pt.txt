@@ -1537,3 +1537,93 @@ Os 21 polos previstos e o ano de abertura de cada um. Para se voluntariar, escol
 
 #7e193893
 Kingston
+#823619e0
+Governação
+#16ebf176
+Quem faz o quê na rede de 21 polos, como se decide e como pedir uma função.
+#e0819bf5
+Quem decide, e quem cuida de quê?
+#cf6c4571
+Uma líder, um colíder em cada polo, um líder para cada núcleo local, e tantos contribuidores quantos quiserem participar.
+#d0187718
+A rede está a começar: hoje sou a única com uma função, e todas as outras estão abertas.
+#6ca3040c
+<1>Pedir uma função</1> <2>Ver as pessoas</2>
+#451964a6
+<1>¶</1>As funções
+#e819c9ec
+1 para a rede
+#e26c936b
+Líder
+#948854f5
+Linda Angulo Lopez. Abro os polos, preparo a formação, atribuo as funções e respondo pelo site e pelo dinheiro.
+#e37a2549
+1 por polo, 21 no total
+#94b91e0d
+Colíder
+#9627e030
+Lidera um polo comigo: planeia as sessões, apoia os líderes dos núcleos locais e fala em nome do polo.
+#e9bcf475
+1 por núcleo local, 5 por polo, 105 no total
+#c6a099c3
+Líder de núcleo local
+#306bb7f1
+Cuida de um dos <1>5 núcleos locais</1> do polo: acolhe os contribuidores, reparte o trabalho e mantém o colíder informado.
+#10850b93
+Sem limite
+#eab0e952
+Contribuidor
+#de9acfd0
+Traz uma competência, uma história ou algum tempo a um ou mais núcleos locais, num ou em vários polos.
+#cb683902
+Em cada polo
+#3a4ec73e
+Verificador da língua e cofacilitador
+#25e339d8
+Um fala fluentemente a língua do polo e verifica os textos. O outro conduz as sessões, no local ou em linha.
+#6853c98a
+Membro
+#8e509bc7
+Pertence a um polo, participa e conhece os outros, sem uma tarefa a seu cargo.
+#52ca0a8b
+Uma pessoa pode ter várias funções, em vários polos, com ou sem certificado.
+#cc65760a
+<1>¶</1>Como se decide
+#1a41ae44
+<1>Na terra:</1> as pessoas que lá vivem estão primeiro. Nada se faz ali, e nenhum saber é publicado, sem o seu consentimento.
+#cb918f8d
+<1>Num núcleo local:</1> o líder do núcleo decide sobre o trabalho diário, com os contribuidores.
+#85911311
+<1>Num polo:</1> o colíder decide sobre o programa, com os líderes dos núcleos locais.
+#ebc5e46b
+<1>Para a rede:</1> decido sobre os novos polos, as lições, as funções e o dinheiro, depois de ouvir os colíderes.
+#310b41e5
+<1>Se não concordar:</1> fale com o líder do núcleo local, depois com o colíder, depois comigo. Explicarei a minha decisão.
+#37dfa7bf
+<1>¶</1>Assumir e deixar uma função
+#4ac2d2ad
+<1>Pedir:</1> use a <2>página das pessoas</2>, no GitHub ou pelo formulário, e indique a função, os polos e as suas línguas. É preciso ter 18 anos ou mais.
+#c898ed64
+<1>Atribuição:</1> falo consigo e depois atribuo eu mesma as funções. O seu perfil só é público se concordar.
+#61abcd34
+<1>Saída:</1> pode parar a qualquer momento. Avise-me e eu atualizo a página.
+#6122d8be
+<1>Fim de uma função:</1> posso terminar uma função se alguém violar o <2>Código de Conduta</2> ou deixar de estar contactável. Primeiro ouço a pessoa.
+#2387a4b8
+<1>¶</1>Dinheiro e independência
+#1061f8de
+<1>Voluntariado:</1> por agora, todas as funções são voluntárias. Quando houver patrocínio, os cofacilitadores receberão um valor justo por sessão.
+#cb995df2
+<1>Entrada gratuita:</1> ninguém paga por uma função, uma lição ou um certificado.
+#1f2d3dc9
+<1>Patrocinadores:</1> nenhum patrocinador decide sobre as lições, as funções ou quem passa no teste. A <2>página de apoio</2> indicará cada patrocinador e o que o seu dinheiro pagou.
+#dc35592a
+<1>Conflitos de interesses:</1> se trabalha para uma mina, um concorrente ou um patrocinador, diga-o e afaste-se das decisões sobre eles.
+#123872d8
+<1>¶</1>Problemas e mudanças
+#99743f0d
+<1>Para comunicar um problema:</1> escreva-me em privado, pelo <2>formulário</2>. Se for sobre mim, pode também falar com qualquer colíder.
+#ed613469
+<1>Para mudar estas regras:</1> proponha-o nas <2>discussões</2>. Cada mudança desta página fica no histórico público do projeto no GitHub.
+#5a2cfecd
+A rede de 21 polos precisa de pessoas: a <1>página da governação</1> explica as funções, como se decide e como pedir uma função.

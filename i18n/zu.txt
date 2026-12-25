@@ -1527,3 +1527,93 @@ Izizinda ezingu-21 ezihleliwe nonyaka esivulwa ngawo ngasinye. Ukuze uvolontiye,
 
 #7e193893
 iKingston
+#823619e0
+Ukuphatha
+#16ebf176
+Ubani wenza ini kunethiwekhi yezizinda ezingu-21, izinqumo zenziwa kanjani nokuthi isikhundla sicelwa kanjani.
+#e0819bf5
+Ubani onqumayo, futhi ubani onakekela ini?
+#cf6c4571
+Umholi oyedwa, umholi ongumlekeleli esizindeni ngasinye, umholi wegatsha ngalinye, nababambe iqhaza abaningi ngokuthanda kwabo.
+#d0187718
+Inethiwekhi iyaqala: namuhla yimi kuphela onesikhundla, zonke ezinye zivuliwe.
+#6ca3040c
+<1>Cela isikhundla</1> <2>Bona abantu</2>
+#451964a6
+<1>¶</1>Izikhundla
+#e819c9ec
+1 wenethiwekhi
+#e26c936b
+Umholi
+#948854f5
+Linda Angulo Lopez. Ngivula izizinda, ngilungisa ukuqeqeshwa, ngiqoka izikhundla, futhi ngiphendula ngesayithi nangemali.
+#e37a2549
+1 esizindeni ngasinye, 21 sebebonke
+#94b91e0d
+Umholi ongumlekeleli
+#9627e030
+Uhola isizinda kanye nami: uhlela izikhathi zaso, usekela abaholi bamagatsha futhi ukhulumela isizinda.
+#e9bcf475
+1 egatsheni ngalinye, 5 esizindeni ngasinye, 105 sebebonke
+#c6a099c3
+Umholi wegatsha
+#306bb7f1
+Unakekela elilodwa <1>lamagatsha angu-5</1> esizinda: wamukela ababambe iqhaza, wabe umsebenzi futhi azise umholi ongumlekeleli.
+#10850b93
+Awukho umkhawulo
+#eab0e952
+Obambe iqhaza
+#de9acfd0
+Uletha ikhono, indaba noma isikhathi egatsheni elilodwa noma amaningana, esizindeni esisodwa noma eziningi.
+#cb683902
+Kuzo zonke izizinda
+#3a4ec73e
+Umhloli wolimi nomqhubi ongumlekeleli
+#25e339d8
+Omunye ukhuluma kahle ulimi lwesizinda futhi ahlole imibhalo yaso. Omunye uqhuba izikhathi, endaweni noma ku-inthanethi.
+#6853c98a
+Ilungu
+#8e509bc7
+Uyingxenye yesizinda, ubamba iqhaza futhi ahlangane nabanye, engenawo umsebenzi awunakekelayo.
+#52ca0a8b
+Umuntu oyedwa angaba nezikhundla ezimbalwa, ezizindeni ezimbalwa, enesitifiketi noma engenaso.
+#cc65760a
+<1>¶</1>Izinqumo zenziwa kanjani
+#1a41ae44
+<1>Emhlabeni:</1> abantu abahlala khona baza kuqala. Akukho okwenziwa khona, futhi alukho ulwazi olushicilelwayo, ngaphandle kwemvume yabo.
+#cb918f8d
+<1>Egatsheni:</1> umholi wegatsha unquma ngomsebenzi wansuku zonke, kanye nababambe iqhaza.
+#85911311
+<1>Esizindeni:</1> umholi ongumlekeleli unquma ngohlelo, kanye nabaholi bamagatsha.
+#ebc5e46b
+<1>Ngenethiwekhi:</1> nginquma ngezizinda ezintsha, izifundo, izikhundla nemali, ngemva kokulalela abaholi abangabalekeleli.
+#310b41e5
+<1>Uma ungavumelani:</1> khuluma nomholi wegatsha, bese ukhuluma nomholi ongumlekeleli, bese ukhuluma nami. Ngizochaza isinqumo sami.
+#37dfa7bf
+<1>¶</1>Ukuthatha nokushiya isikhundla
+#4ac2d2ad
+<1>Cela:</1> sebenzisa <2>ikhasi labantu</2>, ku-GitHub noma ngefomu, usho isikhundla, izizinda nezilimi zakho. Kumele ube neminyaka engu-18 noma ngaphezulu.
+#c898ed64
+<1>Ukuqokwa:</1> ngixoxa nawe, bese ngiziqokela mina izikhundla. Iphrofayela yakho iba sobala kuphela uma uvuma.
+#61abcd34
+<1>Ukushiya:</1> ungayeka noma nini. Ngitshele, ngizobuyekeza ikhasi.
+#6122d8be
+<1>Ukuqeda isikhundla:</1> ngingasiqeda isikhundla uma umuntu ephula <2>iMithetho Yokuziphatha</2> noma engasatholakali. Ngimlalela kuqala.
+#2387a4b8
+<1>¶</1>Imali nokuzimela
+#1061f8de
+<1>Ukuvolontiya:</1> okwamanje, zonke izikhundla zingezokuvolontiya. Uma uxhaso lufika, abaqhubi abangabalekeleli bazokhokhelwa imali efanele ngesikhathi ngasinye.
+#cb995df2
+<1>Ukujoyina kumahhala:</1> akekho okhokhela isikhundla, isifundo noma isitifiketi.
+#1f2d3dc9
+<1>Abaxhasi:</1> akekho umxhasi onezwi ngezifundo, izikhundla noma ophumelela ukuhlolwa. <2>Ikhasi lokweseka</2> lizosho umxhasi ngamunye nokuthi imali yakhe ikhokheleni.
+#dc35592a
+<1>Ukushayisana kwezintshisekelo:</1> uma usebenzela imayini, umfakithenda noma umxhasi, kusho, futhi ungazibandakanyi ezinqumweni ezimayelana nabo.
+#123872d8
+<1>¶</1>Izinkinga nezinguquko
+#99743f0d
+<1>Ukubika inkinga:</1> ngibhalele ngasese, <2>ngefomu</2>. Uma imayelana nami, ungatshela nanoma yimuphi umholi ongumlekeleli.
+#ed613469
+<1>Ukushintsha le mithetho:</1> kuphakamise <2>ezingxoxweni</2>. Ushintsho ngalunye lwaleli khasi lugcinwa emlandweni osobala wephrojekthi ku-GitHub.
+#5a2cfecd
+Inethiwekhi yezizinda ezingu-21 idinga abantu: <1>ikhasi lokuphatha</1> lichaza izikhundla, ukuthi izinqumo zenziwa kanjani nokuthi isikhundla sicelwa kanjani.

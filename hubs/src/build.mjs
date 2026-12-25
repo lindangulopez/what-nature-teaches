@@ -9,12 +9,16 @@ import {quiz,KEY} from './quiz.mjs';
 import {extra,PASS} from './extra.mjs';
 import {more,MORE_KEY} from './more.mjs';
 import {facts,regional,words as local} from './region.mjs';
+import {sites,say,short,official,bid,bidding} from './sites.mjs';
 // General questions that gave their place to the regional ones, one per part
 const DROP=[2,3,7,11,14,17];
+// General questions replaced by one on the official sites or the papers to bid with, where a source was found (sites.mjs)
+const swap=(h,l,i)=>{const n=hubs.indexOf(h),see=local[l].see;return i===15?bidding(h.slug,n,l,see):i in SITE?official(h.slug,n,l,SITE[i],see):null};
+const SITE={5:0,13:1,16:2};
 // Five questions per part: two from quiz.mjs, two from more.mjs, then one about the region (region.mjs). Each: [question, options, explanation, first hint, second hint, key].
 const questions=(h,l)=>L[l].parts.flatMap((_,p)=>[
   ...[2*p,2*p+1].map(i=>[...quiz[l].q[i],extra[l].h[i],more[l].h2[i],KEY[i]]),
-  ...[3*p,3*p+1,3*p+2].filter(i=>!DROP.includes(i)).map(i=>[...more[l].q[i],MORE_KEY[i]]),
+  ...[3*p,3*p+1,3*p+2].filter(i=>!DROP.includes(i)).map(i=>swap(h,l,i)||[...more[l].q[i],MORE_KEY[i]]),
   regional(h,l,p)]);
 const OUT=dirname(dirname(fileURLToPath(import.meta.url)));
 const L={};for(const l of ['en','fr','pt','sw','zu','ar','am'])L[l]=(await import(`./lessons/${l}.mjs`)).default;
@@ -80,8 +84,12 @@ ${d.parts.map((p,i)=>`          <li><a href="#${l}-part-${i+1}">${e(p.t)}</a></l
         <p><strong>${e(u.opens)}:</strong> ${h.year}. ${e(u.opensNote)}</p>
         <p>${e(u.spokes)} <a href="${game(l)}">${e(u.game)}</a></p>
         <h3>${e(facts(h,l).title)}${l==='en'?': ':l==='fr'?' : ':l==='am'?'፦ ':': '}${e(facts(h,l).site.replace(/^the /,''))}</h3>
-        ${li(facts(h,l).items)}
-        <p class="small">${e(u.source)}: ${facts(h,l).src.map(([t,x])=>`<a href="${e(x)}">${e(t)}</a>`).join(' · ')}.</p>
+        ${li([...facts(h,l).items,...(bid[h.slug]?[bid[h.slug][l].item]:[])])}
+        <p><strong>${e(say[l].h)}</strong></p>
+        <ul>
+${sites[h.slug].map((u,k)=>u&&`          <li>${e(say[l].k[k])}: <a href="${e(u)}"><bdi>${e(short(u))}</bdi></a></li>`).filter(Boolean).join('\n')}
+        </ul>
+        <p class="small">${e(u.source)}: ${[...facts(h,l).src,...(bid[h.slug]?[bid[h.slug].src]:[])].map(([t,x])=>`<a href="${e(x)}">${e(t)}</a>`).join(' · ')}.</p>
         <h3>${e(u.law)}</h3>
         <p>${e(h.law[l])}</p>
         <p class="small">${e(u.source)}: ${h.src.map(([t,x])=>`<a href="${e(x)}">${e(t)}</a>`).join(' · ')}. ${e(u.lawNote)}</p>

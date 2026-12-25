@@ -107,6 +107,13 @@
    "the-certificate": "o-certificado",
    "sponsors-wanted": "procuram-se-patrocinadores",
    "training-partners-wanted": "procuram-se-parceiros-de-formacao"
+  },
+  "governance/index.html": {
+   "the-roles": "as-funcoes",
+   "how-decisions-are-made": "como-se-decide",
+   "taking-and-leaving-a-role": "assumir-e-deixar-uma-funcao",
+   "money-and-independence": "dinheiro-e-independencia",
+   "problems-and-changes": "problemas-e-mudancas"
   }
  },
  "sw": {
@@ -217,6 +224,13 @@
    "the-certificate": "cheti",
    "sponsors-wanted": "wafadhili-wanahitajika",
    "training-partners-wanted": "washirika-wa-mafunzo-wanahitajika"
+  },
+  "governance/index.html": {
+   "the-roles": "majukumu",
+   "how-decisions-are-made": "jinsi-maamuzi-yanavyofanywa",
+   "taking-and-leaving-a-role": "kuchukua-na-kuacha-jukumu",
+   "money-and-independence": "fedha-na-uhuru",
+   "problems-and-changes": "matatizo-na-mabadiliko"
   }
  },
  "zu": {
@@ -327,6 +341,13 @@
    "the-certificate": "isitifiketi",
    "sponsors-wanted": "kufunwa-abaxhasi",
    "training-partners-wanted": "kufunwa-abalingani-bokuqeqesha"
+  },
+  "governance/index.html": {
+   "the-roles": "izikhundla",
+   "how-decisions-are-made": "izinqumo-zenziwa-kanjani",
+   "taking-and-leaving-a-role": "ukuthatha-nokushiya-isikhundla",
+   "money-and-independence": "imali-nokuzimela",
+   "problems-and-changes": "izinkinga-nezinguquko"
   }
  },
  "ar": {
@@ -437,6 +458,13 @@
    "the-certificate": "الشهادة",
    "sponsors-wanted": "مطلوب-رعاة",
    "training-partners-wanted": "مطلوب-شركاء-تدريب"
+  },
+  "governance/index.html": {
+   "the-roles": "الأدوار",
+   "how-decisions-are-made": "كيف-تتخذ-القرارات",
+   "taking-and-leaving-a-role": "تولي-الدور-وتركه",
+   "money-and-independence": "المال-والاستقلالية",
+   "problems-and-changes": "المشكلات-والتغييرات"
   }
  },
  "am": {
@@ -547,6 +575,13 @@
    "the-certificate": "የምስክር-ወረቀቱ",
    "sponsors-wanted": "ስፖንሰሮች-ይፈለጋሉ",
    "training-partners-wanted": "የሥልጠና-አጋሮች-ይፈለጋሉ"
+  },
+  "governance/index.html": {
+   "the-roles": "ኃላፊነቶቹ",
+   "how-decisions-are-made": "ውሳኔዎች-እንዴት-ይደረጋሉ",
+   "taking-and-leaving-a-role": "ኃላፊነት-መውሰድና-መተው",
+   "money-and-independence": "ገንዘብና-ነጻነት",
+   "problems-and-changes": "ችግሮችና-ለውጦች"
   }
  }
 }

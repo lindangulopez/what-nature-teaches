@@ -11,57 +11,96 @@ const people=JSON.parse(readFileSync(process.env.DATA||join(SRC,'graduates.json'
 // Same calculation as hubs/fingerprint.js. certName: the name on the certificate, if the profile shows another one.
 const clean=s=>String(s).normalize('NFC').trim().replace(/\s+/g,' ');
 const print=p=>createHash('sha256').update(['What Nature Teaches',p.number,clean(p.certName||p.name),p.grade+'%'].join('\n')).digest('hex').slice(0,16).replace(/(.{4})(?=.)/g,'$1 ');
+// Roles: Linda designates them. A person can have several, in one hub or many ("all"), and no certificate or many.
+const ROLES={
+leader:['Leader','Opens the hubs, prepares the training, designates the roles, and answers for the site and the money.'],
+'co-leader':['Co-leader','Leads a hub with the Leader: plans its sessions and supports its spoke leaders. One per hub.'],
+'spoke-leader':['Spoke leader','Looks after one spoke of a hub: welcomes its contributors and shares out the work. One per spoke.'],
+contributor:['Contributor','Brings a skill, a story or some time to one spoke or several. No limit.'],
+language:['Language checker','Speaks a language of the hub fluently, and checks its lessons, test and game.'],
+facilitator:['Co-facilitator','Runs the sessions in a hub, on site or online.'],
+member:['Member','Belongs to a hub, takes part and meets the others.']};
+const SPOKES=['Listen first','Pioneer grasses','Wetland filter','Local knowledge','Local processing'];
+const held={};// one co-leader per hub, one leader per spoke
 const seen=new Set();
 for(const p of people){
-  const bad=[];
-  if(!/^WNT-\d{8}-[A-Z]{3}-[A-Z2-9]{8}$/.test(p.number||''))bad.push('number');
-  if(seen.has(p.number))bad.push('number used twice');seen.add(p.number);
+  const bad=[];p.certificates??=[];p.roles??=[];
+  if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug||'')||['src','certificates'].includes(p.slug))bad.push('slug');
+  if(seen.has(p.slug))bad.push('slug used twice');seen.add(p.slug);
   if(!p.name)bad.push('name');
-  if(!hubs.some(h=>h.slug===p.hub))bad.push('hub');
-  if(!(p.grade>=80&&p.grade<=100))bad.push('grade');
-  if(!/^\d{4}-\d{2}-\d{2}$/.test(p.date||''))bad.push('date');
+  if(!p.roles.length&&!p.certificates.length)bad.push('needs a role or a certificate');
   if(p.link&&!/^https:\/\//.test(p.link))bad.push('link must start with https://');
-  if(p.fingerprint&&p.fingerprint.replace(/\s/g,'').toLowerCase()!==print(p).replace(/ /g,''))bad.push(`fingerprint, expected ${print(p)}`);
-  if(bad.length)throw new Error(`${p.number||p.name}: ${bad.join(', ')}`);
+  for(const r of p.roles){
+    if(!ROLES[r.role])bad.push(`role ${r.role}`);
+    if(['spoke-leader','contributor'].includes(r.role)&&!SPOKES.includes(r.spoke))bad.push(`spoke of ${r.role}`);
+    if(['co-leader','spoke-leader'].includes(r.role)&&Array.isArray(r.hubs))for(const h of r.hubs){const k=[r.role,h,r.spoke].filter(Boolean).join(', ');if(held[k])bad.push(`${k}: already ${held[k]}`);held[k]=p.name}
+    if(r.hubs!=='all'&&!(r.hubs?.length&&r.hubs.every(s=>hubs.some(h=>h.slug===s))))bad.push(`hubs of ${r.role}`);
+    if(r.hubs==='all'&&['co-leader','spoke-leader'].includes(r.role))bad.push(`name the hubs of ${r.role}`);
+  }
+  for(const c of p.certificates){
+    if(!/^WNT-\d{8}-[A-Z]{3}-[A-Z2-9]{8}$/.test(c.number||''))bad.push('number');
+    if(seen.has(c.number))bad.push('number used twice');seen.add(c.number);
+    if(!hubs.some(h=>h.slug===c.hub))bad.push('hub of the certificate');
+    if(!(c.grade>=80&&c.grade<=100))bad.push('grade');
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(c.date||''))bad.push('date');
+    c.name=c.certName||p.name;
+    if(c.fingerprint&&c.fingerprint.replace(/\s/g,'').toLowerCase()!==print(c).replace(/ /g,''))bad.push(`fingerprint, expected ${print(c)}`);
+  }
+  if(bad.length)throw new Error(`${p.slug||p.name}: ${bad.join(', ')}`);
+  p.hubs=hubs.filter(h=>p.roles.some(r=>r.hubs==='all'||r.hubs.includes(h.slug))||p.certificates.some(c=>c.hub===h.slug));
 }
-const hubName=p=>hubs.find(h=>h.slug===p.hub).name.en;
+const hubName=s=>hubs.find(h=>h.slug===s).name.en;
+const where=a=>a==='all'||a.length===hubs.length?`all ${hubs.length} hubs`:a.map(hubName).join('; ');
+const role=r=>`${ROLES[r.role][0]}${r.spoke?` (${r.spoke})`:''}, ${where(r.hubs)}`;
 const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{dateStyle:'long'});
 const REPO='https://github.com/lindangulopez/what-nature-teaches';
 const list=a=>(a||[]).join(', ');
-const card=p=>`      <li class="graduate" data-number="${p.number}" data-hub="${p.hub}">
-        <h3><a href="${p.number}/">${e(p.name)}</a></h3>
-        <p><strong>${e(hubName(p))}</strong> · Grade: ${p.grade}%</p>
-${p.skills?.length?`        <p>Can do: ${e(list(p.skills))}</p>\n`:''}${p.languages?.length?`        <p>Speaks: ${e(list(p.languages))}</p>\n`:''}${p.looking?`        <p>Looking for: ${e(p.looking)}</p>\n`:''}      </li>`;
-const used=hubs.filter(h=>people.some(p=>p.hub===h.slug));
-writeFileSync(join(OUT,'index.html'),page({path:'graduates/',up:'../',lang:'en',title:"Graduates of the mine rehabilitation training",
-desc:'Public profiles of people who passed the mine rehabilitation test and want to work together, across 21 hubs in Africa and the Caribbean.',
+const card=p=>`      <li class="graduate" data-numbers="${p.certificates.map(c=>c.number).join(' ')}" data-hubs="${p.hubs.map(h=>h.slug).join(' ')}" data-roles="${p.roles.map(r=>r.role).join(' ')}">
+        <h3><a href="${p.slug}/">${e(p.name)}</a></h3>
+${p.roles.map(r=>`        <p><strong>${e(role(r))}</strong></p>\n`).join('')}${p.certificates.map(c=>`        <p>Certificate: ${e(hubName(c.hub))}, ${c.grade}%</p>\n`).join('')}${p.skills?.length?`        <p>Can do: ${e(list(p.skills))}</p>\n`:''}${p.languages?.length?`        <p>Speaks: ${e(list(p.languages))}</p>\n`:''}${p.looking?`        <p>Looking for: ${e(p.looking)}</p>\n`:''}      </li>`;
+const used=hubs.filter(h=>people.some(p=>p.hubs.includes(h)));
+writeFileSync(join(OUT,'index.html'),page({path:'graduates/',up:'../',lang:'en',title:'People and graduates of the 21 hubs',
+desc:'Public profiles of the people of the 21 hubs in Africa and the Caribbean: their roles, their certificates and who they want to work with.',
 main:`<section class="hero">
-      <h1>Graduates</h1>
-      <p class="lead">People who passed the mine rehabilitation test and chose to make their profile public, to find each other and work together.</p>
-      <p class="cta"><a class="button" href="#publish">Publish my profile</a> <a class="button ghost" href="../hubs/">Take the training</a></p>
+      <h1>People and graduates</h1>
+      <p class="lead">The people of the 21 hubs who chose to make their profile public, to find each other and work together. You can belong to several hubs, with no certificate, one or many.</p>
+      <p class="cta"><a class="button" href="#publish">Publish my profile</a> <a class="button ghost" href="#roles">Ask for a role</a> <a class="button ghost" href="../hubs/">Take the training</a></p>
       <div id="lookup" class="tr-note" role="status" hidden></div>
     </section>
     <section id="profiles">
       <h2>Profiles</h2>
 ${people.length?`      <form class="posts-panel posts-search" id="filter"><label>Search a name, a skill or a language <input type="search" name="q"></label>
-        <label>Hub <select name="hub"><option value="">All hubs</option>${used.map(h=>`<option value="${h.slug}">${e(h.name.en)}</option>`).join('')}</select></label></form>
+        <label>Hub <select name="hub"><option value="">All hubs</option>${used.map(h=>`<option value="${h.slug}">${e(h.name.en)}</option>`).join('')}</select></label>
+        <label>Role <select name="role"><option value="">All roles</option>${Object.entries(ROLES).filter(([k])=>people.some(p=>p.roles.some(r=>r.role===k))).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select></label></form>
       <p id="none" hidden>No profile matches.</p>
       <ul class="hub-list">
 ${people.map(card).join('\n')}
-      </ul>`:`      <p>No profiles yet. <a href="../hubs/">Take the test</a> and be the first.</p>`}
-      <p class="small">Each profile is published at the graduate's request. The test is taken online, without supervision.</p>
+      </ul>`:`      <p>No profiles yet. <a href="#publish">Be the first</a>.</p>`}
+      <p class="small">Each profile is published at the person's request. The test is taken online, without supervision.</p>
+    </section>
+    <section id="roles">
+      <h2>Roles</h2>
+      <ul>
+${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li>`).join('\n')}
+      </ul>
+      <p>The five spokes of each hub are ${SPOKES.join(', ')}.</p>
+      <p><strong>Still open:</strong> ${hubs.length-Object.keys(held).filter(k=>k.startsWith('co-leader')).length} of ${hubs.length} co-leaders and ${hubs.length*5-Object.keys(held).filter(k=>k.startsWith('spoke-leader')).length} of ${hubs.length*5} spoke leaders. The <a href="../governance/">governance page</a> explains who decides what.</p>
+      <p>You can ask for any role except Leader, for one hub or several. I read each request and designate the roles myself, after we have talked. A role can change or end at any time, if you or I ask.</p>
+      <p>For now, the roles are voluntary. When <a href="../support/">sponsorship</a> comes in, co-facilitators will be paid a fair fee per session.</p>
+      <p><a class="button" href="${REPO}/issues/new?template=graduate.yml">Ask for a role on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>
+      <p class="small">In the form, write "role" in the message box, then the role, the hubs, the spokes and your languages.</p>
     </section>
     <section id="publish">
-      <h2>Publish your certificate and profile</h2>
+      <h2>Publish your profile</h2>
       <ol>
-        <li>Pass the test on <a href="../hubs/">your hub page</a> and save your certificate.</li>
-        <li>Send your profile: the certificate, your hub, what you can do, the languages you speak and the people you would like to work with.</li>
-        <li>I read each profile before I publish it here, with your certificate.</li>
+        <li>Choose your <a href="../hubs/">hubs</a>, one or several. If you passed a test, save each certificate.</li>
+        <li>Send your profile: your hubs, the role you would like, your certificates if you have any, what you can do, the languages you speak and the people you would like to work with.</li>
+        <li>I read each profile before I publish it here.</li>
       </ol>
       <p><a class="button" id="issue" href="${REPO}/issues/new?template=graduate.yml">Send my profile on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>
-      <p>On GitHub, everyone can see your request as soon as you send it. The form is private: write "graduate", your certificate number and your profile in the message box. I will ask you for the certificate.</p>
+      <p>On GitHub, everyone can see your request as soon as you send it. The form is private: write "profile", your hubs and your text in the message box, with your certificate numbers if you have any. I will ask you for the certificates.</p>
       <ul>
-        <li><strong>What everyone can see:</strong> your name, hub, grade, certificate and the words you send. Search engines can find them too.</li>
+        <li><strong>What everyone can see:</strong> your name, hubs, roles, certificates with their grades, and the words you send. Search engines can find them too.</li>
         <li><strong>What to leave out:</strong> phone number, home address, email address, date of birth and identity documents. Give one public link instead, such as LinkedIn.</li>
         <li><strong>Who can publish:</strong> adults, aged 18 or over, for themselves only.</li>
         <li><strong>To change or remove a profile:</strong> tell me on GitHub or through the form, and I will take it off this site. Older copies can remain in the public history of the project on GitHub, unless you ask me to delete them there too.</li>
@@ -86,23 +125,30 @@ ${people.map(card).join('\n')}
     </section>
     <section id="francais" lang="fr">
       <h2>En français</h2>
-      <p>Cette page présente les personnes qui ont réussi le test et qui ont choisi de rendre leur profil public, pour se trouver et travailler ensemble. Pour publier le vôtre, envoyez votre certificat et votre profil sur GitHub (visible par tous dès l'envoi) ou par le formulaire (privé). Je lis chaque profil avant de le publier. N'indiquez ni téléphone, ni adresse, ni e-mail : donnez plutôt un lien public. Il faut avoir 18 ans ou plus. Vous pouvez demander à tout moment la modification ou le retrait de votre profil.</p>
+      <p>Cette page présente les personnes des 21 pôles qui ont choisi de rendre leur profil public, pour se trouver et travailler ensemble. On peut appartenir à plusieurs pôles, avec ou sans certificat. Vous pouvez demander un rôle : coresponsable de pôle, responsable de relais, contribution à un relais, relecture d'une langue, co-animation ou membre. C'est moi qui attribue les rôles : voir la <a href="../fr/gouvernance/">page Gouvernance</a>. Envoyez votre profil ou votre demande sur GitHub (visible par tous dès l'envoi) ou par le formulaire (privé). Je lis chaque profil avant de le publier. N'indiquez ni téléphone, ni adresse, ni e-mail : donnez plutôt un lien public. Il faut avoir 18 ans ou plus. Vous pouvez demander à tout moment la modification ou le retrait de votre profil.</p>
     </section>`,script:'<script src="../hubs/fingerprint.js"></script>\n<script src="graduates.js"></script>\n'}));
 for(const p of people){
-  const dir=join(OUT,p.number);mkdirSync(dir,{recursive:true});
-  const has=existsSync(join(OUT,'certificates',p.number+'.png'));
-  writeFileSync(join(dir,'index.html'),page({path:`graduates/${p.number}/`,up:'../../',lang:'en',title:`${p.name}, ${hubName(p)}`,desc:`Graduate profile: ${p.name}, ${hubName(p)}, mine rehabilitation training.`,
+  const dir=join(OUT,p.slug);mkdirSync(dir,{recursive:true});
+  const top=[...new Set(p.roles.map(r=>ROLES[r.role][0]))].join(', ')||'Graduate';
+  writeFileSync(join(dir,'index.html'),page({path:`graduates/${p.slug}/`,up:'../../',lang:'en',title:`${p.name}, ${top}`,desc:`Profile of ${p.name}: ${top}, ${where(p.hubs.map(h=>h.slug))}.`,
 main:`<section class="hero">
       <h1>${e(p.name)}</h1>
-      <p class="question">${e(hubName(p))}</p>
-${p.about?`      <p class="lead">${e(p.about)}</p>\n`:''}${p.link?`      <p class="cta"><a class="button" rel="nofollow ugc noopener" href="${e(p.link)}">Get in touch</a></p>\n`:''}    </section>
+${p.roles.map(r=>`      <p class="question">${e(role(r))}</p>\n`).join('')}${p.about?`      <p class="lead">${e(p.about)}</p>\n`:''}${p.link?`      <p class="cta"><a class="button" rel="nofollow ugc noopener" href="${e(p.link)}">Get in touch</a></p>\n`:''}    </section>
     <section>
       <ul>
-${p.skills?.length?`        <li><strong>Can do:</strong> ${e(list(p.skills))}</li>\n`:''}${p.languages?.length?`        <li><strong>Speaks:</strong> ${e(list(p.languages))}</li>\n`:''}${p.looking?`        <li><strong>Looking for:</strong> ${e(p.looking)}</li>\n`:''}        <li><strong>Knowledge test in mine rehabilitation:</strong> ${p.grade}%, ${day(p.date)}</li>
-        <li><strong>Certificate number:</strong> ${p.number}</li>${p.fingerprint?`
-        <li><strong>Fingerprint:</strong> ${print(p)}</li>`:''}
+${p.skills?.length?`        <li><strong>Can do:</strong> ${e(list(p.skills))}</li>\n`:''}${p.languages?.length?`        <li><strong>Speaks:</strong> ${e(list(p.languages))}</li>\n`:''}${p.looking?`        <li><strong>Looking for:</strong> ${e(p.looking)}</li>\n`:''}        <li><strong>Hubs:</strong> ${p.hubs.map(h=>`<a href="../../hubs/${h.slug}/">${e(h.name.en)}</a>`).join(' · ')}</li>
       </ul>
-${has?`      <p><a href="../certificates/${p.number}.png"><img src="../certificates/${p.number}.png" alt="Certificate of ${e(p.name)}" style="width:100%;height:auto"></a></p>\n`:''}      <p class="small">Published at the graduate's request. The test is taken online, without supervision. <a href="../">All graduates</a>.</p>
-    </section>`}));
+    </section>
+${p.certificates.length?`    <section>
+      <h2>Certificates</h2>
+${p.certificates.map(c=>`      <h3>${e(hubName(c.hub))}</h3>
+      <ul>
+        <li><strong>Knowledge test in mine rehabilitation:</strong> ${c.grade}%, ${day(c.date)}</li>
+        <li><strong>Certificate number:</strong> ${c.number}</li>${c.fingerprint?`
+        <li><strong>Fingerprint:</strong> ${print(c)}</li>`:''}
+      </ul>
+${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../certificates/${c.number}.png"><img src="../certificates/${c.number}.png" alt="Certificate of ${e(c.name)}" style="width:100%;height:auto"></a></p>\n`:''}`).join('')}      <p class="small">The test is taken online, without supervision.</p>
+    </section>
+`:''}    <p class="small">Published at the person's request. <a href="../">Everyone</a>.</p>`}));
 }
 console.log(people.length,'profiles');

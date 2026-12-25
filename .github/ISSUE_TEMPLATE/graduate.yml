@@ -1,6 +1,6 @@
-name: Publish my graduate profile
-description: You passed the mine rehabilitation test and want a public profile
-title: "Graduate profile"
+name: Publish my profile or ask for a role
+description: You want a public profile, a role in one or several hubs, or both
+title: "Profile or role"
 labels: ["graduate"]
 body:
   - type: markdown
@@ -8,46 +8,58 @@ body:
       value: |
         **Everyone can see this request as soon as you send it.** Do not write a phone number, home address, email address, date of birth or identity number. If you prefer a private way, use [the form](https://arcg.is/ej8ba1).
   - type: input
-    id: number
-    attributes:
-      label: Certificate number
-      placeholder: WNT-20261225-ACC-XXXXXXXX
-    validations:
-      required: true
-  - type: input
-    id: fingerprint
-    attributes:
-      label: Fingerprint
-      placeholder: 3f9a c21e 77b0 5d14
-    validations:
-      required: true
-  - type: input
     id: person
     attributes:
-      label: Name, as on the certificate
+      label: Name to publish
     validations:
       required: true
   - type: input
     id: hub
     attributes:
-      label: Hub
-      placeholder: Accra, Ghana
+      label: Your hubs, one or several
+      placeholder: Accra, Ghana; Nairobi, Kenya
     validations:
       required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Roles you would like
+      description: You can choose several. Linda reads each request and designates the roles.
+      multiple: true
+      options:
+        - Co-leader of a hub
+        - Spoke leader
+        - Contributor to a spoke
+        - Language checker
+        - Co-facilitator
+        - Member
+  - type: dropdown
+    id: spoke
+    attributes:
+      label: Spokes, for a spoke leader or a contributor
+      multiple: true
+      options:
+        - Listen first
+        - Pioneer grasses
+        - Wetland filter
+        - Local knowledge
+        - Local processing
+  - type: textarea
+    id: number
+    attributes:
+      label: Certificate numbers, if you have any
+      description: One per line, each with its fingerprint. No certificate? Leave this empty.
+      placeholder: WNT-20261225-ACC-XXXXXXXX, 3f9a c21e 77b0 5d14
   - type: input
     id: grade
     attributes:
-      label: Grade
+      label: Grades, if you have a certificate
       placeholder: 80%
-    validations:
-      required: true
   - type: textarea
     id: certificate
     attributes:
-      label: Certificate
-      description: Drag the PNG file of your certificate into this box.
-    validations:
-      required: true
+      label: Certificates, if you have any
+      description: Drag the PNG files into this box.
   - type: input
     id: languages
     attributes:
@@ -76,9 +88,9 @@ body:
     attributes:
       label: Your agreement
       options:
-        - label: I am 18 or over, and this is my own certificate and profile.
+        - label: I am 18 or over, and this is my own profile, with my own certificates if I have any.
           required: true
-        - label: I agree that my name, hub, grade, certificate and profile are published on the What Nature Teaches site, where everyone can see them.
+        - label: I agree that my name, hubs, roles, certificates with their grades, and profile are published on the What Nature Teaches site, where everyone can see them.
           required: true
         - label: I know that I can ask for my profile to be changed or removed at any time.
           required: true

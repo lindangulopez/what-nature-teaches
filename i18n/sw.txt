@@ -1526,3 +1526,93 @@ Vitovu 21 vilivyopangwa na mwaka ambao kila kimoja kitafunguliwa. Ili kujitolea,
 
 #7e193893
 Kingston
+#823619e0
+Utawala
+#16ebf176
+Nani anafanya nini katika mtandao wa vitovu 21, jinsi maamuzi yanavyofanywa na jinsi ya kuomba jukumu.
+#e0819bf5
+Nani anaamua, na nani anasimamia nini?
+#cf6c4571
+Kiongozi mmoja, kiongozi mwenza katika kila kitovu, kiongozi kwa kila tawi, na wachangiaji wengi kadiri wanavyotaka kujiunga.
+#d0187718
+Mtandao unaanza: leo mimi pekee ndiye mwenye jukumu, na mengine yote yako wazi.
+#6ca3040c
+<1>Omba jukumu</1> <2>Tazama watu</2>
+#451964a6
+<1>¶</1>Majukumu
+#e819c9ec
+1 kwa mtandao
+#e26c936b
+Kiongozi
+#948854f5
+Linda Angulo Lopez. Ninafungua vitovu, ninaandaa mafunzo, ninateua majukumu, na ninawajibika kwa tovuti na fedha.
+#e37a2549
+1 kwa kila kitovu, 21 kwa jumla
+#94b91e0d
+Kiongozi mwenza
+#9627e030
+Anaongoza kitovu pamoja nami: anapanga vikao vyake, anawasaidia viongozi wa matawi na kuzungumza kwa niaba ya kitovu.
+#e9bcf475
+1 kwa kila tawi, 5 kwa kila kitovu, 105 kwa jumla
+#c6a099c3
+Kiongozi wa tawi
+#306bb7f1
+Anasimamia moja ya <1>matawi 5</1> ya kitovu: anawakaribisha wachangiaji, anagawa kazi na kumjulisha kiongozi mwenza.
+#10850b93
+Bila kikomo
+#eab0e952
+Mchangiaji
+#de9acfd0
+Analeta ujuzi, hadithi au muda wake kwa tawi moja au kadhaa, katika kitovu kimoja au vingi.
+#cb683902
+Katika kila kitovu
+#3a4ec73e
+Mkaguzi wa lugha na mwezeshaji mwenza
+#25e339d8
+Mmoja anazungumza lugha ya kitovu kwa ufasaha na kukagua maandishi yake. Mwingine anaendesha vikao, ana kwa ana au mtandaoni.
+#6853c98a
+Mwanachama
+#8e509bc7
+Ni sehemu ya kitovu, anashiriki na kukutana na wengine, bila kazi ya kusimamia.
+#52ca0a8b
+Mtu mmoja anaweza kuwa na majukumu kadhaa, katika vitovu kadhaa, akiwa na cheti au bila cheti.
+#cc65760a
+<1>¶</1>Jinsi maamuzi yanavyofanywa
+#1a41ae44
+<1>Kwenye ardhi:</1> watu wanaoishi hapo ndio wa kwanza. Hakuna linalofanywa hapo, wala maarifa yanayochapishwa, bila ridhaa yao.
+#cb918f8d
+<1>Katika tawi:</1> kiongozi wa tawi anaamua kuhusu kazi za kila siku, pamoja na wachangiaji.
+#85911311
+<1>Katika kitovu:</1> kiongozi mwenza anaamua kuhusu programu, pamoja na viongozi wa matawi.
+#ebc5e46b
+<1>Kwa mtandao:</1> ninaamua kuhusu vitovu vipya, masomo, majukumu na fedha, baada ya kuwasikiliza viongozi wenza.
+#310b41e5
+<1>Usipokubaliana:</1> zungumza na kiongozi wa tawi, kisha kiongozi mwenza, kisha mimi. Nitaeleza uamuzi wangu.
+#37dfa7bf
+<1>¶</1>Kuchukua na kuacha jukumu
+#4ac2d2ad
+<1>Omba:</1> tumia <2>ukurasa wa watu</2>, kwenye GitHub au kupitia fomu, na utaje jukumu, vitovu na lugha zako. Lazima uwe na umri wa miaka 18 au zaidi.
+#c898ed64
+<1>Uteuzi:</1> ninazungumza nawe, kisha ninateua majukumu mwenyewe. Wasifu wako huwa wa umma ikiwa tu utakubali.
+#61abcd34
+<1>Kuacha:</1> unaweza kuacha wakati wowote. Niambie, nami nitasasisha ukurasa.
+#6122d8be
+<1>Kusitisha jukumu:</1> ninaweza kusitisha jukumu ikiwa mtu atavunja <2>Kanuni za Maadili</2> au hapatikani tena. Kwanza ninamsikiliza.
+#2387a4b8
+<1>¶</1>Fedha na uhuru
+#1061f8de
+<1>Kujitolea:</1> kwa sasa, majukumu yote ni ya kujitolea. Ufadhili ukipatikana, wawezeshaji wenza watalipwa ada ya haki kwa kila kikao.
+#cb995df2
+<1>Kujiunga ni bure:</1> hakuna anayelipia jukumu, somo au cheti.
+#1f2d3dc9
+<1>Wafadhili:</1> hakuna mfadhili mwenye sauti juu ya masomo, majukumu au nani anafaulu jaribio. <2>Ukurasa wa ufadhili</2> utamtaja kila mfadhili na kile ambacho fedha zake zililipia.
+#dc35592a
+<1>Mgongano wa maslahi:</1> ukifanya kazi kwa mgodi, mzabuni au mfadhili, sema hivyo, na ujiondoe katika maamuzi yanayowahusu.
+#123872d8
+<1>¶</1>Matatizo na mabadiliko
+#99743f0d
+<1>Kuripoti tatizo:</1> niandikie kwa faragha, kupitia <2>fomu</2>. Ikiwa linanihusu mimi, unaweza pia kumwambia kiongozi mwenza yeyote.
+#ed613469
+<1>Kubadilisha kanuni hizi:</1> pendekeza katika <2>majadiliano</2>. Kila badiliko la ukurasa huu huhifadhiwa katika historia ya umma ya mradi kwenye GitHub.
+#5a2cfecd
+Mtandao wa vitovu 21 unahitaji watu: <1>ukurasa wa utawala</1> unaeleza majukumu, jinsi maamuzi yanavyofanywa na jinsi ya kuomba jukumu.

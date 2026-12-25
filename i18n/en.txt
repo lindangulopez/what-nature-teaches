@@ -115,6 +115,8 @@ A personal project by Linda Angulo Lopez. The views here are my own, not those o
 EMPs
 #f32d5a3b
 Support
+#823619e0
+Governance
 #ba1bc45c
 Work with me
 #e3e82846
@@ -267,6 +269,8 @@ That work, including the tenders for rehabilitating derelict mines, is behind th
 From 2011 to 2020 I taught business English to adults. Then I went back to science and technology, learning through online courses, and worked as a research engineer in databases, web development and open science at the Muséum national d'Histoire naturelle, École centrale de Lyon and INRAE.
 #4c9c8595
 Next, I am preparing Pan-African <1>vocational training in mine rehabilitation</1>, for people who live and work near mines. It needs <2>sponsors</2> and training partners to start.
+#5a2cfecd
+The network of 21 hubs needs people: the <1>governance page</1> explains the roles, how decisions are made and how to ask for a role.
 #293d9032
 <1>More about me and my work</1> · <2>Work with me</2> · <3>Follow me on LinkedIn</3>
 #ad53d536
@@ -1223,3 +1227,90 @@ Vocational schools, training centres, community organisations, mines and public 
 <1>Become a training partner</1>
 #c6279fac
 Vocational training in mine rehabilitation, for people who live and work near mines across Africa. In preparation, looking for sponsors and training partners.
+; governance/index.html
+#e0819bf5
+Who decides, and who looks after what?
+#cf6c4571
+One leader, a co-leader in each hub, a leader for each spoke, and as many contributors as want to join.
+#d0187718
+The network is starting: today I am the only one with a role, and all the others are open.
+#6ca3040c
+<1>Ask for a role</1> <2>See the people</2>
+#451964a6
+<1>¶</1>The roles
+#e819c9ec
+1 for the network
+#e26c936b
+Leader
+#948854f5
+Linda Angulo Lopez. I open the hubs, prepare the training, designate the roles, and answer for the site and the money.
+#e37a2549
+1 per hub, 21 in all
+#94b91e0d
+Co-leader
+#9627e030
+Leads a hub with me: plans its sessions, supports its spoke leaders and speaks for the hub.
+#e9bcf475
+1 per spoke, 5 per hub, 105 in all
+#c6a099c3
+Spoke leader
+#306bb7f1
+Looks after one of the hub's <1>5 spokes</1>: welcomes its contributors, shares out the work and keeps the co-leader informed.
+#10850b93
+No limit
+#eab0e952
+Contributor
+#de9acfd0
+Brings a skill, a story or some time to one spoke or several, in one hub or many.
+#cb683902
+In every hub
+#3a4ec73e
+Language checker and co-facilitator
+#25e339d8
+One speaks the hub's language fluently and checks its texts. The other runs the sessions, on site or online.
+#6853c98a
+Member
+#8e509bc7
+Belongs to a hub, takes part and meets the others, without a task to look after.
+#52ca0a8b
+One person can have several roles, in several hubs, with or without a certificate.
+#cc65760a
+<1>¶</1>How decisions are made
+#1a41ae44
+<1>On the land:</1> the people who live there come first. Nothing is done there, and no knowledge is published, without their consent.
+#cb918f8d
+<1>In a spoke:</1> the spoke leader decides on the daily work, with the contributors.
+#85911311
+<1>In a hub:</1> the co-leader decides on the programme, with the spoke leaders.
+#ebc5e46b
+<1>For the network:</1> I decide on new hubs, the lessons, the roles and the money, after listening to the co-leaders.
+#310b41e5
+<1>If you disagree:</1> talk to the spoke leader, then to the co-leader, then to me. I will explain my decision.
+#37dfa7bf
+<1>¶</1>Taking and leaving a role
+#4ac2d2ad
+<1>Ask:</1> use the <2>people page</2>, on GitHub or through the form, and name the role, the hubs and your languages. You must be 18 or over.
+#c898ed64
+<1>Designation:</1> I talk with you, then I designate the roles myself. Your profile is public only if you agree.
+#61abcd34
+<1>Leaving:</1> you can stop at any time. Tell me, and I will update the page.
+#6122d8be
+<1>Ending a role:</1> I can end a role if someone breaks the <2>Code of Conduct</2> or can no longer be reached. I listen to the person first.
+#2387a4b8
+<1>¶</1>Money and independence
+#1061f8de
+<1>Volunteer work:</1> for now, all the roles are voluntary. When sponsorship comes in, co-facilitators will be paid a fair fee per session.
+#cb995df2
+<1>Free to join:</1> nobody pays for a role, a lesson or a certificate.
+#1f2d3dc9
+<1>Sponsors:</1> no sponsor has a say over the lessons, the roles or who passes the test. The <2>support page</2> will name each sponsor and what their money paid for.
+#dc35592a
+<1>Conflicts of interest:</1> if you work for a mine, a bidder or a sponsor, say so, and step aside from decisions about them.
+#123872d8
+<1>¶</1>Problems and changes
+#99743f0d
+<1>To report a problem:</1> write to me in private, through <2>the form</2>. If it is about me, you can also tell any co-leader.
+#ed613469
+<1>To change these rules:</1> propose it in the <2>discussions</2>. Each change to this page is kept in the project's public history on GitHub.
+#16ebf176
+Who does what in the network of 21 hubs, how decisions are made and how to ask for a role.

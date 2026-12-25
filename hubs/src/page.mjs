@@ -22,7 +22,8 @@ export function page({path,up,lang,title,desc,main,script=''}){
       <a class="brand" href="${up}">Restoring land after mining</a>
       <a href="${up}vocational-training/">Vocational training</a>
       <a href="${up}hubs/">Hubs</a>
-      <a href="${up}graduates/">Graduates</a>
+      <a href="${up}graduates/">People</a>
+      <a href="${up}governance/">Governance</a>
     </nav>
   </header>
 

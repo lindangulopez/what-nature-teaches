@@ -7,8 +7,8 @@
   <link rel="icon" href="../icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Graduates of the mine rehabilitation training</title>
-  <meta name="description" content="Public profiles of people who passed the mine rehabilitation test and want to work together, across 21 hubs in Africa and the Caribbean.">
+  <title>People and graduates of the 21 hubs</title>
+  <meta name="description" content="Public profiles of the people of the 21 hubs in Africa and the Caribbean: their roles, their certificates and who they want to work with.">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../hubs/hub.css">
 </head>
@@ -18,33 +18,64 @@
       <a class="brand" href="../">Restoring land after mining</a>
       <a href="../vocational-training/">Vocational training</a>
       <a href="../hubs/">Hubs</a>
-      <a href="../graduates/">Graduates</a>
+      <a href="../graduates/">People</a>
+      <a href="../governance/">Governance</a>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <h1>Graduates</h1>
-      <p class="lead">People who passed the mine rehabilitation test and chose to make their profile public, to find each other and work together.</p>
-      <p class="cta"><a class="button" href="#publish">Publish my profile</a> <a class="button ghost" href="../hubs/">Take the training</a></p>
+      <h1>People and graduates</h1>
+      <p class="lead">The people of the 21 hubs who chose to make their profile public, to find each other and work together. You can belong to several hubs, with no certificate, one or many.</p>
+      <p class="cta"><a class="button" href="#publish">Publish my profile</a> <a class="button ghost" href="#roles">Ask for a role</a> <a class="button ghost" href="../hubs/">Take the training</a></p>
       <div id="lookup" class="tr-note" role="status" hidden></div>
     </section>
     <section id="profiles">
       <h2>Profiles</h2>
-      <p>No profiles yet. <a href="../hubs/">Take the test</a> and be the first.</p>
-      <p class="small">Each profile is published at the graduate's request. The test is taken online, without supervision.</p>
+      <form class="posts-panel posts-search" id="filter"><label>Search a name, a skill or a language <input type="search" name="q"></label>
+        <label>Hub <select name="hub"><option value="">All hubs</option><option value="johannesburg">Johannesburg, South Africa</option><option value="accra">Accra, Ghana</option><option value="kinshasa">Kinshasa, Democratic Republic of the Congo</option><option value="nairobi">Nairobi, Kenya</option><option value="gaborone">Gaborone, Botswana</option><option value="kingston">Kingston, Jamaica</option><option value="dakar">Dakar, Senegal</option><option value="addis-ababa">Addis Ababa, Ethiopia</option><option value="antananarivo">Antananarivo, Madagascar</option><option value="abuja">Abuja, Nigeria</option><option value="lusaka">Lusaka, Zambia</option><option value="windhoek">Windhoek, Namibia</option><option value="harare">Harare, Zimbabwe</option><option value="kigali">Kigali, Rwanda</option><option value="abidjan">Abidjan, Côte d’Ivoire</option><option value="conakry">Conakry, Guinea</option><option value="rabat">Rabat, Morocco</option><option value="algiers">Algiers, Algeria</option><option value="cairo">Cairo, Egypt</option><option value="maputo">Maputo, Mozambique</option><option value="luanda">Luanda, Angola</option></select></label>
+        <label>Role <select name="role"><option value="">All roles</option><option value="leader">Leader</option></select></label></form>
+      <p id="none" hidden>No profile matches.</p>
+      <ul class="hub-list">
+      <li class="graduate" data-numbers="" data-hubs="johannesburg accra kinshasa nairobi gaborone kingston dakar addis-ababa antananarivo abuja lusaka windhoek harare kigali abidjan conakry rabat algiers cairo maputo luanda" data-roles="leader">
+        <h3><a href="linda-angulo-lopez/">Linda Angulo Lopez</a></h3>
+        <p><strong>Leader, all 21 hubs</strong></p>
+        <p>Can do: post-mining land restoration, calls for tender for mine rehabilitation, GIS and satellite data, training and mentoring</p>
+        <p>Speaks: English, French</p>
+        <p>Looking for: co-leaders, spoke leaders, contributors and language checkers in every hub, starting with Johannesburg and Accra in 2027</p>
+      </li>
+      </ul>
+      <p class="small">Each profile is published at the person's request. The test is taken online, without supervision.</p>
+    </section>
+    <section id="roles">
+      <h2>Roles</h2>
+      <ul>
+        <li><strong>Leader:</strong> Opens the hubs, prepares the training, designates the roles, and answers for the site and the money.</li>
+        <li><strong>Co-leader:</strong> Leads a hub with the Leader: plans its sessions and supports its spoke leaders. One per hub.</li>
+        <li><strong>Spoke leader:</strong> Looks after one spoke of a hub: welcomes its contributors and shares out the work. One per spoke.</li>
+        <li><strong>Contributor:</strong> Brings a skill, a story or some time to one spoke or several. No limit.</li>
+        <li><strong>Language checker:</strong> Speaks a language of the hub fluently, and checks its lessons, test and game.</li>
+        <li><strong>Co-facilitator:</strong> Runs the sessions in a hub, on site or online.</li>
+        <li><strong>Member:</strong> Belongs to a hub, takes part and meets the others.</li>
+      </ul>
+      <p>The five spokes of each hub are Listen first, Pioneer grasses, Wetland filter, Local knowledge, Local processing.</p>
+      <p><strong>Still open:</strong> 21 of 21 co-leaders and 105 of 105 spoke leaders. The <a href="../governance/">governance page</a> explains who decides what.</p>
+      <p>You can ask for any role except Leader, for one hub or several. I read each request and designate the roles myself, after we have talked. A role can change or end at any time, if you or I ask.</p>
+      <p>For now, the roles are voluntary. When <a href="../support/">sponsorship</a> comes in, co-facilitators will be paid a fair fee per session.</p>
+      <p><a class="button" href="https://github.com/lindangulopez/what-nature-teaches/issues/new?template=graduate.yml">Ask for a role on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>
+      <p class="small">In the form, write "role" in the message box, then the role, the hubs, the spokes and your languages.</p>
     </section>
     <section id="publish">
-      <h2>Publish your certificate and profile</h2>
+      <h2>Publish your profile</h2>
       <ol>
-        <li>Pass the test on <a href="../hubs/">your hub page</a> and save your certificate.</li>
-        <li>Send your profile: the certificate, your hub, what you can do, the languages you speak and the people you would like to work with.</li>
-        <li>I read each profile before I publish it here, with your certificate.</li>
+        <li>Choose your <a href="../hubs/">hubs</a>, one or several. If you passed a test, save each certificate.</li>
+        <li>Send your profile: your hubs, the role you would like, your certificates if you have any, what you can do, the languages you speak and the people you would like to work with.</li>
+        <li>I read each profile before I publish it here.</li>
       </ol>
       <p><a class="button" id="issue" href="https://github.com/lindangulopez/what-nature-teaches/issues/new?template=graduate.yml">Send my profile on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>
-      <p>On GitHub, everyone can see your request as soon as you send it. The form is private: write "graduate", your certificate number and your profile in the message box. I will ask you for the certificate.</p>
+      <p>On GitHub, everyone can see your request as soon as you send it. The form is private: write "profile", your hubs and your text in the message box, with your certificate numbers if you have any. I will ask you for the certificates.</p>
       <ul>
-        <li><strong>What everyone can see:</strong> your name, hub, grade, certificate and the words you send. Search engines can find them too.</li>
+        <li><strong>What everyone can see:</strong> your name, hubs, roles, certificates with their grades, and the words you send. Search engines can find them too.</li>
         <li><strong>What to leave out:</strong> phone number, home address, email address, date of birth and identity documents. Give one public link instead, such as LinkedIn.</li>
         <li><strong>Who can publish:</strong> adults, aged 18 or over, for themselves only.</li>
         <li><strong>To change or remove a profile:</strong> tell me on GitHub or through the form, and I will take it off this site. Older copies can remain in the public history of the project on GitHub, unless you ask me to delete them there too.</li>
@@ -69,7 +100,7 @@
     </section>
     <section id="francais" lang="fr">
       <h2>En français</h2>
-      <p>Cette page présente les personnes qui ont réussi le test et qui ont choisi de rendre leur profil public, pour se trouver et travailler ensemble. Pour publier le vôtre, envoyez votre certificat et votre profil sur GitHub (visible par tous dès l'envoi) ou par le formulaire (privé). Je lis chaque profil avant de le publier. N'indiquez ni téléphone, ni adresse, ni e-mail : donnez plutôt un lien public. Il faut avoir 18 ans ou plus. Vous pouvez demander à tout moment la modification ou le retrait de votre profil.</p>
+      <p>Cette page présente les personnes des 21 pôles qui ont choisi de rendre leur profil public, pour se trouver et travailler ensemble. On peut appartenir à plusieurs pôles, avec ou sans certificat. Vous pouvez demander un rôle : coresponsable de pôle, responsable de relais, contribution à un relais, relecture d'une langue, co-animation ou membre. C'est moi qui attribue les rôles : voir la <a href="../fr/gouvernance/">page Gouvernance</a>. Envoyez votre profil ou votre demande sur GitHub (visible par tous dès l'envoi) ou par le formulaire (privé). Je lis chaque profil avant de le publier. N'indiquez ni téléphone, ni adresse, ni e-mail : donnez plutôt un lien public. Il faut avoir 18 ans ou plus. Vous pouvez demander à tout moment la modification ou le retrait de votre profil.</p>
     </section>
   </main>
 
