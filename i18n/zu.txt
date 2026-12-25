@@ -1655,3 +1655,5 @@ Umholi oyedwa, abaholi abangabalekeleli abafika kwababili esizindeni ngasinye, n
 Abafika ku-2 esizindeni ngasinye, 42 sebebonke
 #70f68028
 <1>Abaholi abangabalekeleli:</1> abafika kwababili esizindeni ngasinye, ukusihola kanye nami.
+#31740c90
+<1>Umnikeli wolimi:</1> <2>Mohamed Ahmed Marei</2>, obuyekeze amagama okusesha esi-Arabhu e-Tender Desk. Isizinda saseCairo sivulwa ngo-2036, futhi singaqala ukusebenzisana manje.

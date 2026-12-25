@@ -285,6 +285,8 @@ The network of 21 hubs needs people: the <1>governance page</1> explains the rol
 <1>Spoke leaders:</1> up to three per topic in each hub. The topics are trust, land, water, knowledge and local wealth.
 #720f52ca
 <1>Volunteers:</1> up to ten per topic in each hub.
+#31740c90
+<1>Language contributor:</1> <2>Mohamed Ahmed Marei</2>, who reviewed the Arabic search words of the Tender Desk. The Cairo hub opens in 2036, and we can start to collaborate now.
 #6ca3040c
 <1>Ask for a role</1> <2>See the people</2>
 #ad53d536

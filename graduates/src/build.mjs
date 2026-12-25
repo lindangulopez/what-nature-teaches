@@ -32,7 +32,7 @@ for(const p of people){
   if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug||'')||['src','certificates','avatar','open'].includes(p.slug))bad.push('slug');
   if(seen.has(p.slug))bad.push('slug used twice');seen.add(p.slug);
   if(!p.name)bad.push('name');
-  if(!(p.request==='owner'||p.request==='form'||Number.isInteger(p.request)))bad.push('request: the issue number, or "form"');
+  if(!(p.request==='owner'||p.request==='form'||p.request==='contribution'||Number.isInteger(p.request)))bad.push('request: the issue number, "form" or "contribution"');
   else if(Number.isInteger(p.request)&&!approved(p.request))bad.push(`request #${p.request} is not approved`);
   if(!p.roles.length&&!p.certificates.length)bad.push('needs a role or a certificate');
   if(p.avatar&&!WNTAvatar.parse(p.avatar))bad.push('avatar code');
@@ -61,12 +61,13 @@ const commit=n=>{try{return execFileSync('git',['log','--diff-filter=A','--forma
 const option=h=>h.name.en.replace(/, (.*)/,' ($1)');// as in the lists of .github/ISSUE_TEMPLATE/graduate.yml
 const hubName=s=>hubs.find(h=>h.slug===s).name.en;
 const where=a=>a==='all'||a.length===hubs.length?`all ${hubs.length} hubs`:a.map(hubName).join('; ');
-const role=r=>`${ROLES[r.role][0]}${r.spoke?`: ${topic(r.spoke)}`:''}, ${where(r.hubs)}`;
+const title=r=>r.title||ROLES[r.role][0];
+const role=r=>`${title(r)}${r.language?`: ${r.language}`:''}${r.spoke?`: ${topic(r.spoke)}`:''}, ${where(r.hubs)}`;
 const TOPIC={'Listen first':'trust','Pioneer grasses':'land','Wetland filter':'water','Local knowledge':'knowledge','Local processing':'local wealth'};
 const topic=s=>`${TOPIC[s]} (${s})`;
 // the lines of a profile, one per role: what the person does, the topic of the spoke, the hubs
 const DOES={leader:'Leads','co-leader':'Co-leads the hub','spoke-leader':'Leads the spoke',contributor:'Volunteers in the spoke',language:'Checks the language in',facilitator:'Runs sessions in',member:'Member of'};
-const line=r=>`<strong>${DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}`;
+const line=r=>`<strong>${r.language?`${e(r.language)} for`:DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}`;
 const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{dateStyle:'long'});
 const REPO='https://github.com/lindangulopez/what-nature-teaches';
 const cap=s=>s[0].toUpperCase()+s.slice(1);
@@ -94,7 +95,7 @@ ${people.length?`      <form class="posts-panel posts-search" id="filter"><label
       <ul class="hub-list">
 ${people.map(card).join('\n')}
       </ul>`:`      <p>No profiles yet. <a href="#publish">Be the first</a>.</p>`}
-      <p class="small">Each profile is published at the person's request. The test is taken online, without supervision.</p>
+      <p class="small">Profiles are published at the person's request, or to thank someone for a contribution. The test is taken online, without supervision.</p>
     </section>
     <section id="roles">
       <h2>Roles</h2>
@@ -148,14 +149,14 @@ ${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li
     </section>`,script:'<script src="../hubs/fingerprint.js"></script>\n<script src="graduates.js"></script>\n'}));
 for(const p of people){
   const dir=join(OUT,p.slug);mkdirSync(dir,{recursive:true});
-  const top=[...new Set(p.roles.map(r=>ROLES[r.role][0]))].join(', ')||'Graduate';
+  const top=[...new Set(p.roles.map(title))].join(', ')||'Graduate';
   writeFileSync(join(dir,'index.html'),page({path:`graduates/${p.slug}/`,up:'../../',lang:'en',title:`${p.name}, ${top}`,desc:`Profile of ${p.name}: ${top}, ${where(p.hubs.map(h=>h.slug))}.`,
 main:`<section class="hero">
       ${face(p)}<h1>${e(p.name)}</h1>
 ${p.roles.map(r=>`      <p class="question">${e(role(r))}</p>\n`).join('')}${p.about?`      <p class="lead">${e(p.about)}</p>\n`:''}${p.link?`      <p class="cta"><a class="button" rel="nofollow ugc noopener" href="${e(p.link)}">Get in touch</a></p>\n`:''}    </section>
     <section>
       <ul>
-${p.roles.map(r=>`        <li>${line(r)}</li>\n`).join('')}${p.skills?.length?`        <li><strong>Can do:</strong> ${e(list(p.skills))}</li>\n`:''}${p.languages?.length?`        <li><strong>Speaks:</strong> ${e(list(p.languages))}</li>\n`:''}${p.looking?`        <li><strong>Looking for:</strong> ${e(p.looking)}</li>\n`:''}        <li><strong>Hubs:</strong> ${p.hubs.map(h=>`<a href="../../hubs/${h.slug}/">${e(h.name.en)}</a>`).join(' · ')}</li>
+${p.roles.map(r=>`        <li>${line(r)}</li>\n`).join('')}${p.skills?.length?`        <li><strong>Can do:</strong> ${e(list(p.skills))}</li>\n`:''}${p.languages?.length?`        <li><strong>Speaks:</strong> ${e(list(p.languages))}</li>\n`:''}${p.looking?`        <li><strong>Looking for:</strong> ${e(p.looking)}</li>\n`:''}${(p.work||[]).map(w=>`        <li><strong>Contribution:</strong> <a href="${e(w.link)}">${e(w.text)}</a></li>\n`).join('')}        <li><strong>Hubs:</strong> ${p.hubs.map(h=>`<a href="../../hubs/${h.slug}/">${e(h.name.en)}</a>`).join(' · ')}</li>
       </ul>
     </section>
 ${p.roles.some(r=>r.role==='leader')?`    <section>
@@ -179,7 +180,7 @@ ${p.certificates.map(c=>`      <h3>${e(hubName(c.hub))}</h3>
       </ul>
 ${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../certificates/${c.number}.png"><img src="../certificates/${c.number}.png" alt="Certificate of ${e(c.name)}" style="width:100%;height:auto"></a></p>\n`:''}`).join('')}      <p class="small">The test is taken online, without supervision.</p>
     </section>
-`:''}    <p class="small">Published at the person's request. <a href="../">Everyone</a>.</p>`}));
+`:''}    <p class="small">${p.request==='contribution'?'With thanks for this contribution to What Nature Teaches.':"Published at the person's request."} <a href="../">Everyone</a>.</p>`}));
 }
 // graduates/open/: one blank profile for each free place, filled with the person once the request is approved
 const SHAPE='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="blank" viewBox="0 0 200 200"><rect width="200" height="200" fill="#e4dfd0"/><circle cx="100" cy="84" r="36" fill="#b9b29d"/><path d="M28 200C28 156 62 138 100 138S172 156 172 200Z" fill="#b9b29d"/></symbol></svg>',BLANK='<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#blank"/></svg>';
@@ -218,7 +219,7 @@ ${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class=
       </div>
 `).join('')}${hubs.map((h,i)=>`      <details class="hub-open" id="${h.slug}"${i<2?' open':''}>
         <summary><strong>${e(h.name.en)}</strong> <span>opens in ${h.year} · ${count(h)} places open</span></summary>
-        <div class="place">
+${people.flatMap(p=>p.roles.filter(r=>r.role==='language'&&(r.hubs==='all'||r.hubs.includes(h.slug))).map(r=>`        <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>${e(title(r))}${r.language?`: ${e(r.language)}`:''}. This hub opens in ${h.year}, and we can start to collaborate now.</p>\n`)).join('')}        <div class="place">
           <h3>Co-leaders</h3>
           <p>Lead the hub with me: plan its sessions and support its spoke leaders.</p>
           ${row('co-leader',h,'','Co-leader')}

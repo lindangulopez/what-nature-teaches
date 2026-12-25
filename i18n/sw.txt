@@ -1654,3 +1654,5 @@ Kiongozi mmoja, hadi viongozi wenza wawili katika kila kitovu, na hadi viongozi 
 Hadi 2 kwa kila kitovu, 42 kwa jumla
 #70f68028
 <1>Viongozi wenza:</1> hadi wawili kwa kila kitovu, kukiongoza pamoja nami.
+#31740c90
+<1>Mchangiaji wa lugha:</1> <2>Mohamed Ahmed Marei</2>, aliyepitia maneno ya utafutaji ya Kiarabu ya Tender Desk. Kitovu cha Cairo kitafunguliwa mwaka 2036, na tunaweza kuanza kushirikiana sasa.

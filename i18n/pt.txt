@@ -1665,3 +1665,5 @@ Uma líder, até dois colíderes em cada polo, e até três líderes e dez volun
 Até 2 por polo, 42 no total
 #70f68028
 <1>Colíderes:</1> até dois por polo, para o liderar comigo.
+#31740c90
+<1>Contribuidor linguístico:</1> <2>Mohamed Ahmed Marei</2>, que reviu as palavras de pesquisa em árabe do Tender Desk. O polo do Cairo abre em 2036, e podemos começar a colaborar já.
