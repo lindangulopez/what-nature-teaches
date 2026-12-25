@@ -146,5 +146,5 @@ writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title
     <ul class="hub-list">
 ${hubs.map(h=>`      <li><a href="${h.slug}/"><strong>${e(h.name.en)}</strong></a> <span>${h.langs.map(l=>`<span lang="${l}">${L[l].name}</span>`).join(' · ')} · ${h.year}</span></li>`).join('\n')}
     </ul>
-    <p class="small">The year is the planned opening. The Portuguese, Swahili, Zulu, Arabic and Amharic lessons were translated by AI and have not been checked yet by a speaker of the language: <a href="../support/#validators">help to check one</a>.</p>`}));
+    <p class="small">The year is the planned opening if I lead the hub; it can open earlier if someone else commits to leading it. The Portuguese, Swahili, Zulu, Arabic and Amharic lessons were translated by AI and have not been checked yet by a speaker of the language: <a href="../support/#validators">help to check one</a>.</p>`}));
 console.log(hubs.length,'hub pages');

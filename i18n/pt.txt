@@ -1520,8 +1520,8 @@ As aulas já estão em linha e são gratuitas: <1>escolha um dos 21 polos</1> pa
 #e14d6023
 21 polos
 
-#9cd54b5b
-<1>Ordem:</1> Joanesburgo e Acra em 2027; Kinshasa e Nairobi em 2028; Gaborone e Kingston em 2029; Dakar e Adis Abeba em 2030; Antananarivo e Abuja em 2031; Lusaka e Windhoek em 2032; Harare e Kigali em 2033; Abidjan e Conacri em 2034; Rabat e Argel em 2035; Cairo e Maputo em 2036; Luanda em 2037. Um polo abre quando a sua língua tiver sido revista.
+#84398db1
+<1>Ordem:</1> Joanesburgo e Acra em 2027; Kinshasa e Nairobi em 2028; Gaborone e Kingston em 2029; Dakar e Adis Abeba em 2030; Antananarivo e Abuja em 2031; Lusaka e Windhoek em 2032; Harare e Kigali em 2033; Abidjan e Conacri em 2034; Rabat e Argel em 2035; Cairo e Maputo em 2036; Luanda em 2037. Estas datas são válidas se for eu a liderar os polos; um polo pode abrir mais cedo se outra pessoa se comprometer a liderá-lo. Um polo abre quando a sua língua tiver sido revista.
 
 #70470d4a
 Novo: um 21.º polo, nas Caraíbas, <1>Kingston, Jamaica</1>, previsto para 2029.

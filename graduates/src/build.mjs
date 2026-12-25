@@ -209,7 +209,7 @@ main:`${SHAPE}<section class="hero">
         <li>Fill in the request on GitHub. Everyone can see it, so leave out your phone number, address and email. New to GitHub? <a href="../../news/#volunteer-with-github">Follow this guide</a> (<a href="../../fr/actualites/#benevole-avec-github" lang="fr">en français</a>). Prefer not to use it? <a href="https://arcg.is/ej8ba1">Use the private form</a>: write "role", then the role, the topic, the hub and your languages.</li>
         <li>I read your request, we talk, and I designate the roles. Your name then takes the place of a blank profile, if you agree.</li>
       </ol>
-      <p>All the roles are voluntary for now, and nobody pays to join. A hub opens in the year shown, but you can volunteer today and help to prepare it. The <a href="../../governance/">governance page</a> explains who decides what.</p>
+      <p>All the roles are voluntary for now, and nobody pays to join. The year shown is if I lead the hub; it can open earlier if someone else commits to leading it. You can volunteer today and help to prepare it. The <a href="../../governance/">governance page</a> explains who decides what.</p>
     </section>
     <section id="hubs">
       <h2>Choose your hub</h2>

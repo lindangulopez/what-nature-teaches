@@ -1509,8 +1509,8 @@ Masomo tayari yako mtandaoni na ni ya bure: <1>chagua kimoja cha vitovu 21</1> u
 #e14d6023
 Vitovu 21
 
-#9cd54b5b
-<1>Mpangilio:</1> Johannesburg na Accra mwaka 2027; Kinshasa na Nairobi mwaka 2028; Gaborone na Kingston mwaka 2029; Dakar na Addis Ababa mwaka 2030; Antananarivo na Abuja mwaka 2031; Lusaka na Windhoek mwaka 2032; Harare na Kigali mwaka 2033; Abidjan na Conakry mwaka 2034; Rabat na Algiers mwaka 2035; Cairo na Maputo mwaka 2036; Luanda mwaka 2037. Kitovu kinafunguliwa lugha yake ikishakaguliwa.
+#84398db1
+<1>Mpangilio:</1> Johannesburg na Accra mwaka 2027; Kinshasa na Nairobi mwaka 2028; Gaborone na Kingston mwaka 2029; Dakar na Addis Ababa mwaka 2030; Antananarivo na Abuja mwaka 2031; Lusaka na Windhoek mwaka 2032; Harare na Kigali mwaka 2033; Abidjan na Conakry mwaka 2034; Rabat na Algiers mwaka 2035; Cairo na Maputo mwaka 2036; Luanda mwaka 2037. Tarehe hizi ni ikiwa mimi ndiye nitaongoza vitovu; kitovu kinaweza kufunguliwa mapema zaidi mtu mwingine akijitolea kukiongoza. Kitovu kinafunguliwa lugha yake ikishakaguliwa.
 
 #70470d4a
 Kipya: kitovu cha 21, katika Karibi, <1>Kingston, Jamaika</1>, kimepangwa kufunguliwa mwaka 2029.
