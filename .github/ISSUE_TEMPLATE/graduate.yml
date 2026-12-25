@@ -12,7 +12,7 @@ body:
     id: place
     attributes:
       label: The place you would like
-      description: Filled in when you click a blank profile on the site. If it is empty, use the lists below.
+      description: Filled in when you click a blank profile on the site. If it is empty, use the three lists near the end.
       placeholder: "Volunteer: water (Wetland filter), Accra, Ghana"
   - type: input
     id: person
@@ -20,99 +20,6 @@ body:
       label: Name to publish
     validations:
       required: true
-  - type: dropdown
-    id: hub
-    attributes:
-      label: "Your hubs, one or several"
-      description: "Choose one or several, unless the line at the top already names your hub."
-      multiple: true
-      options:
-        - "Johannesburg (South Africa)"
-        - "Accra (Ghana)"
-        - "Kinshasa (Democratic Republic of the Congo)"
-        - "Nairobi (Kenya)"
-        - "Gaborone (Botswana)"
-        - "Kingston (Jamaica)"
-        - "Dakar (Senegal)"
-        - "Addis Ababa (Ethiopia)"
-        - "Antananarivo (Madagascar)"
-        - "Abuja (Nigeria)"
-        - "Lusaka (Zambia)"
-        - "Windhoek (Namibia)"
-        - "Harare (Zimbabwe)"
-        - "Kigali (Rwanda)"
-        - "Abidjan (Côte d’Ivoire)"
-        - "Conakry (Guinea)"
-        - "Rabat (Morocco)"
-        - "Algiers (Algeria)"
-        - "Cairo (Egypt)"
-        - "Maputo (Mozambique)"
-        - "Luanda (Angola)"
-  - type: dropdown
-    id: role
-    attributes:
-      label: Roles you would like
-      description: You can choose several. Linda reads each request and designates the roles.
-      multiple: true
-      options:
-        - Co-leader of a hub
-        - Spoke leader
-        - Volunteer in a spoke
-        - Language checker
-        - Co-facilitator
-        - Member
-  - type: dropdown
-    id: colead
-    attributes:
-      label: "To co-lead a hub: which hub?"
-      description: "Leave empty if you do not want to co-lead."
-      multiple: true
-      options:
-        - "Johannesburg (South Africa)"
-        - "Accra (Ghana)"
-        - "Kinshasa (Democratic Republic of the Congo)"
-        - "Nairobi (Kenya)"
-        - "Gaborone (Botswana)"
-        - "Kingston (Jamaica)"
-        - "Dakar (Senegal)"
-        - "Addis Ababa (Ethiopia)"
-        - "Antananarivo (Madagascar)"
-        - "Abuja (Nigeria)"
-        - "Lusaka (Zambia)"
-        - "Windhoek (Namibia)"
-        - "Harare (Zimbabwe)"
-        - "Kigali (Rwanda)"
-        - "Abidjan (Côte d’Ivoire)"
-        - "Conakry (Guinea)"
-        - "Rabat (Morocco)"
-        - "Algiers (Algeria)"
-        - "Cairo (Egypt)"
-        - "Maputo (Mozambique)"
-        - "Luanda (Angola)"
-  - type: dropdown
-    id: lead
-    attributes:
-      label: "To lead a topic: which one?"
-      description: "For the hubs you chose above."
-      multiple: true
-      options:
-        - "trust (Listen first)"
-        - "land (Pioneer grasses)"
-        - "water (Wetland filter)"
-        - "knowledge (Local knowledge)"
-        - "local wealth (Local processing)"
-  - type: dropdown
-    id: volunteer
-    attributes:
-      label: "To volunteer: in which topics?"
-      description: "For the hubs you chose above, as many as you like."
-      multiple: true
-      options:
-        - "trust (Listen first)"
-        - "land (Pioneer grasses)"
-        - "water (Wetland filter)"
-        - "knowledge (Local knowledge)"
-        - "local wealth (Local processing)"
   - type: textarea
     id: number
     attributes:
@@ -158,6 +65,59 @@ body:
     attributes:
       label: One public link, so that people can write to you
       placeholder: https://www.linkedin.com/in/...
+  - type: dropdown
+    id: hub
+    attributes:
+      label: "Your hubs, if the first line is empty, or to add others"
+      description: "Skip this list if the first line says it all."
+      multiple: true
+      options:
+        - "Johannesburg (South Africa)"
+        - "Accra (Ghana)"
+        - "Kinshasa (Democratic Republic of the Congo)"
+        - "Nairobi (Kenya)"
+        - "Gaborone (Botswana)"
+        - "Kingston (Jamaica)"
+        - "Dakar (Senegal)"
+        - "Addis Ababa (Ethiopia)"
+        - "Antananarivo (Madagascar)"
+        - "Abuja (Nigeria)"
+        - "Lusaka (Zambia)"
+        - "Windhoek (Namibia)"
+        - "Harare (Zimbabwe)"
+        - "Kigali (Rwanda)"
+        - "Abidjan (Côte d’Ivoire)"
+        - "Conakry (Guinea)"
+        - "Rabat (Morocco)"
+        - "Algiers (Algeria)"
+        - "Cairo (Egypt)"
+        - "Maputo (Mozambique)"
+        - "Luanda (Angola)"
+  - type: dropdown
+    id: role
+    attributes:
+      label: "Roles, if the first line is empty, or to add others"
+      description: "Linda reads each request and designates the roles."
+      multiple: true
+      options:
+        - Co-leader of a hub
+        - Spoke leader
+        - Volunteer in a spoke
+        - Language checker
+        - Co-facilitator
+        - Member
+  - type: dropdown
+    id: topic
+    attributes:
+      label: "Topics, if the first line is empty, or to add others"
+      description: "For a spoke leader or a volunteer."
+      multiple: true
+      options:
+        - "trust (Listen first)"
+        - "land (Pioneer grasses)"
+        - "water (Wetland filter)"
+        - "knowledge (Local knowledge)"
+        - "local wealth (Local processing)"
   - type: checkboxes
     id: agree
     attributes:

@@ -185,12 +185,12 @@ ${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../cer
 const SHAPE='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="blank" viewBox="0 0 200 200"><rect width="200" height="200" fill="#e4dfd0"/><circle cx="100" cy="84" r="36" fill="#b9b29d"/><path d="M28 200C28 156 62 138 100 138S172 156 172 200Z" fill="#b9b29d"/></symbol></svg>',BLANK='<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#blank"/></svg>';
 const DUTY={'Listen first':'Meet people, run village and neighbourhood meetings, build trust.','Pioneer grasses':'Native seed, nurseries, planting and soil.','Wetland filter':'Streams, wetlands and water testing.','Local knowledge':'Elders, teachers, languages and heritage.','Local processing':'Local firms, cooperatives and tenders.'};
 const places=(r,h,s)=>{const a=held[[r,h.slug,s].filter(Boolean).join(', ')]||[];return [...a,...Array(MAX[r]-a.length).fill(null)]};
-// the title and the text line "place" say it all: GitHub may not fill in the lists from a link
-const ask=(field,title,s,h,part)=>`${REPO}/issues/new?`+new URLSearchParams({template:'graduate.yml',title:`${title}: ${s?`${topic(s)}, `:''}${h.name.en}`,place:`${title}: ${s?`${topic(s)}, `:''}${h.name.en}`,hub:option(h),role:part,[field]:s?topic(s):option(h)});
+// GitHub fills in text lines from a link, but not lists: the line "place" carries the choice
+const ask=(title,s,h)=>{const place=`${title}: ${s?`${topic(s)}, `:''}${h.name.en}`;return `${REPO}/issues/new?`+new URLSearchParams({template:'graduate.yml',title:place,place})};
 const slot=(p,name)=>p?`<li class="slot"><span class="avatar">${p.avatar?WNTAvatar.draw(p.avatar):BLANK}</span><a href="../${p.slug}/">${e(p.name)}</a></li>`:`<li class="slot free"><span class="avatar">${BLANK}</span>${name}</li>`;
 const row=(r,h,s,name)=>`<ul class="slots ${r}" data-role="${r}">${places(r,h,s).map(p=>slot(p,name)).join('')}</ul>`;
 const free=(r,h,s)=>places(r,h,s).filter(p=>!p).length;
-const btn=(r,h,s,field,title,label)=>free(r,h,s)?`<a class="button" data-role="${r}" href="${e(ask(field,title,s,h,{'co-leader':'Co-leader of a hub','spoke-leader':'Spoke leader',contributor:'Volunteer in a spoke'}[r]))}">${label}</a>`:'<span class="small">All places are taken.</span>';
+const btn=(r,h,s,title,label)=>free(r,h,s)?`<a class="button" data-role="${r}" href="${e(ask(title,s,h))}">${label}</a>`:'<span class="small">All places are taken.</span>';
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
 writeFileSync(join(OUT,'open','index.html'),page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
@@ -204,7 +204,7 @@ main:`${SHAPE}<section class="hero">
     <section id="how">
       <h2>How it works</h2>
       <ol>
-        <li>Find your hub and click a blank profile, or the button below it. The request form opens with your choice filled in.</li>
+        <li>Find your hub and click a blank profile, or the button below it. The request form opens, with your choice on the first line.</li>
         <li>Fill in the request on GitHub. Everyone can see it, so leave out your phone number, address and email. New to GitHub? <a href="../../news/#volunteer-with-github">Follow this guide</a> (<a href="../../fr/actualites/#benevole-avec-github" lang="fr">en français</a>). Prefer not to use it? <a href="https://arcg.is/ej8ba1">Use the private form</a>: write "role", then the role, the topic, the hub and your languages.</li>
         <li>I read your request, we talk, and I designate the roles. Your name then takes the place of a blank profile, if you agree.</li>
       </ol>
@@ -222,14 +222,14 @@ ${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class=
           <h3>Co-leaders</h3>
           <p>Lead the hub with me: plan its sessions and support its spoke leaders.</p>
           ${row('co-leader',h,'','Co-leader')}
-          <p>${btn('co-leader',h,'','colead','Co-leader','Co-lead this hub')}</p>
+          <p>${btn('co-leader',h,'','Co-leader','Co-lead this hub')}</p>
         </div>
 ${SPOKES.map(s=>`        <div class="place">
           <h3>${cap(TOPIC[s])} <span class="small">${s}</span></h3>
           <p>${DUTY[s]}</p>
           ${row('spoke-leader',h,s,'Leader')}
           ${row('contributor',h,s,'Volunteer')}
-          <p>${btn('spoke-leader',h,s,'lead','Spoke leader','Lead this topic')} ${btn('contributor',h,s,'volunteer','Volunteer','Volunteer')}</p>
+          <p>${btn('spoke-leader',h,s,'Spoke leader','Lead this topic')} ${btn('contributor',h,s,'Volunteer','Volunteer')}</p>
         </div>`).join('\n')}
         <p class="small"><a href="../../hubs/${h.slug}/">Free training for this hub</a></p>
       </details>`).join('\n')}
