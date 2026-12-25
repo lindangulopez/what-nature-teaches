@@ -1,6 +1,7 @@
 [
   {
     "slug": "linda-angulo-lopez",
+    "request": "owner",
     "name": "Linda Angulo Lopez",
     "roles": [{"role": "leader", "hubs": "all"}],
     "certificates": [],

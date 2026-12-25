@@ -2,6 +2,7 @@ name: Publish my profile or ask for a role
 description: You want a public profile, a role in one or several hubs, or both
 title: "Profile or role"
 labels: ["graduate"]
+assignees: ["lindangulopez"]
 body:
   - type: markdown
     attributes:
@@ -67,6 +68,12 @@ body:
       label: Certificates, if you have any
       description: Drag the PNG files into this box.
   - type: input
+    id: avatar
+    attributes:
+      label: Avatar code, if you made one
+      description: "Make it here: https://lindangulopez.github.io/what-nature-teaches/graduates/avatar/"
+      placeholder: 3-1-0-0-0-0-0-0-0-0-0-0-0
+  - type: input
     id: languages
     attributes:
       label: Languages you speak
@@ -96,7 +103,7 @@ body:
       options:
         - label: I am 18 or over, and this is my own profile, with my own certificates if I have any.
           required: true
-        - label: I agree that my name, hubs, roles, certificates with their grades, and profile are published on the What Nature Teaches site, where everyone can see them.
+        - label: I agree that my name, avatar, hubs, roles, certificates with their grades, and profile are published on the What Nature Teaches site, where everyone can see them.
           required: true
         - label: I know that I can ask for my profile to be changed or removed at any time.
           required: true

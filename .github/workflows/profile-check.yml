@@ -1,0 +1,23 @@
+# Checks each profile or role request, then pings Linda. It publishes nothing: only she can approve a request.
+name: Profile check
+on:
+  issues:
+    types: [opened, edited, labeled]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: profile-${{ github.event.issue.number || github.run_id }}
+jobs:
+  check:
+    if: github.event_name == 'workflow_dispatch' || (contains(github.event.issue.labels.*.name, 'graduate') && (github.event.action != 'labeled' || github.event.label.name == 'approved'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # The text of the request is read from the event file, never pasted into a command.
+      - run: node .github/scripts/profile-check.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

@@ -5,6 +5,7 @@ import {dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
+import '../avatar.js';
 import {hubs} from '../../hubs/src/hubs.mjs';
 import {e,page} from '../../hubs/src/page.mjs';
 const SRC=dirname(fileURLToPath(import.meta.url)),OUT=process.env.OUT||dirname(SRC);
@@ -23,13 +24,18 @@ facilitator:['Co-facilitator','Runs the sessions in a hub, on site or online.'],
 member:['Member','Belongs to a hub, takes part and meets the others.']};
 const SPOKES=['Listen first','Pioneer grasses','Wetland filter','Local knowledge','Local processing'];
 const held={};// one co-leader per hub, one leader per spoke
+// A profile from GitHub is built only if Linda has put the label "approved" on its request.
+const approved=n=>{try{return JSON.parse(execFileSync('gh',['issue','view',String(n),'--repo','lindangulopez/what-nature-teaches','--json','labels'],{encoding:'utf8',stdio:['ignore','pipe','ignore']})).labels.some(l=>l.name==='approved')}catch{return false}};
 const seen=new Set();
 for(const p of people){
   const bad=[];p.certificates??=[];p.roles??=[];
-  if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug||'')||['src','certificates'].includes(p.slug))bad.push('slug');
+  if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug||'')||['src','certificates','avatar'].includes(p.slug))bad.push('slug');
   if(seen.has(p.slug))bad.push('slug used twice');seen.add(p.slug);
   if(!p.name)bad.push('name');
+  if(!(p.request==='owner'||p.request==='form'||Number.isInteger(p.request)))bad.push('request: the issue number, or "form"');
+  else if(Number.isInteger(p.request)&&!approved(p.request))bad.push(`request #${p.request} is not approved`);
   if(!p.roles.length&&!p.certificates.length)bad.push('needs a role or a certificate');
+  if(p.avatar&&!WNTAvatar.parse(p.avatar))bad.push('avatar code');
   if(p.link&&!/^https:\/\//.test(p.link))bad.push('link must start with https://');
   for(const r of p.roles){
     if(!ROLES[r.role])bad.push(`role ${r.role}`);
@@ -63,8 +69,9 @@ const line=r=>`<strong>${DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))}
 const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{dateStyle:'long'});
 const REPO='https://github.com/lindangulopez/what-nature-teaches';
 const list=a=>(a||[]).join(', ');
+const face=p=>p.avatar?`<div class="avatar">${WNTAvatar.draw(p.avatar,`Avatar of ${p.name}`)}</div>`:'';
 const card=p=>`      <li class="graduate" data-numbers="${p.certificates.map(c=>c.number).join(' ')}" data-hubs="${p.hubs.map(h=>h.slug).join(' ')}" data-roles="${p.roles.map(r=>r.role).join(' ')}">
-        <h3><a href="${p.slug}/">${e(p.name)}</a></h3>
+        ${face(p)}<h3><a href="${p.slug}/">${e(p.name)}</a></h3>
 ${p.roles.map(r=>`        <p><strong>${e(role(r))}</strong></p>\n`).join('')}${p.certificates.map(c=>`        <p>Certificate: ${e(hubName(c.hub))}, ${c.grade}%</p>\n`).join('')}${p.skills?.length?`        <p>Can do: ${e(list(p.skills))}</p>\n`:''}${p.languages?.length?`        <p>Speaks: ${e(list(p.languages))}</p>\n`:''}${p.looking?`        <p>Looking for: ${e(p.looking)}</p>\n`:''}      </li>`;
 const used=hubs.filter(h=>people.some(p=>p.hubs.includes(h)));
 writeFileSync(join(OUT,'index.html'),page({path:'graduates/',up:'../',lang:'en',title:'People and graduates of the 21 hubs',
@@ -72,7 +79,7 @@ desc:'Public profiles of the people of the 21 hubs in Africa and the Caribbean: 
 main:`<section class="hero">
       <h1>People and graduates</h1>
       <p class="lead">The people of the 21 hubs who chose to make their profile public, to find each other and work together. You can belong to several hubs, with no certificate, one or many.</p>
-      <p class="cta"><a class="button" href="#publish">Publish my profile</a> <a class="button ghost" href="#roles">Ask for a role</a> <a class="button ghost" href="../hubs/">Take the training</a></p>
+      <p class="cta"><a class="button" href="#publish">Publish my profile</a> <a class="button ghost" href="#roles">Ask for a role</a> <a class="button ghost" href="avatar/">Make my avatar</a> <a class="button ghost" href="../hubs/">Take the training</a></p>
       <div id="lookup" class="tr-note" role="status" hidden></div>
     </section>
     <section id="profiles">
@@ -102,13 +109,14 @@ ${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li
       <h2>Publish your profile</h2>
       <ol>
         <li>Choose your <a href="../hubs/">hubs</a>, one or several. If you passed a test, save each certificate.</li>
-        <li>Send your profile: your hubs, the role you would like, your certificates if you have any, what you can do, the languages you speak and the people you would like to work with.</li>
-        <li>I read each profile before I publish it here.</li>
+        <li>If you like, <a href="avatar/">make an avatar</a> of yourself. It is a drawing, not a photo.</li>
+        <li>Send your profile: your hubs, the role you would like, your certificates and avatar code if you have any, what you can do, the languages you speak and the people you would like to work with.</li>
+        <li>An automatic check looks for bots, personal details and altered certificates. Then I read your request myself. Nothing is published before I approve it, and if you edit your request after that, I read it again.</li>
       </ol>
       <p><a class="button" id="issue" href="${REPO}/issues/new?template=graduate.yml">Send my profile on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>
       <p>On GitHub, everyone can see your request as soon as you send it. The form is private: write "profile", your hubs and your text in the message box, with your certificate numbers if you have any. I will ask you for the certificates.</p>
       <ul>
-        <li><strong>What everyone can see:</strong> your name, hubs, roles, certificates with their grades, and the words you send. Search engines can find them too.</li>
+        <li><strong>What everyone can see:</strong> your name, avatar, hubs, roles, certificates with their grades, and the words you send. Search engines can find them too.</li>
         <li><strong>What to leave out:</strong> phone number, home address, email address, date of birth and identity documents. Give one public link instead, such as LinkedIn.</li>
         <li><strong>Who can publish:</strong> adults, aged 18 or over, for themselves only.</li>
         <li><strong>To change or remove a profile:</strong> tell me on GitHub or through the form, and I will take it off this site. Older copies can remain in the public history of the project on GitHub, unless you ask me to delete them there too.</li>
@@ -140,7 +148,7 @@ for(const p of people){
   const top=[...new Set(p.roles.map(r=>ROLES[r.role][0]))].join(', ')||'Graduate';
   writeFileSync(join(dir,'index.html'),page({path:`graduates/${p.slug}/`,up:'../../',lang:'en',title:`${p.name}, ${top}`,desc:`Profile of ${p.name}: ${top}, ${where(p.hubs.map(h=>h.slug))}.`,
 main:`<section class="hero">
-      <h1>${e(p.name)}</h1>
+      ${face(p)}<h1>${e(p.name)}</h1>
 ${p.roles.map(r=>`      <p class="question">${e(role(r))}</p>\n`).join('')}${p.about?`      <p class="lead">${e(p.about)}</p>\n`:''}${p.link?`      <p class="cta"><a class="button" rel="nofollow ugc noopener" href="${e(p.link)}">Get in touch</a></p>\n`:''}    </section>
     <section>
       <ul>
@@ -170,4 +178,23 @@ ${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../cer
     </section>
 `:''}    <p class="small">Published at the person's request. <a href="../">Everyone</a>.</p>`}));
 }
+mkdirSync(join(OUT,'avatar'),{recursive:true});
+writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',
+main:`<section class="hero">
+      <h1>Make your avatar</h1>
+      <p class="lead">Choose what looks like you. No photo needed, and nothing leaves your device until you send your profile.</p>
+      <p lang="fr">Choisissez ce qui vous ressemble. Aucune photo n'est demandée, et rien ne quitte votre appareil avant l'envoi de votre profil.</p>
+    </section>
+    <noscript><p class="tr-note">The avatar maker needs JavaScript.</p></noscript>
+    <div class="maker">
+      <div class="now">
+        <div class="avatar" id="preview"></div>
+        <p><label>Avatar code <input type="text" id="code" autocomplete="off" spellcheck="false"></label></p>
+        <p><a class="button" id="use" href="${REPO}/issues/new?template=graduate.yml">Use it in my profile</a></p>
+        <p><button class="button ghost" type="button" id="save">Save the picture</button> <button class="button ghost" type="button" id="copy">Copy the code</button> <button class="button ghost" type="button" id="random">Surprise me</button></p>
+        <p class="small" id="said" role="status"></p>
+        <p class="small">No GitHub? Copy the code and send it with your profile <a href="https://arcg.is/ej8ba1">in the form</a>. To change your avatar later, send a new code. <a href="../">Back to the people</a>.</p>
+      </div>
+      <form id="choices"></form>
+    </div>`,script:'<script src="../avatar.js"></script>\n<script src="../avatar-page.js"></script>\n'}));
 console.log(people.length,'profiles');
