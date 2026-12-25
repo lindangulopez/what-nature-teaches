@@ -16,14 +16,14 @@ const print=p=>createHash('sha256').update(['What Nature Teaches',p.number,clean
 // Roles: Linda designates them. A person can have several, in one hub or many ("all"), and no certificate or many.
 const ROLES={
 leader:['Leader','Opens the hubs, prepares the training, designates the roles, and answers for the site and the money.'],
-'co-leader':['Co-leader','Leads a hub with the Leader: plans its sessions and supports its spoke leaders. Up to three per hub.'],
+'co-leader':['Co-leader','Leads a hub with the Leader: plans its sessions and supports its spoke leaders. Up to two per hub.'],
 'spoke-leader':['Spoke leader','Looks after one spoke of a hub: welcomes its contributors and shares out the work. Up to three per spoke of each hub.'],
 contributor:['Volunteer contributor','Brings a skill, a story or some time to one spoke or several. Up to ten per spoke of each hub.'],
 language:['Language checker','Speaks a language of the hub fluently, and checks its lessons, test and game.'],
 facilitator:['Co-facilitator','Runs the sessions in a hub, on site or online.'],
 member:['Member','Belongs to a hub, takes part and meets the others.']};
 const SPOKES=['Listen first','Pioneer grasses','Wetland filter','Local knowledge','Local processing'];
-const held={},MAX={'co-leader':3,'spoke-leader':3,contributor:10};// the limits: per hub for co-leaders, per spoke of each hub for the others
+const held={},MAX={'co-leader':2,'spoke-leader':3,contributor:10};// the limits: per hub for co-leaders, per spoke of each hub for the others
 // A profile from GitHub is built only if Linda has put the label "approved" on its request.
 const approved=n=>{try{return JSON.parse(execFileSync('gh',['issue','view',String(n),'--repo','lindangulopez/what-nature-teaches','--json','labels'],{encoding:'utf8',stdio:['ignore','pipe','ignore']})).labels.some(l=>l.name==='approved')}catch{return false}};
 const seen=new Set();
@@ -100,7 +100,7 @@ ${people.map(card).join('\n')}
 ${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li>`).join('\n')}
       </ul>
       <p>Each hub has five spokes, one per topic: ${SPOKES.map(topic).join(', ')}.</p>
-      <p><strong>Still open:</strong> ${hubs.length*3-taken('co-leader')} of ${hubs.length*3} co-leaders, ${hubs.length*15-taken('spoke-leader')} of ${hubs.length*15} spoke leaders and ${(hubs.length*50-taken('contributor')).toLocaleString('en-GB')} of ${(hubs.length*50).toLocaleString('en-GB')} volunteers. The <a href="../governance/">governance page</a> explains who decides what.</p>
+      <p><strong>Still open:</strong> ${hubs.length*2-taken('co-leader')} of ${hubs.length*2} co-leaders, ${hubs.length*15-taken('spoke-leader')} of ${hubs.length*15} spoke leaders and ${(hubs.length*50-taken('contributor')).toLocaleString('en-GB')} of ${(hubs.length*50).toLocaleString('en-GB')} volunteers. The <a href="../governance/">governance page</a> explains who decides what.</p>
       <p>You can ask for any role except Leader, for one hub or several. I read each request and designate the roles myself, after we have talked. A role can change or end at any time, if you or I ask.</p>
       <p>For now, the roles are voluntary. When <a href="../support/">sponsorship</a> comes in, co-facilitators will be paid a fair fee per session.</p>
       <p><a class="button" href="${REPO}/issues/new?template=graduate.yml">Ask for a role on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>

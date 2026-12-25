@@ -1659,3 +1659,9 @@ Até 10 por núcleo local, 50 por polo, 1.050 no total
 <1>Líderes de núcleo local:</1> até três por tema em cada polo. Os temas são a confiança, a terra, a água, os saberes e a riqueza local.
 #720f52ca
 <1>Voluntários:</1> até dez por tema em cada polo.
+#fdadf0be
+Uma líder, até dois colíderes em cada polo, e até três líderes e dez voluntários em cada núcleo local.
+#850fbc1d
+Até 2 por polo, 42 no total
+#70f68028
+<1>Colíderes:</1> até dois por polo, para o liderar comigo.

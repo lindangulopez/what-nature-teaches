@@ -4,7 +4,7 @@ Public profiles of the people of the 21 hubs who asked to be published. A person
 
 **To publish yours or ask for a role:** start from the [people page](https://lindangulopez.github.io/what-nature-teaches/graduates/#publish).
 
-**Roles:** `leader`, `co-leader` (up to three per hub), `spoke-leader` (up to three per spoke of a hub), `contributor` (up to ten per spoke of a hub), `language`, `facilitator`, `member`. They are defined in `src/build.mjs`, which refuses anyone above these limits, and designated by Linda. See the [governance page](https://lindangulopez.github.io/what-nature-teaches/governance/).
+**Roles:** `leader`, `co-leader` (up to two per hub), `spoke-leader` (up to three per spoke of a hub), `contributor` (up to ten per spoke of a hub), `language`, `facilitator`, `member`. They are defined in `src/build.mjs`, which refuses anyone above these limits, and designated by Linda. See the [governance page](https://lindangulopez.github.io/what-nature-teaches/governance/).
 
 **To add a profile (maintainer):**
 

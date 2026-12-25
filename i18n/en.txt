@@ -279,8 +279,8 @@ Next, I am preparing Pan-African <1>vocational training in mine rehabilitation</
 The network of 21 hubs needs people: the <1>governance page</1> explains the roles, how decisions are made and how to ask for a role.
 #356a5d36
 <1>Leader:</1> <2>Linda Angulo Lopez</2>, for all 21 hubs.
-#1825e78d
-<1>Co-leaders:</1> up to three per hub, to lead it with me.
+#70f68028
+<1>Co-leaders:</1> up to two per hub, to lead it with me.
 #a56401e5
 <1>Spoke leaders:</1> up to three per topic in each hub. The topics are trust, land, water, knowledge and local wealth.
 #720f52ca
@@ -1242,8 +1242,8 @@ Vocational training in mine rehabilitation, for people who live and work near mi
 ; governance/index.html
 #e0819bf5
 Who decides, and who looks after what?
-#e3041b13
-One leader, up to three co-leaders in each hub, and up to three leaders and ten volunteers for each spoke.
+#fdadf0be
+One leader, up to two co-leaders in each hub, and up to three leaders and ten volunteers for each spoke.
 #d0187718
 The network is starting: today I am the only one with a role, and all the others are open.
 #451964a6
@@ -1254,8 +1254,8 @@ The network is starting: today I am the only one with a role, and all the others
 Leader
 #948854f5
 Linda Angulo Lopez. I open the hubs, prepare the training, designate the roles, and answer for the site and the money.
-#87bee66d
-Up to 3 per hub, 63 in all
+#850fbc1d
+Up to 2 per hub, 42 in all
 #94b91e0d
 Co-leader
 #9627e030

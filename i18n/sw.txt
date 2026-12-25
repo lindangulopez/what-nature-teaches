@@ -1648,3 +1648,9 @@ Hadi 10 kwa kila tawi, 50 kwa kila kitovu, 1,050 kwa jumla
 <1>Viongozi wa matawi:</1> hadi watatu kwa kila mada katika kila kitovu. Mada ni uaminifu, ardhi, maji, maarifa na utajiri wa eneo.
 #720f52ca
 <1>Wanaojitolea:</1> hadi kumi kwa kila mada katika kila kitovu.
+#fdadf0be
+Kiongozi mmoja, hadi viongozi wenza wawili katika kila kitovu, na hadi viongozi watatu na wanaojitolea kumi kwa kila tawi.
+#850fbc1d
+Hadi 2 kwa kila kitovu, 42 kwa jumla
+#70f68028
+<1>Viongozi wenza:</1> hadi wawili kwa kila kitovu, kukiongoza pamoja nami.
