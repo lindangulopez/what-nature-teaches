@@ -19,7 +19,7 @@
     "roles": [{"role": "language", "title": "Language contributor", "language": "Arabic", "hubs": ["cairo"]}],
     "certificates": [],
     "about": "Thank you, Mohamed! As a native Arabic speaker and software engineer in Egypt, he reviewed the Arabic search words of the Tender Desk and found why some requirements in Arabic tenders were missed. The Cairo hub opens in 2036, and we can start to collaborate now.",
-    "work": [{"text": "Review of the Arabic search words in the Tender Desk, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}],
+    "work": [{"label": "Helped with Arabic", "text": "Review of the Arabic search words in the Tender Desk, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}],
     "skills": ["software development", "Arabic text processing"],
     "languages": ["Arabic", "English"],
     "link": "https://github.com/mohmad-dev"

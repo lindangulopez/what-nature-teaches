@@ -67,7 +67,7 @@ const TOPIC={'Listen first':'trust','Pioneer grasses':'land','Wetland filter':'w
 const topic=s=>`${TOPIC[s]} (${s})`;
 // the lines of a profile, one per role: what the person does, the topic of the spoke, the hubs
 const DOES={leader:'Leads','co-leader':'Co-leads the hub','spoke-leader':'Leads the spoke',contributor:'Volunteers in the spoke',language:'Checks the language in',facilitator:'Runs sessions in',member:'Member of'};
-const line=r=>`<strong>${r.language?`${e(r.language)} for`:DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}`;
+const line=r=>`<strong>${DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}`;
 const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{dateStyle:'long'});
 const REPO='https://github.com/lindangulopez/what-nature-teaches';
 const cap=s=>s[0].toUpperCase()+s.slice(1);
@@ -156,7 +156,7 @@ main:`<section class="hero">
 ${p.roles.map(r=>`      <p class="question">${e(role(r))}</p>\n`).join('')}${p.about?`      <p class="lead">${e(p.about)}</p>\n`:''}${p.link?`      <p class="cta"><a class="button" rel="nofollow ugc noopener" href="${e(p.link)}">Get in touch</a></p>\n`:''}    </section>
     <section>
       <ul>
-${p.roles.map(r=>`        <li>${line(r)}</li>\n`).join('')}${p.skills?.length?`        <li><strong>Can do:</strong> ${e(list(p.skills))}</li>\n`:''}${p.languages?.length?`        <li><strong>Speaks:</strong> ${e(list(p.languages))}</li>\n`:''}${p.looking?`        <li><strong>Looking for:</strong> ${e(p.looking)}</li>\n`:''}${(p.work||[]).map(w=>`        <li><strong>Contribution:</strong> <a href="${e(w.link)}">${e(w.text)}</a></li>\n`).join('')}        <li><strong>Hubs:</strong> ${p.hubs.map(h=>`<a href="../../hubs/${h.slug}/">${e(h.name.en)}</a>`).join(' · ')}</li>
+${p.roles.filter(r=>!r.language).map(r=>`        <li>${line(r)}</li>\n`).join('')}${p.skills?.length?`        <li><strong>Can do:</strong> ${e(list(p.skills))}</li>\n`:''}${p.languages?.length?`        <li><strong>Speaks:</strong> ${e(list(p.languages))}</li>\n`:''}${p.looking?`        <li><strong>Looking for:</strong> ${e(p.looking)}</li>\n`:''}${(p.work||[]).map(w=>`        <li><strong>${e(w.label)}:</strong> <a href="${e(w.link)}">${e(w.text)}</a></li>\n`).join('')}        <li><strong>Hubs:</strong> ${p.hubs.map(h=>`<a href="../../hubs/${h.slug}/">${e(h.name.en)}</a>`).join(' · ')}</li>
       </ul>
     </section>
 ${p.roles.some(r=>r.role==='leader')?`    <section>
