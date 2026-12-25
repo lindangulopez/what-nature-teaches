@@ -1,6 +1,6 @@
 // Builds hubs/index.html and one page per hub: node hubs/src/build.mjs
 // Lessons: lessons/<lang>.mjs. Questions: quiz.mjs. Hints and certificate words: extra.mjs. Hubs and laws: hubs.mjs.
-import {mkdirSync,writeFileSync} from 'node:fs';
+import {mkdirSync,readFileSync,writeFileSync} from 'node:fs';
 import {dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {hubs} from './hubs.mjs';
@@ -9,6 +9,7 @@ import {quiz,KEY} from './quiz.mjs';
 import {extra,PASS} from './extra.mjs';
 import {more,MORE_KEY} from './more.mjs';
 import {facts,regional,words as local} from './region.mjs';
+import '../../graduates/avatar.js';
 import {sites,say,short,official,bid,bidding} from './sites.mjs';
 // General questions that gave their place to the regional ones, one per part
 const DROP=[2,3,7,11,14,17];
@@ -21,6 +22,15 @@ const questions=(h,l)=>L[l].parts.flatMap((_,p)=>[
   ...[3*p,3*p+1,3*p+2].filter(i=>!DROP.includes(i)).map(i=>swap(h,l,i)||[...more[l].q[i],MORE_KEY[i]]),
   regional(h,l,p)]);
 const OUT=dirname(dirname(fileURLToPath(import.meta.url)));
+// People thanked on the page of a hub: "hubCard" in graduates/src/graduates.json, {"hub": slug, language: [heading, text]}
+const people=JSON.parse(readFileSync(join(OUT,'..','graduates','src','graduates.json'),'utf8'));
+const thanks=(h,l)=>people.filter(p=>p.hubCard?.hub===h.slug).map(p=>{const c=p.hubCard[l];if(!c)throw new Error(`${p.slug}: hubCard has no text in ${l}`);return `      <section>
+        <h2>${e(c[0])}</h2>
+        <div class="lead-card">
+          ${p.avatar?`<span class="avatar">${WNTAvatar.draw(p.avatar,p.name)}</span>`:''}
+          <p><strong><a href="../../graduates/${p.slug}/"><bdi>${e(p.name)}</bdi></a></strong><br>${e(c[1])}</p>
+        </div>
+      </section>\n`}).join('');
 const L={};for(const l of ['en','fr','pt','sw','zu','ar','am'])L[l]=(await import(`./lessons/${l}.mjs`)).default;
 const FORM='https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate';
 const JOIN={en:'Join this hub',fr:'Rejoindre ce pôle',pt:'Juntar-se a este polo',sw:'Jiunge na kitovu hiki',zu:'Joyina lesi sizinda',ar:'انضم إلى هذا المحور',am:'ይህን ማዕከል ይቀላቀሉ'};
@@ -80,7 +90,7 @@ ${d.parts.map((p,i)=>`          <li><a href="#${l}-part-${i+1}">${e(p.t)}</a></l
           <li><a href="#${l}-test">${e(quiz[l].title)}</a></li>
         </ol>
       </nav>
-      <section>
+${thanks(h,l)}      <section>
         <h2>${e(u.hub)}</h2>
         <p><strong>${e(u.opens)}:</strong> ${h.year}. ${e(u.opensNote)}</p>
         <p>${e(u.spokes)} <a href="${game(l)}">${e(u.game)}</a></p>
