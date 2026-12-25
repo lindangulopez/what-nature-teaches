@@ -1,0 +1,77 @@
+name: Publish my graduate profile
+description: You passed the mine rehabilitation test and want a public profile
+title: "Graduate profile"
+labels: ["graduate"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can see this request as soon as you send it.** Do not write a phone number, home address, email address, date of birth or identity number. If you prefer a private way, use [the form](https://arcg.is/ej8ba1).
+  - type: input
+    id: number
+    attributes:
+      label: Certificate number
+      placeholder: WNT-20261225-ACC-XXXXXXXX
+    validations:
+      required: true
+  - type: input
+    id: person
+    attributes:
+      label: Name, as on the certificate
+    validations:
+      required: true
+  - type: input
+    id: hub
+    attributes:
+      label: Hub
+      placeholder: Accra, Ghana
+    validations:
+      required: true
+  - type: input
+    id: grade
+    attributes:
+      label: Grade
+      placeholder: 80%
+    validations:
+      required: true
+  - type: textarea
+    id: certificate
+    attributes:
+      label: Certificate
+      description: Drag the PNG file of your certificate into this box.
+    validations:
+      required: true
+  - type: input
+    id: languages
+    attributes:
+      label: Languages you speak
+  - type: input
+    id: skills
+    attributes:
+      label: What you can do
+      placeholder: nursery work, mapping, community meetings
+  - type: textarea
+    id: about
+    attributes:
+      label: About you, in one or two sentences
+  - type: input
+    id: looking
+    attributes:
+      label: Who or what you are looking for
+      placeholder: people near Kumasi to start a native seed nursery
+  - type: input
+    id: link
+    attributes:
+      label: One public link, so that people can write to you
+      placeholder: https://www.linkedin.com/in/...
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Your agreement
+      options:
+        - label: I am 18 or over, and this is my own certificate and profile.
+          required: true
+        - label: I agree that my name, hub, grade, certificate and profile are published on the What Nature Teaches site, where everyone can see them.
+          required: true
+        - label: I know that I can ask for my profile to be changed or removed at any time.
+          required: true

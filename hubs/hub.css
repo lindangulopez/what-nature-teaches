@@ -31,3 +31,7 @@ button.button.ghost { border: 2px solid var(--accent); }
   .hub-lang h2, .hub-lang h3 { break-after: avoid; }
   .hub-lang li { break-inside: avoid; }
 }
+.graduate h3 { margin: 0.2rem 0; }
+.graduate p { margin: 0.2rem 0; font-size: 0.95rem; }
+#filter label { display: block; margin-bottom: 0.6rem; }
+#filter select { display: block; width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--muted); border-radius: 6px; padding: 0.5rem 0.7rem; }

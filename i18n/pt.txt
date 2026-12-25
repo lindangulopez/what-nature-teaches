@@ -1494,11 +1494,46 @@ Marque uma sessão com Linda Angulo Lopez, ecóloga funcional: Planos de Gestão
 <1><2>Formação profissional em reabilitação mineira</2></1><3>Para quem vive e trabalha perto de minas em toda a África. <4>Aulas em linha gratuitas e um teste com certificado</4>, para 20 polos. Os cursos no terreno estão em preparação: procuram-se patrocinadores e parceiros de formação.</3>
 #691455ba
 <1>Ver a formação</1> <2>Começar as aulas gratuitas</2>
-#1c787b4a
-Nas páginas dos polos, o teste decorre no seu navegador. O nome que escreve para o certificado fica no seu dispositivo: não me é enviado nem é guardado.
+#a6c6273b
+Nas páginas dos polos, o teste decorre no seu navegador. O nome que escreve para o certificado fica no seu dispositivo, a não ser que peça um perfil público. Nesse caso, todos podem ver o seu nome, polo, nota, certificado e as palavras que enviar, na <1>página dos graduados</1>. A base legal é o seu consentimento. Retiro o seu perfil quando o pedir.
 #05da4da6
 Última atualização: 25 de dezembro de 2026.
 #ca85254b
 As aulas já estão em linha e são gratuitas: <1>escolha um dos 20 polos</1> para as ler na língua dele e em inglês.
 #0f4c5ef6
 <1>Em linha, desde já:</1> cada página de polo tem um teste de 30 perguntas. Com 80% ou mais, cria você mesmo um certificado do teste. Não o assino, porque o teste não é supervisionado.
+#b13f6161
+<1>Graduados:</1> se quiser, publique o seu certificado e um perfil na <2>página dos graduados</2>, para se encontrarem e trabalharem juntos.
+
+#a45fd07c
+<1>¶</1>Os 21 polos
+
+#f7fef42d
+<1>Já presente:</1> junto-me à distância, a partir de França, aos 21 polos. Nos polos de língua inglesa e francesa reviso essas línguas; em Adis Abeba, Luanda e Maputo trabalho em inglês e francês. Até se juntarem pessoas no terreno, conduzo sessões online.
+
+#8d234455
+<1><2>Formação profissional em reabilitação mineira</2></1><3>Para quem vive e trabalha perto de minas em toda a África. <4>Aulas em linha gratuitas e um teste com certificado</4>, para 21 polos. Os cursos no terreno estão em preparação: procuram-se patrocinadores e parceiros de formação.</3>
+
+#587b74ac
+As aulas já estão em linha e são gratuitas: <1>escolha um dos 21 polos</1> para as ler na língua dele e em inglês.
+
+#e14d6023
+21 polos
+
+#9cd54b5b
+<1>Ordem:</1> Joanesburgo e Acra em 2027; Kinshasa e Nairobi em 2028; Gaborone e Kingston em 2029; Dakar e Adis Abeba em 2030; Antananarivo e Abuja em 2031; Lusaka e Windhoek em 2032; Harare e Kigali em 2033; Abidjan e Conacri em 2034; Rabat e Argel em 2035; Cairo e Maputo em 2036; Luanda em 2037. Um polo abre quando a sua língua tiver sido revista.
+
+#70470d4a
+Novo: um 21.º polo, nas Caraíbas, <1>Kingston, Jamaica</1>, previsto para 2029.
+
+#2829a725
+<1>Kingston <2>en</2></1>
+
+#c356782c
+Mapa de África e das Caraíbas com os 21 polos previstos e o ano de abertura de cada um.
+
+#95c23d10
+Os 21 polos previstos e o ano de abertura de cada um. Para se voluntariar, escolha um polo e escreva o nome dele na caixa de mensagem do formulário. Mapa da autora; fronteiras: Natural Earth.
+
+#7e193893
+Kingston
