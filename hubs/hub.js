@@ -67,7 +67,7 @@
       result.hidden = form.hidden = cert.hidden = true;
       box.scrollIntoView();
     });
-    form.addEventListener('submit', ev => {
+    form.addEventListener('submit', async ev => {
       ev.preventDefault();
       const person = form.elements.person.value.trim();
       if (!person || score() < pass) return;
@@ -76,7 +76,8 @@
       const now = new Date(), day = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map(v => String(v).padStart(2, '0')).join('');
       const place = form.elements.hub, number = `WNT-${day}-${place.value}-${code}`;
       const canvas = cert.querySelector('canvas');
-      draw(canvas, lang, w, { person, hub: place.selectedOptions[0].textContent, n: score(), of: sets.length, number, now });
+      const print = await fingerprint(number, person, grade(score(), sets.length));
+      draw(canvas, lang, w, { person, hub: place.selectedOptions[0].textContent, n: score(), of: sets.length, number, now, print });
       canvas.toBlob(blob => {
         const a = cert.querySelector('a');
         if (a.href.startsWith('blob:')) URL.revokeObjectURL(a.href);
@@ -91,6 +92,29 @@
 
   // 24 of 30 is 80%, 25 of 30 is 83.3%
   const grade = (n, of) => `${Math.round(1000 * n / of) / 10}%`;
+
+  // Watermark: a rosette of fine lines whose shape comes from the 32 bytes of the fingerprint, so each certificate has its own.
+  function rosette(c, x, y, r, bytes) {
+    c.save();
+    c.translate(x, y);
+    c.lineWidth = 1.3;
+    for (let ring = 0; ring < 4; ring++) {
+      const b = bytes.slice(ring * 8, ring * 8 + 8), petals = 5 + b[0] % 14, waves = 3 + b[1] % 17;
+      const mid = r * (0.86 - ring * 0.2), high = r * (0.05 + b[2] / 255 * 0.09), low = r * (0.02 + b[3] / 255 * 0.05);
+      const turn = b[4] / 255 * Math.PI * 2, shift = b[5] / 255 * Math.PI * 2, lines = 6 + b[6] % 5;
+      c.strokeStyle = ring % 2 ? 'rgba(168, 132, 44, 0.24)' : 'rgba(31, 74, 44, 0.17)';
+      for (let k = 0; k < lines; k++) {
+        const step = k / lines * Math.PI * 2;
+        c.beginPath();
+        for (let i = 0; i <= 720; i++) {
+          const a = i * Math.PI / 360, d = mid + high * Math.sin(petals * a + turn + step) + low * Math.sin(waves * a + shift - step);
+          c.lineTo(d * Math.cos(a), d * Math.sin(a));
+        }
+        c.stroke();
+      }
+    }
+    c.restore();
+  }
 
   // Wax seal in warm earth red, stamped with the sprout and the mine terraces of icon.svg.
   function seal(c, x, y, r) {
@@ -145,7 +169,7 @@
 
   const record = number => new URL(`../../graduates/?n=${number}`, document.querySelector('link[rel=canonical]').href).href;
 
-  function draw(canvas, lang, w, { person, hub, n, of, number, now }) {
+  function draw(canvas, lang, w, { person, hub, n, of, number, now, print }) {
     const c = canvas.getContext('2d'), W = canvas.width, H = canvas.height, X = W / 2;
     const serif = '"Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", P052, Georgia, "Noto Serif", "Noto Serif Ethiopic", "Noto Naskh Arabic", serif';
     const green = '#1f4a2c', gold = '#a8842c', ink = '#22281f', soft = '#5d6256';
@@ -184,6 +208,7 @@
     c.textBaseline = 'alphabetic';
     c.fillStyle = '#fcfaf4';
     c.fillRect(0, 0, W, H);
+    rosette(c, X, 700, 460, print.bytes);
     c.strokeStyle = green; c.lineWidth = 10; c.strokeRect(36, 36, W - 72, H - 72);
     frame(64, 56, 4);
     frame(78, 56, 1.5);
@@ -200,9 +225,10 @@
     rule(1000, 160);
     line(w.ci, 1078, 42, green, { weight: 700 });
     line(`${w.cd}: ${date}`, 1130, 32, ink);
-    line(`${w.cn}: ${number}`, 1174, 32, ink);
+    line(`${w.cn}: ${number}`, 1172, 32, ink);
+    line(`${w.fp}: ${link(print.short)}`, 1210, 26, ink);
     seal(c, 1655, 985, 150);
-    line(`${w.cl} ${link(document.querySelector('link[rel=canonical]').href)}`, 1246, 25, soft);
-    line(`${w.cr} ${link(record(number))}`, 1284, 25, soft);
+    line(`${w.cl} ${link(document.querySelector('link[rel=canonical]').href)}`, 1256, 25, soft);
+    line(`${w.cr} ${link(record(number))}`, 1292, 25, soft);
   }
 })();

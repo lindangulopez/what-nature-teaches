@@ -14,6 +14,20 @@
     issue.href = url;
     if (location.hash === '#publish') box.hidden = !card;
   }
+  // Same calculation as on the certificate; it happens here, on the visitor's device.
+  const check = document.getElementById('check');
+  if (number) check.elements.number.value = number;
+  check.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const v = k => check.elements[k].value.trim(), n = v('number').toUpperCase();
+    const grade = `${parseFloat(v('grade').replace(',', '.'))}%`, plain = s => s.replace(/\s/g, '').toLowerCase();
+    const real = await fingerprint(n, v('person'), grade), same = plain(real.short) === plain(v('print'));
+    const published = cards.some(c => c.dataset.number === n);
+    const out = document.getElementById('checked');
+    out.textContent = (same ? 'The fingerprint matches the number, the name and the grade.' : 'The fingerprint does not match. Check the spelling, or ask to see the original certificate.')
+      + (same ? published ? ' This certificate is also published here.' : ' It is not published here, so ask me if you need to be sure.' : '');
+    out.hidden = false;
+  });
   const form = document.getElementById('filter');
   if (!form) return;
   form.addEventListener('submit', ev => ev.preventDefault());

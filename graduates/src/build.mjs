@@ -3,10 +3,14 @@
 import {existsSync,mkdirSync,readFileSync,writeFileSync} from 'node:fs';
 import {dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
 import {hubs} from '../../hubs/src/hubs.mjs';
 import {e,page} from '../../hubs/src/page.mjs';
 const SRC=dirname(fileURLToPath(import.meta.url)),OUT=process.env.OUT||dirname(SRC);
 const people=JSON.parse(readFileSync(process.env.DATA||join(SRC,'graduates.json'),'utf8'));
+// Same calculation as hubs/fingerprint.js. certName: the name on the certificate, if the profile shows another one.
+const clean=s=>String(s).normalize('NFC').trim().replace(/\s+/g,' ');
+const print=p=>createHash('sha256').update(['What Nature Teaches',p.number,clean(p.certName||p.name),p.grade+'%'].join('\n')).digest('hex').slice(0,16).replace(/(.{4})(?=.)/g,'$1 ');
 const seen=new Set();
 for(const p of people){
   const bad=[];
@@ -17,6 +21,7 @@ for(const p of people){
   if(!(p.grade>=80&&p.grade<=100))bad.push('grade');
   if(!/^\d{4}-\d{2}-\d{2}$/.test(p.date||''))bad.push('date');
   if(p.link&&!/^https:\/\//.test(p.link))bad.push('link must start with https://');
+  if(p.fingerprint&&p.fingerprint.replace(/\s/g,'').toLowerCase()!==print(p).replace(/ /g,''))bad.push(`fingerprint, expected ${print(p)}`);
   if(bad.length)throw new Error(`${p.number||p.name}: ${bad.join(', ')}`);
 }
 const hubName=p=>hubs.find(h=>h.slug===p.hub).name.en;
@@ -62,6 +67,19 @@ ${people.map(card).join('\n')}
         <li><strong>To change or remove a profile:</strong> tell me on GitHub or through the form, and I will take it off this site. Older copies can remain in the public history of the project on GitHub, unless you ask me to delete them there too.</li>
       </ul>
     </section>
+    <section id="verify">
+      <h2>Check a certificate</h2>
+      <p>Each certificate carries a fingerprint, calculated from its number, name and grade, the way git names a commit. Changing one letter changes the fingerprint and the pattern behind the text.</p>
+      <form class="posts-panel posts-search" id="check">
+        <label>Certificate number <input type="text" name="number" required autocomplete="off"></label>
+        <label>Name on the certificate <input type="text" name="person" required autocomplete="off"></label>
+        <label>Grade <input type="text" name="grade" required autocomplete="off" placeholder="80%"></label>
+        <label>Fingerprint <input type="text" name="print" required autocomplete="off"></label>
+        <button class="button" type="submit">Check</button>
+      </form>
+      <p id="checked" class="tr-note" role="status" hidden></p>
+      <p class="small">What you type stays on your device. The strongest proof is a certificate published in this folder: I add each one myself, and the project's public history on GitHub records it.</p>
+    </section>
     <section id="cooperate">
       <h2>Work together</h2>
       <p>Open a profile and use its public link to write to the person, or propose a project in the <a href="${REPO}/discussions">discussions</a>. The <a href="${REPO}/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a> applies to everyone. Never pay anyone to get work or a certificate: both the training and the certificate are free.</p>
@@ -69,7 +87,7 @@ ${people.map(card).join('\n')}
     <section id="francais" lang="fr">
       <h2>En français</h2>
       <p>Cette page présente les personnes qui ont réussi le test et qui ont choisi de rendre leur profil public, pour se trouver et travailler ensemble. Pour publier le vôtre, envoyez votre certificat et votre profil sur GitHub (visible par tous dès l'envoi) ou par le formulaire (privé). Je lis chaque profil avant de le publier. N'indiquez ni téléphone, ni adresse, ni e-mail : donnez plutôt un lien public. Il faut avoir 18 ans ou plus. Vous pouvez demander à tout moment la modification ou le retrait de votre profil.</p>
-    </section>`,script:'<script src="graduates.js"></script>\n'}));
+    </section>`,script:'<script src="../hubs/fingerprint.js"></script>\n<script src="graduates.js"></script>\n'}));
 for(const p of people){
   const dir=join(OUT,p.number);mkdirSync(dir,{recursive:true});
   const has=existsSync(join(OUT,'certificates',p.number+'.png'));
@@ -81,7 +99,8 @@ ${p.about?`      <p class="lead">${e(p.about)}</p>\n`:''}${p.link?`      <p clas
     <section>
       <ul>
 ${p.skills?.length?`        <li><strong>Can do:</strong> ${e(list(p.skills))}</li>\n`:''}${p.languages?.length?`        <li><strong>Speaks:</strong> ${e(list(p.languages))}</li>\n`:''}${p.looking?`        <li><strong>Looking for:</strong> ${e(p.looking)}</li>\n`:''}        <li><strong>Knowledge test in mine rehabilitation:</strong> ${p.grade}%, ${day(p.date)}</li>
-        <li><strong>Certificate number:</strong> ${p.number}</li>
+        <li><strong>Certificate number:</strong> ${p.number}</li>${p.fingerprint?`
+        <li><strong>Fingerprint:</strong> ${print(p)}</li>`:''}
       </ul>
 ${has?`      <p><a href="../certificates/${p.number}.png"><img src="../certificates/${p.number}.png" alt="Certificate of ${e(p.name)}" style="width:100%;height:auto"></a></p>\n`:''}      <p class="small">Published at the graduate's request. The test is taken online, without supervision. <a href="../">All graduates</a>.</p>
     </section>`}));

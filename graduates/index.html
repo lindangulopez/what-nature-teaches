@@ -50,6 +50,19 @@
         <li><strong>To change or remove a profile:</strong> tell me on GitHub or through the form, and I will take it off this site. Older copies can remain in the public history of the project on GitHub, unless you ask me to delete them there too.</li>
       </ul>
     </section>
+    <section id="verify">
+      <h2>Check a certificate</h2>
+      <p>Each certificate carries a fingerprint, calculated from its number, name and grade, the way git names a commit. Changing one letter changes the fingerprint and the pattern behind the text.</p>
+      <form class="posts-panel posts-search" id="check">
+        <label>Certificate number <input type="text" name="number" required autocomplete="off"></label>
+        <label>Name on the certificate <input type="text" name="person" required autocomplete="off"></label>
+        <label>Grade <input type="text" name="grade" required autocomplete="off" placeholder="80%"></label>
+        <label>Fingerprint <input type="text" name="print" required autocomplete="off"></label>
+        <button class="button" type="submit">Check</button>
+      </form>
+      <p id="checked" class="tr-note" role="status" hidden></p>
+      <p class="small">What you type stays on your device. The strongest proof is a certificate published in this folder: I add each one myself, and the project's public history on GitHub records it.</p>
+    </section>
     <section id="cooperate">
       <h2>Work together</h2>
       <p>Open a profile and use its public link to write to the person, or propose a project in the <a href="https://github.com/lindangulopez/what-nature-teaches/discussions">discussions</a>. The <a href="https://github.com/lindangulopez/what-nature-teaches/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a> applies to everyone. Never pay anyone to get work or a certificate: both the training and the certificate are free.</p>
@@ -65,6 +78,7 @@
     <p class="foot-links"><a href="../privacy.html">Privacy note</a> · <a href="../terms.html">Terms of use</a> · Contact me on <a href="https://www.linkedin.com/in/lindangulopez">LinkedIn</a> or through <a href="https://arcg.is/ej8ba1">the contact form</a>.</p>
   </footer>
   <a class="to-top" href="#top" aria-label="Back to the top">↑ Top</a>
+<script src="../hubs/fingerprint.js"></script>
 <script src="graduates.js"></script>
 <script data-goatcounter="https://whatnatureteaches.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

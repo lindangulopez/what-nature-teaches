@@ -8,10 +8,14 @@ import {e,page} from './page.mjs';
 import {quiz,KEY} from './quiz.mjs';
 import {extra,PASS} from './extra.mjs';
 import {more,MORE_KEY} from './more.mjs';
-// Five questions per part: two from quiz.mjs, then three from more.mjs. Each: [question, options, explanation, first hint, second hint, key].
-const questions=l=>L[l].parts.flatMap((_,p)=>[
+import {facts,regional,words as local} from './region.mjs';
+// General questions that gave their place to the regional ones, one per part
+const DROP=[2,3,7,11,14,17];
+// Five questions per part: two from quiz.mjs, two from more.mjs, then one about the region (region.mjs). Each: [question, options, explanation, first hint, second hint, key].
+const questions=(h,l)=>L[l].parts.flatMap((_,p)=>[
   ...[2*p,2*p+1].map(i=>[...quiz[l].q[i],extra[l].h[i],more[l].h2[i],KEY[i]]),
-  ...[3*p,3*p+1,3*p+2].map(i=>[...more[l].q[i],MORE_KEY[i]])]);
+  ...[3*p,3*p+1,3*p+2].filter(i=>!DROP.includes(i)).map(i=>[...more[l].q[i],MORE_KEY[i]]),
+  regional(h,l,p)]);
 const OUT=dirname(dirname(fileURLToPath(import.meta.url)));
 const L={};for(const l of ['en','fr','pt','sw','zu','ar','am'])L[l]=(await import(`./lessons/${l}.mjs`)).default;
 const FORM='https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate';
@@ -33,9 +37,9 @@ function test(h,l){
   const q=quiz[l],x=extra[l],m=more[l];
   return `<section class="hub-test" id="${l}-test" data-lang="${l}">
         <h2>${e(q.title)}</h2>
-        <p>${e(m.intro)} ${e(m.how)}</p>
+        <p>${e(m.intro)} ${e(local[l].note)} ${e(m.how)}</p>
         <form class="quiz">
-${questions(l).map(([t,o,why,h1,h2,key],i)=>`${i%5?'':`        <h3>${e(L[l].ui.part)} ${i/5+1}. ${e(L[l].parts[i/5].t)}</h3>\n`}        <fieldset data-key="${key}">
+${questions(h,l).map(([t,o,why,h1,h2,key],i)=>`${i%5?'':`        <h3>${e(L[l].ui.part)} ${i/5+1}. ${e(L[l].parts[i/5].t)}</h3>\n`}        <fieldset data-key="${key}">
           <legend>${i+1}. ${e(t)}</legend>
           <p class="hint"><strong>${e(x.hint)}:</strong> ${e(h1)}</p>
 ${o.map((s,j)=>`          <label><input type="radio" name="${l}-q${i}" value="${j}"> <span>${e(s)}</span></label>`).join('\n')}
@@ -75,6 +79,9 @@ ${d.parts.map((p,i)=>`          <li><a href="#${l}-part-${i+1}">${e(p.t)}</a></l
         <h2>${e(u.hub)}</h2>
         <p><strong>${e(u.opens)}:</strong> ${h.year}. ${e(u.opensNote)}</p>
         <p>${e(u.spokes)} <a href="${game(l)}">${e(u.game)}</a></p>
+        <h3>${e(facts(h,l).title)}${l==='en'?': ':l==='fr'?' : ':l==='am'?'፦ ':': '}${e(facts(h,l).site.replace(/^the /,''))}</h3>
+        ${li(facts(h,l).items)}
+        <p class="small">${e(u.source)}: ${facts(h,l).src.map(([t,x])=>`<a href="${e(x)}">${e(t)}</a>`).join(' · ')}.</p>
         <h3>${e(u.law)}</h3>
         <p>${e(h.law[l])}</p>
         <p class="small">${e(u.source)}: ${h.src.map(([t,x])=>`<a href="${e(x)}">${e(t)}</a>`).join(' · ')}. ${e(u.lawNote)}</p>
@@ -109,7 +116,7 @@ for(const h of hubs){
   const tabs=h.langs.length>1?`<p class="hub-tabs">${h.langs.map(l=>`<a class="button ghost" href="#${l}" data-to="${l}" lang="${l}">${L[l].name}</a>`).join(' ')}</p>\n    `:'';
   mkdirSync(join(OUT,h.slug),{recursive:true});
   writeFileSync(join(OUT,h.slug,'index.html'),page({path:`hubs/${h.slug}/`,up:'../../',lang:h.langs[0],title:`${h.name[h.langs[0]]}: ${L[h.langs[0]].ui.training}`,desc:`Free training material in mine rehabilitation for the ${h.name.en} hub: six parts, a knowledge test and a certificate.`,
-    main:tabs+h.langs.map(l=>body(h,l)).join('\n    '),script:`<script type="application/json" id="words">${JSON.stringify({pass:PASS,words}).replace(/</g,'\\u003c')}</script>\n<script src="../hub.js"></script>\n`}));
+    main:tabs+h.langs.map(l=>body(h,l)).join('\n    '),script:`<script type="application/json" id="words">${JSON.stringify({pass:PASS,words}).replace(/</g,'\\u003c')}</script>\n<script src="../fingerprint.js"></script>\n<script src="../hub.js"></script>\n`}));
 }
 writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title:'Training material for the 21 hubs',desc:'Free training material in mine rehabilitation for 21 hubs, 20 across Africa and one in the Caribbean, each in its best-matching language and in English.',
   main:`<section class="hero">
