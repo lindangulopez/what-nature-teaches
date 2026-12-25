@@ -31,11 +31,11 @@
       knock: W("sob pena|eliminatóri|obrigatóri|desclassific|ser(?:á|ão) (?:excluíd|rejeitad)|não ser(?:á|ão) (?:aceit|considerad)")
     },
     Arabic: {
-      rule: A("يجب|يتعين|حتى ?\\d|لا يجوز|لا يبدأ|لا تبدأ|إلا ب|يحظر|ممنوع|لا يزيد|لا تزيد|يلتزم|ملزم|إلزامي|الزامي|مطلوب|يشترط|على الأقل|لا يقل عن|لا تقل عن|لا يتجاوز|لا تتجاوز|في موعد أقصاه|آخر موعد|الموعد النهائي|تاريخ الإغلاق|سيتم استبعاد|يستبعد|تستبعد|لن يتم قبول|لن تقبل|لن يقبل|معايير التقييم|سنوات من الخبرة|سنوات خبرة"),
+      rule: A("يجب|ينبغي|على المتقدم أن|غير مقبول|رفض العطاء|يتعين|حتى ?\\d|لا يجوز|لا يبدأ|لا تبدأ|إلا ب|يحظر|ممنوع|لا يزيد|لا تزيد|يلتزم|ملزم|إلزامي|الزامي|مطلوب|يشترط|على الأقل|لا يقل عن|لا تقل عن|لا يتجاوز|لا تتجاوز|في موعد أقصاه|آخر موعد|الموعد النهائي|تاريخ الإغلاق|سيتم استبعاد|يستبعد|تستبعد|لن يتم قبول|لن تقبل|لن يقبل|معايير التقييم|سنوات من الخبرة|سنوات خبرة"),
       groups: [A("سجل تجاري|السجل التجاري|شهادة|البطاقة الضريبية|شهادة ضريبية|التسجيل الضريبي|رخصة|ترخيص|تصريح|أهلية|مؤهل|خبرة|سنوات|استبعاد|الضمان الاجتماعي"),
         A("صفحة|صفحات|تنسيق|الموعد|موعد|تقديم|تسليم|اللغة|لغة|ظرف|مظروف|منصة|نسخ|توقيع|ختم"),
         A("سعر|أسعار|تكلفة|ميزانية|القيمة المضافة|عملة|أتعاب|دفع|سداد|كفالة|ضمان|تأمين|مبلغ")],
-      knock: A("استبعاد|يستبعد|تستبعد|إلزامي|الزامي|لن يتم قبول|لن تقبل|لن يقبل|مرفوض|ترفض|يرفض")
+      knock: A("استبعاد|غير مقبول|رفض العطاء|يستبعد|تستبعد|إلزامي|الزامي|لن يتم قبول|لن تقبل|لن يقبل|مرفوض|ترفض|يرفض")
     },
     Swahili: {
       rule: W("lazima|anapaswa|wanapaswa|inapaswa|zinapaswa|atatakiwa|watatakiwa|inatakiwa|zinatakiwa|anatakiwa|wanatakiwa|angalau|isiyopungua|kisichopungua|yasiyopungua|zisizopungua|isiyozidi|kisichozidi|zisizozidi|isizidi|kabla ya tarehe|hadi \\d{1,2} \\p{L}+ \\d{4}|ha\\p{L}{1,2}ruhusiwi|hakuna \\p{L}+ (?:\\p{L}+ ){0,4}\\p{L}*takayoanza|tu kwa ridhaa|marufuku|tarehe ya mwisho|hazitapokelewa|haitapokelewa|hatapokelewa|zitakataliwa|itakataliwa|atakataliwa|ataondolewa|vigezo vya tathmini|uzoefu wa (?:angalau )?miaka|shahada"),
@@ -253,10 +253,11 @@
     pages.forEach(p => { const ls = p.split("\n").map(norm).filter(l => l.length > 3).map(l => l.replace(/\d+/g, "#")); new Set([...ls.slice(0, 3), ...ls.slice(-3)]).forEach(l => count.set(l, (count.get(l) || 0) + 1)); });
     const repeated = new Set([...count].filter(([, c]) => c > 3).map(([l]) => l));
     pages.forEach((p, i) => i + 1 >= from && i + 1 <= to && commitUnits(p, repeated, P).forEach(u => {
-      const order = P.order.test(u) && !P.notOrder.test(u), time = P.time.test(u), modal = P.modal.test(u) && !P.guess.test(u);
+      const t = P === C_PACKS.Arabic ? plain(u) : u;
+      const order = P.order.test(t) && !P.notOrder.test(t), time = P.time.test(t), modal = P.modal.test(t) && !P.guess.test(t);
       if (!(order || time || modal)) return;
       const again = seen.get(low(u)); if (again) { if (!again.pages.includes(i + 1)) again.pages.push(i + 1); return; }
-      const quote = u.length > 320 ? u.slice(0, u.lastIndexOf(" ", 320)) : u, kind = (P.kinds.find(([, re]) => re.test(u)) || ["other measures"])[0];
+      const quote = u.length > 320 ? u.slice(0, u.lastIndexOf(" ", 320)) : u, kind = (P.kinds.find(([, re]) => re.test(t)) || ["other measures"])[0];
       const c = { page: i + 1, pages: [i + 1], quote, kind, by: order ? "order" : modal ? "will or shall" : "timing" }; seen.set(low(u), c); out.push(c);
     }));
     return out;
@@ -269,11 +270,12 @@
     per.forEach(list => new Set(list.map(low)).forEach(k => count.set(k, (count.get(k) || 0) + 1)));
     const repeated = new Set([...count].filter(([, c]) => c > 1).map(([k]) => k));
     per.forEach((list, i) => clauses(list, repeated).forEach(s => {
-      if (!P.rule.test(s) || seen.has(low(s))) return;
+      const t = lang === "Arabic" ? plain(s) : s; /* compare on plain letters, show the original */
+      if (!P.rule.test(t) || seen.has(low(s))) return;
       seen.add(low(s));
       const quote = s.length > 320 ? s.slice(0, s.lastIndexOf(" ", 320)) : s;
-      const g = P.groups.findIndex(re => re.test(s));
-      out.push({ group: GROUPS[g < 0 ? 3 : g][0], item: quote, page: i + 1, quote, knockout: P.knock.test(s), evidence: [], status: "open", note: "", by: "rules" });
+      const g = P.groups.findIndex(re => re.test(t));
+      out.push({ group: GROUPS[g < 0 ? 3 : g][0], item: quote, page: i + 1, quote, knockout: P.knock.test(t), evidence: [], status: "open", note: "", by: "rules" });
     }));
     return out;
   }
