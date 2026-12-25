@@ -17,8 +17,8 @@ When a mine closes, who heals the land? And who decides?
 <1>¶</1>Work with me
 #c253a7d8
 From 1997 to 2002 I oversaw the environmental side of copper and platinum mines in South Africa, including post-mining land restoration. I help mining companies, consultancies, public bodies and communities rehabilitate mined land with nature and with the people who live on it.
-#95c23d10
-The 21 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
+#763470ad
+The 21 planned hubs and the year each one opens. The years are if I lead the hubs; a hub can open earlier if someone else commits to leading it. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
 #70470d4a
 New: a 21st hub, in the Caribbean, <1>Kingston, Jamaica</1>, planned for 2029.
 #cd7d04c6
@@ -992,6 +992,8 @@ Some of this work is free, so that people who live on mined land can take part: 
 <1>Offer support or a grant partnership</1> <2>What it pays for</2> <3>Check a language</3> <4>Join the network</4>
 #f12b1cb4
 Use the form and write "sponsor", "grant" or "validator" in the message. I will reply with a short proposal.
+#95c23d10
+The 21 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
 #9eba3a66
 <1>¶</1>What your support pays for
 #cada1479

@@ -1535,6 +1535,9 @@ Mapa de África e das Caraíbas com os 21 polos previstos e o ano de abertura de
 #95c23d10
 Os 21 polos previstos e o ano de abertura de cada um. Para se voluntariar, escolha um polo e escreva o nome dele na caixa de mensagem do formulário. Mapa da autora; fronteiras: Natural Earth.
 
+#763470ad
+Os 21 polos previstos e o ano de abertura de cada um. Os anos são válidos se for eu a liderar os polos; um polo pode abrir mais cedo se outra pessoa se comprometer a liderá-lo. Para se voluntariar, escolha um polo e escreva o nome dele na caixa de mensagem do formulário. Mapa da autora; fronteiras: Natural Earth.
+
 #7e193893
 Kingston
 #823619e0
