@@ -63,6 +63,10 @@ from €1,200; from €1,500; €2,500; €300
 <1><2>Decolonising technology</2></1><3>Whose knowledge our digital infrastructures keep, who reads the ground, and what we could build instead. Talk, one hour; workshop, half a day.</3>
 #acc529a0
 €120 (free for community and student groups); €480
+#a0473d22
+<1><2>Vocational training in mine rehabilitation</2></1><3>For people who live and work near mines across Africa. In preparation: sponsors and training partners wanted.</3>
+#287f4b76
+Paid for by sponsors
 #c9113364
 Group sessions and workshops are for 5 to 10 people. Each offer page gives the details and the full list of fees. Tell me about your project or your group and I will reply with a proposal.
 #ed53c21e
@@ -81,6 +85,12 @@ Three short talks, in English, recorded and online, from April to June 2027: how
 A small, paid, in-person summer camp in the forest of Fontainebleau, on how land recovers after it has been dug.
 #732c60ce
 <1>See the summer camp</1>
+#0a12733d
+<1>¶</1>Vocational training: sponsors wanted
+#f8b3dc36
+Help people who live near mines across Africa train for the work of healing the land. The first course opens once sponsors and training partners have joined.
+#11aeaeba
+<1>See the training</1>
 #83a3c708
 <1>¶</1>Call for sponsors and grant partners
 #e3cf9bd3
@@ -115,6 +125,8 @@ Talks
 News and blog
 #4141c2a6
 Summer camp
+#df6553a7
+Vocational training
 #0b81497c
 Sign up
 #649df08a
@@ -247,6 +259,8 @@ From 1997 to 2002, as Environmental Deputy Director at South Africa's Department
 That work, including the tenders for rehabilitating derelict mines, is behind the free tools on this site: the <1>Ground Truth game</1> and <2>Tender Desk</2>, an app for answering mine rehabilitation tenders. Try it on <3>the Musanza tender</3>, an invented call for a whole closed copper mine.
 #e680ccb1
 From 2011 to 2020 I taught business English to adults. Then I went back to science and technology, learning through online courses, and worked as a research engineer in databases, web development and open science at the Muséum national d'Histoire naturelle, École centrale de Lyon and INRAE.
+#4c9c8595
+Next, I am preparing Pan-African <1>vocational training in mine rehabilitation</1>, for people who live and work near mines. It needs <2>sponsors</2> and training partners to start.
 #293d9032
 <1>More about me and my work</1> · <2>Work with me</2> · <3>Follow me on LinkedIn</3>
 #ad53d536
@@ -966,6 +980,12 @@ Free for groups
 <1>¶</1>Community and student sessions
 #0dcd41f2
 Free talks and sessions for community and student groups.
+#6964256a
+Sponsors wanted
+#acc7453e
+<1>¶</1><2>Vocational training</2>
+#d5e081df
+Places, local trainers, tools and assessment, so that trainees from mining communities do not have to pay.
 #f1f780ca
 <1>¶</1>Wanted: language validators
 #f4878844
@@ -1104,3 +1124,88 @@ a language checker and a co-facilitator
 Sponsor the free talks and the community sessions of Restoring land after mining, or name Linda Angulo Lopez as trainer or consultant in your grant.
 #473543a6
 The 5 spokes of every hub
+; vocational-training/index.html
+#c654b37d
+Vocational training in mine rehabilitation
+#28801c0f
+Who will heal the land, and who will be paid to do it?
+#52e510b4
+A Pan-African training programme for people who live and work near mines: people looking for work, technicians and local businesses.
+#4ba3d278
+The programme is in preparation: there are no dates and no places yet. I hope to open the first course in Ghana, once sponsors and training partners have joined.
+#0932c4ef
+<1>Sponsor the training</1> <2>Become a training partner</2>
+#b70ba1a6
+<1>¶</1>What people will learn
+#3f36cb8e
+Six parts, each with practice on the ground. The content will be agreed with the training partners and with the people who live near the site.
+#d30d052c
+Part 1
+#981c95e1
+Soil
+#5a398950
+Keep the topsoil apart, shape the slopes and stop erosion.
+#5a01db6f
+Part 2
+#de9b1be4
+Water
+#b105356c
+Slow the water down, and know when it needs a laboratory test.
+#090b293c
+Part 3
+#3e010243
+Plants
+#658ae081
+Collect native seed, run a nursery, then plant and look after the site.
+#2f6b91ad
+Part 4
+#b37554f6
+People
+#b27cc5ed
+Listen first, ask for consent, and agree on who will look after the land.
+#8d2bb6f6
+Part 5
+#e51c5525
+Records
+#e0d0e69d
+Measure in the field, and compare the results with free satellite images.
+#00f17e67
+Part 6
+#00040bab
+Work
+#14060002
+Work safely, read a rehabilitation tender and price a job.
+#13984fa4
+Two free tools on this site are part of the training: the <1>Ground Truth game</1> and <2>Tender Desk</2>.
+#8e617fce
+<1>¶</1>The certificate
+#284da85f
+<1>What I can give:</1> a certificate of completion that I sign, with your name, the hours, what you learned and how it was checked.
+#e722e96b
+<1>What it is not:</1> a diploma or a qualification recognised by a state.
+#c8e62520
+<1>What I am looking for:</1> an accredited training partner in each country, who can assess trainees and award a recognised certificate.
+#8d7f1f09
+<1>¶</1>Sponsors wanted
+#96f4de14
+The training needs sponsors, so that trainees from mining communities do not have to pay. A sponsor can pay for:
+#53365d75
+trainees' places, transport and meals;
+#998c88b9
+local trainers and interpreters;
+#f523b5b3
+tools, seeds and safety equipment;
+#c5f6aafe
+assessment by an accredited partner.
+#0c8a4e19
+Mining companies are welcome as sponsors, but no sponsor has a say over the content or over who passes. The <1>support page</1> will name each sponsor and what their money paid for.
+#cbda33b9
+<1>Sponsor the training</1>
+#94bf32f2
+<1>¶</1>Training partners wanted
+#b096a547
+Vocational schools, training centres, community organisations, mines and public bodies, in Africa or in Europe: tell me what you teach, where you are and what you need.
+#e3751843
+<1>Become a training partner</1>
+#c6279fac
+Vocational training in mine rehabilitation, for people who live and work near mines across Africa. In preparation, looking for sponsors and training partners.

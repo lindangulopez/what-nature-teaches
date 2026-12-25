@@ -1384,3 +1384,107 @@ Abidjan
 Argel
 #7eb134df
 Antananarivo
+#a0473d22
+<1><2>Formação profissional em reabilitação mineira</2></1><3>Para quem vive e trabalha perto de minas em toda a África. Em preparação: procuram-se patrocinadores e parceiros de formação.</3>
+#287f4b76
+Paga pelos patrocinadores
+#0a12733d
+<1>¶</1>Formação profissional: procuram-se patrocinadores
+#f8b3dc36
+Ajude quem vive perto de minas em toda a África a formar-se para o trabalho de curar a terra. O primeiro curso abre quando houver patrocinadores e parceiros de formação.
+#11aeaeba
+<1>Ver a formação</1>
+#df6553a7
+Formação profissional
+#4c9c8595
+Agora estou a preparar uma <1>formação profissional em reabilitação mineira</1>, pan-africana, para quem vive e trabalha perto de minas. Para começar, precisa de <2>patrocinadores</2> e de parceiros de formação.
+#6964256a
+Procuram-se patrocinadores
+#acc7453e
+<1>¶</1><2>Formação profissional</2>
+#d5e081df
+Vagas, formadores locais, ferramentas e avaliação, para que os formandos das comunidades mineiras não tenham de pagar.
+#c654b37d
+Formação profissional em reabilitação mineira
+#28801c0f
+Quem vai curar a terra, e quem será pago para o fazer?
+#52e510b4
+Um programa de formação pan-africano para quem vive e trabalha perto de minas: pessoas à procura de emprego, técnicos e empresas locais.
+#4ba3d278
+O programa está em preparação: ainda não há datas nem vagas. Espero abrir o primeiro curso no Gana, quando houver patrocinadores e parceiros de formação.
+#0932c4ef
+<1>Patrocinar a formação</1> <2>Ser parceiro de formação</2>
+#b70ba1a6
+<1>¶</1>O que se vai aprender
+#3f36cb8e
+Seis partes, cada uma com prática no terreno. O conteúdo será acordado com os parceiros de formação e com as pessoas que vivem perto do local.
+#d30d052c
+Parte 1
+#981c95e1
+Solo
+#5a398950
+Guardar o solo superficial à parte, modelar as encostas e travar a erosão.
+#5a01db6f
+Parte 2
+#de9b1be4
+Água
+#b105356c
+Abrandar a água e saber quando precisa de uma análise em laboratório.
+#090b293c
+Parte 3
+#3e010243
+Plantas
+#658ae081
+Recolher sementes nativas, gerir um viveiro, depois plantar e cuidar do local.
+#2f6b91ad
+Parte 4
+#b37554f6
+Pessoas
+#b27cc5ed
+Ouvir primeiro, pedir o consentimento e combinar quem vai cuidar da terra.
+#8d2bb6f6
+Parte 5
+#e51c5525
+Registos
+#e0d0e69d
+Medir no terreno e comparar os resultados com imagens de satélite gratuitas.
+#00f17e67
+Parte 6
+#00040bab
+Trabalho
+#14060002
+Trabalhar em segurança, ler um concurso de reabilitação e orçamentar um trabalho.
+#13984fa4
+Duas ferramentas gratuitas deste site fazem parte da formação: o <1>jogo Ground Truth</1> e o <2>Tender Desk</2>.
+#8e617fce
+<1>¶</1>O certificado
+#284da85f
+<1>O que posso dar:</1> um certificado de conclusão assinado por mim, com o seu nome, as horas, o que aprendeu e como foi verificado.
+#e722e96b
+<1>O que não é:</1> um diploma ou uma qualificação reconhecida por um Estado.
+#c8e62520
+<1>O que procuro:</1> um parceiro de formação acreditado em cada país, que possa avaliar os formandos e atribuir um certificado reconhecido.
+#8d7f1f09
+<1>¶</1>Procuram-se patrocinadores
+#96f4de14
+A formação precisa de patrocinadores, para que os formandos das comunidades mineiras não tenham de pagar. Um patrocinador pode pagar:
+#53365d75
+vagas, transporte e refeições dos formandos;
+#998c88b9
+formadores e intérpretes locais;
+#f523b5b3
+ferramentas, sementes e equipamento de segurança;
+#c5f6aafe
+avaliação por um parceiro acreditado.
+#0c8a4e19
+As empresas mineiras são bem-vindas como patrocinadoras, mas nenhum patrocinador decide sobre o conteúdo nem sobre quem é aprovado. A <1>página de apoio</1> indicará o nome de cada patrocinador e o que o seu dinheiro pagou.
+#cbda33b9
+<1>Patrocinar a formação</1>
+#94bf32f2
+<1>¶</1>Procuram-se parceiros de formação
+#b096a547
+Escolas profissionais, centros de formação, organizações comunitárias, minas e organismos públicos, em África ou na Europa: diga-me o que ensina, onde está e do que precisa.
+#e3751843
+<1>Ser parceiro de formação</1>
+#c6279fac
+Formação profissional em reabilitação mineira, para quem vive e trabalha perto de minas em toda a África. Em preparação, à procura de patrocinadores e parceiros de formação.

@@ -1373,3 +1373,107 @@ Abidjan
 Algiers
 #7eb134df
 Antananarivo
+#a0473d22
+<1><2>Mafunzo ya ufundi ya ukarabati wa migodi</2></1><3>Kwa watu wanaoishi na kufanya kazi karibu na migodi kote Afrika. Yanaandaliwa: tunatafuta wafadhili na washirika wa mafunzo.</3>
+#287f4b76
+Hulipiwa na wafadhili
+#0a12733d
+<1>¶</1>Mafunzo ya ufundi: wafadhili wanahitajika
+#f8b3dc36
+Saidia watu wanaoishi karibu na migodi kote Afrika kupata mafunzo ya kazi ya kuponya ardhi. Kozi ya kwanza itafunguliwa wafadhili na washirika wa mafunzo watakapojiunga.
+#11aeaeba
+<1>Tazama mafunzo</1>
+#df6553a7
+Mafunzo ya ufundi
+#4c9c8595
+Sasa ninaandaa <1>mafunzo ya ufundi ya ukarabati wa migodi</1> ya Afrika nzima, kwa watu wanaoishi na kufanya kazi karibu na migodi. Ili yaanze, yanahitaji <2>wafadhili</2> na washirika wa mafunzo.
+#6964256a
+Wafadhili wanahitajika
+#acc7453e
+<1>¶</1><2>Mafunzo ya ufundi</2>
+#d5e081df
+Nafasi, wakufunzi wa eneo hilo, zana na tathmini, ili wanafunzi kutoka jamii za maeneo ya migodi wasilazimike kulipa.
+#c654b37d
+Mafunzo ya ufundi ya ukarabati wa migodi
+#28801c0f
+Nani ataiponya ardhi, na nani atalipwa kwa kazi hiyo?
+#52e510b4
+Mpango wa mafunzo wa Afrika nzima kwa watu wanaoishi na kufanya kazi karibu na migodi: wanaotafuta kazi, mafundi na biashara za eneo hilo.
+#4ba3d278
+Mpango unaandaliwa: bado hakuna tarehe wala nafasi. Natumaini kufungua kozi ya kwanza nchini Ghana, wafadhili na washirika wa mafunzo watakapojiunga.
+#0932c4ef
+<1>Fadhili mafunzo</1> <2>Kuwa mshirika wa mafunzo</2>
+#b70ba1a6
+<1>¶</1>Watu watajifunza nini
+#3f36cb8e
+Sehemu sita, kila moja ikiwa na mazoezi kwenye eneo lenyewe. Maudhui yatakubaliwa pamoja na washirika wa mafunzo na watu wanaoishi karibu na eneo hilo.
+#d30d052c
+Sehemu ya 1
+#981c95e1
+Udongo
+#5a398950
+Kutenga udongo wa juu, kusawazisha miteremko na kuzuia mmomonyoko.
+#5a01db6f
+Sehemu ya 2
+#de9b1be4
+Maji
+#b105356c
+Kupunguza kasi ya maji, na kujua ni lini yanahitaji kupimwa maabara.
+#090b293c
+Sehemu ya 3
+#3e010243
+Mimea
+#658ae081
+Kukusanya mbegu za asili, kuendesha kitalu, kisha kupanda na kutunza eneo.
+#2f6b91ad
+Sehemu ya 4
+#b37554f6
+Watu
+#b27cc5ed
+Kusikiliza kwanza, kuomba ridhaa, na kukubaliana nani atatunza ardhi.
+#8d2bb6f6
+Sehemu ya 5
+#e51c5525
+Kumbukumbu
+#e0d0e69d
+Kupima kwenye eneo, na kulinganisha matokeo na picha za satelaiti za bure.
+#00f17e67
+Sehemu ya 6
+#00040bab
+Kazi
+#14060002
+Kufanya kazi kwa usalama, kusoma zabuni ya ukarabati na kukadiria bei ya kazi.
+#13984fa4
+Zana mbili za bure za tovuti hii ni sehemu ya mafunzo: <1>mchezo wa Ground Truth</1> na <2>Tender Desk</2>.
+#8e617fce
+<1>¶</1>Cheti
+#284da85f
+<1>Ninachoweza kutoa:</1> cheti cha kumaliza mafunzo nitakachotia saini, chenye jina lako, saa za mafunzo, ulichojifunza na jinsi kilivyothibitishwa.
+#e722e96b
+<1>Kisichokuwa:</1> diploma au sifa inayotambuliwa na serikali.
+#c8e62520
+<1>Ninachotafuta:</1> mshirika wa mafunzo mwenye ithibati katika kila nchi, anayeweza kuwatathmini wanafunzi na kutoa cheti kinachotambuliwa.
+#8d7f1f09
+<1>¶</1>Wafadhili wanahitajika
+#96f4de14
+Mafunzo yanahitaji wafadhili, ili wanafunzi kutoka jamii za maeneo ya migodi wasilazimike kulipa. Mfadhili anaweza kulipia:
+#53365d75
+nafasi, usafiri na chakula cha wanafunzi;
+#998c88b9
+wakufunzi na wakalimani wa eneo hilo;
+#f523b5b3
+zana, mbegu na vifaa vya usalama;
+#c5f6aafe
+tathmini ya mshirika mwenye ithibati.
+#0c8a4e19
+Kampuni za madini zinakaribishwa kuwa wafadhili, lakini hakuna mfadhili mwenye sauti juu ya maudhui au juu ya nani anafaulu. <1>Ukurasa wa msaada</1> utataja kila mfadhili na kile ambacho fedha zake zililipia.
+#cbda33b9
+<1>Fadhili mafunzo</1>
+#94bf32f2
+<1>¶</1>Washirika wa mafunzo wanahitajika
+#b096a547
+Shule za ufundi, vituo vya mafunzo, mashirika ya kijamii, migodi na taasisi za umma, Afrika au Ulaya: niambie unafundisha nini, uko wapi na unahitaji nini.
+#e3751843
+<1>Kuwa mshirika wa mafunzo</1>
+#c6279fac
+Mafunzo ya ufundi ya ukarabati wa migodi, kwa watu wanaoishi na kufanya kazi karibu na migodi kote Afrika. Yanaandaliwa, na yanatafuta wafadhili na washirika wa mafunzo.

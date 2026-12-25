@@ -1374,3 +1374,107 @@ Abidjan
 Algiers
 #7eb134df
 Antananarivo
+#a0473d22
+<1><2>Ukuqeqeshelwa umsebenzi wokuvuselela izimayini</2></1><3>Kwabantu abahlala nabasebenza eduze kwezimayini kulo lonke elase-Afrika. Kusalungiswa: kufunwa abaxhasi nabalingani bokuqeqesha.</3>
+#287f4b76
+Kukhokhelwa abaxhasi
+#0a12733d
+<1>¶</1>Ukuqeqeshelwa umsebenzi: kufunwa abaxhasi
+#f8b3dc36
+Siza abantu abahlala eduze kwezimayini kulo lonke elase-Afrika baqeqeshelwe umsebenzi wokwelapha umhlaba. Isifundo sokuqala siyovulwa uma sekujoyine abaxhasi nabalingani bokuqeqesha.
+#11aeaeba
+<1>Bona ukuqeqeshwa</1>
+#df6553a7
+Ukuqeqeshelwa umsebenzi
+#4c9c8595
+Manje ngilungiselela <1>ukuqeqeshelwa umsebenzi wokuvuselela izimayini</1> kwase-Afrika yonke, kwabantu abahlala nabasebenza eduze kwezimayini. Ukuze kuqale, kudingeka <2>abaxhasi</2> nabalingani bokuqeqesha.
+#6964256a
+Kufunwa abaxhasi
+#acc7453e
+<1>¶</1><2>Ukuqeqeshelwa umsebenzi</2>
+#d5e081df
+Izikhala, abaqeqeshi bendawo, amathuluzi nokuhlolwa, ukuze abaqeqeshwa abavela emiphakathini yezimayini bangakhokhi.
+#c654b37d
+Ukuqeqeshelwa umsebenzi wokuvuselela izimayini
+#28801c0f
+Ubani oyokwelapha umhlaba, futhi ubani oyokhokhelwa ngalowo msebenzi?
+#52e510b4
+Uhlelo lokuqeqesha lwase-Afrika yonke lwabantu abahlala nabasebenza eduze kwezimayini: abafuna umsebenzi, ochwepheshe bezobuchwepheshe namabhizinisi endawo.
+#4ba3d278
+Uhlelo lusalungiswa: azikabikho izinsuku nezikhala. Ngithemba ukuvula isifundo sokuqala eGhana, uma sekujoyine abaxhasi nabalingani bokuqeqesha.
+#0932c4ef
+<1>Xhasa ukuqeqeshwa</1> <2>Yiba umlingani wokuqeqesha</2>
+#b70ba1a6
+<1>¶</1>Abantu bazofundani
+#3f36cb8e
+Izingxenye eziyisithupha, ngayinye inokuzijwayeza endaweni uqobo. Okuqukethwe kuzovunyelwana ngakho nabalingani bokuqeqesha nabantu abahlala eduze kwendawo.
+#d30d052c
+Ingxenye 1
+#981c95e1
+Inhlabathi
+#5a398950
+Ukugcina inhlabathi engaphezulu ngokwehlukile, ukulolonga imithambeka nokuvimba ukuguguleka.
+#5a01db6f
+Ingxenye 2
+#de9b1be4
+Amanzi
+#b105356c
+Ukunciphisa ijubane lamanzi, nokwazi ukuthi adinga nini ukuhlolwa elebhu.
+#090b293c
+Ingxenye 3
+#3e010243
+Izitshalo
+#658ae081
+Ukuqoqa imbewu yomdabu, ukuphatha inasari, bese kutshalwa futhi kunakekelwe indawo.
+#2f6b91ad
+Ingxenye 4
+#b37554f6
+Abantu
+#b27cc5ed
+Ukulalela kuqala, ukucela imvume, nokuvumelana ngokuthi ubani ozonakekela umhlaba.
+#8d2bb6f6
+Ingxenye 5
+#e51c5525
+Amarekhodi
+#e0d0e69d
+Ukukala endaweni uqobo, nokuqhathanisa imiphumela nezithombe zesathelayithi zamahhala.
+#00f17e67
+Ingxenye 6
+#00040bab
+Umsebenzi
+#14060002
+Ukusebenza ngokuphepha, ukufunda ithenda yokuvuselela nokubala intengo yomsebenzi.
+#13984fa4
+Amathuluzi amabili amahhala akule sayithi ayingxenye yokuqeqeshwa: <1>umdlalo i-Ground Truth</1> ne-<2>Tender Desk</2>.
+#8e617fce
+<1>¶</1>Isitifiketi
+#284da85f
+<1>Engingakunikeza:</1> isitifiketi sokuqeda esisayinwe yimi, esinegama lakho, amahora, okufundile nokuthi kuhlolwe kanjani.
+#e722e96b
+<1>Okungeyikho:</1> idiploma noma iziqu eziqashelwa uhulumeni.
+#c8e62520
+<1>Engikufunayo:</1> umlingani wokuqeqesha ogunyaziwe ezweni ngalinye, ongahlola abaqeqeshwa futhi anikeze isitifiketi esiqashelwayo.
+#8d7f1f09
+<1>¶</1>Kufunwa abaxhasi
+#96f4de14
+Ukuqeqeshwa kudinga abaxhasi, ukuze abaqeqeshwa abavela emiphakathini yezimayini bangakhokhi. Umxhasi angakhokhela:
+#53365d75
+izikhala, ezokuthutha nokudla kwabaqeqeshwa;
+#998c88b9
+abaqeqeshi notolika bendawo;
+#f523b5b3
+amathuluzi, imbewu nezinto zokuphepha;
+#c5f6aafe
+ukuhlolwa ngumlingani ogunyaziwe.
+#0c8a4e19
+Izinkampani zezimayini zamukelekile njengabaxhasi, kodwa akekho umxhasi onezwi ngokuqukethwe noma ngokuthi ubani ophumelelayo. <1>Ikhasi lokusekela</1> lizobala umxhasi ngamunye nokuthi imali yakhe ikhokheleni.
+#cbda33b9
+<1>Xhasa ukuqeqeshwa</1>
+#94bf32f2
+<1>¶</1>Kufunwa abalingani bokuqeqesha
+#b096a547
+Izikole zamakhono, izikhungo zokuqeqesha, izinhlangano zomphakathi, izimayini nezikhungo zikahulumeni, e-Afrika noma eYurophu: ngitshele ukuthi ufundisani, ukuphi nokuthi udingani.
+#e3751843
+<1>Yiba umlingani wokuqeqesha</1>
+#c6279fac
+Ukuqeqeshelwa umsebenzi wokuvuselela izimayini, kwabantu abahlala nabasebenza eduze kwezimayini kulo lonke elase-Afrika. Kusalungiswa, kufunwa abaxhasi nabalingani bokuqeqesha.

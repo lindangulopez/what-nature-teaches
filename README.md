@@ -27,6 +27,7 @@ Plain HTML, CSS and JavaScript, published with GitHub Pages. No framework, nothi
 | `index.html` | Home page: offers, fees, sign-up |
 | `emp/`, `restoration/`, `value-chains/`, `ground-truth-session/`, `decolonising-technology/` | One page per offer, with fees |
 | `talks/`, `summer-camp/` | The free talks; the Fontainebleau summer camp |
+| `vocational-training/` | Vocational training in mine rehabilitation, in preparation: sponsors and training partners wanted |
 | `news/` | News and blog: talks, the partners call report and its map |
 | `support/` | Sponsors, language checkers and the hub network |
 | `about/` | Biography |
