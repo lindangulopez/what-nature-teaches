@@ -1629,3 +1629,11 @@ Inethiwekhi yezizinda ezingu-21 idinga abantu: <1>ikhasi lokuphatha</1> lichaza 
 <1>Amavolontiya:</1> bonke abafisa ukujoyina, kunoma yisiphi isihloko nakunoma yisiphi isizinda.
 #f2bc2b06
 Obambe iqhaza ngokuvolontiya
+#aa09b984
+Umholi oyedwa, abaholi abangabalekeleli abafika kwabathathu esizindeni ngasinye, umholi wegatsha ngalinye, nababambe iqhaza abaningi ngokuthanda kwabo.
+#87bee66d
+Abafika ku-3 esizindeni ngasinye, 63 sebebonke
+#28254a90
+<1>Esizindeni:</1> abaholi abangabalekeleli banquma ndawonye ngohlelo, kanye nabaholi bamagatsha.
+#1825e78d
+<1>Abaholi abangabalekeleli:</1> abafika kwabathathu esizindeni ngasinye, ukusihola kanye nami.

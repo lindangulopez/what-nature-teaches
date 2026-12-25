@@ -1628,3 +1628,11 @@ Mtandao wa vitovu 21 unahitaji watu: <1>ukurasa wa utawala</1> unaeleza majukumu
 <1>Wanaojitolea:</1> wengi kadiri wanavyotaka kujiunga, katika mada yoyote na kitovu chochote.
 #f2bc2b06
 Mchangiaji wa kujitolea
+#aa09b984
+Kiongozi mmoja, hadi viongozi wenza watatu katika kila kitovu, kiongozi kwa kila tawi, na wachangiaji wengi kadiri wanavyotaka kujiunga.
+#87bee66d
+Hadi 3 kwa kila kitovu, 63 kwa jumla
+#28254a90
+<1>Katika kitovu:</1> viongozi wenza wanaamua pamoja kuhusu programu, pamoja na viongozi wa matawi.
+#1825e78d
+<1>Viongozi wenza:</1> hadi watatu kwa kila kitovu, kukiongoza pamoja nami.

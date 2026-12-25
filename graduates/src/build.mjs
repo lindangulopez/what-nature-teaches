@@ -16,14 +16,14 @@ const print=p=>createHash('sha256').update(['What Nature Teaches',p.number,clean
 // Roles: Linda designates them. A person can have several, in one hub or many ("all"), and no certificate or many.
 const ROLES={
 leader:['Leader','Opens the hubs, prepares the training, designates the roles, and answers for the site and the money.'],
-'co-leader':['Co-leader','Leads a hub with the Leader: plans its sessions and supports its spoke leaders. One per hub.'],
+'co-leader':['Co-leader','Leads a hub with the Leader: plans its sessions and supports its spoke leaders. Up to three per hub.'],
 'spoke-leader':['Spoke leader','Looks after one spoke of a hub: welcomes its contributors and shares out the work. One per spoke.'],
 contributor:['Volunteer contributor','Brings a skill, a story or some time to one spoke or several. No limit.'],
 language:['Language checker','Speaks a language of the hub fluently, and checks its lessons, test and game.'],
 facilitator:['Co-facilitator','Runs the sessions in a hub, on site or online.'],
 member:['Member','Belongs to a hub, takes part and meets the others.']};
 const SPOKES=['Listen first','Pioneer grasses','Wetland filter','Local knowledge','Local processing'];
-const held={};// one co-leader per hub, one leader per spoke
+const held={},MAX={'co-leader':3,'spoke-leader':1};// up to three co-leaders per hub, one leader per spoke
 // A profile from GitHub is built only if Linda has put the label "approved" on its request.
 const approved=n=>{try{return JSON.parse(execFileSync('gh',['issue','view',String(n),'--repo','lindangulopez/what-nature-teaches','--json','labels'],{encoding:'utf8',stdio:['ignore','pipe','ignore']})).labels.some(l=>l.name==='approved')}catch{return false}};
 const seen=new Set();
@@ -40,7 +40,7 @@ for(const p of people){
   for(const r of p.roles){
     if(!ROLES[r.role])bad.push(`role ${r.role}`);
     if(['spoke-leader','contributor'].includes(r.role)&&!SPOKES.includes(r.spoke))bad.push(`spoke of ${r.role}`);
-    if(['co-leader','spoke-leader'].includes(r.role)&&Array.isArray(r.hubs))for(const h of r.hubs){const k=[r.role,h,r.spoke].filter(Boolean).join(', ');if(held[k])bad.push(`${k}: already ${held[k]}`);held[k]=p.name}
+    if(['co-leader','spoke-leader'].includes(r.role)&&Array.isArray(r.hubs))for(const h of r.hubs){const k=[r.role,h,r.spoke].filter(Boolean).join(', ');(held[k]??=[]).push(p.name);if(held[k].length>MAX[r.role])bad.push(`${k}: already ${held[k].slice(0,-1).join(', ')}`)}
     if(r.hubs!=='all'&&!(r.hubs?.length&&r.hubs.every(s=>hubs.some(h=>h.slug===s))))bad.push(`hubs of ${r.role}`);
     if(r.hubs==='all'&&['co-leader','spoke-leader'].includes(r.role))bad.push(`name the hubs of ${r.role}`);
   }
@@ -68,6 +68,7 @@ const DOES={leader:'Leads','co-leader':'Co-leads the hub','spoke-leader':'Leads 
 const line=r=>`<strong>${DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}`;
 const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{dateStyle:'long'});
 const REPO='https://github.com/lindangulopez/what-nature-teaches';
+const taken=role=>Object.entries(held).filter(([k])=>k.startsWith(role)).reduce((n,[,a])=>n+a.length,0);
 const list=a=>(a||[]).join(', ');
 const face=p=>p.avatar?`<div class="avatar">${WNTAvatar.draw(p.avatar,`Avatar of ${p.name}`)}</div>`:'';
 const card=p=>`      <li class="graduate" data-numbers="${p.certificates.map(c=>c.number).join(' ')}" data-hubs="${p.hubs.map(h=>h.slug).join(' ')}" data-roles="${p.roles.map(r=>r.role).join(' ')}">
@@ -99,7 +100,7 @@ ${people.map(card).join('\n')}
 ${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li>`).join('\n')}
       </ul>
       <p>Each hub has five spokes, one per topic: ${SPOKES.map(topic).join(', ')}.</p>
-      <p><strong>Still open:</strong> ${hubs.length-Object.keys(held).filter(k=>k.startsWith('co-leader')).length} of ${hubs.length} co-leaders and ${hubs.length*5-Object.keys(held).filter(k=>k.startsWith('spoke-leader')).length} of ${hubs.length*5} spoke leaders. The <a href="../governance/">governance page</a> explains who decides what.</p>
+      <p><strong>Still open:</strong> ${hubs.length*3-taken('co-leader')} of ${hubs.length*3} co-leaders and ${hubs.length*5-taken('spoke-leader')} of ${hubs.length*5} spoke leaders. The <a href="../governance/">governance page</a> explains who decides what.</p>
       <p>You can ask for any role except Leader, for one hub or several. I read each request and designate the roles myself, after we have talked. A role can change or end at any time, if you or I ask.</p>
       <p>For now, the roles are voluntary. When <a href="../support/">sponsorship</a> comes in, co-facilitators will be paid a fair fee per session.</p>
       <p><a class="button" href="${REPO}/issues/new?template=graduate.yml">Ask for a role on GitHub</a> <a class="button ghost" href="https://arcg.is/ej8ba1">No GitHub? Use the form</a></p>

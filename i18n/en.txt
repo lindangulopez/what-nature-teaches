@@ -279,8 +279,8 @@ Next, I am preparing Pan-African <1>vocational training in mine rehabilitation</
 The network of 21 hubs needs people: the <1>governance page</1> explains the roles, how decisions are made and how to ask for a role.
 #356a5d36
 <1>Leader:</1> <2>Linda Angulo Lopez</2>, for all 21 hubs.
-#ce9fcef6
-<1>Co-leaders:</1> one per hub, to lead it with me.
+#1825e78d
+<1>Co-leaders:</1> up to three per hub, to lead it with me.
 #f560458c
 <1>Spoke leaders:</1> one per topic in each hub. The topics are trust, land, water, knowledge and local wealth.
 #131ffbae
@@ -1242,8 +1242,8 @@ Vocational training in mine rehabilitation, for people who live and work near mi
 ; governance/index.html
 #e0819bf5
 Who decides, and who looks after what?
-#cf6c4571
-One leader, a co-leader in each hub, a leader for each spoke, and as many contributors as want to join.
+#aa09b984
+One leader, up to three co-leaders in each hub, a leader for each spoke, and as many contributors as want to join.
 #d0187718
 The network is starting: today I am the only one with a role, and all the others are open.
 #451964a6
@@ -1254,8 +1254,8 @@ The network is starting: today I am the only one with a role, and all the others
 Leader
 #948854f5
 Linda Angulo Lopez. I open the hubs, prepare the training, designate the roles, and answer for the site and the money.
-#e37a2549
-1 per hub, 21 in all
+#87bee66d
+Up to 3 per hub, 63 in all
 #94b91e0d
 Co-leader
 #9627e030
@@ -1290,8 +1290,8 @@ One person can have several roles, in several hubs, with or without a certificat
 <1>On the land:</1> the people who live there come first. Nothing is done there, and no knowledge is published, without their consent.
 #cb918f8d
 <1>In a spoke:</1> the spoke leader decides on the daily work, with the contributors.
-#85911311
-<1>In a hub:</1> the co-leader decides on the programme, with the spoke leaders.
+#28254a90
+<1>In a hub:</1> the co-leaders decide on the programme together, with the spoke leaders.
 #ebc5e46b
 <1>For the network:</1> I decide on new hubs, the lessons, the roles and the money, after listening to the co-leaders.
 #310b41e5

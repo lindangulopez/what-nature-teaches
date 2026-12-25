@@ -1639,3 +1639,11 @@ A rede de 21 polos precisa de pessoas: a <1>página da governação</1> explica 
 <1>Voluntários:</1> todos os que quiserem participar, em qualquer tema e em qualquer polo.
 #f2bc2b06
 Contribuidor voluntário
+#aa09b984
+Uma líder, até três colíderes em cada polo, um líder para cada núcleo local, e tantos contribuidores quantos quiserem participar.
+#87bee66d
+Até 3 por polo, 63 no total
+#28254a90
+<1>Num polo:</1> os colíderes decidem juntos sobre o programa, com os líderes dos núcleos locais.
+#1825e78d
+<1>Colíderes:</1> até três por polo, para o liderar comigo.
