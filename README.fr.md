@@ -10,7 +10,7 @@ La réhabilitation minière avec la nature et avec les personnes qui vivent sur 
 
 **Contributeur :** [Mohamed Ahmed Marei](https://lindangulopez.github.io/what-nature-teaches/graduates/mohamed-ahmed-marei/) : relecture de l'arabe, et recherche de texte en arabe dans Tender Desk.
 
-**Citer :** Angulo Lopez, L. (2026). *What nature teaches: restoring land after mining* (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25578077
+**Citer :** Angulo Lopez, L. (2026). *What nature teaches: restoring land after mining* (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25664073
 
 ## Ce qu'il y a ici
 
