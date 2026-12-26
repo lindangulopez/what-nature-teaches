@@ -1415,10 +1415,10 @@ Udongo
 Kutenga udongo wa juu, kusawazisha miteremko na kuzuia mmomonyoko.
 #5a01db6f
 Sehemu ya 2
-#de9b1be4
-Maji
-#b105356c
-Kupunguza kasi ya maji, na kujua ni lini yanahitaji kupimwa maabara.
+#d78c7f30
+Maji na bahari
+#d5272f02
+Kupunguza kasi ya maji, kuyafuata kutoka kijito hadi baharini, na kujua ni lini yanahitaji kupimwa maabara.
 #090b293c
 Sehemu ya 3
 #3e010243

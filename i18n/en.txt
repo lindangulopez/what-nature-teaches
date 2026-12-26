@@ -1181,10 +1181,10 @@ Soil
 Keep the topsoil apart, shape the slopes and stop erosion.
 #5a01db6f
 Part 2
-#de9b1be4
-Water
-#b105356c
-Slow the water down, and know when it needs a laboratory test.
+#d78c7f30
+Water and ocean
+#d5272f02
+Slow the water down, follow it from the stream to the ocean, and know when it needs a laboratory test.
 #090b293c
 Part 3
 #3e010243

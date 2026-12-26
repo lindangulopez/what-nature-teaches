@@ -1426,10 +1426,10 @@ Solo
 Guardar o solo superficial à parte, modelar as encostas e travar a erosão.
 #5a01db6f
 Parte 2
-#de9b1be4
-Água
-#b105356c
-Abrandar a água e saber quando precisa de uma análise em laboratório.
+#d78c7f30
+Água e oceano
+#d5272f02
+Abrandar a água, segui-la do ribeiro ao oceano e saber quando precisa de uma análise em laboratório.
 #090b293c
 Parte 3
 #3e010243

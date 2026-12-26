@@ -1416,10 +1416,10 @@ Inhlabathi
 Ukugcina inhlabathi engaphezulu ngokwehlukile, ukulolonga imithambeka nokuvimba ukuguguleka.
 #5a01db6f
 Ingxenye 2
-#de9b1be4
-Amanzi
-#b105356c
-Ukunciphisa ijubane lamanzi, nokwazi ukuthi adinga nini ukuhlolwa elebhu.
+#d78c7f30
+Amanzi nolwandle
+#d5272f02
+Ukunciphisa ijubane lamanzi, ukuwalandela kusuka emfudlaneni kuya olwandle, nokwazi ukuthi adinga nini ukuhlolwa elebhu.
 #090b293c
 Ingxenye 3
 #3e010243
