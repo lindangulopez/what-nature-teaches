@@ -2,6 +2,9 @@
 (function (root) {
   const norm = s => String(s).normalize("NFC").replace(/\s+/g, " ").trim();
   const low = s => norm(s).toLowerCase();
+    /* Arabic from PDFs comes in presentation forms with vowel marks, and tenders often drop the hamza (إلزامي written الزامي, تأمين written تامين) or write ة as ه: compare on plain letters, and fold the Arabic search patterns the same way. ى is not folded to ي: قرى would then hide inside تقريرا. */
+    const unmarked = s => norm(s).normalize("NFKC").replace(/[\u064B-\u0652\u0640]/g, "");
+    const plain = s => unmarked(s).replace(/[إأآٱ]/g, "ا").replace(/ؤ/g, "و").replace(/ئ/g, "ي").replace(/ة/g, "ه");
 
   const RULE = /\b(must|shall|required to|is required|are required|mandatory|compulsory|minimum of|at least|not exceed|no later than|closing date|(?:send|submit|ask|questions?|clarifications?|received|deliver)[^.]{0,40}until \d{1,2} [A-Za-z]+ \d{4}|no more than|not more than|at most \d|disqualif\w*|will (?:also |then )?not be (?:considered|accepted|included|evaluated)|failure to|(?:not|is|are) (?:contractually )?entitled|degree in|diploma in|evaluation criteria|assessment grid|\d+ years['’]? (?:of |working |project |experience)\w*)/i;
   const GROUPS = [
@@ -14,7 +17,7 @@
 
   /* Rules for the other tender languages. Words are matched from their start: (?<!\p{L}) works with accents, \b does not.
      Arabic and Amharic attach small words to the front of a word, so they are matched anywhere. */
-  const W = s => new RegExp("(?<![\\p{L}\\p{M}])(?:" + s + ")", "iu"), A = s => new RegExp(s, "u");
+  const W = s => new RegExp("(?<![\\p{L}\\p{M}])(?:" + s + ")", "iu"), A = s => new RegExp(/[\u0600-\u06ff]/.test(s) ? plain(s) : s, "u");
   const PACKS = {
     French: {
       rule: W("doi(?:t|vent)|devr(?:a|ont)|(?:est|sont) tenu|obligatoire|exigée?s?|requise?s?|au moins|au minimum|minimum de|ne (?:doit|doivent|peut|peuvent) (?:pas )?(?:dépasser|excéder)|au plus tard|au plus \\d|jusqu['’]au \\d|ne (?:\\p{L}+ ){1,2}(?:avant|qu['’])|il est interdit|(?:est|sont) interdite?s?|date limite|date (?:et heure )?de (?:clôture|dépôt|remise)|sous peine|ser(?:a|ont) (?:rejetée?s?|écartée?s?|éliminée?s?|déclarée?s? (?:non conformes?|irrecevables?))|éliminatoire|disqualifi|irrecevable|non recevable|critères d['’]évaluation|grille d['’]évaluation|diplôme|\\d+ (?:ans|années) d['’]expérience|il est exigé|il est demandé"),
@@ -222,26 +225,31 @@
   /* Defaults for the scripts with capitals: a sentence or a table cell starts with a capital, an order is followed by a lowercase word */
   for (const P of Object.values(C_PACKS)) Object.assign(P, { split: /(?<=[.;:?!])\s+(?=[\p{Lu}0-9“"(])/u, cap: /^\p{Lu}/u, lower: /\p{Ll}/u, next: "\\p{Ll}" }, P.script || {});
   for (const P of Object.values(C_PACKS)) if (!P.order) P.order = new RegExp("^(?:\\d+(?:\\.\\d+)*\\.?\\s+)?(?:(?:" + P.verbs + ")" + (P === C_PACKS.English ? "|\\p{Lu}[\\p{Ll}-]+ing|\\p{Lu}\\p{Ll}+ly \\p{Ll}+ing" : "") + ") " + P.next, "u");
-  const canCommit = pages => !!C_PACKS[tenderLang(pages)];
+  for (const k of ["modal", "time", "guess", "order", "notOrder", "runs", "freq", "header"]) C_PACKS.Arabic[k] = new RegExp(plain(C_PACKS.Arabic[k].source), C_PACKS.Arabic[k].flags);
+    C_PACKS.Arabic.verbs = plain(C_PACKS.Arabic.verbs);
+     C_PACKS.Arabic.kinds = C_PACKS.Arabic.kinds.map(([kind, re]) => [kind, new RegExp(plain(re.source), re.flags)]);
+    const canCommit = pages => !!C_PACKS[tenderLang(pages)];
   function commitUnits(page, repeated, P) {
     const units = [], BULLET = /[\ue000-\uf8ff•▪●◦]/;
     const ls = page.split("\n").filter(l => norm(l).length > 3 || /\p{L}{2}/u.test(l)); page = ls.filter((l, i) => !((i < 3 || i >= ls.length - 3) && repeated.has(norm(l).replace(/\d+/g, "#")))).join("\n");
     /* in a table, an order starts its own line: cut there, unless the line before runs on */
     const RUNS = P.runs, VERB_LINE = P.verbs ? new RegExp("^(?:" + P.verbs + ") " + P.next, "u") : /$^/;
-    const cells = block => block.split("\n").reduce((a, l) => { const t = l.trim(); if (a.length && VERB_LINE.test(t) && !RUNS.test(a[a.length - 1].trimEnd())) a.push(t); else a[Math.max(0, a.length - 1)] = (a[a.length - 1] ?? "") + "\n" + t; return a; }, [""]);
+      /* the Arabic patterns above are folded, so test Arabic lines folded too */
+    const fold = s => P === C_PACKS.Arabic ? plain(s) : s;
+         const cells = block => block.split("\n").reduce((a, l) => { const t = l.trim(); if (a.length && VERB_LINE.test(fold(t)) && !RUNS.test(fold(a[a.length - 1].trimEnd()))) a.push(t); else a[Math.max(0, a.length - 1)] = (a[a.length - 1] ?? "") + "\n" + t; return a; }, [""]);
     for (const block of page.split(BULLET).flatMap(cells)) for (const raw of block.split(P.split)) {
       const s = norm(raw);
       if (s.length <= 300) { units.push(s); continue; }
       /* a long run without a full stop is a table: cut where a line starts with a capital after a line that does not run on */
       /* a monitoring table: when several lines hold how often (Monthly, Quarterly…), a row ends after that cell, so each row stays whole */
-      const FREQ = P.freq, lines = raw.split("\n").map(l => l.trim()).filter(Boolean), rows = lines.filter(l => FREQ.test(l)).length > 1;
+      const FREQ = P.freq, lines = raw.split("\n").map(l => l.trim()).filter(Boolean), rows = lines.filter(l => FREQ.test(fold(l))).length > 1;
       let cur = "", freq = false;
       for (const t of lines) {
         /* the header of such a table ("What Where How often", "… RESPONSIBILITIES FREQUENCIES") is not part of a row */
-        if (rows && !FREQ.test(t) && !/\.$/.test(t) && P.header.test(t)) { if (cur) units.push(norm(cur)); cur = ""; continue; }
-        const cut = cur && P.cap.test(t) && !RUNS.test(cur) && (!rows || freq);
+        if (rows && !FREQ.test(fold(t)) && !/\.$/.test(t) && P.header.test(fold(t))) { if (cur) units.push(norm(cur)); cur = ""; continue; }
+        const cut = cur && P.cap.test(t) && !RUNS.test(fold(cur)) && (!rows || freq);
         if (cut) { units.push(norm(cur)); cur = t; freq = false; } else cur += (cur ? " " : "") + t;
-        if (rows && FREQ.test(t)) freq = true;
+        if (rows && FREQ.test(fold(t))) freq = true;
       }
       if (cur) units.push(norm(cur));
     }
@@ -319,9 +327,10 @@
     Swahili: ["hekta|ukubwa wa eneo|eneo la (?:mradi|kazi|mgodi)|mipaka ya eneo|ramani ya eneo", "mabaki|mawe taka|taka za mgodi|m[wi]amba taka|bwawa la mabaki|asbesto", "maji ya chini ya ardhi|maji ya juu ya ardhi|ubora wa maji|maji ya asidi|mifereji ya asidi|uvujaji|maji yanayovuja|kuvuja", "mashimo ya mgodi|shimo wazi|mashimo wazi|kuporomoka|kudidimia|isiyo imara|uthabiti wa mteremko|jioteknik", "udongo wa juu|tabaka la juu la udongo|(?:vipimo|uchambuzi) wa udongo", "spishi za asili|mimea ya asili|miti ya asili|mbegu|miche|kitalu cha miche|kuotesha mimea|kupanda (?:upya|miti)|uoteshaji", "msimu wa (?:\\p{L}+ wa )?(?:mvua|kiangazi|kupanda)|wakati wa (?:mvua|kiangazi)|masika", "vigezo vya (?:mafanikio|kukamilisha|kukubali)|mfuniko wa mimea|kiwango cha kuishi|viashiria vya utendaji", "kipindi cha (?:matengenezo|uangalizi|ufuatiliaji|dhamana)|baada ya kufung(?:a|wa) mgodi|utunzaji baada ya kazi|miaka \\p{L}+ ya utunzaji", "kijiji|vijiji|wanakijiji|jamii (?:ya|za) (?:wenyeji|eneo|jirani)|jamii zilizoathirika|wazee|viongozi wa jadi|machifu|chifu|mamlaka za jadi|ushiriki wa (?:umma|jamii)|mashauriano", "wafanyakazi wa (?:ndani|eneo|wenyeji)|ajira (?:za|kwa) wenyeji|maudhui ya ndani|wakandarasi wadogo|biashara (?:ndogo|za ndani|za wenyeji)|asilimia \\d+ ya (?:wafanyakazi|kazi|ajira)", "wachimbaji (?:wadogo|haramu|wa kienyeji)|uchimbaji (?:mdogo|haramu|wa kienyeji)", "malisho|mifugo|ng['’]ombe|uzio", "kibali cha (?:mazingira|matumizi ya maji)|leseni ya mazingira|tathmini ya athari (?:kwa|za|ya) mazingira|NEM[AC]\\b"],
     isiZulu: ["hekth|ubukhulu bendawo|imingcele yendawo|ibalazwe lendawo", "nsalela|amatshe (?:a[yw]o )?angasetshenziswa|nqwaba zamatshe|imfucuza yezi?mayini|idamu lensalela|asbestos|asibhesitosi", "manzi angaphansi komhlaba|manzi angaphezulu|khwalithi yamanzi|zinga lamanzi|amanzi ane-?asidi|ukuvuza kwamanzi|amanzi avuzayo", "imigodi evulekile|imigodi yemayini|ukudilika|ukushona komhlaba|umhlaba onga(?:zinzile|qinile)|ukuzinza kwemithambeka|geotechn|jiyothekhn", "[mn]hlabathi [eo]ngaphezulu|ungqimba lwenhlabathi|ukuhlolwa kwenhlabathi|ukuhlaziywa kwenhlabathi", "zinhlobo zomdabu|zinhlobo zendawo|zitshalo zomdabu|imbewu|izithombo|inkulisa|kutshala kabusha", "nkathi (?:\\p{L}+ )?yemvula|nkathi eyomile|nkathi yokutshala|isikhathi sokutshala", "imibandela yempumelelo|kumbozwa yizitshalo|ukumbozwa kwezitshalo|izinga lokusinda|izinkomba zokusebenza", "isikhathi sokunakekela|nakekelwa ngemuva|iminyaka \\p{L}+ yokunakekela|isikhathi sokulungisa|isikhathi sokuqapha|n?gemva kokuvalwa|emva kokuvalwa", "sigodi|zigodi|miphakathi|mphakathi|abadala|amakhosi|izinduna|ukubonisana|ukubamba iqhaza", "% wabasebenzi|maphesenti angu-\\d+ e?misebenzi|abasebenzi bendawo|bhizinisi(?:ni)? (?:endawo|amancane)|osonkontileka abancane|ukuqashwa kwabantu bendawo", "abavukuzi|ukumba okungekho emthethweni|zama ?zama", "amadlelo|imfuyo|izinkomo|uthango", "imvume yezemvelo|ilayisensi yezemvelo|(?:ukuhlolwa|ukuhlola) (?:kom)?thelela wemvelo|imvume yokusebenzisa amanzi"]
   };
-  const canCheckSite = pages => tenderLang(pages) === "English" || !!SITE_WORDS[tenderLang(pages)];
+  SITE_WORDS.Arabic = SITE_WORDS.Arabic.map(plain);
+    const canCheckSite = pages => tenderLang(pages) === "English" || !!SITE_WORDS[tenderLang(pages)];
   /* Arabic from PDFs comes in presentation forms with vowel marks: compare on plain letters */
-  const plain = s => norm(s).normalize("NFKC").replace(/[\u064B-\u0652\u0640]/g, "");
+  /* plain is defined with norm above */
   /* The words of site point i in a language; Arabic, Amharic and isiZulu words may start inside a word */
   const siteWord = (lang, i) => SITE_WORDS[lang] ? new RegExp((/Arabic|Amharic|isiZulu/.test(lang) ? "" : "(?<![\\p{L}\\p{M}])") + "(?:" + SITE_WORDS[lang][i] + ")", "iu") : new RegExp("\\b(?:" + SITE[i][1].source + ")", "i");
   function siteCheck(pages) {
@@ -330,7 +339,9 @@
       const word = siteWord(lang, i), page = pages.findIndex(p => word.test(plain(p))) + 1;
       if (!page) return { name, page: 0, found: "", ask };
       const t = plain(pages[page - 1]), at = t.search(word), from = at < 70 ? 0 : t.indexOf(" ", at - 70) + 1, end = t.indexOf(" ", at + 90);
-      return { name, page, found: t.slice(from, end < 0 ? t.length : end), ask };
+           /* search in the folded text, but show the page as written (only vowel marks removed); the folds keep the same length, so the positions match */
+       const shown = unmarked(pages[page - 1]);
+       return { name, page, found: shown.slice(from, end < 0 ? shown.length : end), ask };
     });
   }
   /* The site points a sentence speaks of, such as a commitment, in the language of the document */
