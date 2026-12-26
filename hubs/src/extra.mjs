@@ -1,5 +1,4 @@
 // Hints (one per question, same order as quiz.mjs) and the words of the test certificate.
-export const PASS=24; // right first answers out of 30, 80%
 export const extra={
 en:{fp:'Fingerprint',hint:'Hint',pass:'Well done, you can make your certificate.',name:'Your name',hub:'Your hub',make:'Make my certificate',save:'Save the certificate (PNG)',priv:'Your name stays on your device, unless you choose to publish your certificate.',cr:'Certificate record:',gp:'Publish my certificate and profile',gt:'If you wish, join the graduates\u2019 page, so that other graduates can find you and work with you. It is optional, and everyone can see it.',
 ct:'Certificate',c1:'This certifies that',c2:'passed the knowledge test in mine rehabilitation',cs:'Grade',cn:'Certificate number',cd:'Date',ci:'What Nature Teaches, Linda Angulo Lopez',cl:'Test result from the online vocational training at',

@@ -6,7 +6,8 @@ import {fileURLToPath} from 'node:url';
 import {hubs} from './hubs.mjs';
 import {e,page} from './page.mjs';
 import {quiz,KEY} from './quiz.mjs';
-import {extra,PASS} from './extra.mjs';
+import {extra} from './extra.mjs';
+import {ocean,oceanSrc,COUNT,OCEAN_KEY} from './ocean.mjs';
 import {more,MORE_KEY} from './more.mjs';
 import {facts,regional,words as local} from './region.mjs';
 import '../../graduates/avatar.js';
@@ -16,11 +17,13 @@ const DROP=[2,3,7,11,14,17];
 // General questions replaced by one on the official sites or the papers to bid with, where a source was found (sites.mjs)
 const swap=(h,l,i)=>{const n=hubs.indexOf(h),see=local[l].see;return i===15?bidding(h.slug,n,l,see):i in SITE?official(h.slug,n,l,SITE[i],see):null};
 const SITE={5:0,13:1,16:2};
-// Five questions per part: two from quiz.mjs, two from more.mjs, then one about the region (region.mjs). Each: [question, options, explanation, first hint, second hint, key].
-const questions=(h,l)=>L[l].parts.flatMap((_,p)=>[
+// Per part: two questions from quiz.mjs, two from more.mjs, one or two about the ocean (ocean.mjs), then one about the region (region.mjs). Each: [question, options, explanation, first hint, second hint, key].
+const first=p=>COUNT.slice(0,p).reduce((a,b)=>a+b,0);
+const sea=(l,p)=>ocean[l]?ocean[l].q.slice(first(p),first(p+1)).map((q,i)=>[...q,OCEAN_KEY[first(p)+i]]):[];
+const questions=(h,l)=>L[l].parts.map((_,p)=>[
   ...[2*p,2*p+1].map(i=>[...quiz[l].q[i],extra[l].h[i],more[l].h2[i],KEY[i]]),
   ...[3*p,3*p+1,3*p+2].filter(i=>!DROP.includes(i)).map(i=>swap(h,l,i)||[...more[l].q[i],MORE_KEY[i]]),
-  regional(h,l,p)]);
+  ...sea(l,p),regional(h,l,p)]);
 const OUT=dirname(dirname(fileURLToPath(import.meta.url)));
 // People thanked on the page of a hub: "hubCard" in graduates/src/graduates.json, {"hub": slug, language: [heading, text]}
 const people=JSON.parse(readFileSync(join(OUT,'..','graduates','src','graduates.json'),'utf8'));
@@ -43,6 +46,11 @@ const places=(h,l)=>{if(!h.places)return '';const [a,t,b,c]=PLACES[l];return [[a
 ${s[l].map((p,i)=>`          <li><strong>${e(t[i])}:</strong> ${e(p)}</li>`).join('\n')}
         </ul>\n`).join('')+`        <p>${e(b)}</p>\n`};
 const li=(a,tag='ul')=>`<${tag}>\n${a.map(x=>`          <li>${e(x)}</li>`).join('\n')}\n        </${tag}>`;
+// The ocean section of a lesson, with its sources
+const coast=(l,i,u)=>{const o=ocean[l];if(!o)return '';return `        <h3>${e(o.h)}</h3>
+        ${li(o.parts[i].know)}
+        <p><strong>${e(u.doit)}:</strong> ${e(o.parts[i].doit)}</p>
+${oceanSrc[i].length?`        <p class="small">${e(u.source)}: ${oceanSrc[i].map(([t,x])=>`<a href="${e(x)}">${e(t)}</a>`).join(' · ')}.</p>\n`:''}`};
 const T=['land','water',null,'trust','knowledge','wealth'];
 const suf=l=>l==='en'?'':'.'+l;
 const game=l=>l==='en'?'../../game/':l==='fr'?'../../fr/jeu/':`../../${l}/game/`;
@@ -56,19 +64,19 @@ function tools(i,l,u){
   return `<p class="hub-tools"><strong>${e(u.tools)}:</strong> ${a.join(' · ')}</p>`;
 }
 function test(h,l){
-  const q=quiz[l],x=extra[l],m=more[l];
+  const q=quiz[l],x=extra[l],m=ocean[l]||more[l];let i=-1;
   return `<section class="hub-test" id="${l}-test" data-lang="${l}">
         <h2>${e(q.title)}</h2>
         <p>${e(m.intro)} ${e(local[l].note)} ${e(m.how)}</p>
         <form class="quiz">
-${questions(h,l).map(([t,o,why,h1,h2,key],i)=>`${i%5?'':`        <h3>${e(L[l].ui.part)} ${i/5+1}. ${e(L[l].parts[i/5].t)}</h3>\n`}        <fieldset data-key="${key}">
+${questions(h,l).flatMap((a,p)=>a.map(([t,o,why,h1,h2,key],k)=>{i++;return `${k?'':`        <h3>${e(L[l].ui.part)} ${p+1}. ${e(L[l].parts[p].t)}</h3>\n`}        <fieldset data-key="${key}">
           <legend>${i+1}. ${e(t)}</legend>
           <p class="hint"><strong>${e(x.hint)}:</strong> ${e(h1)}</p>
 ${o.map((s,j)=>`          <label><input type="radio" name="${l}-q${i}" value="${j}"> <span>${e(s)}</span></label>`).join('\n')}
           <p class="mark" role="status"></p>
           <p class="hint" hidden><strong>${e(x.hint)} 2:</strong> ${e(h2)}</p>
           <p class="why" hidden>${e(why)}</p>
-        </fieldset>`).join('\n')}
+        </fieldset>`})).join('\n')}
         </form>
         <div class="result" role="status" hidden><p class="score"></p><p class="verdict"></p></div>
         <form class="cert-form" hidden>
@@ -123,7 +131,7 @@ ${d.parts.map((p,i)=>`      <section id="${l}-part-${i+1}">
         ${li(p.know)}
         <h3>${e(u.doit)}</h3>
         ${li(p.doit,'ol')}
-        <h3>${e(u.check)}</h3>
+${coast(l,i,u)}        <h3>${e(u.check)}</h3>
         ${li(p.check).replace('<ul>','<ul class="ticks">')}
         <p class="tr-note"><strong>${e(u.trainer)}:</strong> ${e(p.trainer)}</p>
         ${tools(i,l,u)}
@@ -137,12 +145,12 @@ ${d.parts.map((p,i)=>`      <section id="${l}-part-${i+1}">
     </div>`;
 }
 for(const h of hubs){
-  const words={};for(const l of h.langs){const {h:_,...x}=extra[l],q=quiz[l];words[l]={...x,fail:more[l].fail,right:q.right,wrong:q.wrong,score:q.score,topics:L[l].parts.map(p=>p.t),dir:L[l].dir}}
+  const words={};for(const l of h.langs){const {h:_,...x}=extra[l],q=quiz[l];words[l]={...x,fail:(ocean[l]||more[l]).fail,right:q.right,wrong:q.wrong,score:q.score,topics:L[l].parts.map(p=>p.t),dir:L[l].dir}}
   words.en??={ct:extra.en.ct};
   const tabs=h.langs.length>1?`<p class="hub-tabs">${h.langs.map(l=>`<a class="button ghost" href="#${l}" data-to="${l}" lang="${l}">${L[l].name}</a>`).join(' ')}</p>\n    `:'';
   mkdirSync(join(OUT,h.slug),{recursive:true});
   writeFileSync(join(OUT,h.slug,'index.html'),page({path:`hubs/${h.slug}/`,up:'../../',lang:h.langs[0],title:`${h.name[h.langs[0]]}: ${L[h.langs[0]].ui.training}`,desc:`Free training material in mine rehabilitation for the ${h.name.en} hub: six parts, a knowledge test and a certificate.`,
-    main:tabs+h.langs.map(l=>body(h,l)).join('\n    '),script:`<script type="application/json" id="words">${JSON.stringify({pass:PASS,words}).replace(/</g,'\\u003c')}</script>\n<script src="../fingerprint.js"></script>\n<script src="../hub.js"></script>\n`}));
+    main:tabs+h.langs.map(l=>body(h,l)).join('\n    '),script:`<script type="application/json" id="words">${JSON.stringify({words}).replace(/</g,'\\u003c')}</script>\n<script src="../fingerprint.js"></script>\n<script src="../hub.js"></script>\n`}));
 }
 writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title:'Training material for the 21 hubs',desc:'Free training material in mine rehabilitation for 21 hubs, 20 across Africa and one in the Caribbean, each in its best-matching language and in English.',
   main:`<section class="hero">

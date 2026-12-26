@@ -1,6 +1,6 @@
 // Language tabs, knowledge test and certificate for the hub pages. Nothing is stored or sent.
 (() => {
-  const { pass, words } = JSON.parse(document.getElementById('words').textContent);
+  const { words } = JSON.parse(document.getElementById('words').textContent);
   const blocks = [...document.querySelectorAll('.hub-lang')], tabs = [...document.querySelectorAll('[data-to]')];
 
   function show(lang) {
@@ -31,6 +31,7 @@
     const lang = box.dataset.lang, w = words[lang], sets = [...box.querySelectorAll('fieldset')];
     const quiz = box.querySelector('.quiz'), result = box.querySelector('.result');
     const form = box.querySelector('.cert-form'), cert = box.querySelector('.cert');
+    const pass = Math.ceil(sets.length * 4 / 5); // 80%: 24 of 30, 32 of 40
     let first = new Map(), code = '';
     const score = () => [...first.values()].filter(Boolean).length;
 
@@ -90,7 +91,7 @@
     });
   });
 
-  // 24 of 30 is 80%, 25 of 30 is 83.3%
+  // 32 of 40 is 80%, 33 of 40 is 82.5%
   const grade = (n, of) => `${Math.round(1000 * n / of) / 10}%`;
 
   // Watermark: a rosette of fine lines whose shape comes from the 32 bytes of the fingerprint, so each certificate has its own.
