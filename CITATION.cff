@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use or cite this work, please cite it as below."
 type: software
 title: "What nature teaches: restoring land after mining"
-version: 1.0.0
-date-released: 2026-12-23
-doi: 10.5281/zenodo.25578078
+version: 1.1.0
+date-released: 2026-12-26
+doi: 10.5281/zenodo.25578077
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25578078

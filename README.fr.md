@@ -10,7 +10,7 @@ La réhabilitation minière avec la nature et avec les personnes qui vivent sur 
 
 **Contributeur :** [Mohamed Ahmed Marei](https://lindangulopez.github.io/what-nature-teaches/graduates/mohamed-ahmed-marei/) : relecture de l'arabe, et recherche de texte en arabe dans Tender Desk.
 
-**Citer :** Angulo Lopez, L. (2026). *What nature teaches: restoring land after mining* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25578078
+**Citer :** Angulo Lopez, L. (2026). *What nature teaches: restoring land after mining* (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25578077
 
 ## Ce qu'il y a ici
 
@@ -75,7 +75,7 @@ Copyright (c) 2026 Linda Angulo Lopez. Depuis le 19 décembre 2026, trois régim
 | Les textes dans toutes les langues, les cartes et le plateau de jeu dans `img/`, `tender-desk/example-tender.pdf` (et ses traductions) et `tender-desk/examples/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) : réutilisez-les en créditant Linda Angulo Lopez, avec un lien vers le site |
 | Les vidéos, leurs sous-titres et leurs images d'affiche dans `media/`, ainsi que la narration et la voix qu'elles contiennent | Tous droits réservés. Vous pouvez y faire un lien. Demandez avant de les copier, de les modifier ou de les publier ailleurs, ou d'utiliser la voix de quelque manière que ce soit, y compris pour entraîner ou cloner une voix |
 
-`codemeta.json` décrit le logiciel (CodeMeta 4.0), `CITATION.cff` donne la citation (« Cite this repository » sur GitHub), et Zenodo lit `.zenodo.json` à chaque version publiée. Les nouvelles personnes qui contribuent sont à nommer dans les trois.
+`codemeta.json` décrit le logiciel (CodeMeta 4.0), `CITATION.cff` donne la citation (« Cite this repository » sur GitHub), et `.zenodo.json` contient les informations pour la notice Zenodo de chaque version publiée. Les nouvelles personnes qui contribuent sont à nommer dans les trois.
 
 Ces éléments sont l'œuvre d'autres personnes et gardent leur propre licence :
 

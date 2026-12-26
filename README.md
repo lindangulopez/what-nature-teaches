@@ -10,7 +10,7 @@ Mine rehabilitation with nature and with the people who live on the land, by Lin
 
 **Contributor:** [Mohamed Ahmed Marei](https://lindangulopez.github.io/what-nature-teaches/graduates/mohamed-ahmed-marei/): Arabic review, and the Arabic text search in Tender Desk.
 
-**Cite:** Angulo Lopez, L. (2026). *What nature teaches: restoring land after mining* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25578078
+**Cite:** Angulo Lopez, L. (2026). *What nature teaches: restoring land after mining* (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25578077
 
 ## What is here
 
@@ -80,7 +80,7 @@ Copyright (c) 2026 Linda Angulo Lopez. From 19 December 2026, three sets of term
 | Texts in all languages, the maps and game board in `img/`, `tender-desk/example-tender.pdf` and `tender-desk/examples/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse them with credit to Linda Angulo Lopez and a link to the site |
 | Videos, their captions and poster images in `media/`, and the narration and voice in them | All rights reserved. You may link to them. Ask before you copy, edit or publish them elsewhere, or use the voice in any way, including to train or clone a voice |
 
-`codemeta.json` describes the software (CodeMeta 4.0), `CITATION.cff` gives the citation (GitHub's "Cite this repository"), and Zenodo reads `.zenodo.json` for each release. Name new contributors in all three.
+`codemeta.json` describes the software (CodeMeta 4.0), `CITATION.cff` gives the citation (GitHub's "Cite this repository"), and `.zenodo.json` has the details for the Zenodo record of each release. Name new contributors in all three.
 
 These parts are by other people and keep their own licences:
 
