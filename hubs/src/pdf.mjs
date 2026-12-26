@@ -11,6 +11,8 @@ import {hubs} from './hubs.mjs';
 const run=promisify(execFile),SRC=dirname(fileURLToPath(import.meta.url)),OUT=dirname(SRC),SITE='https://lindangulopez.github.io/what-nature-teaches/';
 const LIST=join(SRC,'pdf.json'),done=existsSync(LIST)?JSON.parse(readFileSync(LIST,'utf8')):{};
 const css=readFileSync(join(OUT,'..','style.css'),'utf8')+readFileSync(join(OUT,'hub.css'),'utf8');
+// Without the rules for classes the lessons do not use: a change made for another page does not make the PDF files again
+const used=html=>{const c=new Set([...html.matchAll(/class="([^"]*)"/g)].flatMap(m=>m[1].split(/\s+/)));return css.replace(/^\.([\w-]+)[^{}]*\{[^{}]*\}\n?/gm,(r,k)=>c.has(k)||r.includes(',')?r:'')};
 const jobs=[];
 for(const h of hubs){
   const src=readFileSync(join(OUT,h.slug,'index.html'),'utf8'),blocks=src.split(/(?=<div class="hub-lang" id=")/).slice(1);
@@ -18,7 +20,7 @@ for(const h of hubs){
     const l=b.match(/id="(\w+)"/)[1],title=b.match(/<h1>(.*?)<\/h1>/)[1]+': '+b.match(/<p class="question">(.*?)<\/p>/)[1];
     // One language, without the test, and with links that work away from the website
     const main=b.split('</main>')[0].replace(/<section class="hub-test"[\s\S]*?<\/section>/,'').replace(/href="(?!https?:|mailto:|#)([^"]*)"/g,(_,u)=>`href="${new URL(u.replace(/&amp;/g,'&'),`${SITE}hubs/${h.slug}/`).href.replace(/&/g,'&amp;')}"`);
-    const html=`<!DOCTYPE html><html lang="${l}"><head><meta charset="utf-8"><title>${title}</title><style>${css}</style></head><body><main>${main}</main></body></html>`;
+    const html=`<!DOCTYPE html><html lang="${l}"><head><meta charset="utf-8"><title>${title}</title><style>${used(main)}</style></head><body><main>${main}</main></body></html>`;
     const name=`${h.slug}/training-${h.slug}-${l}.pdf`,sum=createHash('sha1').update(html).digest('hex').slice(0,12);
     if(done[name]!==sum||!existsSync(join(OUT,name)))jobs.push({name,sum,html});
   }

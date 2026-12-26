@@ -907,35 +907,35 @@ Ukuthumela insimbi eluhlaza ngaphandle akunalo igatsha: yisinqumo umdlalo ophiki
 #43566f50
 Izizinda ezingu-10
 
-#6923d82a
-<1>Dakar <2>fr</2></1>
+#e4c34ff4
+<1>Dakar <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#a4b5486b
-<1>Accra <2>en</2></1>
+#c4efa0c7
+<1>Accra <2>en</2></1> <3>PDF en</3>
 
-#deef8b99
-<1>Rabat <2>ar · fr</2></1>
+#c0903752
+<1>Rabat <2>ar · fr</2></1> <3>PDF ar</3> <4>PDF en</4>
 
-#1316e049
-<1>Cairo <2>ar · en</2></1>
+#479164e9
+<1>Cairo <2>ar · en</2></1> <3>PDF ar</3> <4>PDF en</4>
 
-#c6cb969b
-<1>Addis Ababa <2>am</2></1>
+#ec529baf
+<1>Addis Ababa <2>am</2></1> <3>PDF am</3> <4>PDF en</4>
 
-#f36dd8a1
-<1>Luanda <2>pt</2></1>
+#26dfaa75
+<1>Luanda <2>pt</2></1> <3>PDF pt</3> <4>PDF en</4>
 
-#e191e42f
-<1>Lusaka <2>en</2></1>
+#33f04994
+<1>Lusaka <2>en</2></1> <3>PDF en</3>
 
-#35fccdb5
-<1>eGoli <2>en · zu</2></1>
+#ee87a40c
+<1>eGoli <2>en · zu</2></1> <3>PDF zu</3> <4>PDF en</4>
 
-#0b95b266
-<1>Maputo <2>pt</2></1>
+#52a188dc
+<1>Maputo <2>pt</2></1> <3>PDF pt</3> <4>PDF en</4>
 
-#e6153297
-<1>Nairobi <2>sw · en</2></1>
+#92a99d68
+<1>Nairobi <2>sw · en</2></1> <3>PDF sw</3> <4>PDF en</4>
 
 #4353deea
 <1>Okubuyayo:</1> ukulungiswa kolimi, izibonelo zamathenda endawo, nezindaba ezabelwana ngazo ngemvume.
@@ -1049,26 +1049,26 @@ Ukuze ubone ubufakazi inkontileka engabucela, vula <1>ithenda yaseMusanza</1>, i
 #71549f1f
 Isibonelo esincane: <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, itholakala ngezilimi eziyisikhombisa, kuhlanganise nesiSwahili, isiZulu nesi-Amharic, futhi icela ukuthi yonke idatha yasensimini inikezwe ngefomethi evulekile (isigatshana 6.2). Ivuleka ku-Tender Desk, ngolimi lwakho. Izinguqulo zayo zenziwe nge-AI futhi zisadinga ukuhlolwa yizikhulumi ezisazi kahle lezi zilimi: <2>ungasiza?</2>
 
-#4d3ad495
-<1>Abuja <2>en</2></1>
+#bb7ecc6c
+<1>Abuja <2>en</2></1> <3>PDF en</3>
 
-#fed40f53
-<1>Conakry <2>fr</2></1>
+#d481c2cd
+<1>Conakry <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#bfd52eb1
-<1>Abidjan <2>fr</2></1>
+#1a297126
+<1>Abidjan <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#b70edff5
-<1>Algiers <2>ar · fr</2></1>
+#1e23454a
+<1>Algiers <2>ar · fr</2></1> <3>PDF ar</3> <4>PDF en</4>
 
-#0f57ec11
-<1>Kinshasa <2>fr</2></1>
+#26b240ce
+<1>Kinshasa <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#4365c0e4
-<1>Kigali <2>en · fr</2></1>
+#4adc3b2e
+<1>Kigali <2>en · fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#375bc98b
-<1>Antananarivo <2>fr</2></1>
+#c60b8600
+<1>Antananarivo <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
 #862c92da
 <1>¶</1>Kungani ihlumela?
@@ -1289,14 +1289,14 @@ Ukuze kufinyelelwe kubantu kulo lonke elase-Afrika ngezilimi zabo, umdlalo, i-Te
 #084de403
 <1>¶</1>Izizinda ezingu-20
 
-#6c0bb540
-<1>Windhoek <2>en</2></1>
+#3bb73a51
+<1>Windhoek <2>en</2></1> <3>PDF en</3>
 
-#546f4864
-<1>Gaborone <2>en</2></1>
+#8ce46331
+<1>Gaborone <2>en</2></1> <3>PDF en</3>
 
-#5d655d04
-<1>Harare <2>en</2></1>
+#a7025bd9
+<1>Harare <2>en</2></1> <3>PDF en</3>
 
 #fed0c5e2
 <1>Sengikhona:</1> ngijoyina zonke izizinda ezingu-20 ngikude, ngisuka eFrance. Ezizindeni zesiNgisi nesiFulentshi ngihlola lezo zilimi; e-Addis Ababa, eLuanda naseMaputo ngisebenza ngesiNgisi nesiFulentshi. Kuze kujoyine abantu bendawo, ngiqhuba izikhathi ku-inthanethi.
@@ -1516,8 +1516,8 @@ Izizinda ezingu-21
 #70470d4a
 Okusha: isizinda sama-21, eCaribbean, <1>iKingston, eJamaica</1>, sihlelelwe u-2029.
 
-#2829a725
-<1>iKingston <2>en</2></1>
+#dff46a7f
+<1>iKingston <2>en</2></1> <3>PDF en</3>
 
 #c356782c
 Imephu yase-Afrika neCaribbean enezizinda ezingu-21 ezihleliwe nonyaka esivulwa ngawo ngasinye.
@@ -1670,3 +1670,5 @@ Okokuqala ngifuna abalingani eGhana nase-Uganda. Abalingani abavela kwamanye ama
 <1>Ogwini, nomholi ongumlekeleli wesibili esizindeni ngasinye:</1> ne-Accra: Bonthe (Sierra Leone), Keta (Ghana), Kpémé (Togo), Banjul (Gambia) ne-Greenville (Liberia); neGoli: Richards Bay (Ningizimu Afrika), Moma (Mozambique), Nioumachioi (Comoros), Kwale (Kenya) ne-Tanga (Tanzania). Lezi zindawo nazo zihleliwe.
 #44c304f8
 <1>Qala izifundo zamahhala</1> <2>Landa izifundo (PDF, eGoli)</2>
+#8ec76e86
+Izifundo zamahhala zesizinda ngasinye zingalandwa njenge-PDF, ngezilimi eziboniswe eduze kwegama laso.

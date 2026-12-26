@@ -924,35 +924,35 @@ Exportar minério em bruto não tem raio: é a escolha que o jogo desaconselha.
 #43566f50
 Os 10 polos
 
-#6923d82a
-<1>Dakar <2>fr</2></1>
+#e4c34ff4
+<1>Dakar <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#a4b5486b
-<1>Acra <2>en</2></1>
+#c4efa0c7
+<1>Acra <2>en</2></1> <3>PDF en</3>
 
-#deef8b99
-<1>Rabat <2>ar · fr</2></1>
+#c0903752
+<1>Rabat <2>ar · fr</2></1> <3>PDF ar</3> <4>PDF en</4>
 
-#1316e049
-<1>Cairo <2>ar · en</2></1>
+#479164e9
+<1>Cairo <2>ar · en</2></1> <3>PDF ar</3> <4>PDF en</4>
 
-#c6cb969b
-<1>Adis Abeba <2>am</2></1>
+#ec529baf
+<1>Adis Abeba <2>am</2></1> <3>PDF am</3> <4>PDF en</4>
 
-#f36dd8a1
-<1>Luanda <2>pt</2></1>
+#26dfaa75
+<1>Luanda <2>pt</2></1> <3>PDF pt</3> <4>PDF en</4>
 
-#e191e42f
-<1>Lusaka <2>en</2></1>
+#33f04994
+<1>Lusaka <2>en</2></1> <3>PDF en</3>
 
-#35fccdb5
-<1>Joanesburgo <2>en · zu</2></1>
+#ee87a40c
+<1>Joanesburgo <2>en · zu</2></1> <3>PDF zu</3> <4>PDF en</4>
 
-#0b95b266
-<1>Maputo <2>pt</2></1>
+#52a188dc
+<1>Maputo <2>pt</2></1> <3>PDF pt</3> <4>PDF en</4>
 
-#e6153297
-<1>Nairobi <2>sw · en</2></1>
+#92a99d68
+<1>Nairobi <2>sw · en</2></1> <3>PDF sw</3> <4>PDF en</4>
 
 #4353deea
 <1>O que volta:</1> correções de língua, exemplos de concursos locais e histórias partilhadas com consentimento.
@@ -1065,26 +1065,26 @@ Para ver as provas que um contrato pode pedir, abra o <1>concurso de Musanza</1>
 #71549f1f
 Um pequeno exemplo: o <1>concurso de Musanza</1>, um concurso fictício para uma mina de cobre encerrada inteira, existe em sete línguas, entre elas o suaíli, o isiZulu e o amárico, e pede que todos os dados de campo sejam entregues num formato aberto (cláusula 6.2). Abre no Tender Desk, na sua língua. As suas traduções foram feitas com IA e ainda precisam de ser verificadas por falantes fluentes: <2>pode ajudar?</2>
 
-#4d3ad495
-<1>Abuja <2>en</2></1>
+#bb7ecc6c
+<1>Abuja <2>en</2></1> <3>PDF en</3>
 
-#fed40f53
-<1>Conacri <2>fr</2></1>
+#d481c2cd
+<1>Conacri <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#bfd52eb1
-<1>Abidjan <2>fr</2></1>
+#1a297126
+<1>Abidjan <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#b70edff5
-<1>Argel <2>ar · fr</2></1>
+#1e23454a
+<1>Argel <2>ar · fr</2></1> <3>PDF ar</3> <4>PDF en</4>
 
-#0f57ec11
-<1>Kinshasa <2>fr</2></1>
+#26b240ce
+<1>Kinshasa <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#4365c0e4
-<1>Kigali <2>en · fr</2></1>
+#4adc3b2e
+<1>Kigali <2>en · fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
-#375bc98b
-<1>Antananarivo <2>fr</2></1>
+#c60b8600
+<1>Antananarivo <2>fr</2></1> <3>PDF fr</3> <4>PDF en</4>
 
 #862c92da
 <1>¶</1>Porquê um rebento?
@@ -1305,14 +1305,14 @@ Para chegar às pessoas em toda a África nas suas próprias línguas, o jogo, o
 #084de403
 <1>¶</1>Os 20 polos
 
-#6c0bb540
-<1>Windhoek <2>en</2></1>
+#3bb73a51
+<1>Windhoek <2>en</2></1> <3>PDF en</3>
 
-#546f4864
-<1>Gaborone <2>en</2></1>
+#8ce46331
+<1>Gaborone <2>en</2></1> <3>PDF en</3>
 
-#5d655d04
-<1>Harare <2>en</2></1>
+#a7025bd9
+<1>Harare <2>en</2></1> <3>PDF en</3>
 
 #fed0c5e2
 <1>Já presente:</1> junto-me à distância, a partir de França, aos 20 polos. Nos polos de língua inglesa e francesa reviso essas línguas; em Adis Abeba, Luanda e Maputo trabalho em inglês e francês. Até se juntarem pessoas no terreno, conduzo sessões online.
@@ -1526,8 +1526,8 @@ As aulas já estão em linha e são gratuitas: <1>escolha um dos 21 polos</1> pa
 #70470d4a
 Novo: um 21.º polo, nas Caraíbas, <1>Kingston, Jamaica</1>, previsto para 2029.
 
-#2829a725
-<1>Kingston <2>en</2></1>
+#dff46a7f
+<1>Kingston <2>en</2></1> <3>PDF en</3>
 
 #c356782c
 Mapa de África e das Caraíbas com os 21 polos previstos e o ano de abertura de cada um.
@@ -1680,3 +1680,5 @@ Procuro primeiro parceiros no Gana e no Uganda. Parceiros de outros países tamb
 <1>Na costa, com um segundo colíder em cada polo:</1> com Acra: Bonthe (Serra Leoa), Keta (Gana), Kpémé (Togo), Banjul (Gâmbia) e Greenville (Libéria); com Joanesburgo: Richards Bay (África do Sul), Moma (Moçambique), Nioumachioi (Comores), Kwale (Quénia) e Tanga (Tanzânia). Estes locais também estão previstos.
 #44c304f8
 <1>Começar as aulas gratuitas</1> <2>Descarregar as lições (PDF, Maputo)</2>
+#8ec76e86
+As lições gratuitas de cada polo podem ser descarregadas em PDF, nas línguas indicadas ao lado do seu nome.
