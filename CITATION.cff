@@ -20,8 +20,11 @@ abstract: >-
   app that reads mine rehabilitation tenders and plans on the user's own device.
   In seven languages: English, French, Portuguese, Swahili, isiZulu, Arabic and
   Amharic (all but English and French translated with AI, still to be checked by
-  fluent speakers). It also plans a volunteer Pan-African network of 20 hubs,
-  and one in the Caribbean, each with five spokes, opening from 2027 to 2037.
+  fluent speakers, except the Arabic parts below). It also plans a volunteer
+  Pan-African network of 20 hubs, and one in the Caribbean, each with five spokes, opening from 2027 to 2037.
+  Contributor: Mohamed Ahmed Marei (https://github.com/mohmad-dev), who reviewed
+  the Arabic search words of Tender Desk and the Arabic safety rules and six
+  lessons of the hubs, and improved the Arabic text search in the code.
 authors:
   - given-names: Linda
     family-names: Angulo Lopez

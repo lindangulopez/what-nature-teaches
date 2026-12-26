@@ -1,0 +1,35 @@
+{
+  "title": "What nature teaches: restoring land after mining",
+  "upload_type": "software",
+  "description": "<p>A static website on mine rehabilitation with nature and with the people who live on the land, with two free tools that run in the browser: Ground Truth, a strategy game (twelve seasons to restore land after mining, with the community's consent and a choice on fair value chains), and Tender Desk, an app that reads mine rehabilitation tenders and plans on the user's own device. In seven languages: English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic (all but English and French translated with AI, still to be checked by fluent speakers, except the Arabic parts below). It also plans a volunteer Pan-African network of 20 hubs, and one in the Caribbean, each with five spokes, opening from 2027 to 2037. Contributor: Mohamed Ahmed Marei (https://github.com/mohmad-dev), who reviewed the Arabic search words of Tender Desk and the Arabic safety rules and six lessons of the hubs, and improved the Arabic text search in the code.</p>",
+  "creators": [
+    {
+      "name": "Angulo Lopez, Linda",
+      "orcid": "0009-0009-5689-7148"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Mohamed Ahmed Marei",
+      "type": "Other"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "mine rehabilitation",
+    "ecological restoration",
+    "functional ecology",
+    "Environmental Management Plan",
+    "tenders",
+    "serious games",
+    "fair value chains",
+    "community consent",
+    "Africa",
+    "Earth observation",
+    "GeoAI",
+    "multilingual",
+    "open science"
+  ]
+}

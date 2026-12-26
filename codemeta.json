@@ -2,13 +2,31 @@
   "@context": "https://w3id.org/codemeta/4.0",
   "type": "SoftwareSourceCode",
   "name": "What nature teaches: restoring land after mining",
-  "description": "A static website on mine rehabilitation with nature and with the people who live on the land, with two free tools that run in the browser. Ground Truth is a strategy game: twelve seasons to restore land after mining, with the community's consent and a choice on fair value chains. Tender Desk helps teams answer mine rehabilitation tenders in Africa: it reads the tender PDF on the person's own device, lists the requirements with their page, checks what the tender leaves out, and exports the bid in the language required. The site, the game and the menus of the app are in English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic; all but English and French were translated with AI and still need a check by a fluent speaker. The site also plans a volunteer Pan-African network of 20 hubs, and one in the Caribbean, each with five spokes, opening from 2027 to 2037 (issue #14).",
+  "description": "A static website on mine rehabilitation with nature and with the people who live on the land, with two free tools that run in the browser. Ground Truth is a strategy game: twelve seasons to restore land after mining, with the community's consent and a choice on fair value chains. Tender Desk helps teams answer mine rehabilitation tenders in Africa: it reads the tender PDF on the person's own device, lists the requirements with their page, checks what the tender leaves out, and exports the bid in the language required. The site, the game and the menus of the app are in English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic; all but English and French were translated with AI. Mohamed Ahmed Marei, a native Arabic speaker, has reviewed the Arabic search words of Tender Desk, and the safety rules and six lessons of the hubs; the rest still needs a check by a fluent speaker. The site also plans a volunteer Pan-African network of 20 hubs, and one in the Caribbean, each with five spokes, opening from 2027 to 2037 (issue #14).",
   "author": [
     {
       "type": "Person",
       "id": "https://orcid.org/0009-0009-5689-7148",
       "givenName": "Linda",
       "familyName": "Angulo Lopez"
+    }
+  ],
+  "contributor": [
+    {
+      "type": "Person",
+      "id": "https://github.com/mohmad-dev",
+      "name": "Mohamed Ahmed Marei",
+      "url": "https://lindangulopez.github.io/what-nature-teaches/graduates/mohamed-ahmed-marei/"
+    },
+    {
+      "type": "Role",
+      "contributor": "https://github.com/mohmad-dev",
+      "roleName": "Arabic language reviewer"
+    },
+    {
+      "type": "Role",
+      "contributor": "https://github.com/mohmad-dev",
+      "roleName": "Developer (Arabic text search in Tender Desk)"
     }
   ],
   "license": [
@@ -27,7 +45,7 @@
   "readme": "https://github.com/lindangulopez/what-nature-teaches/blob/main/README.md",
   "issueTracker": "https://github.com/lindangulopez/what-nature-teaches/issues",
   "dateCreated": "2026-12-16",
-  "dateModified": "2026-12-23",
+  "dateModified": "2026-12-26",
   "developmentStatus": "https://www.repostatus.org/#active",
   "applicationCategory": "Web application",
   "programmingLanguage": [
