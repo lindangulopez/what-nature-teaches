@@ -25,7 +25,7 @@
       "ar": ["مساهم لغوي", "شكرًا يا محمد! راجع كلمات البحث العربية في Tender Desk، وثلاثة دروس في هذه الصفحة: التربة والماء والسجلات. يُفتتح المحور في 2036، ويمكننا أن نبدأ التعاون الآن."],
       "en": ["Language contributor", "Thank you, Mohamed! He reviewed the Arabic search words of the Tender Desk, and three lessons on this page: Soil, Water and Records. The hub opens in 2036, and we can start to collaborate now."]
     },
-    "work": [{"label": "Helped with Arabic", "text": "Review of the Arabic search words in the Tender Desk, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}],
+    "work": [{"label": "Helped with Arabic", "text": "Review of the Arabic search words in the Tender Desk, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}, {"label": "Helped with Arabic", "text": "Review of three hub lessons in Arabic: Soil, Water and Records, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}],
     "skills": ["software development", "Arabic text processing"],
     "languages": ["Arabic", "English"],
     "link": "https://github.com/mohmad-dev"
