@@ -20,12 +20,12 @@
     },
     {
       "type": "Role",
-      "contributor": "https://github.com/mohmad-dev",
+      "contributor": {"id": "https://github.com/mohmad-dev"},
       "roleName": "Arabic language reviewer"
     },
     {
       "type": "Role",
-      "contributor": "https://github.com/mohmad-dev",
+      "contributor": {"id": "https://github.com/mohmad-dev"},
       "roleName": "Developer (Arabic text search in Tender Desk)"
     }
   ],
