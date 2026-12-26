@@ -1674,3 +1674,5 @@ Até 2 por polo, 42 no total
 <1>Primeiros núcleos locais, 2027:</1> com Acra: Obuasi, Tarkwa, Kenyasi, Nkroful e Kasese (Uganda); com Joanesburgo: Phalaborwa, Richards Bay, eMalahleni, Rustenburg e Kathu. Estes locais estão previstos: ainda nenhum parceiro se juntou lá.
 #1357d08b
 Procuro primeiro parceiros no Gana e no Uganda. Parceiros de outros países também são bem-vindos.
+#f69f2726
+<1>Novo:</1> <2>o apelo de 2027 a colaboradores, parceiros e patrocinadores</2>, no GitHub (em inglês).

@@ -1664,3 +1664,5 @@ Abafika ku-2 esizindeni ngasinye, 42 sebebonke
 <1>Amagatsha okuqala, 2027:</1> ne-Accra: Obuasi, Tarkwa, Kenyasi, Nkroful ne-Kasese (Uganda); neGoli: Phalaborwa, Richards Bay, eMalahleni, Rustenburg ne-Kathu. Lezi zindawo zihleliwe: akukabikho mlingani osejoyinile lapho.
 #1357d08b
 Okokuqala ngifuna abalingani eGhana nase-Uganda. Abalingani abavela kwamanye amazwe nabo bamukelekile.
+#f69f2726
+<1>Okusha:</1> <2>isimemo sika-2027 sabasebenzisani, abalingani nabaxhasi</2>, ku-GitHub (ngesiNgisi).

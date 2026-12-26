@@ -992,6 +992,8 @@ Some of this work is free, so that people who live on mined land can take part: 
 <1>Offer support or a grant partnership</1> <2>What it pays for</2> <3>Check a language</3> <4>Join the network</4>
 #f12b1cb4
 Use the form and write "sponsor", "grant" or "validator" in the message. I will reply with a short proposal.
+#f69f2726
+<1>New:</1> <2>the 2027 call for collaborators, partners and sponsors</2>, on GitHub.
 #95c23d10
 The 21 planned hubs and the year each one opens. To volunteer, choose a hub, then type its name in the message box of the form. Map by the author; borders: Natural Earth.
 #9eba3a66
