@@ -1672,3 +1672,23 @@ Okokuqala ngifuna abalingani eGhana nase-Uganda. Abalingani abavela kwamanye ama
 <1>Qala izifundo zamahhala</1> <2>Landa izifundo (PDF, eGoli)</2>
 #8ec76e86
 Izifundo zamahhala zesizinda ngasinye zingalandwa njenge-PDF, ngezilimi eziboniswe eduze kwegama laso.
+#67986713
+Umsebenzi uqala lapho kuhlolwa izimbiwa nalapho kuhlelwa, hhayi lapho kuvalwa imayini: umonakalo owuvimbayo ungumhlaba okungadingeki uwulungise.
+#16ede985
+<1>¶</1>Ungaqala nini: ngaphambi kwembobo yokuqala
+#18041110
+ENingizimu Afrika, umsebenzi wokuvuselela umhlaba uqala lapho kuhlolwa izimbiwa: inkampani ecela ukuhlola izimbiwa kumele ihlele ukuvuselela, futhi ibonise ukuthi imali yakho ikhona, ngaphambi kokuba umsebenzi uqale (<1>Financial Provision Regulations, 2015</1>, umthethonqubo 10, ngesiNgisi). Ngisebenza esigabeni ngasinye:
+#6a58fc92
+<1>Ukuhlola izimbiwa</1>: isimo sokuqala somhlaba, samanzi nesezitshalo ngaphambi kokumba izimbobo, nezindawo okungafanele zithintwe.
+#223d5c90
+<1>Ukuhlela</1>: uhlelo lubuyekezwa ngaphambi kokuba luthunyelwe. Yini engagwenywa? Iyiphi inhlabathi engaphezulu, imbewu nezitshalo okumele kugcinelwe kamuva? Ubani ohlola umsebenzi endaweni, futhi kangaki? Batsheleni abantu abahlala lapho, futhi bavumelene nani?
+#b7fb54c8
+<1>Ukusebenza</1>: umhlaba uvuselelwa ngenkathi imayini isebenza, nerekhodi elenziwa njalo elibonisa izinkinga kusenesikhathi.
+#10c55847
+<1>Ukuvala</1>: ubufakazi obuqoqwe unyaka nonyaka, hhayi ngenkumbulo.
+#ffce041b
+Omunye umonakalo awunakuhlehliswa, njengezinsimbi ezifinyelela emanzini angaphansi komhlaba. Isikhathi esihle sokungithinta singaphambi kokuba uhlelo lusayinwe.
+#dbbd9ffc
+Izithombe zesathelayithi azithathi indawo yomuntu okhona endaweni. Izindawo zokumba izimbobo nemigwaqo yokungena kuvame ukuba kuncane kakhulu ukuthi kubonakale ku-10 m, futhi umsebenzi wansuku zonke udinga isikhulu sezemvelo endaweni.
+#8eb48e5a
+Isikhathi esihle sokuqala singaphambi kokuba imayini ivulwe. Umphakathi ungasho-ke ukuthi yini okungafanele ithintwe, nokuthi iyiphi inhlabathi, imbewu nezitshalo okumele kugcinelwe ukuvuselela. Uma imayini isivele isebenza noma ivaliwe, siqala ngomhlaba njengoba unjalo.

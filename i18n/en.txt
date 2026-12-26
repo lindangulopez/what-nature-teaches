@@ -417,6 +417,8 @@ Environmental Management Plans with GeoAI
 How much land have you disturbed this year, how much have you rehabilitated, and can you show it?
 #83f46e66
 For mining companies, quarry operators and the consultancies that write their plans. I turn satellite data into the evidence an Environmental Management Plan needs: a baseline before the land changes, then a yearly record of what was disturbed and what was rehabilitated. Every result is checked on the ground, and its limits are stated.
+#67986713
+The work starts at prospecting and planning, not at closure: the damage you prevent is land you do not have to repair.
 #f591ea49
 <1>Book a scoping call</1> <2>Other offers</2> <3>See the fees</3>
 #37658a9d
@@ -447,6 +449,20 @@ The same record answers other people's questions too:
 <1>River basin commissions</1> that look after rivers shared by several countries: how much land has mining disturbed near those rivers?
 #67dd9a66
 <1>Buyers of old mine land</1>, such as game farms: what was dug here, and did the rehabilitation hold?
+#16ede985
+<1>¶</1>When to start: before the first drill hole
+#18041110
+In South Africa, the duty to rehabilitate starts at prospecting: a company that applies to prospect must plan the rehabilitation, and show that the money for it is in place, before work begins (<1>Financial Provision Regulations, 2015</1>, regulation 10). I work at each stage:
+#6a58fc92
+<1>Prospecting</1>: a baseline of the land, the water and the plants before drilling, and the places to leave alone.
+#223d5c90
+<1>Planning</1>: the plan reviewed before it is submitted. What can be avoided? Which topsoil, seeds and plants should be saved for later? Who checks the work on site, and how often? What have the people who live there been told, and what have they agreed to?
+#b7fb54c8
+<1>Operation</1>: land restored while the mine is working, and a regular record that shows problems early.
+#10c55847
+<1>Closure</1>: the evidence, built up year after year instead of from memory.
+#ffce041b
+Some damage cannot be undone, such as metals that reach the groundwater. The best time to call me is before the plan is signed.
 #7b2243ff
 An Environmental Management Plan, checked from space: a demonstration on public data for a Bushveld open-pit mine next to Pilanesberg National Park, 2019 to 2026. Narration in Linda's voice, partly generated with AI. Contains modified Copernicus Sentinel-2 data (2019, 2026); © OpenStreetMap contributors, ODbL. Photo: zebras in Pilanesberg National Park, South African Tourism, CC BY 2.0.
 #b6a87fd8
@@ -531,6 +547,8 @@ Before any yearly contract, we test the work on one site. A pilot is an experime
 I do not sign plans as the registered practitioner. I work with yours, or with a consultancy that holds that role.
 #25135cd1
 Satellite data does not replace field surveys. It tells you where to look, and the field checks tell us how far to trust it.
+#dbbd9ffc
+Satellite images do not replace someone on site. Drill pads and access tracks are often too small to see at 10 m, and daily work needs an environmental officer on the ground.
 #c6bb810e
 With free satellite data (10 m pixels), the smallest area I map reliably is about half a hectare. Cloud can delay an image; when it does, I use radar or tell you the area is uncertain, I do not guess.
 #8dbaa08d
@@ -788,6 +806,8 @@ When the contractor leaves, who will look after the land? Nature's strategies fo
 For a whole site, see <1>the Musanza tender</1>, an invented call for a closed copper mine, in Tender Desk: topsoil kept apart and used again, native species only, 60% plant cover by month 18, and a meeting with the village every three months (clauses 4.1 to 4.3 and 5.1).
 #f2c75cf9
 You get a plan people will carry out, not a report on a shelf: which areas to restore first, with which plants and methods, and who looks after each one.
+#8eb48e5a
+The best time to start is before the mine opens. The community can then say what must not be touched, and which soil, seeds and plants to save for the restoration. If the mine is already working or closed, we start from the land as it is.
 #9dbbd6c3
 One day on site
 #6e8ea559

@@ -47,7 +47,8 @@
    "what-this-is-not": "o-que-isto-nao-e",
    "fees": "precos",
    "why-me": "porque-eu",
-   "where-i-can-work": "onde-posso-trabalhar"
+   "where-i-can-work": "onde-posso-trabalhar",
+   "when-to-start": "quando-comecar-antes-do-primeiro-furo"
   },
   "game/index.html": {},
   "ground-truth-session/index.html": {
@@ -165,7 +166,8 @@
    "what-this-is-not": "hii-si-nini",
    "fees": "ada",
    "why-me": "kwa-nini-mimi",
-   "where-i-can-work": "ninakoweza-kufanya-kazi"
+   "where-i-can-work": "ninakoweza-kufanya-kazi",
+   "when-to-start": "wakati-wa-kuanza-kabla-ya-shimo-la-kwanza-kuchimbwa"
   },
   "game/index.html": {},
   "ground-truth-session/index.html": {
@@ -283,7 +285,8 @@
    "what-this-is-not": "okungeyikho-lokhu",
    "fees": "izindleko",
    "why-me": "kungani-kuyimi",
-   "where-i-can-work": "lapho-ngingasebenza-khona"
+   "where-i-can-work": "lapho-ngingasebenza-khona",
+   "when-to-start": "ungaqala-nini-ngaphambi-kwembobo-yokuqala"
   },
   "game/index.html": {},
   "ground-truth-session/index.html": {
@@ -401,7 +404,8 @@
    "what-this-is-not": "ما-ليس-هذا",
    "fees": "الأسعار",
    "why-me": "لماذا-أنا",
-   "where-i-can-work": "أين-يمكنني-العمل"
+   "where-i-can-work": "أين-يمكنني-العمل",
+   "when-to-start": "متى-نبدأ-قبل-حفر-أول-بئر-استكشافية"
   },
   "game/index.html": {},
   "ground-truth-session/index.html": {
@@ -519,7 +523,8 @@
    "what-this-is-not": "ይህ-ያልሆነው",
    "fees": "ዋጋዎች",
    "why-me": "ለምን-እኔ",
-   "where-i-can-work": "የምሠራባቸው-ቦታዎች"
+   "where-i-can-work": "የምሠራባቸው-ቦታዎች",
+   "when-to-start": "መቼ-መጀመር-ከመጀመሪያው-የፍለጋ-ቁፋሮ-በፊት"
   },
   "game/index.html": {},
   "ground-truth-session/index.html": {
