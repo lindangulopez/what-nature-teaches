@@ -1660,9 +1660,11 @@ Abafika ku-2 esizindeni ngasinye, 42 sebebonke
 <1>Abaholi abangabalekeleli:</1> abafika kwababili esizindeni ngasinye, ukusihola kanye nami.
 #31740c90
 <1>Umnikeli wolimi:</1> <2>Mohamed Ahmed Marei</2>, obuyekeze amagama okusesha esi-Arabhu e-Tender Desk. Isizinda saseCairo sivulwa ngo-2036, futhi singaqala ukusebenzisana manje.
-#08bcbbe7
-<1>Amagatsha okuqala, 2027:</1> ne-Accra: Kenyasi ne-Obuasi (Ghana), Moyamba (Sierra Leone), Yekepa (Liberia) ne-Kasese (Uganda); neGoli: Phalaborwa ne-eMalahleni (Ningizimu Afrika), Bulembu (Eswatini), Mokhotlong (Lesotho) ne-Karonga (Malawi). Lezi zindawo zihleliwe: akukabikho mlingani osejoyinile lapho.
+#df950fdb
+<1>Amagatsha okuqala, 2027, kude nolwandle:</1> ne-Accra: Kenyasi ne-Obuasi (Ghana), Moyamba (Sierra Leone), Yekepa (Liberia) ne-Kasese (Uganda); neGoli: Phalaborwa ne-eMalahleni (Ningizimu Afrika), Bulembu (Eswatini), Mokhotlong (Lesotho) ne-Karonga (Malawi). Lezi zindawo zihleliwe: akukabikho mlingani osejoyinile lapho.
 #1357d08b
 Okokuqala ngifuna abalingani eGhana nase-Uganda. Abalingani abavela kwamanye amazwe nabo bamukelekile.
 #f69f2726
 <1>Okusha:</1> <2>isimemo sika-2027 sabasebenzisani, abalingani nabaxhasi</2>, ku-GitHub (ngesiNgisi).
+#a79198b2
+<1>Ogwini, nomholi ongumlekeleli wesibili esizindeni ngasinye:</1> ne-Accra: Bonthe (Sierra Leone), Keta (Ghana), Kpémé (Togo), Banjul (Gambia) ne-Greenville (Liberia); neGoli: Richards Bay (Ningizimu Afrika), Moma (Mozambique), Nioumachioi (Comoros), Kwale (Kenya) ne-Tanga (Tanzania). Lezi zindawo nazo zihleliwe.

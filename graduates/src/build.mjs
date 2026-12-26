@@ -184,14 +184,16 @@ ${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../cer
 }
 // graduates/open/: one blank profile for each free place, filled with the person once the request is approved
 const SHAPE='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="blank" viewBox="0 0 200 200"><rect width="200" height="200" fill="#e4dfd0"/><circle cx="100" cy="84" r="36" fill="#b9b29d"/><path d="M28 200C28 156 62 138 100 138S172 156 172 200Z" fill="#b9b29d"/></symbol></svg>',BLANK='<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#blank"/></svg>';
-const DUTY={'Listen first':'Meet people, run village and neighbourhood meetings, build trust.','Pioneer grasses':'Native seed, nurseries, planting and soil.','Wetland filter':'Streams, wetlands and water testing.','Local knowledge':'Elders, teachers, languages and heritage.','Local processing':'Local firms, cooperatives and tenders.'};
+// The tasks of each topic. A click on a task opens the request form for a volunteer, with the task on the first line. The last one is for the coast.
+const DUTY={'Listen first':['Meet people and listen','Run a village or neighbourhood meeting','Write the consent note','Meet fishers and shellfish gatherers'],'Pioneer grasses':['Collect native seed','Start a nursery','Plant and look after a site','Protect dunes and river banks'],'Wetland filter':['Walk and map a stream','Test the water','Look after a wetland','Follow the water to the sea'],'Local knowledge':['Record what elders agree to share','Teach the lessons','Take photos from the same point each season','Map mangroves and beaches'],'Local processing':['Help local firms read a tender','Price a job','Start or support a cooperative','Find work linked to the coast']};
+const COAST=new Set(['accra','johannesburg','kinshasa','nairobi','kingston','dakar','antananarivo','abuja','windhoek','abidjan','conakry','rabat','algiers','cairo','maputo','luanda']);// hubs whose country has a coast
 const places=(r,h,s)=>{const a=held[[r,h.slug,s].filter(Boolean).join(', ')]||[];return [...a,...Array(MAX[r]-a.length).fill(null)]};
 // GitHub fills in text lines from a link, but not lists: the line "place" carries the choice
-const ask=(title,s,h)=>{const place=`${title}: ${s?`${topic(s)}, `:''}${h.name.en}`;return `${REPO}/issues/new?`+new URLSearchParams({template:'graduate.yml',title:place,place})};
+const ask=(title,s,h,task)=>{const place=`${title}: ${s?`${topic(s)}, `:''}${h.name.en}${task?`, ${task}`:''}`;return `${REPO}/issues/new?`+new URLSearchParams({template:'graduate.yml',title:place,place})};
 const slot=(p,name)=>p?`<li class="slot"><span class="avatar">${p.avatar?WNTAvatar.draw(p.avatar):BLANK}</span><a href="../${p.slug}/">${e(p.name)}</a></li>`:`<li class="slot free"><span class="avatar">${BLANK}</span>${name}</li>`;
 const row=(r,h,s,name)=>`<ul class="slots ${r}" data-role="${r}">${places(r,h,s).map(p=>slot(p,name)).join('')}</ul>`;
 const free=(r,h,s)=>places(r,h,s).filter(p=>!p).length;
-const btn=(r,h,s,title,label)=>free(r,h,s)?`<a class="button" data-role="${r}" href="${e(ask(title,s,h))}">${label}</a>`:'<span class="small">All places are taken.</span>';
+const btn=(r,h,s,title,label,task)=>free(r,h,s)?`<a class="button" data-role="${r}" href="${e(ask(title,s,h,task))}">${label}</a>`:'<span class="small">All places are taken.</span>';
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
 writeFileSync(join(OUT,'open','index.html'),page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
@@ -205,7 +207,7 @@ main:`${SHAPE}<section class="hero">
     <section id="how">
       <h2>How it works</h2>
       <ol>
-        <li>Find your hub and click a blank profile, or the button below it. The request form opens, with your choice on the first line.</li>
+        <li>Find your hub and click a task, a blank profile or a button. The request form opens, with your choice on the first line. A task or a volunteer profile asks for the role of volunteer in that topic.</li>
         <li>Fill in the request on GitHub. Everyone can see it, so leave out your phone number, address and email. New to GitHub? <a href="../../news/#volunteer-with-github">Follow this guide</a> (<a href="../../fr/actualites/#benevole-avec-github" lang="fr">en français</a>). Prefer not to use it? <a href="https://arcg.is/ej8ba1">Use the private form</a>: write "role", then the role, the topic, the hub and your languages.</li>
         <li>I read your request, we talk, and I designate the roles. Your name then takes the place of a blank profile, if you agree.</li>
       </ol>
@@ -221,14 +223,17 @@ ${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class=
         <summary><strong>${e(h.name.en)}</strong> <span>opens in ${h.year} · ${count(h)} places open</span></summary>
 ${people.flatMap(p=>p.roles.filter(r=>r.role==='language'&&(r.hubs==='all'||r.hubs.includes(h.slug))).map(r=>`        <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>${e(title(r))}${r.language?`: ${e(r.language)}`:''}. This hub opens in ${h.year}, and we can start to collaborate now.</p>\n`)).join('')}        <div class="place">
           <h3>Co-leaders</h3>
-          <p>Lead the hub with me: plan its sessions and support its spoke leaders.</p>
+          <p>Lead the hub with me: plan its sessions and support its spoke leaders.${h.ocean?' The two co-leaders share the work: one for the land places, one for the ocean places.':''}</p>
           ${row('co-leader',h,'','Co-leader')}
-          <p>${btn('co-leader',h,'','Co-leader','Co-lead this hub')}</p>
+          <p>${h.ocean?`${btn('co-leader',h,'','Co-leader','Co-lead the land places','land places')} ${btn('co-leader',h,'','Co-leader','Co-lead the ocean places','ocean places')}`:btn('co-leader',h,'','Co-leader','Co-lead this hub')}</p>
+          <p class="small">Other tasks for the whole hub: <a href="${e(ask('Language checker','',h))}">check a language</a> · <a href="${e(ask('Co-facilitator','',h))}">run sessions</a></p>
         </div>
-${SPOKES.map(s=>`        <div class="place">
+${SPOKES.map((s,n)=>`        <div class="place">
           <h3>${cap(TOPIC[s])} <span class="small">${s}</span></h3>
-          <p>${DUTY[s]}</p>
-          ${row('spoke-leader',h,s,'Leader')}
+          <ul class="tasks">
+${DUTY[s].filter((_,k)=>k<3||COAST.has(h.slug)).map(t=>`            <li>${free('contributor',h,s)?`<a href="${e(ask('Volunteer',s,h,t))}">${t}</a>`:t}</li>`).join('\n')}
+          </ul>
+${h.ocean?`          <p class="small">In 2027: ${e(h.places.en[n])} (land) and ${e(h.ocean.en[n])} (ocean).</p>\n`:''}          ${row('spoke-leader',h,s,'Leader')}
           ${row('contributor',h,s,'Volunteer')}
           <p>${btn('spoke-leader',h,s,'Spoke leader','Lead this topic')} ${btn('contributor',h,s,'Volunteer','Volunteer')}</p>
         </div>`).join('\n')}
@@ -241,7 +246,7 @@ addEventListener('hashchange',show);show();
 // a click on a blank profile opens the same request form as the button of its role; the buttons serve the keyboard
 document.getElementById('hubs').addEventListener('click',ev=>{
   const s=ev.target.closest('.slot.free');if(!s)return;
-  const b=[...s.closest('.place').querySelectorAll('a.button')].find(a=>a.dataset.role===s.parentNode.dataset.role);if(b)b.click();
+  const b=[...s.closest('.place').querySelectorAll('a.button')].filter(a=>a.dataset.role===s.parentNode.dataset.role),i=[...s.parentNode.children].indexOf(s);(b[i]||b[0])?.click();
 });
 </script>
 `}));
