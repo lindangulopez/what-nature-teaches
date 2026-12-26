@@ -18,7 +18,9 @@ Mine rehabilitation with nature and with the people who live on the land, by Lin
 - **Tender Desk** (`tender-desk/`): a free app that reads mine rehabilitation tenders and plans on your own device. Notes for developers: [tender-desk/README.md](tender-desk/README.md).
 - **The pages**: offers and fees, free talks, the summer camp, news, and support.
 - **Seven languages**: English and French are written by hand. Portuguese, Swahili, isiZulu, Arabic and Amharic were translated with AI and still need a check by a fluent speaker.
+- **Vocational training** (`vocational-training/`, `hubs/`): free lessons in mine rehabilitation for 21 hubs, from the soil to the ocean, with a 40-question test and a certificate, online and as PDF.
 - **A network across Africa**: 20 hubs from 2027 to 2037, each with five spokes, and one in the Caribbean (Kingston, Jamaica, 2029) ([issue #14](https://github.com/lindangulopez/what-nature-teaches/issues/14)).
+- **The start, planned for 2027**: two hubs, Accra and Johannesburg, each with room for two co-leaders, five places inland and five on the coast. Partners, sponsors and volunteers are wanted ([issue #18](https://github.com/lindangulopez/what-nature-teaches/issues/18)).
 
 Plain HTML, CSS and JavaScript, published with GitHub Pages. No framework, nothing to install.
 

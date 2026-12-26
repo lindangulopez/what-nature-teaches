@@ -2,7 +2,7 @@
   "@context": "https://w3id.org/codemeta/4.0",
   "type": "SoftwareSourceCode",
   "name": "What nature teaches: restoring land after mining",
-  "description": "A static website on mine rehabilitation with nature and with the people who live on the land, with two free tools that run in the browser. Ground Truth is a strategy game: twelve seasons to restore land after mining, with the community's consent and a choice on fair value chains. Tender Desk helps teams answer mine rehabilitation tenders in Africa: it reads the tender PDF on the person's own device, lists the requirements with their page, checks what the tender leaves out, and exports the bid in the language required. The site, the game and the menus of the app are in English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic; all but English and French were translated with AI. Mohamed Ahmed Marei, a native Arabic speaker, has reviewed the Arabic search words of Tender Desk, and the safety rules and six lessons of the hubs; the rest still needs a check by a fluent speaker. The site also plans a volunteer Pan-African network of 20 hubs, and one in the Caribbean, each with five spokes, opening from 2027 to 2037 (issue #14).",
+  "description": "A static website on mine rehabilitation with nature and with the people who live on the land, with two free tools that run in the browser. Ground Truth is a strategy game: twelve seasons to restore land after mining, with the community's consent and a choice on fair value chains. Tender Desk helps teams answer mine rehabilitation tenders in Africa: it reads the tender PDF on the person's own device, lists the requirements with their page, checks what the tender leaves out, and exports the bid in the language required. The site, the game and the menus of the app are in English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic; all but English and French were translated with AI. Mohamed Ahmed Marei, a native Arabic speaker, has reviewed the Arabic search words of Tender Desk, and the safety rules and six lessons of the hubs; the rest still needs a check by a fluent speaker. The site also has free vocational training material in mine rehabilitation for 21 hubs: six lessons (soil, water, plants, people, records and work), each with a section on the ocean, a 40-question test and a certificate, online and as PDF. A volunteer Pan-African network of 20 hubs, and one in the Caribbean, each with five spokes, is planned from 2027 to 2037. The start is planned for 2027 with two hubs, Accra (Ghana) and Johannesburg (South Africa). Each has room for two co-leaders, with five places inland and five on the coast, in 14 countries in all. Partners, sponsors and volunteers are wanted (issues #14 and #18).",
   "author": [
     {
       "type": "Person",
@@ -61,6 +61,7 @@
   "isAccessibleForFree": true,
   "keywords": [
     "mine rehabilitation",
+    "vocational training",
     "ecological restoration",
     "functional ecology",
     "Environmental Management Plan",
@@ -92,9 +93,11 @@
     "familyName": "Angulo Lopez"
   },
   "relatedLink": [
+    "https://lindangulopez.github.io/what-nature-teaches/vocational-training/",
     "https://lindangulopez.github.io/what-nature-teaches/news/",
     "https://lindangulopez.github.io/what-nature-teaches/support/",
     "https://github.com/lindangulopez/what-nature-teaches/issues/14",
+    "https://github.com/lindangulopez/what-nature-teaches/issues/18",
     "https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/lindangulopez/what-nature-teaches"
   ],
   "version": "1.0.0",

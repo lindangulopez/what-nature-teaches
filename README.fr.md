@@ -18,7 +18,9 @@ La réhabilitation minière avec la nature et avec les personnes qui vivent sur 
 - **Tender Desk** (`tender-desk/`) : une application gratuite qui lit les appels d'offres et les plans de réhabilitation minière sur votre propre appareil. Notes pour les développeurs : [tender-desk/README.fr.md](tender-desk/README.fr.md).
 - **Les pages** : offres et tarifs, conférences gratuites, stage d'été, actualités et soutien.
 - **Sept langues** : l'anglais et le français sont écrits à la main. Le portugais, le swahili, l'isiZulu, l'arabe et l'amharique ont été traduits avec l'IA et doivent encore être vérifiés par une personne qui parle couramment la langue.
+- **Formation professionnelle** (`fr/formation-professionnelle/`, `hubs/`) : des leçons gratuites sur la réhabilitation des mines pour 21 pôles, du sol à l'océan, avec un test de 40 questions et un certificat, en ligne et en PDF.
 - **Un réseau à travers l'Afrique** : 20 pôles de 2027 à 2037, chacun avec cinq relais, et un dans les Caraïbes (Kingston, en Jamaïque, 2029) ([issue #14](https://github.com/lindangulopez/what-nature-teaches/issues/14)).
+- **Le lancement, prévu pour 2027** : deux pôles, Accra et Johannesburg, chacun avec une place pour deux co-responsables, cinq lieux dans les terres et cinq sur la côte. Partenaires, sponsors et bénévoles sont recherchés ([issue #18](https://github.com/lindangulopez/what-nature-teaches/issues/18)).
 
 HTML, CSS et JavaScript simples, publiés avec GitHub Pages. Pas de framework, rien à installer.
 
