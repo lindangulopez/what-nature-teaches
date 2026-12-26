@@ -1670,3 +1670,7 @@ Até 2 por polo, 42 no total
 <1>Colíderes:</1> até dois por polo, para o liderar comigo.
 #31740c90
 <1>Contribuidor linguístico:</1> <2>Mohamed Ahmed Marei</2>, que reviu as palavras de pesquisa em árabe do Tender Desk. O polo do Cairo abre em 2036, e podemos começar a colaborar já.
+#fe20d1aa
+<1>Primeiros núcleos locais, 2027:</1> com Acra: Obuasi, Tarkwa, Kenyasi, Nkroful e Kasese (Uganda); com Joanesburgo: Phalaborwa, Richards Bay, eMalahleni, Rustenburg e Kathu. Estes locais estão previstos: ainda nenhum parceiro se juntou lá.
+#1357d08b
+Procuro primeiro parceiros no Gana e no Uganda. Parceiros de outros países também são bem-vindos.

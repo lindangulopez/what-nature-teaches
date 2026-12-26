@@ -1116,6 +1116,8 @@ Export raw ore has no spoke: it is the choice the game argues against.
 <1>What comes back:</1> language corrections, local tender examples, and stories shared with consent.
 #84398db1
 <1>Order:</1> Johannesburg and Accra in 2027; Kinshasa and Nairobi in 2028; Gaborone and Kingston in 2029; Dakar and Addis Ababa in 2030; Antananarivo and Abuja in 2031; Lusaka and Windhoek in 2032; Harare and Kigali in 2033; Abidjan and Conakry in 2034; Rabat and Algiers in 2035; Cairo and Maputo in 2036; Luanda in 2037. These dates are if I lead the hubs; a hub can open earlier if someone else commits to leading it. A hub opens once its language has been checked.
+#fe20d1aa
+<1>First spokes, 2027:</1> with Accra: Obuasi, Tarkwa, Kenyasi, Nkroful and Kasese (Uganda); with Johannesburg: Phalaborwa, Richards Bay, eMalahleni, Rustenburg and Kathu. These places are planned: no partner has joined there yet.
 #6f77a287
 <1>Volunteer work:</1> current contributions are volunteer work, ideally made on GitHub, and credited by name if you wish.
 #08e8ad4d
@@ -1239,6 +1241,8 @@ Mining companies are welcome as sponsors, but no sponsor has a say over the cont
 <1>¶</1>Training partners wanted
 #b096a547
 Vocational schools, training centres, community organisations, mines and public bodies, in Africa or in Europe: tell me what you teach, where you are and what you need.
+#1357d08b
+I am looking first for partners in Ghana and Uganda. Partners in other countries are welcome too.
 #e3751843
 <1>Become a training partner</1>
 #c6279fac
