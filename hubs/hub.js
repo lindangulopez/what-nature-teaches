@@ -25,7 +25,6 @@
   }));
   addEventListener('hashchange', fromHash);
   fromHash();
-  document.querySelectorAll('.print').forEach(b => b.addEventListener('click', () => print()));
 
   document.querySelectorAll('.hub-test').forEach(box => {
     const lang = box.dataset.lang, w = words[lang], sets = [...box.querySelectorAll('fieldset')];

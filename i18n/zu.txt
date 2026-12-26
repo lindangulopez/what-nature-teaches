@@ -1668,3 +1668,5 @@ Okokuqala ngifuna abalingani eGhana nase-Uganda. Abalingani abavela kwamanye ama
 <1>Okusha:</1> <2>isimemo sika-2027 sabasebenzisani, abalingani nabaxhasi</2>, ku-GitHub (ngesiNgisi).
 #a79198b2
 <1>Ogwini, nomholi ongumlekeleli wesibili esizindeni ngasinye:</1> ne-Accra: Bonthe (Sierra Leone), Keta (Ghana), Kpémé (Togo), Banjul (Gambia) ne-Greenville (Liberia); neGoli: Richards Bay (Ningizimu Afrika), Moma (Mozambique), Nioumachioi (Comoros), Kwale (Kenya) ne-Tanga (Tanzania). Lezi zindawo nazo zihleliwe.
+#44c304f8
+<1>Qala izifundo zamahhala</1> <2>Landa izifundo (PDF, eGoli)</2>

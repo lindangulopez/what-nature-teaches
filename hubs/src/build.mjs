@@ -1,4 +1,4 @@
-// Builds hubs/index.html and one page per hub: node hubs/src/build.mjs
+// Builds hubs/index.html and one page per hub: node hubs/src/build.mjs, then the PDF files: node hubs/src/pdf.mjs
 // Lessons: lessons/<lang>.mjs. Questions: quiz.mjs. Hints and certificate words: extra.mjs. Hubs and laws: hubs.mjs.
 import {mkdirSync,readFileSync,writeFileSync} from 'node:fs';
 import {dirname,join} from 'node:path';
@@ -37,6 +37,9 @@ const thanks=(h,l)=>people.filter(p=>p.hubCard?.hub===h.slug).map(p=>{const c=p.
 const L={};for(const l of ['en','fr','pt','sw','zu','ar','am'])L[l]=(await import(`./lessons/${l}.mjs`)).default;
 const FORM='https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate';
 const JOIN={en:'Join this hub',fr:'Rejoindre ce pôle',pt:'Juntar-se a este polo',sw:'Jiunge na kitovu hiki',zu:'Joyina lesi sizinda',ar:'انضم إلى هذا المحور',am:'ይህን ማዕከል ይቀላቀሉ'};
+// Only in the PDF and on paper, where the test does not work
+const ONLINE={en:'Take the test and make your certificate online',fr:'Faites le test et créez votre certificat en ligne',pt:'Faça o teste e crie o seu certificado em linha',sw:'Fanya jaribio na utengeneze cheti chako mtandaoni',zu:'Yenza uvivinyo futhi wenze isitifiketi sakho ku-inthanethi',ar:'أجرِ الاختبار وأنشئ شهادتك عبر الإنترنت',am:'ፈተናውን ይውሰዱ እና የምስክር ወረቀትዎን በመስመር ላይ ያዘጋጁ'};
+const pdf=(h,l)=>`training-${h.slug}-${l}.pdf`;
 const OPEN={en:'Open positions in this hub',fr:'Places à prendre dans ce pôle',pt:'Lugares abertos neste polo',sw:'Nafasi zilizo wazi katika kitovu hiki',zu:'Izikhundla ezivulekile kulesi sizinda',ar:'الأماكن المتاحة في هذا المحور',am:'በዚህ ማዕከል ክፍት ቦታዎች'};
 // Where the spokes of a hub start: [intro, the five topics, note]
 const PLACES={en:['Where the spokes start:',['Community trust','Land health','Clean water','Shared knowledge','Local wealth'],'These places are planned. No partner has joined there yet: would you like to be the first?','And on the coast, with the second co-leader:'],
@@ -98,7 +101,7 @@ function body(h,l){
       ${d.note?`<p class="tr-note">${e(d.note)}</p>\n      `:''}<h1>${e(h.name[l])}</h1>
       <p class="question">${e(u.training)}</p>
       <p>${e(u.intro)}</p>
-      <p><button class="button print" type="button">${e(u.print)}</button> <a class="button ghost" href="${e(FORM)}">${e(JOIN[l])}</a> <a class="button ghost" href="../../graduates/open/#${h.slug}">${e(OPEN[l])}</a></p>
+      <p><a class="button" href="${pdf(h,l)}">${e(u.pdf)}</a> <a class="button ghost" href="${e(FORM)}">${e(JOIN[l])}</a> <a class="button ghost" href="../../graduates/open/#${h.slug}">${e(OPEN[l])}</a></p>
       <nav class="hub-toc" aria-label="${e(u.contents)}"><strong>${e(u.contents)}</strong>
         <ol>
 ${d.parts.map((p,i)=>`          <li><a href="#${l}-part-${i+1}">${e(p.t)}</a></li>`).join('\n')}
@@ -136,11 +139,12 @@ ${coast(l,i,u)}        <h3>${e(u.check)}</h3>
         <p class="tr-note"><strong>${e(u.trainer)}:</strong> ${e(p.trainer)}</p>
         ${tools(i,l,u)}
       </section>`).join('\n')}
+      <p class="on-paper"><strong>${e(ONLINE[l])}:</strong> <a href="https://lindangulopez.github.io/what-nature-teaches/hubs/${h.slug}/#${l}-test"><bdi>https://lindangulopez.github.io/what-nature-teaches/hubs/${h.slug}/#${l}-test</bdi></a></p>
       ${test(h,l)}
       <section>
         <h2>${e(u.end)}</h2>
         ${li(d.end)}
-        <p><a class="button ghost" href="https://arcg.is/ej8ba1">${l==='en'?'Contact form':{fr:'Formulaire de contact',pt:'Formulário de contacto',sw:'Fomu ya mawasiliano',zu:'Ifomu lokuxhumana',ar:'نموذج الاتصال',am:'የመገናኛ ቅጽ'}[l]}</a> <a class="button ghost" href="${voc(l)}">${e(u.training)}</a></p>
+        <p><a class="button ghost contact" href="https://arcg.is/ej8ba1">${l==='en'?'Contact form':{fr:'Formulaire de contact',pt:'Formulário de contacto',sw:'Fomu ya mawasiliano',zu:'Ifomu lokuxhumana',ar:'نموذج الاتصال',am:'የመገናኛ ቅጽ'}[l]}</a> <a class="button ghost" href="${voc(l)}">${e(u.training)}</a></p>
       </section>
     </div>`;
 }
@@ -150,7 +154,7 @@ for(const h of hubs){
   const tabs=h.langs.length>1?`<p class="hub-tabs">${h.langs.map(l=>`<a class="button ghost" href="#${l}" data-to="${l}" lang="${l}">${L[l].name}</a>`).join(' ')}</p>\n    `:'';
   mkdirSync(join(OUT,h.slug),{recursive:true});
   writeFileSync(join(OUT,h.slug,'index.html'),page({path:`hubs/${h.slug}/`,up:'../../',lang:h.langs[0],title:`${h.name[h.langs[0]]}: ${L[h.langs[0]].ui.training}`,desc:`Free training material in mine rehabilitation for the ${h.name.en} hub: six parts, a knowledge test and a certificate.`,
-    main:tabs+h.langs.map(l=>body(h,l)).join('\n    '),script:`<script type="application/json" id="words">${JSON.stringify({words}).replace(/</g,'\\u003c')}</script>\n<script src="../fingerprint.js"></script>\n<script src="../hub.js?v=2"></script>\n`}));
+    main:tabs+h.langs.map(l=>body(h,l)).join('\n    '),script:`<script type="application/json" id="words">${JSON.stringify({words}).replace(/</g,'\\u003c')}</script>\n<script src="../fingerprint.js"></script>\n<script src="../hub.js?v=3"></script>\n`}));
 }
 writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title:'Training material for the 21 hubs',desc:'Free training material in mine rehabilitation for 21 hubs, 20 across Africa and one in the Caribbean, each in its best-matching language and in English.',
   main:`<section class="hero">
@@ -159,7 +163,7 @@ writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title
       <p lang="fr">Leçons gratuites sur la réhabilitation minière. Choisissez un pôle pour les lire dans sa langue et en anglais, tester vos connaissances et créer un certificat.</p>
     </section>
     <ul class="hub-list">
-${hubs.map(h=>`      <li><a href="${h.slug}/"><strong>${e(h.name.en)}</strong></a> <span>${h.langs.map(l=>`<span lang="${l}">${L[l].name}</span>`).join(' · ')} · ${h.year}</span></li>`).join('\n')}
+${hubs.map(h=>`      <li><a href="${h.slug}/"><strong>${e(h.name.en)}</strong></a> <span>${h.langs.map(l=>`<span lang="${l}">${L[l].name}</span>`).join(' · ')} · ${h.year}</span> <span>PDF: ${h.langs.map(l=>`<a href="${h.slug}/${pdf(h,l)}" lang="${l}" aria-label="${e(h.name[l])}, ${L[l].name}, PDF">${L[l].name}</a>`).join(' · ')}</span></li>`).join('\n')}
     </ul>
     <p class="small">The year is the planned opening if I lead the hub; it can open earlier if someone else commits to leading it. The Portuguese, Swahili, Zulu, Arabic and Amharic lessons were translated by AI. In Arabic, <a href="../graduates/mohamed-ahmed-marei/">Mohamed Ahmed Marei</a> has checked the safety rules and the six lessons, but not yet the ocean sections or the test. The other languages have not been checked yet: <a href="../support/#validators">help to check one</a>.</p>`}));
 console.log(hubs.length,'hub pages');

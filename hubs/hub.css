@@ -26,8 +26,14 @@ button.button.ghost { border: 2px solid var(--accent); }
 .hub-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0.7rem; }
 .hub-list li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 0.7rem 1rem; }
 .hub-list li > span { display: block; font-size: 0.9rem; color: var(--muted); }
+.on-paper { display: none; }
+@page { size: A4; margin: 16mm 15mm; }
 @media print {
-  header.site, footer, .to-top, .hub-tabs, .hub-toc, .hub-tools, .button, .hub-test { display: none !important; }
+  :root { --bg: #fff; }
+  html, body { background: #fff; }
+  .on-paper { display: block; }
+  .button.contact { border: 0; padding: 0; background: none; text-decoration: underline; }
+  header.site, footer, .to-top, .hub-tabs, .hub-toc, .button:not(.contact), .hub-test { display: none !important; }
   .hub-lang h2, .hub-lang h3 { break-after: avoid; }
   .hub-lang li { break-inside: avoid; }
 }

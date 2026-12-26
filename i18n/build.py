@@ -17,6 +17,7 @@ SITE = "https://lindangulopez.github.io/what-nature-teaches/"
 NAMES = {"en": "EN", "fr": "FR", "pt": "PT", "sw": "SW", "zu": "ZU", "ar": "AR", "am": "AM"}
 FULL = {"en": "English", "fr": "Français", "pt": "Português", "sw": "Kiswahili", "zu": "isiZulu", "ar": "العربية", "am": "አማርኛ"}
 RTL = {"ar"}
+PDF = {"pt": "maputo", "sw": "nairobi", "zu": "johannesburg", "ar": "cairo", "am": "addis-ababa"}  # the lessons in PDF, in place of the English ones of Accra
 BLOCK = re.compile(r'(<(title|h[1-6]|p|li|td|th|caption|figcaption|summary|label|button|option|legend)\b[^>]*>|<(div) class="(?:num|label|time)"[^>]*>)(.*?)(</(?:\2|\3)>)', re.S)
 NAVA = re.compile(r'(<a\b[^>]*>)([^<]+)(</a>)')
 ATTR = re.compile(r'((?:alt|aria-label|content)=")([^"]*)(")')
@@ -150,7 +151,7 @@ def main():
             fixed = set(ids_in(HEAD.sub("", s)))  # anchors of sections, the same in every language
             s = convert(s, lambda t: d.get(ident(t), t)).replace('<html lang="en">', f'<html lang="{l}"' + (' dir="rtl"' if l in RTL else '') + '>'); s = anchor(s, mine.setdefault(p, {}), fixed); pages[l, p] = s
         for p in src:
-            s = relink(cross(pages[l, p], p, mine, heads_en), p); s = menus(s, p, l)
+            s = relink(cross(pages[l, p], p, mine, heads_en), p).replace("hubs/accra/training-accra-en.pdf", f"hubs/{PDF[l]}/training-{PDF[l]}-{l}.pdf"); s = menus(s, p, l)
             s = s.replace("</header>", "</header>\n  <p class=\"tr-note\">" + NOTE[l].format("../" + depth(p) + p.replace("index.html", "")) + "</p>", 1)
             s = s.replace('img/ground-truth-game.jpg"', f'img/ground-truth-game.{l}.jpg"')  # the game board as the game shows it in that language
             s = s.replace('<script src="../../game/game.js">', '<script src="../../game/text.js"></script>\n<script src="../../game/game.js">')

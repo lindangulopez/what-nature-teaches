@@ -1667,3 +1667,5 @@ Kwanza natafuta washirika nchini Ghana na Uganda. Washirika kutoka nchi nyingine
 <1>Kipya:</1> <2>wito wa 2027 kwa washiriki, washirika na wafadhili</2>, kwenye GitHub (kwa Kiingereza).
 #a79198b2
 <1>Pwani, na kiongozi mwenza wa pili katika kila kitovu:</1> pamoja na Accra: Bonthe (Sierra Leone), Keta (Ghana), Kpémé (Togo), Banjul (Gambia) na Greenville (Liberia); pamoja na Johannesburg: Richards Bay (Afrika Kusini), Moma (Msumbiji), Nioumachioi (Komoro), Kwale (Kenya) na Tanga (Tanzania). Maeneo haya pia yamepangwa.
+#44c304f8
+<1>Anza masomo ya bure</1> <2>Pakua masomo (PDF, Nairobi)</2>
