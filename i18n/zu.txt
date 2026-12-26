@@ -1660,8 +1660,8 @@ Abafika ku-2 esizindeni ngasinye, 42 sebebonke
 <1>Abaholi abangabalekeleli:</1> abafika kwababili esizindeni ngasinye, ukusihola kanye nami.
 #31740c90
 <1>Umnikeli wolimi:</1> <2>Mohamed Ahmed Marei</2>, obuyekeze amagama okusesha esi-Arabhu e-Tender Desk. Isizinda saseCairo sivulwa ngo-2036, futhi singaqala ukusebenzisana manje.
-#f87ff6ee
-<1>Amagatsha okuqala, 2027:</1> ne-Accra: Kenyasi ne-Obuasi (Ghana), Moyamba (Sierra Leone), Yekepa (Liberia) ne-Kasese (Uganda); neGoli: Richards Bay ne-eMalahleni (Ningizimu Afrika), Bulembu (Eswatini), Mokhotlong (Lesotho) ne-Karonga (Malawi). Lezi zindawo zihleliwe: akukabikho mlingani osejoyinile lapho.
+#08bcbbe7
+<1>Amagatsha okuqala, 2027:</1> ne-Accra: Kenyasi ne-Obuasi (Ghana), Moyamba (Sierra Leone), Yekepa (Liberia) ne-Kasese (Uganda); neGoli: Phalaborwa ne-eMalahleni (Ningizimu Afrika), Bulembu (Eswatini), Mokhotlong (Lesotho) ne-Karonga (Malawi). Lezi zindawo zihleliwe: akukabikho mlingani osejoyinile lapho.
 #1357d08b
 Okokuqala ngifuna abalingani eGhana nase-Uganda. Abalingani abavela kwamanye amazwe nabo bamukelekile.
 #f69f2726

@@ -1659,8 +1659,8 @@ Hadi 2 kwa kila kitovu, 42 kwa jumla
 <1>Viongozi wenza:</1> hadi wawili kwa kila kitovu, kukiongoza pamoja nami.
 #31740c90
 <1>Mchangiaji wa lugha:</1> <2>Mohamed Ahmed Marei</2>, aliyepitia maneno ya utafutaji ya Kiarabu ya Tender Desk. Kitovu cha Cairo kitafunguliwa mwaka 2036, na tunaweza kuanza kushirikiana sasa.
-#f87ff6ee
-<1>Matawi ya kwanza, 2027:</1> pamoja na Accra: Kenyasi na Obuasi (Ghana), Moyamba (Sierra Leone), Yekepa (Liberia) na Kasese (Uganda); pamoja na Johannesburg: Richards Bay na eMalahleni (Afrika Kusini), Bulembu (Eswatini), Mokhotlong (Lesotho) na Karonga (Malawi). Maeneo haya yamepangwa: bado hakuna mshirika aliyejiunga huko.
+#08bcbbe7
+<1>Matawi ya kwanza, 2027:</1> pamoja na Accra: Kenyasi na Obuasi (Ghana), Moyamba (Sierra Leone), Yekepa (Liberia) na Kasese (Uganda); pamoja na Johannesburg: Phalaborwa na eMalahleni (Afrika Kusini), Bulembu (Eswatini), Mokhotlong (Lesotho) na Karonga (Malawi). Maeneo haya yamepangwa: bado hakuna mshirika aliyejiunga huko.
 #1357d08b
 Kwanza natafuta washirika nchini Ghana na Uganda. Washirika kutoka nchi nyingine pia wanakaribishwa.
 #f69f2726
