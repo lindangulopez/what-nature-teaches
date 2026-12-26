@@ -49,6 +49,10 @@ const places=(h,l)=>{if(!h.places)return '';const [a,t,b,c]=PLACES[l];return [[a
 ${s[l].map((p,i)=>`          <li><strong>${e(t[i])}:</strong> ${e(p)}</li>`).join('\n')}
         </ul>\n`).join('')+`        <p>${e(b)}</p>\n`};
 const li=(a,tag='ul')=>`<${tag}>\n${a.map(x=>`          <li>${e(x)}</li>`).join('\n')}\n        </${tag}>`;
+// Sources of the lessons themselves, by part
+const SRC={1:[['US EPA and Army Corps of Engineers','https://semspub.epa.gov/work/01/43547.pdf'],['ITRC','https://projects.itrcweb.org/miningwaste-guidance/to_const_treat.pdf']],
+2:[['Mendez and Maier, 2008','https://pmc.ncbi.nlm.nih.gov/articles/PMC2265025/'],['Ecology of Industrial Pollution, Cambridge','https://www.cambridge.org/core/product/identifier/CBO9780511805561A010/type/BOOK_PART'],['MRIWA','https://mriwa.wa.gov.au/?p=920']]};
+const refs=(a,u)=>a?`        <p class="small">${e(u.source)}: ${a.map(([t,x])=>`<a href="${e(x)}">${e(t)}</a>`).join(' · ')}.</p>\n`:'';
 // The ocean section of a lesson, with its sources
 const coast=(l,i,u)=>{const o=ocean[l];if(!o)return '';return `        <h3>${e(o.h)}</h3>
         ${li(o.parts[i].know)}
@@ -134,7 +138,7 @@ ${d.parts.map((p,i)=>`      <section id="${l}-part-${i+1}">
         ${li(p.know)}
         <h3>${e(u.doit)}</h3>
         ${li(p.doit,'ol')}
-${coast(l,i,u)}        <h3>${e(u.check)}</h3>
+${refs(SRC[i],u)}${coast(l,i,u)}        <h3>${e(u.check)}</h3>
         ${li(p.check).replace('<ul>','<ul class="ticks">')}
         <p class="tr-note"><strong>${e(u.trainer)}:</strong> ${e(p.trainer)}</p>
         ${tools(i,l,u)}
@@ -165,5 +169,5 @@ writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title
     <ul class="hub-list">
 ${hubs.map(h=>`      <li><a href="${h.slug}/"><strong>${e(h.name.en)}</strong></a> <span>${h.langs.map(l=>`<span lang="${l}">${L[l].name}</span>`).join(' · ')} · ${h.year}</span> <span>PDF: ${h.langs.map(l=>`<a href="${h.slug}/${pdf(h,l)}" lang="${l}" aria-label="${e(h.name[l])}, ${L[l].name}, PDF">${L[l].name}</a>`).join(' · ')}</span></li>`).join('\n')}
     </ul>
-    <p class="small">The year is the planned opening if I lead the hub; it can open earlier if someone else commits to leading it. The Portuguese, Swahili, Zulu, Arabic and Amharic lessons were translated by AI. In Arabic, <a href="../graduates/mohamed-ahmed-marei/">Mohamed Ahmed Marei</a> has checked the safety rules and the six lessons, but not yet the ocean sections or the test. The other languages have not been checked yet: <a href="../support/#validators">help to check one</a>.</p>`}));
+    <p class="small">The year is the planned opening if I lead the hub; it can open earlier if someone else commits to leading it. The Portuguese, Swahili, Zulu, Arabic and Amharic lessons were translated by AI. In Arabic, <a href="../graduates/mohamed-ahmed-marei/">Mohamed Ahmed Marei</a> has checked the safety rules and the six lessons, but not yet the sentences added to Water and Plants on 26 December 2026, the ocean sections or the test. The other languages have not been checked yet: <a href="../support/#validators">help to check one</a>.</p>`}));
 console.log(hubs.length,'hub pages');
