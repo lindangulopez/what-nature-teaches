@@ -1489,8 +1489,8 @@ Kwenye kurasa za vitovu, jaribio hufanyika katika kivinjari chako. Jina unaloand
 Ilisasishwa mwisho: 25 Desemba 2026.
 #ca85254b
 Masomo tayari yako mtandaoni na ni ya bure: <1>chagua kimoja cha vitovu 20</1> uyasome katika lugha yake na kwa Kiingereza.
-#0f4c5ef6
-<1>Mtandaoni, sasa:</1> kila ukurasa wa kitovu una jaribio la maswali 30. Ukipata 80% au zaidi, unatengeneza cheti cha jaribio mwenyewe. Sikitii saini, kwa sababu jaribio halina usimamizi.
+#da8192ce
+<1>Mtandaoni, sasa:</1> kila ukurasa wa kitovu una jaribio la maswali 40. Ukipata 80% au zaidi, unatengeneza cheti cha jaribio mwenyewe. Sikitii saini, kwa sababu jaribio halina usimamizi.
 #b13f6161
 <1>Wahitimu:</1> ukipenda, chapisha cheti chako na wasifu kwenye <2>ukurasa wa wahitimu</2>, ili mpatane na kufanya kazi pamoja.
 

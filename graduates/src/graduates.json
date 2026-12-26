@@ -22,10 +22,10 @@
     "about": "Thank you, Mohamed! As a native Arabic speaker and software engineer in Egypt, he reviewed the Arabic search words of the Tender Desk and found why some requirements in Arabic tenders were missed. The Cairo hub opens in 2036, and we can start to collaborate now.",
     "hubCard": {
       "hub": "cairo",
-      "ar": ["مساهم لغوي", "شكرًا يا محمد! راجع كلمات البحث العربية في Tender Desk، وقواعد السلامة وثلاثة دروس في هذه الصفحة: التربة والماء والسجلات. يُفتتح المحور في 2036، ويمكننا أن نبدأ التعاون الآن."],
-      "en": ["Language contributor", "Thank you, Mohamed! He reviewed the Arabic search words of the Tender Desk, and the safety rules and three lessons on this page: Soil, Water and Records. The hub opens in 2036, and we can start to collaborate now."]
+      "ar": ["مساهم لغوي", "شكرًا يا محمد! راجع كلمات البحث العربية في Tender Desk، وقواعد السلامة والدروس الستة في هذه الصفحة. يُفتتح المحور في 2036، ويمكننا أن نبدأ التعاون الآن."],
+      "en": ["Language contributor", "Thank you, Mohamed! He reviewed the Arabic search words of the Tender Desk, and the safety rules and the six lessons on this page. The hub opens in 2036, and we can start to collaborate now."]
     },
-    "work": [{"label": "Helped with Arabic", "text": "Review of the Arabic search words in the Tender Desk, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}, {"label": "Helped with Arabic", "text": "Review of the hub safety rules and three lessons in Arabic: Soil, Water and Records, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}],
+    "work": [{"label": "Helped with Arabic", "text": "Review of the Arabic search words in the Tender Desk, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}, {"label": "Helped with Arabic", "text": "Review of the hub safety rules and the six lessons in Arabic, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}],
     "skills": ["software development", "Arabic text processing"],
     "languages": ["Arabic", "English"],
     "link": "https://github.com/mohmad-dev"

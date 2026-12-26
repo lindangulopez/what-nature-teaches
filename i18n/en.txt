@@ -1217,8 +1217,8 @@ Two free tools on this site are part of the training: the <1>Ground Truth game</
 <1>¶</1>The certificate
 #284da85f
 <1>What I can give:</1> a certificate of completion that I sign, with your name, the hours, what you learned and how it was checked.
-#0f4c5ef6
-<1>Online, now:</1> each hub page has a test of 30 questions. With 80% or more, you make a test certificate yourself. I do not sign it, because the test is not supervised.
+#da8192ce
+<1>Online, now:</1> each hub page has a test of 40 questions. With 80% or more, you make a test certificate yourself. I do not sign it, because the test is not supervised.
 #b13f6161
 <1>Graduates:</1> if you wish, publish your certificate and a profile on the <2>graduates page</2>, to find each other and work together.
 #e722e96b

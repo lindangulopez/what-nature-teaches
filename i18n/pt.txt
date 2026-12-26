@@ -1500,8 +1500,8 @@ Nas páginas dos polos, o teste decorre no seu navegador. O nome que escreve par
 Última atualização: 25 de dezembro de 2026.
 #ca85254b
 As aulas já estão em linha e são gratuitas: <1>escolha um dos 20 polos</1> para as ler na língua dele e em inglês.
-#0f4c5ef6
-<1>Em linha, desde já:</1> cada página de polo tem um teste de 30 perguntas. Com 80% ou mais, cria você mesmo um certificado do teste. Não o assino, porque o teste não é supervisionado.
+#da8192ce
+<1>Em linha, desde já:</1> cada página de polo tem um teste de 40 perguntas. Com 80% ou mais, cria você mesmo um certificado do teste. Não o assino, porque o teste não é supervisionado.
 #b13f6161
 <1>Graduados:</1> se quiser, publique o seu certificado e um perfil na <2>página dos graduados</2>, para se encontrarem e trabalharem juntos.
 

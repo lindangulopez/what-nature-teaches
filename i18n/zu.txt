@@ -1490,8 +1490,8 @@ Emakhasini ezizinda, ukuhlolwa kwenzeka esipheqululini sakho. Igama olibhalela i
 Igcine ukubuyekezwa: 25 uDisemba 2026.
 #ca85254b
 Izifundo sezivele ziku-inthanethi futhi zimahhala: <1>khetha esisodwa sezizinda ezingu-20</1> ukuze uzifunde ngolimi lwaso nangesiNgisi.
-#0f4c5ef6
-<1>Ku-inthanethi, manje:</1> ikhasi ngalinye lesizinda linokuhlolwa kwemibuzo engu-30. Uma uthola u-80% noma ngaphezulu, uzenzela isitifiketi sokuhlolwa. Angisisayini, ngoba ukuhlolwa akuqashiwe.
+#da8192ce
+<1>Ku-inthanethi, manje:</1> ikhasi ngalinye lesizinda linokuhlolwa kwemibuzo engu-40. Uma uthola u-80% noma ngaphezulu, uzenzela isitifiketi sokuhlolwa. Angisisayini, ngoba ukuhlolwa akuqashiwe.
 #b13f6161
 <1>Abaphothulile:</1> uma uthanda, shicilela isitifiketi sakho nephrofayela <2>ekhasini labaphothulile</2>, ukuze nitholane futhi nisebenze ndawonye.
 
