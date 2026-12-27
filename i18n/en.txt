@@ -259,8 +259,8 @@ Functional ecologist
 I grew up in Port Shepstone, South Africa, and I live in Fontainebleau, France. I want to leverage my position of influence to connect people in Africa, the Caribbean and Europe, so that land is cared for at every stage of mining, and the benefits return to the people who live on it.
 #2089374d
 <1>Read the blog</1> <2>CV</2> <3>News</3>
-#bad6baed
-Photos: the forest of Fontainebleau by <1>Thesupermat</1> (CC BY-SA 3.0), via Wikidata; the Indian Ocean at Margate, on the South Coast near Port Shepstone, by <2>Bernard Dupont</2> (CC BY-SA 2.0); zebras in Pilanesberg National Park, inside the Bushveld complex, by <3>South African Tourism</3> (CC BY 2.0), via Flickr.
+#36356cf1
+Photos: Paris by <1>Yann Caradec</1> (CC BY-SA 2.0) and the forest of Fontainebleau by <2>Thesupermat</2> (CC BY-SA 3.0), via Wikidata; the Indian Ocean at Margate, on the South Coast near Port Shepstone, by <3>Bernard Dupont</3> (CC BY-SA 2.0); zebras in Pilanesberg National Park, inside the Bushveld complex, by <4>South African Tourism</4> (CC BY 2.0), via Flickr.
 #ab5b8405
 <1>¶</1>How this project started
 #0361145e
@@ -301,6 +301,10 @@ The network of 21 hubs needs people: the <1>governance page</1> explains the rol
 <1>Language contributor:</1> <2>Mohamed Ahmed Marei</2>, who reviewed the Arabic search words of the Tender Desk. The Cairo hub opens in 2036, and we can start to collaborate now.
 #6ca3040c
 <1>Ask for a role</1> <2>See the people</2>
+#ad53d536
+Where I work
+#22390ad1
+Paris
 #151140a3
 Where I live
 #35a7e05f
@@ -315,6 +319,8 @@ Where I oversaw mine restoration
 The Savanna
 #462fbc3e
 Linda Angulo Lopez, functional ecologist: post-mining restoration in South Africa, then Mines Paris, INSEAD and open science.
+#7c3dda6f
+The Eiffel Tower and the Seine, Paris
 #740007f8
 Sandstone boulders and birches in the forest of Fontainebleau
 #cd9a6304

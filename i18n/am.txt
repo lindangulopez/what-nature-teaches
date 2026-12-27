@@ -1776,5 +1776,7 @@ Linda Angulo Lopez። ማዕከላትን እከፍታለሁ፣ ሥልጠናው�
 ይህ ፕሮጀክት የተወለደው በዲሴምበር 2026፣ <1>Olusoji Ajao</1> ከAfrocentric Connect ጋር በሚሰጠው ሥልጠና ወቅት ነው፦ Business Diplomacy Certification Course, Batch 2።
 #a2bfc789
 ስለ አፍሪካ ንግድ ከሚጽፈው Olusoji በኋላ <1>በLinkedIn ላይ በይፋ በተሰጠ አስተያየት</1> ጥሩ ምክር አገኘሁ፦ ሥራው እንዲቀጥል ስለ ኢንቨስትመንት ትርፍ ማሰብ። እስማማለሁ፤ አመሰግናለሁ Olusoji። ነፃ ሥልጠና ቋሚ የገቢ ምንጭ ይፈልጋል። ነገር ግን ከማዕድን ማውጣት በኋላ መሬትን ስንመልስ ጥቅሙን ማን ማግኘት አለበት? የመጀመሪያ መልሴ <2>What comes back, and to whom?</2> በሚለው ጽሑፍ ውስጥ ነው (በእንግሊዝኛ)።
-#bad6baed
-ፎቶዎች፦ የፎንቴንብሎ ደን በ<1>Thesupermat</1> (CC BY-SA 3.0)፣ በWikidata በኩል፤ በማርጌት የሕንድ ውቅያኖስ፣ በፖርት ሼፕስቶን አቅራቢያ በደቡብ ጠረፍ፣ በ<2>Bernard Dupont</2> (CC BY-SA 2.0)፤ በቡሽቬልድ ውስብስብ ውስጥ ባለው በፒላንስበርግ ብሔራዊ ፓርክ የሜዳ አህዮች፣ በ<3>South African Tourism</3> (CC BY 2.0)፣ በFlickr በኩል።
+#36356cf1
+ፎቶዎች፦ ፓሪስ በ<1>Yann Caradec</1> (CC BY-SA 2.0) እና የፎንቴንብሎ ደን በ<2>Thesupermat</2> (CC BY-SA 3.0)፣ በWikidata በኩል፤ በማርጌት የሕንድ ውቅያኖስ፣ በፖርት ሼፕስቶን አቅራቢያ በደቡብ ጠረፍ፣ በ<3>Bernard Dupont</3> (CC BY-SA 2.0)፤ በቡሽቬልድ ውስብስብ ውስጥ ባለው በፒላንስበርግ ብሔራዊ ፓርክ የሜዳ አህዮች፣ በ<4>South African Tourism</4> (CC BY 2.0)፣ በFlickr በኩል።
+#ad53d536
+የምሠራበት
