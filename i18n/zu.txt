@@ -1758,8 +1758,8 @@ Kunezikhala zokuvolontiya ezingu-134 e-Accra, eGoli naseCaribbean: ividiyo yamas
 Naku-YouTube: <1>buka ividiyo ku-YouTube</1>.
 #ee81f301
 Isazi se-ikholoji yokusebenza
-#e465fc56
-Ngikhulele ePort Shepstone, eNingizimu Afrika, futhi ngihlala eFontainebleau, eFrance. Ngifuna ukusebenzisa isikhundla sami sethonya ukuxhumanisa abantu e-Afrika, eCaribbean naseYurophu, ukuze umhlaba unakekelwe kuso sonke isigaba sokumba izimayini, futhi inzuzo ibuyele kubantu abahlala kuwo.
+#4891ec15
+Yini engaphinda ikhule ngemva kwemayini, futhi ngubani ozoba khona ukuze ayinakekele? Izimpendulo ezinhle kakhulu zivame ukuqala lapho abantu abangavamile ukuhlangana behlala phansi ndawonye: imiphakathi, ososayensi, izinkampani nezinsizakalo zomphakathi. Ngingathanda ukuthi le phrojekthi ibe ngenye yalezo zindawo zokuhlangana, phakathi kwe-Afrika, iCaribbean neYurophu, lapho sifunda khona ukunakekela umhlaba kuso sonke isigaba sokumba izimayini, nokwabelana ngalokho osibuyisela khona. Wamukelekile ngokufudumele ukuba uzohlanganyela nathi.
 #ab5b8405
 <1>¶</1>Le phrojekthi yaqala kanjani
 #0361145e
