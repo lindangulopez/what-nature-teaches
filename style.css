@@ -221,12 +221,13 @@ table.fees td:last-child { white-space: nowrap; font-weight: 600; }
 /* About page: place cards, as on the personal knowledge base home page */
 .tagline { font-size: 1.15rem; color: var(--accent); font-weight: 600; margin: 0 0 1rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
 .destinations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; margin: 1.5rem 0 0.4rem; }
+@media (min-width: 40em) { .destinations:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .destinations a.dest { position: relative; display: block; border-radius: 10px; overflow: hidden; aspect-ratio: 3 / 2; color: #fff; text-decoration: none; }
 .destinations img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; margin: 0; border-radius: 0; transition: transform .5s ease; }
 .destinations a.dest:hover img, .destinations a.dest:focus-visible img { transform: scale(1.04); }
 .destinations a.dest::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65) 0%, rgba(0,0,0,0) 50%); }
 .dest-label { position: absolute; left: 0.9rem; right: 0.9rem; bottom: 0.75rem; z-index: 1; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 1.15rem; font-weight: 700; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.dest-label small { display: block; font-size: 0.7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; opacity: .9; margin-bottom: 0.15rem; }
+.dest-label small { display: block; white-space: normal; font-size: 0.7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; opacity: .9; margin-bottom: 0.15rem; }
 p.credits { font-size: 0.75rem; color: var(--muted); margin: 0.4rem 0 1rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
 @media (max-width: 30em) { .destinations { grid-template-columns: 1fr; } }
 

@@ -253,14 +253,20 @@ Last updated: 25 December 2026.
 About Linda Angulo Lopez
 #286e477a
 Linda Angulo Lopez
-#d5c13f05
-Functional ecologist working in open science
-#e7a026ef
-I grew up in Port Shepstone, South Africa, and I live in Fontainebleau. I work at Software Heritage in Paris, helping research institutions archive, cite and describe the source code behind their science, and I am one of the authors of CodeMeta 4.0, the international metadata standard for research software. I also mentor people who use satellite data and GIS in Africa and the Caribbean.
+#ee81f301
+Functional ecologist
+#e465fc56
+I grew up in Port Shepstone, South Africa, and I live in Fontainebleau, France. I want to leverage my position of influence to connect people in Africa, the Caribbean and Europe, so that land is cared for at every stage of mining, and the benefits return to the people who live on it.
 #2089374d
 <1>Read the blog</1> <2>CV</2> <3>News</3>
-#36356cf1
-Photos: Paris by <1>Yann Caradec</1> (CC BY-SA 2.0) and the forest of Fontainebleau by <2>Thesupermat</2> (CC BY-SA 3.0), via Wikidata; the Indian Ocean at Margate, on the South Coast near Port Shepstone, by <3>Bernard Dupont</3> (CC BY-SA 2.0); zebras in Pilanesberg National Park, inside the Bushveld complex, by <4>South African Tourism</4> (CC BY 2.0), via Flickr.
+#bad6baed
+Photos: the forest of Fontainebleau by <1>Thesupermat</1> (CC BY-SA 3.0), via Wikidata; the Indian Ocean at Margate, on the South Coast near Port Shepstone, by <2>Bernard Dupont</2> (CC BY-SA 2.0); zebras in Pilanesberg National Park, inside the Bushveld complex, by <3>South African Tourism</3> (CC BY 2.0), via Flickr.
+#ab5b8405
+<1>¶</1>How this project started
+#0361145e
+This project was born in December 2026, during a training that <1>Olusoji Ajao</1> runs with Afrocentric Connect: the Business Diplomacy Certification Course, Batch 2.
+#a2bfc789
+Olusoji, who writes on business and trade in Africa, then gave me good advice in a <1>public comment on LinkedIn</1>: think about the return on investment, so that the work can last. I agree, and thank you, Olusoji. Free training needs a steady source of income. But when we restore land after mining, who should get the return? My first answer is in the post <2>What comes back, and to whom?</2>
 #862c92da
 <1>¶</1>Why a sprout?
 #343fc811
@@ -295,10 +301,6 @@ The network of 21 hubs needs people: the <1>governance page</1> explains the rol
 <1>Language contributor:</1> <2>Mohamed Ahmed Marei</2>, who reviewed the Arabic search words of the Tender Desk. The Cairo hub opens in 2036, and we can start to collaborate now.
 #6ca3040c
 <1>Ask for a role</1> <2>See the people</2>
-#ad53d536
-Where I work
-#22390ad1
-Paris
 #151140a3
 Where I live
 #35a7e05f
@@ -313,8 +315,6 @@ Where I oversaw mine restoration
 The Savanna
 #462fbc3e
 Linda Angulo Lopez, functional ecologist: post-mining restoration in South Africa, then Mines Paris, INSEAD and open science.
-#7c3dda6f
-The Eiffel Tower and the Seine, Paris
 #740007f8
 Sandstone boulders and birches in the forest of Fontainebleau
 #cd9a6304

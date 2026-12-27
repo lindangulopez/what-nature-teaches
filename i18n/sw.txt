@@ -134,14 +134,8 @@ Ilisasishwa mwisho: 23 Desemba 2026.
 Kuhusu Linda Angulo Lopez
 #286e477a
 Linda Angulo Lopez
-#d5c13f05
-Mwanaikolojia wa utendaji anayefanya kazi katika sayansi huria
-#e7a026ef
-Nilikulia Port Shepstone, Afrika Kusini, na ninaishi Fontainebleau. Ninafanya kazi Software Heritage mjini Paris, nikisaidia taasisi za utafiti kuhifadhi, kunukuu na kuelezea msimbo wa programu ulio nyuma ya sayansi yao, na mimi ni mmoja wa waandishi wa CodeMeta 4.0, kiwango cha kimataifa cha metadata kwa programu za utafiti. Pia ninawashauri watu wanaotumia data ya satelaiti na GIS barani Afrika na Karibiani.
 #2089374d
 <1>Soma blogu</1> <2>CV</2> <3>Habari</3>
-#36356cf1
-Picha: Paris na <1>Yann Caradec</1> (CC BY-SA 2.0) na msitu wa Fontainebleau na <2>Thesupermat</2> (CC BY-SA 3.0), kupitia Wikidata; Bahari ya Hindi huko Margate, kwenye Pwani ya Kusini karibu na Port Shepstone, na <3>Bernard Dupont</3> (CC BY-SA 2.0); punda milia katika Hifadhi ya Taifa ya Pilanesberg, ndani ya eneo la Bushveld, na <4>South African Tourism</4> (CC BY 2.0), kupitia Flickr.
 #dc33f032
 Kutoka migodini hadi sayansi huria
 #bbe5ffb0
@@ -740,8 +734,6 @@ Minyororo ya thamani yenye haki ni ramani ya 13 ya <1>Kuondoa ukoloni katika tek
 Jinsi maeneo ya uchimbaji na kampuni na nchi zinazonunua metali zao zinavyoweza kunufaika pamoja: mihadhara, muhtasari wa maeneo na warsha na Linda Angulo Lopez.
 #fba1af08
 Ramani ya minyororo ya thamani yenye haki kati ya maeneo ya uchimbaji na nchi zinazonunua metali zao
-#ad53d536
-Ninapofanya kazi
 #22390ad1
 Paris
 #151140a3
@@ -1763,3 +1755,15 @@ Nafasi 134 za kujitolea ziko wazi Accra, Johannesburg na Karibi: video ya sekund
 <1>Jitolee kwa fomu</1> <2>Chagua jukumu lako kwenye GitHub</2>
 #711f4075
 Pia kwenye YouTube: <1>tazama video kwenye YouTube</1>.
+#ee81f301
+Mwanaikolojia wa utendaji
+#e465fc56
+Nilikulia Port Shepstone, Afrika Kusini, na ninaishi Fontainebleau, Ufaransa. Nataka kutumia nafasi yangu ya ushawishi kuunganisha watu barani Afrika, Karibiani na Ulaya, ili ardhi itunzwe katika kila hatua ya uchimbaji madini, na faida iwarudie watu wanaoishi juu yake.
+#ab5b8405
+<1>¶</1>Jinsi mradi huu ulivyoanza
+#0361145e
+Mradi huu ulizaliwa Desemba 2026, wakati wa mafunzo ambayo <1>Olusoji Ajao</1> anayaendesha pamoja na Afrocentric Connect: Business Diplomacy Certification Course, Batch 2.
+#a2bfc789
+Olusoji, anayeandika kuhusu biashara barani Afrika, kisha alinipa ushauri mzuri katika <1>maoni ya wazi kwenye LinkedIn</1>: fikiria faida ya uwekezaji, ili kazi iweze kudumu. Nakubali, na asante, Olusoji. Mafunzo ya bure yanahitaji chanzo cha mapato cha kudumu. Lakini tunaporejesha ardhi baada ya uchimbaji madini, nani anapaswa kupata faida? Jibu langu la kwanza liko katika makala <2>What comes back, and to whom?</2> (kwa Kiingereza).
+#bad6baed
+Picha: msitu wa Fontainebleau na <1>Thesupermat</1> (CC BY-SA 3.0), kupitia Wikidata; Bahari ya Hindi huko Margate, kwenye Pwani ya Kusini karibu na Port Shepstone, na <2>Bernard Dupont</2> (CC BY-SA 2.0); punda milia katika Hifadhi ya Taifa ya Pilanesberg, ndani ya eneo la Bushveld, na <3>South African Tourism</3> (CC BY 2.0), kupitia Flickr.

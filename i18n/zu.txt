@@ -134,14 +134,8 @@ Igcine ukubuyekezwa: 23 uDisemba 2026.
 Mayelana noLinda Angulo Lopez
 #286e477a
 Linda Angulo Lopez
-#d5c13f05
-Isazi se-ikholoji yokusebenza esisebenza kwisayensi evulekile
-#e7a026ef
-Ngikhulele ePort Shepstone, eNingizimu Afrika, futhi ngihlala eFontainebleau. Ngisebenza kwa-Software Heritage eParis, ngisiza izikhungo zocwaningo ukugcina, ukucaphuna nokuchaza ikhodi yesofthiwe esekela isayensi yazo, futhi ngingomunye wababhali be-CodeMeta 4.0, izinga lomhlaba lemethadatha yesofthiwe yocwaningo. Ngiphinde ngeluleke abantu abasebenzisa idatha yesathelayithi ne-GIS e-Afrika naseCaribbean.
 #2089374d
 <1>Funda ibhulogi</1> <2>I-CV</2> <3>Izindaba</3>
-#36356cf1
-Izithombe: iParis ngu-<1>Yann Caradec</1> (CC BY-SA 2.0) nehlathi laseFontainebleau ngu-<2>Thesupermat</2> (CC BY-SA 3.0), nge-Wikidata; i-Indian Ocean eMargate, ogwini oluseningizimu eduze kwasePort Shepstone, ngu-<3>Bernard Dupont</3> (CC BY-SA 2.0); amadube ePilanesberg National Park, ngaphakathi kwe-Bushveld, nge-<4>South African Tourism</4> (CC BY 2.0), nge-Flickr.
 #dc33f032
 Ukusuka ezimayini kuya kwisayensi evulekile
 #bbe5ffb0
@@ -740,8 +734,6 @@ Uchungechunge lwenani olunobulungiswa luyimephu ye-13 ye-<1>Ukususa ubukoloni ku
 Indlela izifunda zezimayini nezinkampani namazwe athenga izinsimbi zazo ezingazuza ngayo ndawonye: izinkulumo, imibiko yezifunda namawekshophu noLinda Angulo Lopez.
 #fba1af08
 Imephu yochungechunge lwenani olunobulungiswa phakathi kwezifunda zezimayini namazwe athenga izinsimbi zazo
-#ad53d536
-Lapho ngisebenza khona
 #22390ad1
 EParis
 #151140a3
@@ -1764,3 +1756,15 @@ Kunezikhala zokuvolontiya ezingu-134 e-Accra, eGoli naseCaribbean: ividiyo yamas
 <1>Volontiya ngefomu</1> <2>Khetha indima yakho ku-GitHub</2>
 #711f4075
 Naku-YouTube: <1>buka ividiyo ku-YouTube</1>.
+#ee81f301
+Isazi se-ikholoji yokusebenza
+#e465fc56
+Ngikhulele ePort Shepstone, eNingizimu Afrika, futhi ngihlala eFontainebleau, eFrance. Ngifuna ukusebenzisa isikhundla sami sethonya ukuxhumanisa abantu e-Afrika, eCaribbean naseYurophu, ukuze umhlaba unakekelwe kuso sonke isigaba sokumba izimayini, futhi inzuzo ibuyele kubantu abahlala kuwo.
+#ab5b8405
+<1>¶</1>Le phrojekthi yaqala kanjani
+#0361145e
+Le phrojekthi yazalwa ngoDisemba 2026, ngesikhathi sokuqeqeshwa okwenziwa ngu-<1>Olusoji Ajao</1> ne-Afrocentric Connect: i-Business Diplomacy Certification Course, Batch 2.
+#a2bfc789
+U-Olusoji, obhala ngebhizinisi nohwebo e-Afrika, wabe esenginika iseluleko esihle <1>kumazwana asesidlangalaleni ku-LinkedIn</1>: cabanga ngembuyiselo yotshalomali, ukuze umsebenzi uqhubeke isikhathi eside. Ngiyavuma, futhi ngiyabonga, Olusoji. Ukuqeqeshwa kwamahhala kudinga umthombo wemali ohlala ukhona. Kodwa uma sibuyisela umhlaba esimweni ngemva kokumbiwa kwezimayini, ngubani okufanele athole inzuzo? Impendulo yami yokuqala ikulo mbhalo: <2>What comes back, and to whom?</2> (ngesiNgisi).
+#bad6baed
+Izithombe: ihlathi laseFontainebleau ngu-<1>Thesupermat</1> (CC BY-SA 3.0), nge-Wikidata; i-Indian Ocean eMargate, ogwini oluseningizimu eduze kwasePort Shepstone, ngu-<2>Bernard Dupont</2> (CC BY-SA 2.0); amadube ePilanesberg National Park, ngaphakathi kwe-Bushveld, nge-<3>South African Tourism</3> (CC BY 2.0), nge-Flickr.
