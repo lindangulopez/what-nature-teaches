@@ -134,8 +134,8 @@ Ilisasishwa mwisho: 23 Desemba 2026.
 Kuhusu Linda Angulo Lopez
 #286e477a
 Linda Angulo Lopez
-#2089374d
-<1>Soma blogu</1> <2>CV</2> <3>Habari</3>
+#3b211b8e
+<1>Chagua mahali na ujitolee</1> <2>Soma blogu</2> <3>CV</3> <4>Habari</4>
 #dc33f032
 Kutoka migodini hadi sayansi huria
 #bbe5ffb0
@@ -808,8 +808,8 @@ Nani analipia sehemu ya bure ya kazi hii?
 
 #57e6b674
 Sehemu ya kazi hii ni ya bure, ili watu wanaoishi kwenye ardhi iliyochimbwa madini waweze kushiriki: mihadhara na vikao vya vikundi vya jamii na wanafunzi. Wafadhili na washirika wa ruzuku wanaweza kusaidia kuilipia.
-#eb3a0202
-<1>Toa msaada au ushirika wa ruzuku</1> <2>Inalipia nini</2> <3>Hakiki lugha</3> <4>Jiunge na mtandao</4>
+#998bb366
+<1>Toa msaada au ushirika wa ruzuku</1> <2>Inalipia nini</2> <3>Hakiki lugha</3> <4>Jiunge na mtandao</4> <5>Jitolee</5>
 
 #f12b1cb4
 Tumia fomu na uandike "mfadhili", "ruzuku" au "mhakiki" kwenye ujumbe. Nitakujibu kwa pendekezo fupi.
@@ -1513,11 +1513,11 @@ Kipya: kitovu cha 21, katika Karibi, <1>Kingston, Jamaika</1>, kimepangwa kufung
 #c356782c
 Ramani ya Afrika na Karibi yenye vitovu 21 vilivyopangwa na mwaka ambao kila kimoja kitafunguliwa.
 
-#95c23d10
-Vitovu 21 vilivyopangwa na mwaka ambao kila kimoja kitafunguliwa. Ili kujitolea, chagua kitovu, kisha andika jina lake kwenye kisanduku cha ujumbe cha fomu. Ramani na mwandishi; mipaka: Natural Earth.
+#55abdc8f
+Vitovu 21 vilivyopangwa na mwaka ambao kila kimoja kitafunguliwa. Ili kujitolea, chagua kitovu kwenye ramani, kisha mada kwenye ukurasa unaofuata. Ramani na mwandishi; mipaka: Natural Earth.
 
-#763470ad
-Vitovu 21 vilivyopangwa na mwaka ambao kila kimoja kitafunguliwa. Miaka hii ni ikiwa mimi ndiye nitaongoza vitovu; kitovu kinaweza kufunguliwa mapema zaidi mtu mwingine akijitolea kukiongoza. Ili kujitolea, chagua kitovu, kisha andika jina lake kwenye kisanduku cha ujumbe cha fomu. Ramani na mwandishi; mipaka: Natural Earth.
+#54f3d0be
+Vitovu 21 vilivyopangwa na mwaka ambao kila kimoja kitafunguliwa. Miaka hii ni ikiwa mimi ndiye nitaongoza vitovu; kitovu kinaweza kufunguliwa mapema zaidi mtu mwingine akijitolea kukiongoza. Ili kujitolea, chagua kitovu kwenye ramani, kisha mada kwenye ukurasa unaofuata. Ramani na mwandishi; mipaka: Natural Earth.
 
 #7e193893
 Kingston
@@ -1751,8 +1751,17 @@ Panga bei ya utunzaji baada ya kupanda
 Masomo yanatoa mazoezi ya kwanza, kwenye eneo la mafunzo. Hayachukui nafasi ya afisa wa mazingira wa mgodi, wahandisi wake wala maabara. Bado hayahusu mashimo ya utafiti, vumbi, kelele, mabwawa ya mabaki ya mgodi wala fedha zilizotengwa kwa ajili ya kufunga mgodi.
 #580512bd
 Nafasi 134 za kujitolea ziko wazi Accra, Johannesburg na Karibi: video ya sekunde 110 kwa Kiingereza, yenye manukuu ya Kiingereza (27 Desemba 2026). Usimulizi kwa sauti ya Linda, sehemu yake imetengenezwa kwa AI. Picha: pundamilia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0. <1>Toa alama na maoni</1>. <2>Tazama hotuba ya dakika 15 ya 23 Desemba 2026</2>.
-#0b48211e
-<1>Jitolee kwa fomu</1> <2>Chagua jukumu lako kwenye GitHub</2>
+#f31369c5
+<1>Chagua mahali na ujitolee</1>
+
+#d16d90c6
+Je, ungependa kusaidia? Unaweza kujitolea sasa, na huhitaji diploma.
+
+#d43c4f45
+<1>Chagua mahali na ujitolee</1> <2>Fanya kazi nami</2>
+
+#cbf217d4
+Jitolee
 #711f4075
 Pia kwenye YouTube: <1>tazama video kwenye YouTube</1>.
 #ee81f301

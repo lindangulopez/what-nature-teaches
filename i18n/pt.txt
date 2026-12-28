@@ -159,8 +159,8 @@ A aplicação Tender Desk lê o seu concurso no seu navegador e guarda o seu tra
 Sobre Linda Angulo Lopez
 #286e477a
 Linda Angulo Lopez
-#2089374d
-<1>Ler o blogue</1> <2>CV</2> <3>Notícias</3>
+#3b211b8e
+<1>Escolher um lugar e ser voluntário</1> <2>Ler o blogue</2> <3>CV</3> <4>Notícias</4>
 #dc33f032
 Das minas à ciência aberta
 #bbe5ffb0
@@ -819,8 +819,8 @@ Quem paga a parte gratuita do trabalho?
 
 #57e6b674
 Parte deste trabalho é gratuita, para que as pessoas que vivem em terras mineiras possam participar: as palestras e as sessões para grupos comunitários e de estudantes. Patrocinadores e parceiros de financiamento podem ajudar a pagá-la.
-#eb3a0202
-<1>Oferecer apoio ou uma parceria de financiamento</1> <2>O que paga</2> <3>Rever uma língua</3> <4>Juntar-se à rede</4>
+#998bb366
+<1>Oferecer apoio ou uma parceria de financiamento</1> <2>O que paga</2> <3>Rever uma língua</3> <4>Juntar-se à rede</4> <5>Ser voluntário</5>
 
 #f12b1cb4
 Use o formulário e escreva "patrocinador", "financiamento" ou "revisor" na mensagem. Responderei com uma proposta curta.
@@ -1524,11 +1524,11 @@ Novo: um 21.º polo, nas Caraíbas, <1>Kingston, Jamaica</1>, previsto para 2029
 #c356782c
 Mapa de África e das Caraíbas com os 21 polos previstos e o ano de abertura de cada um.
 
-#95c23d10
-Os 21 polos previstos e o ano de abertura de cada um. Para se voluntariar, escolha um polo e escreva o nome dele na caixa de mensagem do formulário. Mapa da autora; fronteiras: Natural Earth.
+#55abdc8f
+Os 21 polos previstos e o ano de abertura de cada um. Para se voluntariar, escolha um polo no mapa e, na página seguinte, um tema. Mapa da autora; fronteiras: Natural Earth.
 
-#763470ad
-Os 21 polos previstos e o ano de abertura de cada um. Os anos são válidos se for eu a liderar os polos; um polo pode abrir mais cedo se outra pessoa se comprometer a liderá-lo. Para se voluntariar, escolha um polo e escreva o nome dele na caixa de mensagem do formulário. Mapa da autora; fronteiras: Natural Earth.
+#54f3d0be
+Os 21 polos previstos e o ano de abertura de cada um. Os anos são válidos se for eu a liderar os polos; um polo pode abrir mais cedo se outra pessoa se comprometer a liderá-lo. Para se voluntariar, escolha um polo no mapa e, na página seguinte, um tema. Mapa da autora; fronteiras: Natural Earth.
 
 #7e193893
 Kingston
@@ -1762,8 +1762,17 @@ Calcular o preço dos cuidados depois da plantação
 As lições dão uma primeira prática, em terreno de treino. Não substituem o responsável ambiental da mina, os seus engenheiros nem um laboratório. Ainda não tratam das perfurações, da poeira, do ruído, das barragens de rejeitados nem do dinheiro reservado para o encerramento.
 #580512bd
 Há 134 lugares de voluntariado abertos em Acra, em Joanesburgo e nas Caraíbas: um vídeo de 110 segundos em inglês, com legendas em inglês (27 de dezembro de 2026). Narração com a voz de Linda, em parte gerada com IA. Fotografia: zebras no Parque Nacional de Pilanesberg, South African Tourism, CC BY 2.0. <1>Avaliar e comentar</1>. <2>Ver a palestra de 15 minutos de 23 de dezembro de 2026</2>.
-#0b48211e
-<1>Ser voluntário com o formulário</1> <2>Escolher a sua função no GitHub</2>
+#f31369c5
+<1>Escolher um lugar e ser voluntário</1>
+
+#d16d90c6
+Gostaria de ajudar? Pode ser voluntário desde já, e não precisa de diploma.
+
+#d43c4f45
+<1>Escolher um lugar e ser voluntário</1> <2>Trabalhe comigo</2>
+
+#cbf217d4
+Ser voluntário
 #711f4075
 Também no YouTube: <1>ver o vídeo no YouTube</1>.
 #ee81f301

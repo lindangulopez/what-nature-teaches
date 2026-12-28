@@ -207,15 +207,38 @@ writeFileSync(join(OUT,'open','index.html'),page({path:'graduates/open/',up:'../
 main:`${SHAPE}<section class="hero">
       <h1>Could this be you?</h1>
       <p class="question">${hubs.reduce((n,h)=>n+count(h),0).toLocaleString('en-GB')} places are open in 21 hubs.</p>
-      <p class="lead">Each blank profile below is waiting for a person. Choose your hub, choose a topic, and volunteer to help people heal land after mining.</p>
+      <p class="lead">Volunteer to help people heal land after mining. Choose a place and a topic, then press the button.</p>
+      <form id="pick" class="pick" hidden>
+        <label>1. Where?
+          <select id="pick-where" required>
+            <option value="">Choose a place</option>
+            <optgroup label="Places planned for 2027">
+${planned.flatMap(([c,a])=>a.map(x=>`              <option value="${anchor(x)}">${e(c)}: ${e(x.split(',')[0])}</option>`)).join('\n')}
+            </optgroup>
+            <optgroup label="The 21 hubs">
+${hubs.map(h=>`              <option value="${h.slug}">${e(h.name.en)} (${h.year})</option>`).join('\n')}
+            </optgroup>
+          </select>
+        </label>
+        <label>2. Which topic?
+          <select id="pick-topic" required>
+            <option value="">Choose a topic</option>
+${SPOKES.map((s,n)=>`            <option value="${n+1}">${cap(TOPIC[s])}: ${DUTY[s][0].toLowerCase()}, and more</option>`).join('\n')}
+          </select>
+        </label>
+        <p><button class="button big" type="submit">Volunteer</button> <span class="small" id="pick-said" role="status"></span></p>
+        <p class="small">Next, you choose how to send your request: a private form, or GitHub. Nothing is sent before that.</p>
+      </form>
+      <noscript><p><a class="button big" href="#hubs">Choose a place and volunteer</a></p></noscript>
       <p>You don't need a certificate or a diploma. You need to be 18 or over, to know the place or its people, and to have a little time. You can live anywhere in the country or region.</p>
-      <p lang="fr">Chaque profil vide attend une personne. Choisissez un pôle et un thème, puis proposez-vous comme bénévole. Aucun certificat n'est demandé ; il faut avoir 18 ans ou plus.</p>
+      <p>Would you like to lead a topic, co-lead a hub or check a language? <a href="#hubs">See all the roles, hub by hub</a>.</p>
+      <p lang="fr">Pour être bénévole, choisissez un lieu et un thème, puis appuyez sur « Volunteer ». Aucun certificat n'est demandé ; il faut avoir 18 ans ou plus.</p>
     </section>
     <section id="how">
       <h2>How it works</h2>
       <ol>
-        <li>Find your hub and click a task, a blank profile or a button. A window opens with two ways to send your request: the private form, or GitHub. A task or a volunteer profile asks for the role of volunteer in that topic.</li>
-        <li>Never used GitHub? <a href="https://arcg.is/ej8ba1">Use the private form</a>: write "role", then the role, the topic, the hub and your languages. If you know GitHub, create an issue there. Everyone can see it, so leave out your phone number, address and email. To learn GitHub, <a href="../../news/#volunteer-with-github">follow this guide</a> (<a href="../../fr/actualites/#benevole-avec-github" lang="fr">en français</a>).</li>
+        <li>Choose a place and a topic above, or find your hub below and click a task, a blank profile or a button. A window opens with two ways to send your request: the private form, or GitHub. A task or a volunteer profile asks for the role of volunteer in that topic.</li>
+        <li>Never used GitHub? Use the private form: your choice is already written in it. If you know GitHub, create an issue there. Everyone can see it, so leave out your phone number, address and email. To learn GitHub, <a href="../../news/#volunteer-with-github">follow this guide</a> (<a href="../../fr/actualites/#benevole-avec-github" lang="fr">en français</a>).</li>
         <li>I read your request, we talk, and I designate the roles. Your name then takes the place of a blank profile, if you agree.</li>
       </ol>
       <p>All the roles are voluntary for now, and nobody pays to join. The year shown is if I lead the hub; it can open earlier if someone else commits to leading it. You can volunteer today and help to prepare it. The <a href="../../governance/">governance page</a> explains who decides what.</p>
@@ -261,9 +284,8 @@ ${[h.places.en[n],h.abroad.en[n]].map(x=>`            <li id="${anchor(x)}"><str
       <p>Your choice: <strong id="ways-place"></strong></p>
       <section>
         <h3>I have not used GitHub yet</h3>
-        <p>Please use the form. It is private, and you don't need an account. Copy this line into your message, then add your languages:</p>
-        <p class="line"><code id="ways-line"></code> <button class="button ghost" type="button" id="ways-copy">Copy</button> <span class="small" id="ways-said" role="status"></span></p>
-        <p><a class="button" href="https://arcg.is/ej8ba1" target="_blank" rel="noopener">Use the form</a></p>
+        <p>Please use the form. It is private, and you don't need an account. Your choice is already in the message box: add your languages, your name and your email.</p>
+        <p><a class="button" id="ways-form" href="https://arcg.is/ej8ba1" target="_blank" rel="noopener">Use the form</a></p>
         <p class="small" lang="fr">Vous n'avez jamais utilisé GitHub ? Passez par le formulaire : il est privé et ne demande pas de compte.</p>
       </section>
       <section>
@@ -288,11 +310,17 @@ ${[h.places.en[n],h.abroad.en[n]].map(x=>`            <li id="${anchor(x)}"><str
 const show=()=>{const t=document.getElementById(location.hash.slice(1)),d=t?.closest('details.hub-open');if(d){d.open=true;t.scrollIntoView()}};
 addEventListener('hashchange',show);show();
 // a request link opens the window with the two ways, the form or GitHub; without JavaScript it goes to GitHub
-const $=id=>document.getElementById(id),ways=$('ways');
-const choose=a=>{const place=new URL(a.href).searchParams.get('place');$('ways-place').textContent=place;$('ways-line').textContent='role, '+place;$('ways-issue').href=a.href;$('ways-said').textContent='';ways.showModal();ways.scrollTop=0};
-$('ways-copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('ways-line').textContent);$('ways-said').textContent='Copied.'}catch{getSelection().selectAllChildren($('ways-line'));$('ways-said').textContent='Selected: now copy it.'}});
+const $=id=>document.getElementById(id),ways=$('ways'),FORM='https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate&field:request_a_talk_or_training=Contribution&field:message=';
+const choose=a=>{const place=new URL(a.href).searchParams.get('place');$('ways-place').textContent=place;$('ways-form').href=FORM+encodeURIComponent('role, '+place+'. My languages: ');$('ways-issue').href=a.href;ways.showModal();ways.scrollTop=0};
 ways.addEventListener('click',ev=>{if(ev.target!==ways)return;const b=ways.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)ways.close()});
 // a click on a blank profile does the same as the button of its role; the buttons serve the keyboard
+// the choice in the introduction clicks the link of that place or hub; a place of 2027 has one topic
+const pick=$('pick'),where=$('pick-where'),what=$('pick-topic');pick.hidden=false;
+const sync=()=>{const li=where.value.startsWith('place-')&&$(where.value);if(li)what.value=[...li.closest('details').querySelectorAll('.place')].indexOf(li.closest('.place'));else if(what.disabled)what.value='';what.disabled=!!li;$('pick-said').textContent=li?'This place has one topic.':''};
+// a link such as ?hub=accra, from the maps, chooses the hub
+const asked=new URLSearchParams(location.search).get('hub');if([...where.options].some(o=>o.value&&o.value===asked))where.value=asked;
+where.addEventListener('change',sync);addEventListener('pageshow',sync);
+pick.addEventListener('submit',ev=>{ev.preventDefault();const t=$(where.value),a=t.tagName==='LI'?t.querySelector('a[aria-label^="volunteer"]'):t.querySelectorAll('.place')[what.value].querySelector('a.button[data-role="contributor"]');if(a)a.click();else $('pick-said').textContent='All the volunteer places are taken there. Please choose another.'});
 $('hubs').addEventListener('click',ev=>{
   const a=ev.target.closest('a[href*="/issues/new?"]');
   if(a){if(ways.showModal&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey)){ev.preventDefault();choose(a)}return}
@@ -300,7 +328,7 @@ $('hubs').addEventListener('click',ev=>{
   const b=[...s.closest('.place').querySelectorAll('a.button')].filter(a=>a.dataset.role===s.parentNode.dataset.role),i=[...s.parentNode.children].indexOf(s);(b[i]||b[0])?.click();
 });
 </script>
-`}).replace('hub.css"','hub.css?v=4"'));// raise v when the style of the window changes, so that browsers load it
+`}).replace('hub.css"','hub.css?v=5"'));// raise v when the style of the window changes, so that browsers load it
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',
 main:`<section class="hero">

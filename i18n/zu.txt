@@ -134,8 +134,8 @@ Igcine ukubuyekezwa: 23 uDisemba 2026.
 Mayelana noLinda Angulo Lopez
 #286e477a
 Linda Angulo Lopez
-#2089374d
-<1>Funda ibhulogi</1> <2>I-CV</2> <3>Izindaba</3>
+#3b211b8e
+<1>Khetha indawo bese uyavolontiya</1> <2>Funda ibhulogi</2> <3>I-CV</3> <4>Izindaba</4>
 #dc33f032
 Ukusuka ezimayini kuya kwisayensi evulekile
 #bbe5ffb0
@@ -802,8 +802,8 @@ Ubani okhokhela ingxenye yamahhala yalo msebenzi?
 
 #57e6b674
 Enye ingxenye yalo msebenzi iyamahhala, ukuze abantu abahlala emhlabeni owambiwe bakwazi ukubamba iqhaza: izinkulumo nezikhathi zamaqembu omphakathi nabafundi. Abaxhasi nabalingani bezibonelelo bangasiza ukuyikhokhela.
-#eb3a0202
-<1>Nikeza ukwesekwa noma ubambiswano lwesibonelelo</1> <2>Okukhokhelwayo</2> <3>Hlola ulimi</3> <4>Joyina inethiwekhi</4>
+#998bb366
+<1>Nikeza ukwesekwa noma ubambiswano lwesibonelelo</1> <2>Okukhokhelwayo</2> <3>Hlola ulimi</3> <4>Joyina inethiwekhi</4> <5>Volontiya</5>
 
 #f12b1cb4
 Sebenzisa ifomu bese ubhala ethi "umxhasi", "isibonelelo" noma "umhloli" kumlayezo. Ngizophendula ngesiphakamiso esifushane.
@@ -1514,11 +1514,11 @@ Okusha: isizinda sama-21, eCaribbean, <1>iKingston, eJamaica</1>, sihlelelwe u-2
 #c356782c
 Imephu yase-Afrika neCaribbean enezizinda ezingu-21 ezihleliwe nonyaka esivulwa ngawo ngasinye.
 
-#95c23d10
-Izizinda ezingu-21 ezihleliwe nonyaka esivulwa ngawo ngasinye. Ukuze uvolontiye, khetha isizinda, bese ubhala igama laso ebhokisini lomlayezo lefomu. Imephu ngumbhali; imingcele: Natural Earth.
+#55abdc8f
+Izizinda ezingu-21 ezihleliwe nonyaka esivulwa ngawo ngasinye. Ukuze uvolontiye, khetha isizinda emephini, bese ukhetha isihloko ekhasini elilandelayo. Imephu ngumbhali; imingcele: Natural Earth.
 
-#763470ad
-Izizinda ezingu-21 ezihleliwe nonyaka esivulwa ngawo ngasinye. Le minyaka isebenza uma kuyimi engihola izizinda; isizinda singavulwa ngaphambi kwalokho uma omunye umuntu ezibophezela ukusihola. Ukuze uvolontiye, khetha isizinda, bese ubhala igama laso ebhokisini lomlayezo lefomu. Imephu ngumbhali; imingcele: Natural Earth.
+#54f3d0be
+Izizinda ezingu-21 ezihleliwe nonyaka esivulwa ngawo ngasinye. Le minyaka isebenza uma kuyimi engihola izizinda; isizinda singavulwa ngaphambi kwalokho uma omunye umuntu ezibophezela ukusihola. Ukuze uvolontiye, khetha isizinda emephini, bese ukhetha isihloko ekhasini elilandelayo. Imephu ngumbhali; imingcele: Natural Earth.
 
 #7e193893
 iKingston
@@ -1752,8 +1752,17 @@ Bala intengo yokunakekela ngemva kokutshala
 Izifundo zinikeza umkhuba wokuqala, endaweni yokuqeqesha. Azithathi indawo yesikhulu sezemvelo semayini, onjiniyela bayo noma ilebhu. Okwamanje azikhulumi ngezimbobo zokuhlola, uthuli, umsindo, amadamu emfucuza yemayini noma imali ebekelwe ukuvalwa kwemayini.
 #580512bd
 Kunezikhala zokuvolontiya ezingu-134 e-Accra, eGoli naseCaribbean: ividiyo yamasekhondi angu-110 ngesiNgisi, enemibhalo engezansi yesiNgisi (27 Disemba 2026). Ukulandisa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Isithombe: amadube ePilanesberg National Park, South African Tourism, CC BY 2.0. <1>Linganisa futhi uphawule</1>. <2>Buka inkulumo yemizuzu eyi-15 yangomhla ka-23 Disemba 2026</2>.
-#0b48211e
-<1>Volontiya ngefomu</1> <2>Khetha indima yakho ku-GitHub</2>
+#f31369c5
+<1>Khetha indawo bese uyavolontiya</1>
+
+#d16d90c6
+Ungathanda ukusiza? Ungavolontiya manje, futhi awudingi idiploma.
+
+#d43c4f45
+<1>Khetha indawo bese uyavolontiya</1> <2>Sebenza nami</2>
+
+#cbf217d4
+Volontiya
 #711f4075
 Naku-YouTube: <1>buka ividiyo ku-YouTube</1>.
 #ee81f301
