@@ -23,10 +23,10 @@
     "about": "Thank you, Mohamed! As a native Arabic speaker and software engineer in Egypt, he reviewed the Arabic search words of the Tender Desk and found why some requirements in Arabic tenders were missed. The Cairo hub opens in 2036, and we can start to collaborate now.",
     "hubCard": {
       "hub": "cairo",
-      "ar": ["مساهم لغوي", "شكرًا يا محمد! راجع كلمات البحث العربية في Tender Desk، وقواعد السلامة والدروس الستة في هذه الصفحة. يُفتتح المحور في 2036، ويمكننا أن نبدأ التعاون الآن."],
-      "en": ["Language contributor", "Thank you, Mohamed! He reviewed the Arabic search words of the Tender Desk, and the safety rules and the six lessons on this page. The hub opens in 2036, and we can start to collaborate now."]
+      "ar": ["مساهم لغوي", "شكرًا يا محمد! راجع كلمات البحث العربية في Tender Desk، وقواعد السلامة والدروس الستة وأقسام المحيط في هذه الصفحة. يُفتتح المحور في 2036، ويمكننا أن نبدأ التعاون الآن."],
+      "en": ["Language contributor", "Thank you, Mohamed! He reviewed the Arabic search words of the Tender Desk, and the safety rules, the six lessons and the ocean sections on this page. The hub opens in 2036, and we can start to collaborate now."]
     },
-    "work": [{"label": "Helped with Arabic", "text": "Review of the Arabic search words in the Tender Desk, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}, {"label": "Helped with Arabic", "text": "Review of the hub safety rules and the six lessons in Arabic, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}, {"label": "Contributes to a milestone", "text": "Site, tools and languages checked, July 2027", "link": "https://github.com/lindangulopez/what-nature-teaches/milestone/1"}],
+    "work": [{"label": "Helped with Arabic", "text": "Review of the Arabic search words in the Tender Desk, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}, {"label": "Helped with Arabic", "text": "Review of the hub safety rules, the six lessons and the ocean sections in Arabic, December 2026", "link": "https://github.com/lindangulopez/what-nature-teaches/issues/5"}, {"label": "Contributes to a milestone", "text": "Site, tools and languages checked, July 2027", "link": "https://github.com/lindangulopez/what-nature-teaches/milestone/1"}],
     "skills": ["software development", "Arabic text processing"],
     "languages": ["Arabic", "English"],
     "link": "https://github.com/mohmad-dev"
