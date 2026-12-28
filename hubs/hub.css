@@ -96,3 +96,6 @@ button.button.ghost { border: 2px solid var(--accent); }
 .ways .close:hover, .ways .close:focus-visible { background: var(--accent); color: var(--bg); }
 .in-place li { scroll-margin-top: 6rem; }
 .in-place li:target { background: var(--accent-soft); }
+#places-2027 { scroll-margin-top: 6rem; }
+.by-country { columns: 17rem; }
+.by-country li { break-inside: avoid; }

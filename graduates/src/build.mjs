@@ -198,6 +198,9 @@ const btn=(r,h,s,title,label,task)=>free(r,h,s)?`<a class="button" data-role="${
 const anchor=x=>'place-'+x.split(',')[0].normalize('NFD').toLowerCase().replace(/[^a-z]+/g,'-');
 const inPlace=(h,s,x)=>[['contributor','Volunteer','volunteer'],['spoke-leader','Spoke leader','lead this topic']].filter(([k])=>free(k,h,s)).map(([,t,label])=>`<a href="${e(ask(t,s,h,'in '+x))}" aria-label="${label}: ${e(x)}">${label}</a>`).join(' · ')||'all places are taken';
 const near=h=>hubs.flatMap(o=>o===h||!o.abroad?[]:o.abroad.en.filter(x=>x.split(', ').pop()===h.name.en.split(', ').pop()).map(x=>`        <p>In ${e(x.split(', ').pop())}? <a href="#${anchor(x)}">${e(x.split(',')[0])}</a> is planned for ${o.year}, with the ${e(o.name.en.split(',')[0])} hub. You can volunteer now.</p>\n`)).join('');
+// the same places by country, for people whose country has no hub
+const land=x=>x.split(', ').pop();
+const planned=Object.entries(hubs.filter(h=>h.abroad).flatMap(h=>[...h.places.en.map(x=>[land(h.name.en),x]),...h.abroad.en.map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
 writeFileSync(join(OUT,'open','index.html'),page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
@@ -219,6 +222,11 @@ main:`${SHAPE}<section class="hero">
     </section>
     <section id="hubs">
       <h2>Choose your hub</h2>
+      <p id="places-2027">Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:</p>
+      <ul class="by-country">
+${planned.map(([c,a])=>`        <li><strong>${e(c)}</strong>: ${a.map(x=>`<a href="#${anchor(x)}">${e(x.split(',')[0])}</a>`).join(' · ')}</li>`).join('\n')}
+      </ul>
+      <p>For another place, open the hub nearest to you:</p>
 ${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class="hub-open lead-card">
         <span class="avatar">${p.avatar?WNTAvatar.draw(p.avatar,`Avatar of ${p.name}`):BLANK}</span>
         <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>Leader, all ${hubs.length} hubs. I will be working with you, whichever hub you choose.</p>
@@ -292,7 +300,7 @@ $('hubs').addEventListener('click',ev=>{
   const b=[...s.closest('.place').querySelectorAll('a.button')].filter(a=>a.dataset.role===s.parentNode.dataset.role),i=[...s.parentNode.children].indexOf(s);(b[i]||b[0])?.click();
 });
 </script>
-`}).replace('hub.css"','hub.css?v=3"'));// raise v when the style of the window changes, so that browsers load it
+`}).replace('hub.css"','hub.css?v=4"'));// raise v when the style of the window changes, so that browsers load it
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',
 main:`<section class="hero">
