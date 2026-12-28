@@ -82,3 +82,13 @@ button.button.ghost { border: 2px solid var(--accent); }
 .lead-card p { margin: 0; }
 .slot.free { cursor: pointer; }
 .slot.free:hover .avatar svg { outline-style: solid; outline-width: 3px; }
+/* the window with the two ways to ask for a place */
+.ways { width: min(40rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 1.5rem); overflow-y: auto; box-sizing: border-box; border: 1px solid var(--line); border-radius: 10px; padding: 1.2rem 1.4rem; background: var(--bg); color: var(--text); }
+.ways::backdrop { background: rgba(0, 0, 0, .55); }
+.ways h2 { margin: 0 2.5rem .5rem 0; border: 0; padding: 0; }
+.ways h3 { margin: 0 0 .3rem; }
+.ways section { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1.1rem; margin: 1rem 0 0; }
+.ways section p { margin: .5rem 0; }
+.ways summary { cursor: pointer; }
+.ways code { display: block; overflow-wrap: anywhere; font-size: .9rem; line-height: 1.5; margin-bottom: .5rem; }
+.ways .close { position: absolute; top: .7rem; right: .8rem; width: 2.5rem; height: 2.5rem; font-size: 1.6rem; line-height: 1; border: 0; background: none; color: var(--text); cursor: pointer; }

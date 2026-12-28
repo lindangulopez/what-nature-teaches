@@ -184,7 +184,7 @@ ${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../cer
 }
 // graduates/open/: one blank profile for each free place, filled with the person once the request is approved
 const SHAPE='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="blank" viewBox="0 0 200 200"><rect width="200" height="200" fill="#e4dfd0"/><circle cx="100" cy="84" r="36" fill="#b9b29d"/><path d="M28 200C28 156 62 138 100 138S172 156 172 200Z" fill="#b9b29d"/></symbol></svg>',BLANK='<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#blank"/></svg>';
-// The tasks of each topic. A click on a task opens the request form for a volunteer, with the task on the first line. The last one is for the coast.
+// The tasks of each topic. A click on a task asks for the role of volunteer, with the task in the request. The last one is for the coast.
 const DUTY={'Listen first':['Meet people and listen','Run a village or neighbourhood meeting','Write the consent note','Meet fishers and shellfish gatherers'],'Pioneer grasses':['Collect native seed','Start a nursery','Plant and look after a site','Protect dunes and river banks'],'Wetland filter':['Walk and map a stream','Test the water','Look after a wetland','Follow the water to the sea'],'Local knowledge':['Record what elders agree to share','Teach the lessons','Take photos from the same point each season','Map mangroves and beaches'],'Local processing':['Help local firms read a tender','Price a job','Start or support a cooperative','Find work linked to the coast']};
 const COAST=new Set(['accra','johannesburg','kinshasa','nairobi','kingston','dakar','antananarivo','abuja','windhoek','abidjan','conakry','rabat','algiers','cairo','maputo','luanda']);// hubs whose country has a coast
 const places=(r,h,s)=>{const a=held[[r,h.slug,s].filter(Boolean).join(', ')]||[];return [...a,...Array(MAX[r]-a.length).fill(null)]};
@@ -207,8 +207,8 @@ main:`${SHAPE}<section class="hero">
     <section id="how">
       <h2>How it works</h2>
       <ol>
-        <li>Find your hub and click a task, a blank profile or a button. The request form opens, with your choice on the first line. A task or a volunteer profile asks for the role of volunteer in that topic.</li>
-        <li>Fill in the request on GitHub. Everyone can see it, so leave out your phone number, address and email. New to GitHub? <a href="../../news/#volunteer-with-github">Follow this guide</a> (<a href="../../fr/actualites/#benevole-avec-github" lang="fr">en français</a>). Prefer not to use it? <a href="https://arcg.is/ej8ba1">Use the private form</a>: write "role", then the role, the topic, the hub and your languages.</li>
+        <li>Find your hub and click a task, a blank profile or a button. A window opens with two ways to send your request: the private form, or GitHub. A task or a volunteer profile asks for the role of volunteer in that topic.</li>
+        <li>Never used GitHub? <a href="https://arcg.is/ej8ba1">Use the private form</a>: write "role", then the role, the topic, the hub and your languages. If you know GitHub, create an issue there. Everyone can see it, so leave out your phone number, address and email. To learn GitHub, <a href="../../news/#volunteer-with-github">follow this guide</a> (<a href="../../fr/actualites/#benevole-avec-github" lang="fr">en français</a>).</li>
         <li>I read your request, we talk, and I designate the roles. Your name then takes the place of a blank profile, if you agree.</li>
       </ol>
       <p>All the roles are voluntary for now, and nobody pays to join. The year shown is if I lead the hub; it can open earlier if someone else commits to leading it. You can volunteer today and help to prepare it. The <a href="../../governance/">governance page</a> explains who decides what.</p>
@@ -239,12 +239,48 @@ ${h.abroad?`          <p class="small">In 2027: ${e(h.places.en[n])} and ${e(h.a
         </div>`).join('\n')}
         <p class="small"><a href="../../hubs/${h.slug}/">Free training for this hub</a></p>
       </details>`).join('\n')}
-    </section>`,script:`<script>
+    </section>
+    <dialog id="ways" class="ways" aria-labelledby="ways-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <h2 id="ways-title">How would you like to ask?</h2>
+      <p>Your choice: <strong id="ways-place"></strong></p>
+      <section>
+        <h3>I have not used GitHub yet</h3>
+        <p>Please use the form. It is private, and you don't need an account. Copy this line into your message, then add your languages:</p>
+        <p class="line"><code id="ways-line"></code> <button class="button ghost" type="button" id="ways-copy">Copy</button> <span class="small" id="ways-said" role="status"></span></p>
+        <p><a class="button" href="https://arcg.is/ej8ba1" target="_blank" rel="noopener">Use the form</a></p>
+        <p class="small" lang="fr">Vous n'avez jamais utilisé GitHub ? Passez par le formulaire : il est privé et ne demande pas de compte.</p>
+      </section>
+      <section>
+        <h3>I know how to use GitHub</h3>
+        <p>Create an issue to ask for this place. Your choice is already on its first line. Everyone can see an issue, so leave out your phone number, address and email.</p>
+        <p><a class="button" id="ways-issue" href="${REPO}/issues/new?template=graduate.yml" target="_blank" rel="noopener">Create an issue</a></p>
+        <details>
+          <summary>Contribute to the project too: fork it</summary>
+          <p>An issue is enough to ask for a place. To correct a text, check a language or improve a page, work in your own copy, called a fork:</p>
+          <ol>
+            <li><a href="${REPO}/fork" target="_blank" rel="noopener">Fork the project</a>. You get your own copy on GitHub.</li>
+            <li>In your copy, open the file to change and click the pencil icon.</li>
+            <li>Make your change, click <strong>Commit changes</strong> and write a short message.</li>
+            <li>Click <strong>Contribute</strong>, then <strong>Open pull request</strong>. Say what you changed and why, and add the number of your issue if you have one.</li>
+            <li>I read it and reply. Once it is accepted, your change is on the site.</li>
+          </ol>
+          <p class="small">The <a href="${REPO}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">contributing guide</a> says which files to edit.</p>
+        </details>
+      </section>
+    </dialog>`,script:`<script>
 // opens the hub named in the address, for example #accra
 const show=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
 addEventListener('hashchange',show);show();
-// a click on a blank profile opens the same request form as the button of its role; the buttons serve the keyboard
-document.getElementById('hubs').addEventListener('click',ev=>{
+// a request link opens the window with the two ways, the form or GitHub; without JavaScript it goes to GitHub
+const $=id=>document.getElementById(id),ways=$('ways');
+const choose=a=>{const place=new URL(a.href).searchParams.get('place');$('ways-place').textContent=place;$('ways-line').textContent='role, '+place;$('ways-issue').href=a.href;$('ways-said').textContent='';ways.showModal();ways.scrollTop=0};
+$('ways-copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('ways-line').textContent);$('ways-said').textContent='Copied.'}catch{getSelection().selectAllChildren($('ways-line'));$('ways-said').textContent='Selected: now copy it.'}});
+ways.addEventListener('click',ev=>{if(ev.target!==ways)return;const b=ways.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)ways.close()});
+// a click on a blank profile does the same as the button of its role; the buttons serve the keyboard
+$('hubs').addEventListener('click',ev=>{
+  const a=ev.target.closest('a[href*="/issues/new?"]');
+  if(a){if(ways.showModal&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey)){ev.preventDefault();choose(a)}return}
   const s=ev.target.closest('.slot.free');if(!s)return;
   const b=[...s.closest('.place').querySelectorAll('a.button')].filter(a=>a.dataset.role===s.parentNode.dataset.role),i=[...s.parentNode.children].indexOf(s);(b[i]||b[0])?.click();
 });
