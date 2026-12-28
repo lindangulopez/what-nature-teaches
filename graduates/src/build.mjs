@@ -194,6 +194,10 @@ const slot=(p,name)=>p?`<li class="slot"><span class="avatar">${p.avatar?WNTAvat
 const row=(r,h,s,name)=>`<ul class="slots ${r}" data-role="${r}">${places(r,h,s).map(p=>slot(p,name)).join('')}</ul>`;
 const free=(r,h,s)=>places(r,h,s).filter(p=>!p).length;
 const btn=(r,h,s,title,label,task)=>free(r,h,s)?`<a class="button" data-role="${r}" href="${e(ask(title,s,h,task))}">${label}</a>`:'<span class="small">All places are taken.</span>';
+// the places of a hub of 2027: each one can be chosen, and the hub of the same country points to it
+const anchor=x=>'place-'+x.split(',')[0].normalize('NFD').toLowerCase().replace(/[^a-z]+/g,'-');
+const inPlace=(h,s,x)=>[['contributor','Volunteer','volunteer'],['spoke-leader','Spoke leader','lead this topic']].filter(([k])=>free(k,h,s)).map(([,t,label])=>`<a href="${e(ask(t,s,h,'in '+x))}" aria-label="${label}: ${e(x)}">${label}</a>`).join(' · ')||'all places are taken';
+const near=h=>hubs.flatMap(o=>o===h||!o.abroad?[]:o.abroad.en.filter(x=>x.split(', ').pop()===h.name.en.split(', ').pop()).map(x=>`        <p>In ${e(x.split(', ').pop())}? <a href="#${anchor(x)}">${e(x.split(',')[0])}</a> is planned for ${o.year}, with the ${e(o.name.en.split(',')[0])} hub. You can volunteer now.</p>\n`)).join('');
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
 writeFileSync(join(OUT,'open','index.html'),page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
@@ -221,7 +225,7 @@ ${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class=
       </div>
 `).join('')}${hubs.map((h,i)=>`      <details class="hub-open" id="${h.slug}"${i<2?' open':''}>
         <summary><strong>${e(h.name.en)}</strong> <span>opens in ${h.year} · ${count(h)} places open</span></summary>
-${people.flatMap(p=>p.roles.filter(r=>r.role==='language'&&(r.hubs==='all'||r.hubs.includes(h.slug))).map(r=>`        <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>${e(title(r))}${r.language?`: ${e(r.language)}`:''}. This hub opens in ${h.year}, and we can start to collaborate now.</p>\n`)).join('')}        <div class="place">
+${near(h)}${people.flatMap(p=>p.roles.filter(r=>r.role==='language'&&(r.hubs==='all'||r.hubs.includes(h.slug))).map(r=>`        <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>${e(title(r))}${r.language?`: ${e(r.language)}`:''}. This hub opens in ${h.year}, and we can start to collaborate now.</p>\n`)).join('')}        <div class="place">
           <h3>Co-leaders</h3>
           <p>Lead the hub with me: plan its sessions and support its spoke leaders.${h.abroad?' The two co-leaders share the work: one for the places in this country, one for the places in the Caribbean and elsewhere in Africa.':''}</p>
           ${row('co-leader',h,'','Co-leader')}
@@ -233,7 +237,10 @@ ${SPOKES.map((s,n)=>`        <div class="place">
           <ul class="tasks">
 ${DUTY[s].filter((_,k)=>k<3||COAST.has(h.slug)).map(t=>`            <li>${free('contributor',h,s)?`<a href="${e(ask('Volunteer',s,h,t))}">${t}</a>`:t}</li>`).join('\n')}
           </ul>
-${h.abroad?`          <p class="small">In 2027: ${e(h.places.en[n])} and ${e(h.abroad.en[n])}.</p>\n`:''}          ${row('spoke-leader',h,s,'Leader')}
+${h.abroad?`          <p>Places in ${h.year}:</p>
+          <ul class="in-place">
+${[h.places.en[n],h.abroad.en[n]].map(x=>`            <li id="${anchor(x)}"><strong>${e(x)}</strong>: ${inPlace(h,s,x)}</li>`).join('\n')}
+          </ul>\n`:''}          ${row('spoke-leader',h,s,'Leader')}
           ${row('contributor',h,s,'Volunteer')}
           <p>${btn('spoke-leader',h,s,'Spoke leader','Lead this topic')} ${btn('contributor',h,s,'Volunteer','Volunteer')}</p>
         </div>`).join('\n')}
@@ -269,8 +276,8 @@ ${h.abroad?`          <p class="small">In 2027: ${e(h.places.en[n])} and ${e(h.a
         </details>
       </section>
     </dialog>`,script:`<script>
-// opens the hub named in the address, for example #accra
-const show=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
+// opens the hub or the place named in the address, for example #accra or #place-saint-ann
+const show=()=>{const t=document.getElementById(location.hash.slice(1)),d=t?.closest('details.hub-open');if(d){d.open=true;t.scrollIntoView()}};
 addEventListener('hashchange',show);show();
 // a request link opens the window with the two ways, the form or GitHub; without JavaScript it goes to GitHub
 const $=id=>document.getElementById(id),ways=$('ways');
@@ -285,7 +292,7 @@ $('hubs').addEventListener('click',ev=>{
   const b=[...s.closest('.place').querySelectorAll('a.button')].filter(a=>a.dataset.role===s.parentNode.dataset.role),i=[...s.parentNode.children].indexOf(s);(b[i]||b[0])?.click();
 });
 </script>
-`}).replace('hub.css"','hub.css?v=2"'));// raise v when the style of the window changes, so that browsers load it
+`}).replace('hub.css"','hub.css?v=3"'));// raise v when the style of the window changes, so that browsers load it
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',
 main:`<section class="hero">
