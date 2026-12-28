@@ -1793,3 +1793,7 @@ Onde trabalho
 Veja <1>as tarefas em aberto no quadro do projeto</1> e <2>as etapas até 2037</2>, no GitHub (em inglês).
 #c5497bca
 Eventos
+#aef865f7
+Pesquisar em todo o site
+#bce06414
+Pesquisar

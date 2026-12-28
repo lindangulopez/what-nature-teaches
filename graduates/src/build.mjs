@@ -256,6 +256,7 @@ ${SPOKES.map((s,n)=>`            <option value="${n+1}">${cap(TOPIC[s])}: ${DUTY
     </section>
     <section id="hubs">
       <h2>Choose your hub</h2>
+<!--search-->
       <p id="places-2027">Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:</p>
       <ul class="by-country">
 ${planned.map(([c,a])=>`        <li><strong>${e(c)}</strong>: ${a.map(x=>`<a href="#${anchor(x)}">${e(x.split(',')[0])}</a>`).join(' · ')}</li>`).join('\n')}
@@ -332,6 +333,19 @@ const sync=()=>{const li=where.value.startsWith('place-')&&$(where.value);if(li)
 const asked=new URLSearchParams(location.search).get('hub');if([...where.options].some(o=>o.value&&o.value===asked))where.value=asked;
 where.addEventListener('change',sync);addEventListener('pageshow',sync);
 pick.addEventListener('submit',ev=>{ev.preventDefault();const t=$(where.value),a=t.tagName==='LI'?t.querySelector('a[data-role="contributor"]'):t.querySelectorAll('.place')[what.value].querySelector('a.button[data-role="contributor"]');if(a)a.click();else $('pick-said').textContent='All the volunteer places are taken there. Please choose another.'});
+// the search box keeps the topics that contain every word typed, with the name of their hub, and opens the hubs when there are three or fewer
+const find=$('find'),plain=t=>t.normalize('NFD').replace(/\\p{M}/gu,'').replace(/\u2019/g,"'").toLowerCase(),view=(el,ok)=>{el.style.display=ok?'':'none'};
+const hubs=[...document.querySelectorAll('details.hub-open')].map(d=>({d,open:d.open,places:[...d.querySelectorAll('.place')].map(p=>({p,text:plain(d.querySelector('summary').textContent+' '+p.textContent)}))}));
+const list=[...document.querySelectorAll('.by-country li')].map(li=>({li,text:plain(li.textContent)}));
+const seek=()=>{const words=plain(find.value).split(/\\s+/).filter(Boolean),has=t=>words.every(w=>t.includes(w)),c=$('find-count').dataset;
+  const kept=hubs.filter(h=>{let any=false;for(const {p,text} of h.places){const ok=has(text);view(p,ok);any||=ok}view(h.d,any);return any}),n=kept.length;
+  for(const h of hubs)h.d.open=words.length?n<=3&&kept.includes(h):h.open;
+  let near=0;for(const {li,text} of list){const ok=has(text);view(li,ok);near+=ok}
+  for(const el of [$('places-2027'),document.querySelector('.by-country')])view(el,near);
+  $('find-count').textContent=!words.length?'':n===0?c.none:n===1?c.one:c.many.replace('{n}',n)};
+find.parentNode.hidden=false;find.addEventListener('input',seek);if(find.value)seek();
+// a link to a hub or a place that the search hides shows everything again
+addEventListener('hashchange',()=>{const t=$(location.hash.slice(1));if(t&&find.value&&!t.offsetParent){find.value='';seek();show()}});
 $('hubs').addEventListener('click',ev=>{
   const a=ev.target.closest('a[href*="/issues/new?"]');
   if(a){if(ways.showModal&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey)){ev.preventDefault();choose(a)}return}
@@ -342,9 +356,22 @@ $('hubs').addEventListener('click',ev=>{
 `}).replace('hub.css"','hub.css?v=6"')// raise v when the style of the window changes, so that browsers load it
   .replace(/(  <link rel="canonical"[^>]*>\n)/,(_,a)=>a+VERSIONS.map(v=>`  <link rel="alternate" hreflang="${v.lang}" href="https://lindangulopez.github.io/what-nature-teaches/${v.path}">\n`).join(''));
 const others=l=>'<p>'+VERSIONS.filter(v=>v.lang!==l).map(v=>`<a href="../../${v.path}" hreflang="${v.lang}" lang="${v.lang}">${v.read}</a>`).join(' · ')+'</p>';// every version is two folders deep
+// the search box of the page: label, none, one, many
+const FIND={en:['Search a place, a topic or a task, for example "nursery"','No place found','1 hub found','{n} hubs found'],
+fr:['Chercher un lieu, un thème ou une tâche, par exemple « pépinière »','Aucun lieu trouvé','1 pôle trouvé','{n} pôles trouvés'],
+pt:['Pesquisar um lugar, um tema ou uma tarefa, por exemplo «viveiro»','Nenhum lugar encontrado','1 polo encontrado','{n} polos encontrados'],
+sw:['Tafuta mahali, mada au kazi, kwa mfano “kitalu”','Hakuna mahali palipopatikana','Kituo 1 kimepatikana','Vituo {n} vimepatikana'],
+zu:['Sesha indawo, isihloko noma umsebenzi, isibonelo “inasari”','Ayikho indawo etholakele','Kutholakale isizinda esingu-1','Kutholakale izizinda ezingu-{n}'],
+ar:['ابحث عن مكان أو موضوع أو مهمة، مثل «مشتل»','لم يُعثر على أي مكان','عُثر على محور واحد','عدد المحاور التي عُثر عليها: {n}'],
+am:['ቦታ፣ ርዕስ ወይም ተግባር ይፈልጉ፣ ለምሳሌ “ችግኝ”','ምንም ቦታ አልተገኘም','1 ማዕከል ተገኝቷል','{n} ማዕከላት ተገኝተዋል']};
+const finder=l=>{const [label,none,one,many]=FIND[l].map(e);return `      <div class="posts-search" hidden>
+        <label for="find">${label}</label>
+        <input type="search" id="find" autocomplete="off">
+        <p id="find-count" class="small" role="status" data-none="${none}" data-one="${one}" data-many="${many}"></p>
+      </div>`};
 for(const v of VERSIONS){
   const to=join(OUT,'..',v.path);mkdirSync(to,{recursive:true});
-  writeFileSync(join(to,'index.html'),(v.lang==='en'?openPage:translate(openPage,v,{hubs,people})).replace('<!--languages-->',()=>others(v.lang)).replace('<!--sheet-->',()=>` · <a href="../../hubs/johannesburg/saint-ann-fact-sheet.pdf">${SHEET[v.lang]}</a>`));
+  writeFileSync(join(to,'index.html'),(v.lang==='en'?openPage:translate(openPage,v,{hubs,people})).replace('<!--languages-->',()=>others(v.lang)).replace('<!--search-->',()=>finder(v.lang)).replace('<!--sheet-->',()=>` · <a href="../../hubs/johannesburg/saint-ann-fact-sheet.pdf">${SHEET[v.lang]}</a>`));
 }
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',

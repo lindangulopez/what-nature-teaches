@@ -116,6 +116,11 @@
     </section>
     <section id="hubs">
       <h2>Choose your hub</h2>
+      <div class="posts-search" hidden>
+        <label for="find">Search a place, a topic or a task, for example &quot;nursery&quot;</label>
+        <input type="search" id="find" autocomplete="off">
+        <p id="find-count" class="small" role="status" data-none="No place found" data-one="1 hub found" data-many="{n} hubs found"></p>
+      </div>
       <p id="places-2027">Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:</p>
       <ul class="by-country">
         <li><strong>Barbados</strong>: <a href="#place-saint-andrew">Saint Andrew</a></li>
@@ -1748,6 +1753,19 @@ const sync=()=>{const li=where.value.startsWith('place-')&&$(where.value);if(li)
 const asked=new URLSearchParams(location.search).get('hub');if([...where.options].some(o=>o.value&&o.value===asked))where.value=asked;
 where.addEventListener('change',sync);addEventListener('pageshow',sync);
 pick.addEventListener('submit',ev=>{ev.preventDefault();const t=$(where.value),a=t.tagName==='LI'?t.querySelector('a[data-role="contributor"]'):t.querySelectorAll('.place')[what.value].querySelector('a.button[data-role="contributor"]');if(a)a.click();else $('pick-said').textContent='All the volunteer places are taken there. Please choose another.'});
+// the search box keeps the topics that contain every word typed, with the name of their hub, and opens the hubs when there are three or fewer
+const find=$('find'),plain=t=>t.normalize('NFD').replace(/\p{M}/gu,'').replace(/’/g,"'").toLowerCase(),view=(el,ok)=>{el.style.display=ok?'':'none'};
+const hubs=[...document.querySelectorAll('details.hub-open')].map(d=>({d,open:d.open,places:[...d.querySelectorAll('.place')].map(p=>({p,text:plain(d.querySelector('summary').textContent+' '+p.textContent)}))}));
+const list=[...document.querySelectorAll('.by-country li')].map(li=>({li,text:plain(li.textContent)}));
+const seek=()=>{const words=plain(find.value).split(/\s+/).filter(Boolean),has=t=>words.every(w=>t.includes(w)),c=$('find-count').dataset;
+  const kept=hubs.filter(h=>{let any=false;for(const {p,text} of h.places){const ok=has(text);view(p,ok);any||=ok}view(h.d,any);return any}),n=kept.length;
+  for(const h of hubs)h.d.open=words.length?n<=3&&kept.includes(h):h.open;
+  let near=0;for(const {li,text} of list){const ok=has(text);view(li,ok);near+=ok}
+  for(const el of [$('places-2027'),document.querySelector('.by-country')])view(el,near);
+  $('find-count').textContent=!words.length?'':n===0?c.none:n===1?c.one:c.many.replace('{n}',n)};
+find.parentNode.hidden=false;find.addEventListener('input',seek);if(find.value)seek();
+// a link to a hub or a place that the search hides shows everything again
+addEventListener('hashchange',()=>{const t=$(location.hash.slice(1));if(t&&find.value&&!t.offsetParent){find.value='';seek();show()}});
 $('hubs').addEventListener('click',ev=>{
   const a=ev.target.closest('a[href*="/issues/new?"]');
   if(a){if(ways.showModal&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey)){ev.preventDefault();choose(a)}return}

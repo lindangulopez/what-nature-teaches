@@ -158,6 +158,7 @@ def main():
             s = s.replace('img/ground-truth-game.jpg"', f'img/ground-truth-game.{l}.jpg"')  # the game board as the game shows it in that language
             s = s.replace('<script src="../../game/game.js">', '<script src="../../game/text.js"></script>\n<script src="../../game/game.js">')
             s = re.sub(r'(tender-desk/)(\?[^"#]*)?((?:#video)?")', lambda m: m[0] if m[2] and "lang=" in m[2] else m[1] + (m[2] + "&amp;" if m[2] else "?") + f"lang={l}" + m[3], s)
+            s = s.replace('action="search/"', 'action="../search/"').replace('name="lang" value="en"', f'name="lang" value="{l}"')  # the search of the site, in that language
             pages[l, p] = s; out = os.path.join(ROOT, l, p)
             if os.path.exists(out): lost += [f"{l}/{p}#{i}" for i in ids_in(open(out, encoding="utf-8").read()) if i not in ids_in(s)]
     if lost and "--drop-anchors" not in sys.argv: print("Nothing written. These shared anchors would disappear:", *lost, sep="\n  "); sys.exit(1)

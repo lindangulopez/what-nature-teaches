@@ -40,6 +40,7 @@ Plain HTML, CSS and JavaScript, published with GitHub Pages. No framework, nothi
 | `graduates/` | Public profiles, roles and certificates of the people who asked to be published: see `graduates/README.md` |
 | `governance/` | Who does what in the network, how decisions are made and how to ask for a role |
 | `references/` | All the documents the site uses, with a link and a short abstract, and a keyword search. Edit `references/src/`, then run `python3 references/src/build.py`. No copies of the documents are stored |
+| `search/` | Search of the whole site, in seven languages. **After any change to a page, run `python3 search/build.py` last**; `--check` says whether the lists are up to date |
 | `events/` | The next events, with a calendar file for each |
 | `news/` | News and blog: talks, the partners call report and its map |
 | `support/` | Sponsors, language checkers and the hub network |

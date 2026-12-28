@@ -67,6 +67,7 @@ After a change to an English page or to a file in `i18n/`:
 ```bash
 python3 i18n/build.py list       # texts that still need a translation, and tags or numbers that differ
 python3 i18n/build.py            # writes the pages in pt/, sw/, zu/, ar/ and am/
+python3 search/build.py          # the search lists: run it last, after the pages
 ```
 
 After a change to an example tender:

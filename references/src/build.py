@@ -43,7 +43,7 @@ def pages():
     """English pages of the site, with their title and text."""
     names = subprocess.run(["git", "ls-files", "*.html", "tender-desk/*.js", "tender-desk/*.py"], cwd=ROOT, capture_output=True, text=True).stdout.split("\n")
     out = {}
-    hubs = dict(re.findall(r'<li><a href="([\w-]+)/"><strong>(.*?)</strong>', (ROOT / "hubs/index.html").read_text()))
+    hubs = dict(re.findall(r'<li[^>]*><a href="([\w-]+)/"><strong>(.*?)</strong>', (ROOT / "hubs/index.html").read_text()))
     for f in names:
         if not f or re.match(r"(fr|pt|sw|zu|ar|am|references|requests)/", f) or "/fr" in f:
             continue

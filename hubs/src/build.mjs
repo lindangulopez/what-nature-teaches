@@ -9,7 +9,7 @@ import {quiz,KEY} from './quiz.mjs';
 import {extra} from './extra.mjs';
 import {ocean,oceanSrc,COUNT,OCEAN_KEY} from './ocean.mjs';
 import {more,MORE_KEY} from './more.mjs';
-import {facts,regional,words as local} from './region.mjs';
+import {facts,region,regional,words as local} from './region.mjs';
 import '../../graduates/avatar.js';
 import {sites,say,short,official,bid,bidding} from './sites.mjs';
 // General questions that gave their place to the regional ones, one per part
@@ -185,8 +185,24 @@ writeFileSync(join(OUT,'index.html'),page({path:'hubs/',up:'../',lang:'en',title
     <section>
       ${stages('en').replace('href="../hubs/"','href="#hubs"')}
     </section>
+    <div class="posts-search" hidden>
+      <label for="hub-search">Search a country, a town, a language or what is mined, for example "copper"</label>
+      <input type="search" id="hub-search" autocomplete="off">
+      <p id="hub-count" class="small" role="status"></p>
+    </div>
     <ul class="hub-list" id="hubs">
-${hubs.map(h=>`      <li><a href="${h.slug}/"><strong>${e(h.name.en)}</strong></a> <span>${h.langs.map(l=>`<span lang="${l}">${L[l].name}</span>`).join(' · ')} · ${h.year}</span> <span>PDF: ${h.langs.map(l=>`<a href="${h.slug}/${pdf(h,l)}" lang="${l}" aria-label="${e(h.name[l])}, ${L[l].name}, PDF">${L[l].name}</a>`).join(' · ')}</span></li>`).join('\n')}
+${hubs.map(h=>`      <li data-words="${e([region[h.slug].site.en,...region[h.slug].mine.en,...h.langs.map(l=>h.name[l])].join(', '))}"><a href="${h.slug}/"><strong>${e(h.name.en)}</strong></a> <span>${h.langs.map(l=>`<span lang="${l}">${L[l].name}</span>`).join(' · ')} · ${h.year}</span> <span>PDF: ${h.langs.map(l=>`<a href="${h.slug}/${pdf(h,l)}" lang="${l}" aria-label="${e(h.name[l])}, ${L[l].name}, PDF">${L[l].name}</a>`).join(' · ')}</span></li>`).join('\n')}
     </ul>
-    <p class="small">The year is the planned opening if I lead the hub; it can open earlier if someone else commits to leading it. The Portuguese, Swahili, Zulu, Arabic and Amharic lessons were translated by AI. In Arabic, <a href="../graduates/mohamed-ahmed-marei/">Mohamed Ahmed Marei</a> has checked the safety rules and the six lessons, but not yet the sentences added to Soil, Water, Plants and Records on 26 December 2026, the ocean sections or the test. The other languages have not been checked yet: <a href="../support/#validators">help to check one</a>.</p>`}));
+    <p class="small">The year is the planned opening if I lead the hub; it can open earlier if someone else commits to leading it. The Portuguese, Swahili, Zulu, Arabic and Amharic lessons were translated by AI. In Arabic, <a href="../graduates/mohamed-ahmed-marei/">Mohamed Ahmed Marei</a> has checked the safety rules and the six lessons, but not yet the sentences added to Soil, Water, Plants and Records on 26 December 2026, the ocean sections or the test. The other languages have not been checked yet: <a href="../support/#validators">help to check one</a>.</p>`,script:`<script>
+// Search box: shows only the hubs that contain every word typed. data-words: the mining region, what is mined there, and the names of the hub.
+(()=>{
+  const input=document.getElementById('hub-search'),count=document.getElementById('hub-count'),plain=t=>t.normalize('NFD').replace(/\\p{M}/gu,'').replace(/\u2019/g,"'").toLowerCase();
+  const hubs=[...document.querySelectorAll('#hubs li')].map(li=>({li,text:plain(li.textContent+' '+li.dataset.words)}));
+  input.parentNode.hidden=false;
+  const search=()=>{const words=plain(input.value).split(/\\s+/).filter(Boolean);let n=0;for(const {li,text} of hubs){const ok=words.every(w=>text.includes(w));li.style.display=ok?'':'none';n+=ok}
+    count.textContent=!words.length?'':n===0?'No hub found':n===1?'1 hub found':n+' hubs found'};
+  input.addEventListener('input',search);if(input.value)search();
+})();
+</script>
+`}));
 console.log(hubs.length,'hub pages');

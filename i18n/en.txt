@@ -19,6 +19,10 @@ Mining is more than the day a mine closes. It includes prospecting, planning and
 Would you like to help? You can volunteer now, and you don't need a diploma.
 #d43c4f45
 <1>Choose a place and volunteer</1> <2>Work with me</2>
+#aef865f7
+Search the whole site
+#bce06414
+Search
 #b1def223
 <1>¶</1>Work with me
 #c253a7d8
