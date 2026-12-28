@@ -14,6 +14,7 @@ const ROLE={Volunteer:'Voluntário','Spoke leader':'Líder de núcleo local','Co
 const SHARE={'places in this country':'lugares deste país','places in the Caribbean and elsewhere in Africa':'lugares das Caraíbas e de outros países de África'};
 const LANGUAGE={Arabic:'árabe',French:'francês',Portuguese:'português',Swahili:'suaíli',isiZulu:'isiZulu',Amharic:'amárico',English:'inglês'};
 const TEXT={...TOPIC,...SPOKE,...DUTY,
+"See":"Veja","the open tasks on the project board":"as tarefas em aberto no quadro do projeto","and":"e","the milestones to 2037":"as etapas até 2037",", on GitHub.":", no GitHub (em inglês).",
 'Open positions in the 21 hubs':'Lugares abertos nos 21 polos',
 'Restoring land after mining':'Recuperar a terra depois da mineração','Vocational training':'Formação profissional',Hubs:'Polos',People:'Pessoas',Governance:'Governação',
 'Could this be you?':'E se fosse você?',

@@ -13,6 +13,7 @@ const ROLE={Volunteer:'Ivolontiya','Spoke leader':'Umholi wegatsha','Co-leader':
 const SHARE={'places in this country':'izindawo zakuleli lizwe','places in the Caribbean and elsewhere in Africa':'izindawo zaseCaribbean nezinye zase-Afrika'};
 const LANGUAGE={Arabic:'isi-Arabhu',French:'isiFulentshi',Portuguese:'isiPutukezi',Swahili:'isiSwahili',isiZulu:'isiZulu',Amharic:'isi-Amharic',English:'isiNgisi'};
 const TEXT={...TOPIC,...SPOKE,...DUTY,
+"See":"Bona","the open tasks on the project board":"imisebenzi evulekile ebhodini lephrojekthi","and":"kanye","the milestones to 2037":"nezigaba ezibalulekile kuze kube ngu-2037",", on GitHub.":", ku-GitHub (ngesiNgisi).",
 'Open positions in the 21 hubs':'Izikhala ezivulekile ezizindeni ezingu-21',
 'Restoring land after mining':'Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini','Vocational training':'Ukuqeqeshelwa umsebenzi',Hubs:'Izizinda',People:'Abantu',Governance:'Ukuphatha',
 'Could this be you?':'Kungaba nguwe yini lona?',

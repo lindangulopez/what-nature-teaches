@@ -16,6 +16,7 @@ const ROLE={Volunteer:'በጎ ፈቃደኛ','Spoke leader':'የቅርንጫፍ �
 const SHARE={'places in this country':'የዚህ አገር ቦታዎች','places in the Caribbean and elsewhere in Africa':'በካሪቢያንና በሌሎች የአፍሪካ አገሮች ያሉ ቦታዎች'};
 const LANGUAGE={Arabic:'አረብኛ',French:'ፈረንሳይኛ',Portuguese:'ፖርቱጋልኛ',Swahili:'ስዋሂሊ',isiZulu:'ዙሉ',Amharic:'አማርኛ',English:'እንግሊዝኛ'};
 const TEXT={...TOPIC,...SPOKE,...DUTY,
+"See":"","the open tasks on the project board":"ክፍት ሥራዎችን በፕሮጀክቱ ሰሌዳ ላይ","and":"እና","the milestones to 2037":"እስከ 2037 ያሉትን ዋና ዋና ምዕራፎች",", on GitHub.":" በGitHub ላይ ይመልከቱ (በእንግሊዝኛ)።",
 'Open positions in the 21 hubs':'በ21 ማዕከላት ክፍት ቦታዎች',
 'Restoring land after mining':'ከማዕድን ቁፋሮ በኋላ መሬትን መመለስ','Vocational training':'የሙያ ሥልጠና',Hubs:'ማዕከላት',People:'ሰዎች',Governance:'አስተዳደር',
 'Could this be you?':'ይህ እርስዎ ሊሆኑ ይችላሉ?',

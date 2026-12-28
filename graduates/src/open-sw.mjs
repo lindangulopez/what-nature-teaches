@@ -14,6 +14,7 @@ const ROLE={Volunteer:'Mjitoleaji','Spoke leader':'Kiongozi wa tawi','Co-leader'
 const SHARE={'places in this country':'maeneo ya nchi hii','places in the Caribbean and elsewhere in Africa':'maeneo ya Karibi na kwingineko Afrika'};
 const LANGUAGE={Arabic:'Kiarabu',French:'Kifaransa',Portuguese:'Kireno',Swahili:'Kiswahili',isiZulu:'isiZulu',Amharic:'Kiamhari',English:'Kiingereza'};
 const TEXT={...TOPIC,...SPOKE,...DUTY,
+"See":"Tazama","the open tasks on the project board":"kazi zilizo wazi kwenye ubao wa mradi","and":"na","the milestones to 2037":"hatua kuu hadi 2037",", on GitHub.":", kwenye GitHub (kwa Kiingereza).",
 'Open positions in the 21 hubs':'Nafasi zilizo wazi katika vitovu 21',
 'Restoring land after mining':'Kurejesha ardhi baada ya uchimbaji madini','Vocational training':'Mafunzo ya ufundi',Hubs:'Vitovu',People:'Watu',Governance:'Utawala',
 'Could this be you?':'Je, huyu anaweza kuwa wewe?',
