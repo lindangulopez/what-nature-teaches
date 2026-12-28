@@ -11,7 +11,7 @@ The rule of the game is Ubuntu: nothing about the land without the people who li
 - **Share an idea or ask a question.** Use the [discussions](https://github.com/lindangulopez/what-nature-teaches/discussions), for example [how to start contributing](https://github.com/lindangulopez/what-nature-teaches/discussions/11) or [which language should come next](https://github.com/lindangulopez/what-nature-teaches/discussions/13).
 - **Work together** on a talk, a workshop or a game session: see [Collaboration](https://github.com/lindangulopez/what-nature-teaches/discussions/12).
 
-Issues labelled [translation](https://github.com/lindangulopez/what-nature-teaches/labels/translation) and [good first issue](https://github.com/lindangulopez/what-nature-teaches/labels/good%20first%20issue) are a good start. Say in a comment that you are working on one, so that two people do not do the same work.
+Issues labelled [translation](https://github.com/lindangulopez/what-nature-teaches/labels/translation) and [good first issue](https://github.com/lindangulopez/what-nature-teaches/labels/good%20first%20issue) are a good start. The [project board](https://github.com/users/lindangulopez/projects/19/views/2) shows what is open, in progress and done, and the [milestones](https://github.com/lindangulopez/what-nature-teaches/milestones) show the plan to 2037. Say in a comment that you are working on one, so that two people do not do the same work.
 
 ## Not on GitHub?
 

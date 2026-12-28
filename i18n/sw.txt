@@ -1778,3 +1778,5 @@ Olusoji, anayeandika kuhusu biashara barani Afrika, kisha alinipa ushauri mzuri 
 Picha: Paris na <1>Yann Caradec</1> (CC BY-SA 2.0) na msitu wa Fontainebleau na <2>Thesupermat</2> (CC BY-SA 3.0), kupitia Wikidata; Bahari ya Hindi huko Margate, kwenye Pwani ya Kusini karibu na Port Shepstone, na <3>Bernard Dupont</3> (CC BY-SA 2.0); punda milia katika Hifadhi ya Taifa ya Pilanesberg, ndani ya eneo la Bushveld, na <4>South African Tourism</4> (CC BY 2.0), kupitia Flickr.
 #ad53d536
 Ninapofanya kazi
+#6d2ae2ad
+Tazama <1>kazi zilizo wazi kwenye ubao wa mradi</1> na <2>hatua kuu hadi 2037</2>, kwenye GitHub (kwa Kiingereza).

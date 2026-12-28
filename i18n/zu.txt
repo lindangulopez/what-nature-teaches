@@ -1779,3 +1779,5 @@ U-Olusoji, obhala ngebhizinisi nohwebo e-Afrika, wabe esenginika iseluleko esihl
 Izithombe: iParis ngu-<1>Yann Caradec</1> (CC BY-SA 2.0) nehlathi laseFontainebleau ngu-<2>Thesupermat</2> (CC BY-SA 3.0), nge-Wikidata; i-Indian Ocean eMargate, ogwini oluseningizimu eduze kwasePort Shepstone, ngu-<3>Bernard Dupont</3> (CC BY-SA 2.0); amadube ePilanesberg National Park, ngaphakathi kwe-Bushveld, nge-<4>South African Tourism</4> (CC BY 2.0), nge-Flickr.
 #ad53d536
 Lapho ngisebenza khona
+#6d2ae2ad
+Bona <1>imisebenzi evulekile ebhodini lephrojekthi</1> kanye <2>nezigaba ezibalulekile kuze kube ngu-2037</2>, ku-GitHub (ngesiNgisi).
