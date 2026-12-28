@@ -48,7 +48,7 @@
     "slug": "angela-wallace",
     "request": "contribution",
     "name": "Angela Wallace",
-    "avatar": "1-2-0-4-2-1-0-0-1-3-0-2-1",
+    "avatar": "3-2-0-0-0-0-0-0-0-1-0-0-1-1",
     "roles": [{"role": "member", "title": "Volunteer website tester", "does": "Tests the website for", "hubs": "all"}, {"role": "contributor", "spoke": "Listen first", "hubs": ["johannesburg"], "place": "Saint Ann, Jamaica"}],
     "certificates": [],
     "about": "Thank you, Angela! She tried the website and told me what was hard to use. She could not open the page to volunteer without a GitHub account. The page now offers a form that needs no account, and a simpler way to choose a place.",
