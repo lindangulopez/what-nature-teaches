@@ -15,7 +15,9 @@ TERMS = {"en": "terms.html", "fr": "fr/conditions.html"}
 for l in ["pt", "sw", "zu", "ar", "am"]:
     PRIV[l] = f"{l}/privacy.html"; TERMS[l] = f"{l}/terms.html"
 
-# footer line: privacy, terms, "contact" sentence with {li} and {form} links
+REFS = {"en": "References", "fr": "Références", "pt": "Referências", "sw": "Marejeleo", "zu": "Imithombo", "ar": "المراجع", "am": "ዋቢ ምንጮች"}
+
+# footer line: references, privacy, terms, "contact" sentence with {li} and {form} links
 FOOT = {
     "en": ("Privacy note", "Terms of use", "Contact me on {li} or through {form}.", "LinkedIn", "the contact form"),
     "fr": ("Note de confidentialité", "Conditions d'utilisation", "Me contacter sur {li} ou via {form}.", "LinkedIn", "le formulaire de contact"),
@@ -154,7 +156,8 @@ def footer_line(path):
     lang = lang_of(path)
     priv, terms, contact, li, form = FOOT[lang]
     c = contact.format(li=f'<a href="{LI}">{li}</a>', form=f'<a href="{FORM}">{form}</a>')
-    return (f'<p class="foot-links"><a href="{rel(path, PRIV[lang])}">{priv}</a> · '
+    return (f'<p class="foot-links"><a href="{rel(path, "references")}/"' + (' hreflang="en"' if lang == 'fr' else '') + f'>{REFS[lang]}</a> · '
+            f'<a href="{rel(path, PRIV[lang])}">{priv}</a> · '
             f'<a href="{rel(path, TERMS[lang])}">{terms}</a> · {c}</p>')
 
 def fix_footer(path):
@@ -184,6 +187,6 @@ if __name__ == "__main__":
     for l in LANGS:
         build_terms(l)
     pages = sorted(p[2:] for p in glob.glob("./**/*.html", recursive=True)
-                   if not p.startswith(("./playbook/", "./.git/")))
+                   if not p.startswith(("./playbook/", "./.git/", "./references/")))
     done = [p for p in pages if fix_footer(p)]
     print(len(done), "footers of", len(pages), "pages; no footer:", [p for p in pages if p not in done])

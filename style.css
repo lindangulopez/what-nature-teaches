@@ -343,3 +343,10 @@ table.stages { width: 100%; min-width: 40rem; border-collapse: collapse; font-si
 table.stages th, table.stages td { text-align: start; vertical-align: top; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); }
 table.stages thead th { font-size: 0.85rem; color: var(--muted); }
 table.stages tbody th { position: sticky; inset-inline-start: 0; background: var(--bg); }
+
+/* References page */
+.ref { padding: 0.9rem 0; border-top: 1px solid var(--line); }
+.ref h3 { margin: 0 0 0.2rem; }
+.ref p { margin: 0.3rem 0; }
+.ref-keys button { font: inherit; color: var(--text); background: var(--accent-soft); border: 0; border-radius: 6px; padding: 0.2rem 0.55rem; margin: 0.15rem 0.1rem 0.15rem 0; cursor: pointer; }
+.ref[hidden], .ref-year[hidden] { display: none; }

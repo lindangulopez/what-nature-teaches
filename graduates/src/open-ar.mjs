@@ -54,7 +54,7 @@ Click:'انقر على',Contribute:'Contribute',', then':'، ثم على','Open 
 'I read it and reply. Once it is accepted, your change is on the site.':'أقرأه وأرد عليك. وبعد قبوله يظهر تعديلك على الموقع.',
 The:'يوضح','contributing guide':'دليل المساهمة','says which files to edit.':'(بالإنجليزية) الملفات التي يمكن تعديلها.',
 'A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.':'مشروع شخصي لليندا أنغولو لوبيز. الآراء الواردة هنا آرائي الخاصة، لا آراء جهة عملي.',
-'Privacy note':'ملاحظة الخصوصية','Terms of use':'شروط الاستخدام','· Contact me on':'· تواصل معي عبر',LinkedIn:'LinkedIn','or through':'أو عبر','the contact form':'نموذج التواصل','↑ Top':'↑ إلى الأعلى'};
+References:'المراجع','Privacy note':'ملاحظة الخصوصية','Terms of use':'شروط الاستخدام','· Contact me on':'· تواصل معي عبر',LinkedIn:'LinkedIn','or through':'أو عبر','the contact form':'نموذج التواصل','↑ Top':'↑ إلى الأعلى'};
 const ATTR={'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.':'تطوّع للمشاركة في قيادة محور أو لقيادة موضوع أو للمساعدة في إعادة تأهيل المناجم، في 21 محورًا في أفريقيا ومنطقة الكاريبي.',
 Main:'الرئيسية',Close:'إغلاق','Back to the top':'العودة إلى الأعلى','Places planned for 2027':'الأماكن المخطط لها لعام 2027','The 21 hubs':'المحاور الـ 21'};
 const SAY={open:(n,h)=>`الأماكن المتاحة: ${n}، في ${h} محورًا.`,opens:(y,n)=>`يُفتتح في ${y} · الأماكن المتاحة: ${n}`,leader:n=>`قائدة المحاور الـ ${n} كلها. سأعمل معك، أيًّا كان المحور الذي تختاره.`,

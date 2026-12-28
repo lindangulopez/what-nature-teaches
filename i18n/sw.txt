@@ -1100,8 +1100,8 @@ Ground Truth na Tender Desk: kuelekea mpango wa Afrika nzima, hotuba ya dakika 1
 #60399b61
 <1>¶</1>Jiandikishe
 
-#6e135dd9
-<1>Taarifa ya faragha</1> · <2>Masharti ya matumizi</2> · Wasiliana nami kupitia <3>LinkedIn</3> au <4>fomu ya mawasiliano</4>.
+#1f11ff28
+<1>Marejeleo</1> · <2>Taarifa ya faragha</2> · <3>Masharti ya matumizi</3> · Wasiliana nami kupitia <4>LinkedIn</4> au <5>fomu ya mawasiliano</5>.
 
 #95e9846f
 <1>¶</1>Nani anawajibika

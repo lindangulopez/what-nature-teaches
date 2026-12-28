@@ -54,7 +54,7 @@ Click:'መጀመሪያ',Contribute:'Contribute',', then':' የሚለውን፣ �
 'I read it and reply. Once it is accepted, your change is on the site.':'አንብቤ እመልሳለሁ። ተቀባይነት ካገኘ በኋላ ለውጥዎ በድረ ገጹ ላይ ይታያል።',
 The:'በእንግሊዝኛ የተጻፈው','contributing guide':'የአበርካቾች መመሪያ','says which files to edit.':'የትኞቹን ፋይሎች ማረም እንደሚቻል ያብራራል።',
 'A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.':'የሊንዳ አንጉሎ ሎፔዝ የግል ፕሮጀክት። እዚህ ያሉት አመለካከቶች የእኔ ናቸው እንጂ የአሠሪዬ አይደሉም።',
-'Privacy note':'የግላዊነት ማስታወሻ','Terms of use':'የአጠቃቀም ውሎች','· Contact me on':'· ያግኙኝ፦',LinkedIn:'LinkedIn','or through':'ወይም','the contact form':'የመገናኛ ቅጹ','↑ Top':'↑ ወደ ላይ'};
+References:'ዋቢ ምንጮች','Privacy note':'የግላዊነት ማስታወሻ','Terms of use':'የአጠቃቀም ውሎች','· Contact me on':'· ያግኙኝ፦',LinkedIn:'LinkedIn','or through':'ወይም','the contact form':'የመገናኛ ቅጹ','↑ Top':'↑ ወደ ላይ'};
 const ATTR={'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.':'በአፍሪካና በካሪቢያን ባሉ 21 ማዕከላት ማዕከል በጋራ ለመምራት፣ ርዕስ ለመምራት ወይም በማዕድን ቦታዎች መልሶ ማቋቋም ለመርዳት በጎ ፈቃደኛ ይሁኑ።',
 Main:'ዋና',Close:'ዝጋ','Back to the top':'ወደ ላይ ይመለሱ','Places planned for 2027':'ለ2027 የታቀዱ ቦታዎች','The 21 hubs':'21ዱ ማዕከላት'};
 const SAY={open:(n,h)=>`በ${h} ማዕከላት ${n} ቦታዎች ክፍት ናቸው።`,opens:(y,n)=>`በ${y} ይከፈታል · ${n} ክፍት ቦታዎች`,leader:n=>`የሁሉም ${n} ማዕከላት መሪ። የትኛውንም ማዕከል ቢመርጡ ከእርስዎ ጋር እሠራለሁ።`,

@@ -121,8 +121,8 @@ Leave your name and email and I will tell you when each talk is out and when the
 The form is hosted by Esri ArcGIS Survey123. Read how I use your details in the <1>privacy note</1>.
 #f732c4b7
 A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.
-#6e135dd9
-<1>Privacy note</1> · <2>Terms of use</2> · Contact me on <3>LinkedIn</3> or through <4>the contact form</4>.
+#1f11ff28
+<1>References</1> · <2>Privacy note</2> · <3>Terms of use</3> · Contact me on <4>LinkedIn</4> or through <5>the contact form</5>.
 #4222c8ca
 EMPs
 #f32d5a3b

@@ -51,7 +51,7 @@ Click:'Chofoza',Contribute:'Contribute',', then':', bese uchofoza','Open pull re
 'I read it and reply. Once it is accepted, your change is on the site.':'Ngiyayifunda futhi ngiphendule. Uma isiyamukelwe, ushintsho lwakho luvela kusayithi.',
 The:'Bheka','contributing guide':'umhlahlandlela wabanikeli','says which files to edit.':'(ngesiNgisi) ukuze wazi ukuthi yimaphi amafayela ongawahlela.',
 'A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.':'Iphrojekthi yomuntu siqu kaLinda Angulo Lopez. Imibono elapha ngeyami, hhayi eyomqashi wami.',
-'Privacy note':'Isaziso sobumfihlo','Terms of use':'Imigomo yokusebenzisa','· Contact me on':'· Xhumana nami:',LinkedIn:'LinkedIn','or through':'noma','the contact form':'ngefomu lokuxhumana','↑ Top':'↑ Phezulu'};
+References:'Imithombo','Privacy note':'Isaziso sobumfihlo','Terms of use':'Imigomo yokusebenzisa','· Contact me on':'· Xhumana nami:',LinkedIn:'LinkedIn','or through':'noma','the contact form':'ngefomu lokuxhumana','↑ Top':'↑ Phezulu'};
 const ATTR={'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.':'Volontiya ukuze uhole isizinda kanye nami, uhole isihloko noma usize ekuvuseleleni izimayini, ezizindeni ezingu-21 e-Afrika naseCaribbean.',
 Main:'Imenyu enkulu',Close:'Vala','Back to the top':'Buyela phezulu','Places planned for 2027':'Izindawo ezihlelelwe u-2027','The 21 hubs':'Izizinda ezingu-21'};
 const SAY={open:(n,h)=>`Kunezikhala ezivulekile ezingu-${n} ezizindeni ezingu-${h}.`,opens:(y,n)=>`sivulwa ngo-${y} · izikhala ezivulekile ezingu-${n}`,leader:n=>`Umholi wazo zonke izizinda ezingu-${n}. Ngizosebenza nawe, noma yisiphi isizinda osikhethayo.`,

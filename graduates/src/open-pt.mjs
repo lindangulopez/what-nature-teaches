@@ -52,7 +52,7 @@ Click:'Clique em',Contribute:'Contribute',', then':' e depois em','Open pull req
 'I read it and reply. Once it is accepted, your change is on the site.':'Leio-a e respondo. Depois de aceite, a sua alteração fica no site.',
 The:'O','contributing guide':'guia de contribuição','says which files to edit.':'(em inglês) diz que ficheiros editar.',
 'A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.':'Um projeto pessoal de Linda Angulo Lopez. As opiniões aqui expressas são minhas, não do meu empregador.',
-'Privacy note':'Nota de privacidade','Terms of use':'Termos de utilização','· Contact me on':'· Contacte-me no',LinkedIn:'LinkedIn','or through':'ou através','the contact form':'do formulário de contacto','↑ Top':'↑ Topo'};
+References:'Referências','Privacy note':'Nota de privacidade','Terms of use':'Termos de utilização','· Contact me on':'· Contacte-me no',LinkedIn:'LinkedIn','or through':'ou através','the contact form':'do formulário de contacto','↑ Top':'↑ Topo'};
 const ATTR={'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.':'Seja voluntário para coliderar um polo, liderar um tema ou dar uma ajuda na reabilitação de minas, em 21 polos em África e nas Caraíbas.',
 Main:'Principal',Close:'Fechar','Back to the top':'Voltar ao topo','Places planned for 2027':'Lugares previstos para 2027','The 21 hubs':'Os 21 polos'};
 const SAY={open:(n,h)=>`Há ${n} lugares abertos em ${h} polos.`,opens:(y,n)=>`abre em ${y} · ${n} lugares abertos`,leader:n=>`Líder dos ${n} polos. Vou trabalhar consigo, seja qual for o polo que escolher.`,

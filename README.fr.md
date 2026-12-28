@@ -35,6 +35,7 @@ HTML, CSS et JavaScript simples, publiés avec GitHub Pages. Pas de framework, r
 | `index.html`, `fr/index.html` | Page d'accueil : offres, tarifs, inscription |
 | `emp/`, `restoration/`, `value-chains/`, `ground-truth-session/`, `decolonising-technology/` (en français : `fr/pge/`, `fr/restauration/`, `fr/chaines-de-valeur/`, `fr/seance-ground-truth/`, `fr/decoloniser-la-technologie/`) | Une page par offre, avec les tarifs |
 | `talks/`, `summer-camp/` (`fr/conferences/`, `fr/stage-ete/`) | Les conférences gratuites ; le stage d'été à Fontainebleau |
+| `references/` | Tous les documents utilisés par le site, avec un lien et un court résumé (en anglais), et une recherche par mot-clé. Modifiez `references/src/`, puis lancez `python3 references/src/build.py`. Aucune copie des documents n'est conservée |
 | `news/`, `fr/actualites/` | Actualités et blog : conférences, compte rendu de l'appel aux partenaires et sa carte |
 | `support/`, `fr/soutenir/` | Mécènes, relecteurs de langue et réseau de pôles |
 | `about/`, `fr/a-propos/` | Biographie |

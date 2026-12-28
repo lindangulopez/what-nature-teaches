@@ -1095,8 +1095,8 @@ I-Ground Truth ne-Tender Desk: sibheke umkhankaso wase-Afrika yonke, inkulumo ye
 #60399b61
 <1>¶</1>Bhalisa
 
-#6e135dd9
-<1>Isaziso sobumfihlo</1> · <2>Imigomo yokusebenzisa</2> · Xhumana nami ku-<3>LinkedIn</3> noma <4>ngefomu lokuxhumana</4>.
+#1f11ff28
+<1>Imithombo</1> · <2>Isaziso sobumfihlo</2> · <3>Imigomo yokusebenzisa</3> · Xhumana nami ku-<4>LinkedIn</4> noma <5>ngefomu lokuxhumana</5>.
 
 #95e9846f
 <1>¶</1>Ubani obhekene nalokhu

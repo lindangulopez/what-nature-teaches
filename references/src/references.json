@@ -1,0 +1,1378 @@
+{
+ "sources": [
+  {
+   "date": "2026-01-31",
+   "title": "RDC : un moratoire accordé aux sociétés minières pour prouver leur engagement environnemental",
+   "by": "Agence congolaise de presse (ACP)",
+   "kind": "news",
+   "keywords": [
+    "DR Congo",
+    "law",
+    "closure money"
+   ],
+   "url": "https://acp.cd/economie/rdc-un-moratoire-accorde-aux-societes-minieres-pour-prouver-leur-engagement-environnemental/"
+  },
+  {
+   "date": "2017",
+   "title": "Sediment Metal Contamination in the Kafue River of Zambia and Ecological Risk Assessment",
+   "by": "M'kandawire et al.",
+   "kind": "study",
+   "keywords": [
+    "Zambia",
+    "water",
+    "copper",
+    "metals",
+    "sediment"
+   ],
+   "url": "https://agris.fao.org/search/en/records/65de248d4c5aef494fda46da"
+  },
+  {
+   "date": "",
+   "title": "Article on plants and mines in Côte d'Ivoire",
+   "by": "Journal of Applied Biosciences",
+   "kind": "study",
+   "keywords": [
+    "Côte d'Ivoire",
+    "plants"
+   ],
+   "url": "https://ajol.info/index.php/jab/article/view/238401/225285"
+  },
+  {
+   "date": "2025-04-15",
+   "title": "Kenya: Study Reveals Alarming Mercury Contamination in Migori Gold Rush",
+   "by": "allAfrica",
+   "kind": "news",
+   "keywords": [
+    "Kenya",
+    "gold",
+    "mercury",
+    "water"
+   ],
+   "url": "https://allafrica.com/stories/202504150045.html"
+  },
+  {
+   "date": "2026-02-23",
+   "title": "Rwanda: MPs Back Tougher Action On Abandoned Mining Pits",
+   "by": "allAfrica",
+   "kind": "news",
+   "keywords": [
+    "Rwanda",
+    "abandoned mines",
+    "law"
+   ],
+   "url": "https://allafrica.com/stories/202602230039.html"
+  },
+  {
+   "date": "2011-09-23",
+   "title": "Código Mineiro, Lei n.º 31/11",
+   "by": "Republic of Angola (copy on angolex.com)",
+   "kind": "law",
+   "keywords": [
+    "Angola",
+    "mining law"
+   ],
+   "url": "https://angolex.com/paginas/codigos/codigo-mineiro.html"
+  },
+  {
+   "date": "2019",
+   "title": "Impact of recent artisanal small-scale gold mining in Senegal: Mercury and methylmercury contamination of terrestrial and aquatic ecosystems",
+   "by": "Niane et al., University of Geneva",
+   "kind": "study",
+   "keywords": [
+    "Senegal",
+    "gold",
+    "mercury",
+    "water"
+   ],
+   "url": "https://archive-ouverte.unige.ch/unige:115063"
+  },
+  {
+   "date": "2013",
+   "title": "Concentration of metals in surface water and sediment of Luilu and Musonoie Rivers, Kolwezi-Katanga",
+   "by": "Atibu et al., University of Geneva",
+   "kind": "study",
+   "keywords": [
+    "DR Congo",
+    "copper",
+    "cobalt",
+    "metals",
+    "water",
+    "sediment"
+   ],
+   "url": "https://archive-ouverte.unige.ch/unige:31106"
+  },
+  {
+   "date": "2025-12-05",
+   "title": "Collective Narrative Grounding: Community-Coordinated Data Contributions to Improve Local AI Systems",
+   "by": "Gao et al., arXiv",
+   "kind": "study",
+   "keywords": [
+    "AI",
+    "community",
+    "local knowledge"
+   ],
+   "url": "https://arxiv.org/abs/2601.04201",
+   "licence": "CC BY-NC-SA 4.0"
+  },
+  {
+   "date": "2021",
+   "title": "Regulating Reclamation Activities at Small-Scale Mining Sites: Performance Audit",
+   "by": "Auditor-General of Ghana",
+   "kind": "report",
+   "keywords": [
+    "Ghana",
+    "small-scale mining",
+    "audit",
+    "gold"
+   ],
+   "url": "https://audit.gov.gh/files/audit_reports/Performance_Audit_Report_of_the_Auditor-General_on_Regulating_Reclamation_Activities_at_Small-Scale_Mining_Sites.pdf"
+  },
+  {
+   "date": "2024-01-16",
+   "title": "Māori Speech AI Model Helps Preserve and Promote New Zealand Indigenous Language",
+   "by": "Angie Lee, NVIDIA",
+   "kind": "news",
+   "keywords": [
+    "AI",
+    "language",
+    "community",
+    "New Zealand"
+   ],
+   "url": "https://blogs.nvidia.com/blog/te-hiku-media-maori-speech-ai/"
+  },
+  {
+   "date": "",
+   "title": "Copernicus Browser",
+   "by": "European Union, Copernicus",
+   "kind": "data",
+   "keywords": [
+    "satellite",
+    "Sentinel-2",
+    "map"
+   ],
+   "url": "https://browser.dataspace.copernicus.eu/"
+  },
+  {
+   "date": "",
+   "title": "Environmental responsibility (this address now opens the AngloGold Ashanti site)",
+   "by": "Centamin",
+   "kind": "company",
+   "keywords": [
+    "Egypt",
+    "gold"
+   ],
+   "url": "https://centamin.com/sustainability/environmental-responsibility"
+  },
+  {
+   "date": "1998",
+   "title": "Mine Rehabilitation for Environment and Health Protection: A Training Manual",
+   "by": "UNEP and World Health Organization, Europe",
+   "kind": "guide",
+   "keywords": [
+    "training",
+    "rehabilitation",
+    "health"
+   ],
+   "url": "https://digitallibrary.un.org/record/436317/files/Mine_RehabManuall.pdf"
+  },
+  {
+   "date": "2026-08-18",
+   "title": "Bridging the weather and climate divide with artificial intelligence",
+   "by": "Camps-Valls et al., Nature Communications",
+   "kind": "study",
+   "keywords": [
+    "AI",
+    "climate",
+    "Global South"
+   ],
+   "url": "https://doi.org/10.1038/s41467-026-75787-y",
+   "licence": "CC BY-NC-ND 4.0"
+  },
+  {
+   "date": "2024-07-19",
+   "title": "Causal hybrid modeling with double machine learning: applications in carbon flux modeling",
+   "by": "Cohrs et al., Machine Learning: Science and Technology",
+   "kind": "study",
+   "keywords": [
+    "AI",
+    "carbon"
+   ],
+   "url": "https://doi.org/10.1088/2632-2153/ad5a60",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "date": "2014",
+   "title": "Law No. 198 of 2014, Mineral Resources Law (English translation)",
+   "by": "Arab Republic of Egypt, translated by Andersen",
+   "kind": "law",
+   "keywords": [
+    "Egypt",
+    "mining law"
+   ],
+   "url": "https://eg.andersen.com/wp-content/uploads/2025/12/Law-No.-198-of-2014.pdf"
+  },
+  {
+   "date": "2022",
+   "title": "Invasive alien species",
+   "by": "Environmental Management Agency, Zimbabwe",
+   "kind": "guide",
+   "keywords": [
+    "Zimbabwe",
+    "invasive plants"
+   ],
+   "url": "https://ema.co.zw/wp-content/uploads/2022/12/Invasive-Allien-Species.pdf",
+   "gone": true
+  },
+  {
+   "date": "",
+   "title": "Tsumeb",
+   "by": "Wikipedia",
+   "kind": "encyclopedia",
+   "keywords": [
+    "Namibia",
+    "copper",
+    "history"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Tsumeb",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "date": "",
+   "title": "Zamfara State lead poisoning epidemic",
+   "by": "Wikipedia",
+   "kind": "encyclopedia",
+   "keywords": [
+    "Nigeria",
+    "gold",
+    "lead",
+    "health"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Zamfara_State_lead_poisoning_epidemic",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "date": "",
+   "title": "Thesis on mining in Madagascar",
+   "by": "McGill University",
+   "kind": "study",
+   "keywords": [
+    "Madagascar"
+   ],
+   "url": "https://escholarship.mcgill.ca/downloads/zs25xc877"
+  },
+  {
+   "date": "2015-09-17",
+   "title": "Decreto n.º 22/2015, Boletim da República",
+   "by": "Republic of Mozambique",
+   "kind": "law",
+   "keywords": [
+    "Mozambique",
+    "mining law"
+   ],
+   "url": "https://faolex.fao.org/docs/pdf/moz156773.pdf"
+  },
+  {
+   "date": "2013-07-04",
+   "title": "Environment Protection (Mines and Minerals) Regulations, 2013",
+   "by": "Republic of Sierra Leone",
+   "kind": "law",
+   "keywords": [
+    "Sierra Leone",
+    "closure plan",
+    "rehabilitation"
+   ],
+   "url": "https://faolex.fao.org/docs/pdf/sie216529.pdf"
+  },
+  {
+   "date": "2015-07-01",
+   "title": "Loi n° 33-13 relative aux mines (dahir n° 1-15-76)",
+   "by": "Kingdom of Morocco",
+   "kind": "law",
+   "keywords": [
+    "Morocco",
+    "mining law"
+   ],
+   "url": "https://faolex.fao.org/en/documents/LEX-FAOC196094/dahir-n-1-15-76-du-14-ramadan-1436-1er-juillet-2015-portant-mar-2015"
+  },
+  {
+   "date": "2026",
+   "title": "Mining Law No. 7/2026",
+   "by": "Republic of Mozambique",
+   "kind": "law",
+   "keywords": [
+    "Mozambique",
+    "mining law"
+   ],
+   "url": "https://faolex.fao.org/en/documents/LEX-FAOC247469/mining-law-no-7-2026-moz-2026"
+  },
+  {
+   "date": "2024-07-02",
+   "title": "Côte d'Ivoire : Département de Zouhan-Hounien, les populations invitées à s'abstenir de consommer les eaux polluées",
+   "by": "allAfrica",
+   "kind": "news",
+   "keywords": [
+    "Côte d'Ivoire",
+    "water",
+    "pollution"
+   ],
+   "url": "https://fr.allafrica.com/stories/202407020635.html"
+  },
+  {
+   "date": "2025-07-25",
+   "title": "Lubumbashi : la sûreté financière, levier clé pour la réhabilitation environnementale post-extraction minière",
+   "by": "Radio Okapi, allAfrica",
+   "kind": "news",
+   "keywords": [
+    "DR Congo",
+    "closure money"
+   ],
+   "url": "https://fr.allafrica.com/stories/202507250602.html"
+  },
+  {
+   "date": "2026-04-08",
+   "title": "Sénégal : Réhabilitation des sites miniers, Dakar valide les textes du futur fonds environnemental",
+   "by": "allAfrica",
+   "kind": "news",
+   "keywords": [
+    "Senegal",
+    "closure money"
+   ],
+   "url": "https://fr.allafrica.com/stories/202604080498.html"
+  },
+  {
+   "date": "",
+   "title": "Global Register of Introduced and Invasive Species",
+   "by": "GRIIS",
+   "kind": "data",
+   "keywords": [
+    "invasive plants"
+   ],
+   "url": "https://griis.org/"
+  },
+  {
+   "date": "2024-10",
+   "title": "Re-examining the Risks and Environmental Indicators in the Closure Governance of Bauxite Residue Sites in Jamaica",
+   "by": "Shanti Persaud, ICSOBA",
+   "kind": "study",
+   "keywords": [
+    "Jamaica",
+    "bauxite",
+    "red mud",
+    "closure plan"
+   ],
+   "url": "https://icsoba.org/assets/files/publications/2024/Shorts/BR05S%20-%20Re-examining%20the%20Risks%20and%20Environmental%20Indicators%20in%20the%20Closure%20Governance%20of%20Bauxite%20Residue%20Sites%20in%20Jamaica.pdf"
+  },
+  {
+   "date": "2020",
+   "title": "Effects of Coal Mining on the Lower Zambezi Basin, Tete Province, Mozambique",
+   "by": "Johansson et al., IMWA",
+   "kind": "study",
+   "keywords": [
+    "Mozambique",
+    "coal",
+    "water"
+   ],
+   "url": "https://imwa.info/docs/imwa_2020/IMWA2020_Johansson_32.pdf"
+  },
+  {
+   "date": "2026-06-29",
+   "title": "Enhancing Participatory Ecosystem Restoration with Artificial Intelligence",
+   "by": "IUCN WCPA",
+   "kind": "guide",
+   "keywords": [
+    "AI",
+    "community",
+    "consent",
+    "restoration"
+   ],
+   "url": "https://iucn.org/sites/default/files/2026-07/Final%20Tech%20note%20AI%20restoration%20IUCN%20WCPA_20260629.pdf"
+  },
+  {
+   "date": "2024-03",
+   "title": "Case Study for Trinidad and Tobago: Reduce and reverse land degradation at selected quarry sites",
+   "by": "IWEco",
+   "kind": "report",
+   "keywords": [
+    "Trinidad and Tobago",
+    "Caribbean",
+    "quarry",
+    "restoration"
+   ],
+   "url": "https://iweco.org/sites/default/files/2024-03/IWEco_Case_Study_Trinidad_and_Tobago_Final_March_2024.pdf"
+  },
+  {
+   "date": "2026-05-19",
+   "title": "Green warns miners to reclaim pits or face Gov't crackdown",
+   "by": "The Gleaner",
+   "kind": "news",
+   "keywords": [
+    "Jamaica",
+    "bauxite",
+    "law"
+   ],
+   "url": "https://jamaica-gleaner.com/article/news/20260519/green-warns-miners-reclaim-pits-or-face-govt-crackdown"
+  },
+  {
+   "date": "2026-09-24",
+   "title": "Audit: Three mine lessees owe US$13.7 million in penalties for unrehabilitated land",
+   "by": "The Gleaner",
+   "kind": "news",
+   "keywords": [
+    "Jamaica",
+    "Saint Ann",
+    "bauxite",
+    "audit"
+   ],
+   "url": "https://jamaica-gleaner.com/article/news/20260924/audit-three-mine-lessees-owe-us137-million-penalties-unrehabilitated-land",
+   "sheets": [
+    "saint-ann"
+   ]
+  },
+  {
+   "date": "2026-09-25",
+   "title": "Mining ministry moves to overhaul regulation after audit findings",
+   "by": "The Gleaner",
+   "kind": "news",
+   "keywords": [
+    "Jamaica",
+    "bauxite",
+    "audit",
+    "law"
+   ],
+   "url": "https://jamaica-gleaner.com/article/news/20260925/mining-ministry-moves-overhaul-regulation-after-audit-findings"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "PAC raps mining ministry over $2b in uncollected fines",
+   "by": "The Gleaner",
+   "kind": "news",
+   "keywords": [
+    "Jamaica",
+    "Saint Ann",
+    "bauxite",
+    "audit"
+   ],
+   "url": "https://jamaica-gleaner.com/article/news/20261118/pac-raps-mining-ministry-over-2b-uncollected-fines",
+   "sheets": [
+    "saint-ann"
+   ]
+  },
+  {
+   "date": "2026-02-28",
+   "title": "Evaluation of the behavior and distribution of mercury and associated heavy metals in contaminated soils from an abandoned mercury complex in the Azzaba region (Northeast Algeria)",
+   "by": "Sbaghdi et al., Technology Audit and Production Reserves",
+   "kind": "study",
+   "keywords": [
+    "Algeria",
+    "mercury",
+    "soil",
+    "abandoned mines"
+   ],
+   "url": "https://journals.uran.ua/tarp/article/view/352998",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "date": "2024",
+   "title": "Mines and Minerals (Amendment) Act, 2024",
+   "by": "Republic of Botswana",
+   "kind": "law",
+   "keywords": [
+    "Botswana",
+    "mining law"
+   ],
+   "url": "https://leap.unep.org/en/countries/bw/national-legislation/mines-and-minerals-amendment-act-2024"
+  },
+  {
+   "date": "2025-08-03",
+   "title": "Loi n° 25-12 régissant les activités minières",
+   "by": "People's Democratic Republic of Algeria",
+   "kind": "law",
+   "keywords": [
+    "Algeria",
+    "mining law"
+   ],
+   "url": "https://leap.unep.org/en/countries/dz/national-legislation/loi-ndeg-25-12-du-9-safar-1447-correspondant-au-3-aout-2025"
+  },
+  {
+   "date": "2010",
+   "title": "Mining Operations Proclamation No. 678/2010",
+   "by": "Federal Democratic Republic of Ethiopia",
+   "kind": "law",
+   "keywords": [
+    "Ethiopia",
+    "mining law"
+   ],
+   "url": "https://leap.unep.org/en/countries/et/national-legislation/mining-operations-proclamation-no-6782010"
+  },
+  {
+   "date": "2006",
+   "title": "Minerals and Mining Act, 2006 (Act 703)",
+   "by": "Republic of Ghana",
+   "kind": "law",
+   "keywords": [
+    "Ghana",
+    "mining law"
+   ],
+   "url": "https://leap.unep.org/en/countries/gh/national-legislation/minerals-and-mining-act-2006-act-703"
+  },
+  {
+   "date": "",
+   "title": "Loi n° 49-17 relative à l'évaluation environnementale",
+   "by": "Kingdom of Morocco",
+   "kind": "law",
+   "keywords": [
+    "Morocco",
+    "environmental assessment"
+   ],
+   "url": "https://leap.unep.org/en/countries/ma/national-legislation/loi-ndeg-49-17-relative-levaluation-environnementale"
+  },
+  {
+   "date": "2024",
+   "title": "Law n° 072/2024 on mining and quarry operations",
+   "by": "Republic of Rwanda",
+   "kind": "law",
+   "keywords": [
+    "Rwanda",
+    "mining law"
+   ],
+   "url": "https://leap.unep.org/en/countries/rw/national-legislation/law-ndeg-0722024-mining-and-quarry-operations"
+  },
+  {
+   "date": "2021-06-15",
+   "title": "Remediation scenario of the abandoned Kettara mine site (Morocco): acid mine drainage (AMD) transport modeling",
+   "by": "Lghoul et al., SN Applied Sciences",
+   "kind": "study",
+   "keywords": [
+    "Morocco",
+    "acid water",
+    "abandoned mines"
+   ],
+   "url": "https://link.springer.com/article/10.1007/s42452-021-04690-6",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "date": "2018-08-29",
+   "title": "Loi 2014-138, chapitre 7 : réhabilitation et fermeture de la mine",
+   "by": "loidici.biz",
+   "kind": "law",
+   "keywords": [
+    "Côte d'Ivoire",
+    "mining law",
+    "closure plan"
+   ],
+   "url": "https://loidici.biz/2018/08/29/chapitre-7-rehabilitation-et-fermeture-de-la-mine/"
+  },
+  {
+   "date": "2024-07",
+   "title": "Mangrove Restoration: It's More Than Just Planting",
+   "by": "Mangrove Action Project",
+   "kind": "guide",
+   "keywords": [
+    "mangroves",
+    "ocean",
+    "restoration"
+   ],
+   "url": "https://mangroveactionproject.org/wp-content/uploads/2024/07/More-Than-Planting-July-2024-1.pdf"
+  },
+  {
+   "date": "2025-10-07",
+   "title": "La réforme de la loi minière au Maroc",
+   "by": "Médias24",
+   "kind": "news",
+   "keywords": [
+    "Morocco",
+    "mining law"
+   ],
+   "url": "https://medias24.com/2025/10/07/la-reforme-de-loi-miniere-social-environnementale-et-transparente-le-nouveau-visage-voulue-de-lindustrie-miniere/"
+  },
+  {
+   "date": "1947",
+   "title": "The Mining Regulations, 1947",
+   "by": "Jamaica",
+   "kind": "law",
+   "keywords": [
+    "Jamaica",
+    "Saint Ann",
+    "bauxite",
+    "mining law"
+   ],
+   "url": "https://mgd.gov.jm/wp-content/uploads/2022/07/Mining-Regulations_compressed.pdf",
+   "sheets": [
+    "saint-ann"
+   ]
+  },
+  {
+   "date": "2025-04-25",
+   "title": "Anteprojecto da revisão da Lei de Minas",
+   "by": "Republic of Mozambique",
+   "kind": "law",
+   "keywords": [
+    "Mozambique",
+    "mining law"
+   ],
+   "url": "https://mireme.gov.mz/wp-content/uploads/2025/06/Lei-Minas-1.pdf"
+  },
+  {
+   "date": "1995-06",
+   "title": "Soil microbiology for revegetation, incorporating field inoculation with VA mycorrhizal fungi",
+   "by": "D. Jasper, University of Western Australia, for MRIWA",
+   "kind": "report",
+   "keywords": [
+    "soil",
+    "plants",
+    "fungi"
+   ],
+   "url": "https://mriwa.wa.gov.au/?p=920"
+  },
+  {
+   "date": "2013-11",
+   "title": "Guidelines for the Closure and Reclamation of Advanced Mineral Exploration and Mine Sites in the Northwest Territories",
+   "by": "MVLWB and AANDC, Canada",
+   "kind": "guide",
+   "keywords": [
+    "Canada",
+    "closure plan"
+   ],
+   "url": "https://mvlwb.com/media/873/download"
+  },
+  {
+   "date": "1992",
+   "title": "Minerals (Prospecting and Mining) Act 33 of 1992",
+   "by": "Republic of Namibia",
+   "kind": "law",
+   "keywords": [
+    "Namibia",
+    "mining law"
+   ],
+   "url": "https://namiblii.org/akn/na/act/1992/33/eng@2008-12-29"
+  },
+  {
+   "date": "2016",
+   "title": "Mining Act, 2016",
+   "by": "Republic of Kenya",
+   "kind": "law",
+   "keywords": [
+    "Kenya",
+    "mining law"
+   ],
+   "url": "https://new.kenyalaw.org/akn/ke/act/2016/12/eng@2022-12-31"
+  },
+  {
+   "date": "2022-10-04",
+   "title": "The mine leak was bad. The DRC and Angola's response are no better, report says",
+   "by": "Terna Gyuse, Mongabay",
+   "kind": "news",
+   "keywords": [
+    "Angola",
+    "DR Congo",
+    "diamonds",
+    "water",
+    "pollution"
+   ],
+   "url": "https://news.mongabay.com/2022/10/the-mine-leak-was-bad-the-drc-and-angolas-response-are-no-better-report-says"
+  },
+  {
+   "date": "2024-05-14",
+   "title": "Impunity and pollution abound in DRC mining along the road to the energy transition",
+   "by": "Latoya Abulu, Mongabay",
+   "kind": "news",
+   "keywords": [
+    "DR Congo",
+    "cobalt",
+    "copper",
+    "pollution"
+   ],
+   "url": "https://news.mongabay.com/2024/05/impunity-and-pollution-abound-in-drc-mining-along-the-road-to-energy-transition/"
+  },
+  {
+   "date": "2024-12-01",
+   "title": "Mining firms risk losing licences over polluting rivers",
+   "by": "The New Times",
+   "kind": "news",
+   "keywords": [
+    "Rwanda",
+    "water",
+    "pollution"
+   ],
+   "url": "https://newtimes.co.rw/article/22272/news/environment/mining-firms-risk-losing-licences-over-polluting-rivers"
+  },
+  {
+   "date": "2026-09-23",
+   "title": "How does pollution threaten coral reefs?",
+   "by": "NOAA (date of the last update)",
+   "kind": "guide",
+   "keywords": [
+    "ocean",
+    "coral",
+    "pollution"
+   ],
+   "url": "https://oceanservice.noaa.gov/facts/coral-pollution.html"
+  },
+  {
+   "date": "2025-09-23",
+   "title": "How do we ensure more sustainable closure of mines? Experiences from mine closure frameworks, committees and capacity building in Namibia",
+   "by": "Makili and Westrin",
+   "kind": "study",
+   "keywords": [
+    "Namibia",
+    "closure plan",
+    "training"
+   ],
+   "url": "https://papers.acg.uwa.edu.au/p/2515_22_Makili/"
+  },
+  {
+   "date": "2007",
+   "title": "Nigerian Minerals and Mining Act, 2007",
+   "by": "Federal Republic of Nigeria",
+   "kind": "law",
+   "keywords": [
+    "Nigeria",
+    "mining law"
+   ],
+   "url": "https://placng.org/lawsofnigeria/print.php?sn=418"
+  },
+  {
+   "date": "2008",
+   "title": "Phytostabilization of Mine Tailings in Arid and Semiarid Environments: An Emerging Remediation Technology",
+   "by": "Mendez and Maier, Environmental Health Perspectives",
+   "kind": "study",
+   "keywords": [
+    "plants",
+    "tailings",
+    "dry land"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2265025/"
+  },
+  {
+   "date": "",
+   "title": "NASA POWER",
+   "by": "NASA",
+   "kind": "data",
+   "keywords": [
+    "rain",
+    "climate"
+   ],
+   "url": "https://power.larc.nasa.gov/"
+  },
+  {
+   "date": "2026",
+   "title": "Mining 2026: Madagascar",
+   "by": "Chambers Global Practice Guides",
+   "kind": "guide",
+   "keywords": [
+    "Madagascar",
+    "mining law"
+   ],
+   "url": "https://practiceguides.chambers.com/practice-guides/mining-2026/madagascar"
+  },
+  {
+   "date": "2010-08",
+   "title": "Technology Overview: Constructed Treatment Wetland",
+   "by": "Interstate Technology & Regulatory Council (ITRC)",
+   "kind": "guide",
+   "keywords": [
+    "water",
+    "wetlands",
+    "treatment"
+   ],
+   "url": "https://projects.itrcweb.org/miningwaste-guidance/to_const_treat.pdf"
+  },
+  {
+   "date": "2018-07-12",
+   "title": "Invasive alien plant species in Ethiopia: ecological impacts on biodiversity, a review paper",
+   "by": "Shiferaw et al.",
+   "kind": "study",
+   "keywords": [
+    "Ethiopia",
+    "invasive plants"
+   ],
+   "url": "https://researchgate.net/profile/Wakshum-Shiferaw/publication/328121028_Invasive_alien_plant_species_in_Ethiopia_ecological_impacts_on_biodiversity_a_review_paper/links/5e37cbd0458515072d7a15f2/Invasive-alien-plant-species-in-Ethiopia-ecological-impacts-on-biodiversity-a-review-paper.pdf"
+  },
+  {
+   "date": "2003-04-02",
+   "title": "Passive and Semi-Active Treatment of Acid Rock Drainage from Metal Mines: State of the Practice",
+   "by": "URS, for the US Army Corps of Engineers",
+   "kind": "report",
+   "keywords": [
+    "water",
+    "acid water",
+    "treatment",
+    "wetlands"
+   ],
+   "url": "https://semspub.epa.gov/work/01/43547.pdf"
+  },
+  {
+   "date": "2025",
+   "title": "What time is the tide? The importance of tides for ocean colour applications to estuaries",
+   "by": "Remote Sensing Applications: Society and Environment",
+   "kind": "study",
+   "keywords": [
+    "ocean",
+    "tides",
+    "satellite"
+   ],
+   "url": "https://storre.stir.ac.uk/retrieve/4c81495d-33ca-4b4c-848b-67ea68b366e5/1-s2.0-S2352938524002891-main.pdf"
+  },
+  {
+   "date": "2022",
+   "title": "The United Nations World Water Development Report 2022: Groundwater, making the invisible visible",
+   "by": "UNESCO, for UN-Water",
+   "kind": "report",
+   "keywords": [
+    "water",
+    "groundwater"
+   ],
+   "url": "https://unhabitat.org/sites/default/files/2022/09/380721eng.pdf",
+   "licence": "CC BY-SA 3.0 IGO, text only"
+  },
+  {
+   "date": "2020-07-27",
+   "title": "Quantifying environmental impacts of gold mining",
+   "by": "British Geological Survey",
+   "kind": "report",
+   "keywords": [
+    "Kenya",
+    "gold",
+    "mercury",
+    "small-scale mining"
+   ],
+   "url": "https://www.bgs.ac.uk/geology-projects/integrated-resource-management-in-eastern-africa/impacts-of-artisanal-and-small-scale-gold-mining/"
+  },
+  {
+   "date": "2022",
+   "title": "Business and Human Rights Journal, volume 7",
+   "by": "Cambridge University Press",
+   "kind": "study",
+   "keywords": [
+    "human rights",
+    "community"
+   ],
+   "url": "https://www.cambridge.org/core/product/42F39D97A712B599623BB8250D388714"
+  },
+  {
+   "date": "2010-02",
+   "title": "Metallophytes: the unique biological resource, its ecology and conservational status in Europe, central Africa and Latin America",
+   "by": "Baker et al., Cambridge University Press",
+   "kind": "study",
+   "keywords": [
+    "plants",
+    "metals",
+    "copper"
+   ],
+   "url": "https://www.cambridge.org/core/product/identifier/CBO9780511805561A010/type/BOOK_PART"
+  },
+  {
+   "date": "2023-11-06",
+   "title": "Oyster and Shellfish",
+   "by": "Centre for Food Safety, Hong Kong (date of the last update)",
+   "kind": "guide",
+   "keywords": [
+    "ocean",
+    "shellfish",
+    "health"
+   ],
+   "url": "https://www.cfs.gov.hk/english/faq/faq_foodprod_shellfish.html"
+  },
+  {
+   "date": "2011",
+   "title": "Code minier 2011, amended text in French and English (2013)",
+   "by": "Republic of Guinea",
+   "kind": "law",
+   "keywords": [
+    "Guinea",
+    "mining law",
+    "bauxite"
+   ],
+   "url": "https://www.cms.int/sites/default/files/document/cms_nlp_gin_code_minier_L%3A2011%3A006%3ACNT%3A2011.pdf"
+  },
+  {
+   "date": "2026-06-02",
+   "title": "Weak enforcement drives mercury use among Zimbabwe's artisanal miners",
+   "by": "Daily Maverick",
+   "kind": "news",
+   "keywords": [
+    "Zimbabwe",
+    "gold",
+    "mercury",
+    "small-scale mining"
+   ],
+   "url": "https://www.dailymaverick.co.za/article/2026-06-02-weak-enforcement-drives-mercury-use-among-zimbabwes-artisanal-miners.md"
+  },
+  {
+   "date": "2025-07",
+   "title": "Request for quotation RFQ047/2025",
+   "by": "Development Bank of Southern Africa",
+   "kind": "tender",
+   "keywords": [
+    "South Africa",
+    "tender"
+   ],
+   "url": "https://www.dbsa.org/sites/default/files/media/documents/2025-07/RFQ047_2025%20Appointment%20of%20Service%20Provider%20for%20Update%20of%20SCM%20Documents.pdf"
+  },
+  {
+   "date": "2022-07-18",
+   "title": "Spotlighting Women-Led Fisheries Livelihoods Toward Sustainable Coastal Governance: The Estuarine and Mangrove Ecosystem Shellfisheries of West Africa",
+   "by": "Chuku et al., Frontiers in Marine Science",
+   "kind": "study",
+   "keywords": [
+    "West Africa",
+    "ocean",
+    "mangroves",
+    "women",
+    "shellfish"
+   ],
+   "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.884715/full",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "date": "2010",
+   "title": "Mine water management in the Witwatersrand Gold Fields with special emphasis on acid mine drainage",
+   "by": "Inter-Ministerial Committee, South Africa",
+   "kind": "report",
+   "keywords": [
+    "South Africa",
+    "gold",
+    "acid water"
+   ],
+   "url": "https://www.gov.za/documents/mine-water-management-witwatersrand-gold-fields-special-emphasis-acid-mine-drainage"
+  },
+  {
+   "date": "2015-11-20",
+   "title": "Financial Provisioning Regulations, 2015 (GN R1147)",
+   "by": "Republic of South Africa",
+   "kind": "law",
+   "keywords": [
+    "South Africa",
+    "closure money",
+    "tender"
+   ],
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201511/39425rg10526gon1147.pdf"
+  },
+  {
+   "date": "2025-09-11",
+   "title": "Zambia: Acid Spill Jeopardizes Residents' Health",
+   "by": "Human Rights Watch",
+   "kind": "news",
+   "keywords": [
+    "Zambia",
+    "copper",
+    "acid water",
+    "health"
+   ],
+   "url": "https://www.hrw.org/news/2025/09/11/zambia-acid-spill-jeopardizes-residents-health"
+  },
+  {
+   "date": "2026-03-12",
+   "title": "UN Urges Ethiopia to Tackle Pollution at Gold Mine",
+   "by": "Human Rights Watch",
+   "kind": "news",
+   "keywords": [
+    "Ethiopia",
+    "gold",
+    "pollution",
+    "health"
+   ],
+   "url": "https://www.hrw.org/news/2026/03/12/un-urges-ethiopia-to-tackle-pollution-at-gold-mine"
+  },
+  {
+   "date": "2018-10-04",
+   "title": "\"What Do We Get Out of It?\" The Human Rights Impact of Bauxite Mining in Guinea",
+   "by": "Human Rights Watch",
+   "kind": "report",
+   "keywords": [
+    "Guinea",
+    "bauxite",
+    "human rights",
+    "community"
+   ],
+   "url": "https://www.hrw.org/report/2018/10/04/what-do-we-get-out-it/human-rights-impact-bauxite-mining-guinea"
+  },
+  {
+   "date": "2012",
+   "title": "Contamination by mercury of groundwater of the North Numidian zone of Azzaba, North East Algeria",
+   "by": "Benhamza and Hammar",
+   "kind": "study",
+   "keywords": [
+    "Algeria",
+    "mercury",
+    "groundwater"
+   ],
+   "url": "https://www.inderscience.com/info/inarticle.php?artid=46397"
+  },
+  {
+   "date": "2024-02",
+   "title": "Assessing the Contribution of Mining to Sediment Loads in the Upper Nyabarongo Catchment",
+   "by": "IUCN",
+   "kind": "report",
+   "keywords": [
+    "Rwanda",
+    "water",
+    "sediment"
+   ],
+   "url": "https://www.iucn.org/sites/default/files/2024-02/assessing-the-contribution-of-mining-to-sediment-loads.pdf"
+  },
+  {
+   "date": "2019-05",
+   "title": "Land Rehabilitation Guidelines for Surface Coal Mines",
+   "by": "Coaltech, Minerals Council South Africa and LaRSSA",
+   "kind": "guide",
+   "keywords": [
+    "South Africa",
+    "coal",
+    "soil",
+    "rehabilitation"
+   ],
+   "url": "https://www.larssa.co.za/sites/default/files/LaRSSA-Rehab-Guideline-FINAL-v1-August-2019.pdf"
+  },
+  {
+   "date": "2026-04-22",
+   "title": "Algeria: Mining",
+   "by": "The Legal 500",
+   "kind": "guide",
+   "keywords": [
+    "Algeria",
+    "mining law"
+   ],
+   "url": "https://www.legal500.com/guides/chapter/algeria-mining"
+  },
+  {
+   "date": "2026-07-25",
+   "title": "Govt launches guidelines for mine closure plans in Zambia",
+   "by": "Lusaka Times",
+   "kind": "news",
+   "keywords": [
+    "Zambia",
+    "closure plan"
+   ],
+   "url": "https://www.lusakatimes.com/2026/07/25/govt-launches-guidelines-for-mine-closure-plans-in-zambia/"
+  },
+  {
+   "date": "2025-10-20",
+   "title": "Botswana Strengthens Governance and Beneficiation in Mining Sector",
+   "by": "Mondaq",
+   "kind": "news",
+   "keywords": [
+    "Botswana",
+    "mining law",
+    "local wealth"
+   ],
+   "url": "https://www.mondaq.com/mining/1691302/botswana-strengthens-governance-and-beneficiation-in-mining-sector"
+  },
+  {
+   "date": "2026-10-14",
+   "title": "Gov't backing is no permit: EPA warns GoldBod, ministries over reclamation projects",
+   "by": "MyJoyOnline",
+   "kind": "news",
+   "keywords": [
+    "Ghana",
+    "gold",
+    "permit"
+   ],
+   "url": "https://www.myjoyonline.com/govt-backing-is-no-permit-epa-warns-goldbod-ministries-over-reclamation-projects/"
+  },
+  {
+   "date": "",
+   "title": "National Guidelines on Mine Site Decommissioning and Rehabilitation",
+   "by": "National Environment Management Authority, Kenya",
+   "kind": "guide",
+   "keywords": [
+    "Kenya",
+    "closure plan",
+    "rehabilitation"
+   ],
+   "url": "https://www.nema.go.ke/images/Docs/Guidelines/Signed%20National%20Guidelines%20on%20Mine%20site%20decommissioning%20and%20rehabilitation-min.pdf",
+   "gone": true
+  },
+  {
+   "date": "2026-07-31",
+   "title": "Mine closure: Zim's overlooked governance challenge",
+   "by": "NewsDay",
+   "kind": "news",
+   "keywords": [
+    "Zimbabwe",
+    "closure plan"
+   ],
+   "url": "https://www.newsday.co.zw/opinion-analysis/article/200058879/mine-closure-zims-overlooked-governance-challenge"
+  },
+  {
+   "date": "2013",
+   "title": "Standards Guidance, COP 40: Mine Rehabilitation and Closure",
+   "by": "Responsible Jewellery Council",
+   "kind": "guide",
+   "keywords": [
+    "closure plan",
+    "rehabilitation",
+    "standards"
+   ],
+   "url": "https://www.responsiblejewellery.com/wp-content/uploads/RJC_Standards_Guidance_2013_eng_Provision_40.pdf"
+  },
+  {
+   "date": "",
+   "title": "Zimbabwe to make ESG compliance a condition for mining rights",
+   "by": "Skillings Mining Review",
+   "kind": "news",
+   "keywords": [
+    "Zimbabwe",
+    "law"
+   ],
+   "url": "https://www.skillings.net/zimbabwe-to-make-esg-compliance-a-condition-for-mining-rights/",
+   "gone": true
+  },
+  {
+   "date": "2020-01-17",
+   "title": "OekoRess II: Botswana case study",
+   "by": "German Environment Agency (Umweltbundesamt)",
+   "kind": "report",
+   "keywords": [
+    "Botswana",
+    "copper",
+    "nickel"
+   ],
+   "url": "https://www.umweltbundesamt.de/sites/default/files/medien/1410/publikationen/5-08_20200117_oekoressii_botswana_case_study_final_v2.pdf",
+   "gone": true
+  },
+  {
+   "date": "2016-11-08",
+   "title": "Loi n° 2016-32 portant Code minier",
+   "by": "Republic of Senegal",
+   "kind": "law",
+   "keywords": [
+    "Senegal",
+    "mining law"
+   ],
+   "url": "https://www.vie-publique.sn/docs/0d2cab5d-de0b-42b1-a567-1c9bdfd03143/loi-2016-32-portant-code-minier.pdf"
+  },
+  {
+   "date": "2015-05-18",
+   "title": "Décret n° 2015-641 relatif au Fonds de réhabilitation des sites miniers",
+   "by": "Republic of Senegal",
+   "kind": "law",
+   "keywords": [
+    "Senegal",
+    "closure money"
+   ],
+   "url": "https://www.vie-publique.sn/documents/11231/decret-2015-641-fonds-rehabilitation-sites-miniers-senegal-2015"
+  },
+  {
+   "date": "2023-11-02",
+   "title": "Arsenic in groundwater: Ghana",
+   "by": "British Geological Survey",
+   "kind": "guide",
+   "keywords": [
+    "Ghana",
+    "arsenic",
+    "groundwater"
+   ],
+   "url": "https://www2.bgs.ac.uk/groundwater/health/arsenic/Ghana.html"
+  },
+  {
+   "date": "2026-04-23",
+   "title": "Financial Provisions for Mine Rehabilitation and Mine Closure in South Africa (presentation page)",
+   "by": "Heinrich Böll Stiftung",
+   "kind": "report",
+   "keywords": [
+    "South Africa",
+    "closure money"
+   ],
+   "url": "https://za.boell.org/en/2026/04/23/financial-provisions-mine-rehabilitation-and-mine-closure-south-africa"
+  },
+  {
+   "date": "2024",
+   "title": "Minerals Regulation Commission Act, No. 14 of 2024",
+   "by": "Republic of Zambia",
+   "kind": "law",
+   "keywords": [
+    "Zambia",
+    "mining law",
+    "closure money"
+   ],
+   "url": "https://zambialii.org/akn/zm/act/2024/14/eng@2024-12-26"
+  },
+  {
+   "date": "",
+   "title": "Procurement notices",
+   "by": "ZCCM Investments Holdings, Zambia",
+   "kind": "tender",
+   "keywords": [
+    "Zambia",
+    "tender"
+   ],
+   "url": "https://zccm-ih.com.zm/procurement/page/3"
+  },
+  {
+   "date": "2026-01-22",
+   "title": "Bauxite blow",
+   "by": "Jamaica Observer",
+   "kind": "news",
+   "keywords": [
+    "Jamaica",
+    "Saint Ann",
+    "bauxite"
+   ],
+   "url": "https://www.jamaicaobserver.com/2026/01/22/bauxite-blow/",
+   "sheets": [
+    "saint-ann"
+   ]
+  },
+  {
+   "date": "2026-04-25",
+   "title": "Discovery Bauxite to provide water storage ponds for farmers",
+   "by": "The Gleaner",
+   "kind": "news",
+   "keywords": [
+    "Jamaica",
+    "Saint Ann",
+    "bauxite",
+    "water",
+    "farming"
+   ],
+   "url": "https://past.jamaica-gleaner.com/article/news/20260425/discovery-bauxite-provide-water-storage-ponds-farmers",
+   "sheets": [
+    "saint-ann"
+   ]
+  },
+  {
+   "date": "2025-11-14",
+   "title": "Minister Green Announces Tougher Stance on Bauxite Pit Rehabilitation",
+   "by": "Jamaica Information Service",
+   "kind": "news",
+   "keywords": [
+    "Jamaica",
+    "Saint Ann",
+    "bauxite",
+    "law"
+   ],
+   "url": "https://jis.gov.jm/minister-green-announces-tougher-stance-on-bauxite-pit-rehabilitation/",
+   "sheets": [
+    "saint-ann"
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "title": "Mining mess",
+   "by": "Lynford Simpson, Jamaica Observer",
+   "kind": "news",
+   "keywords": [
+    "Jamaica",
+    "Saint Ann",
+    "bauxite",
+    "audit"
+   ],
+   "url": "https://www.jamaicaobserver.com/2026/09/24/mining-mess/",
+   "sheets": [
+    "saint-ann"
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Holness establishes dedicated Ministry of Mining and Geology, assigns Floyd Green to oversee",
+   "by": "The Gleaner",
+   "kind": "news",
+   "keywords": [
+    "Jamaica",
+    "Saint Ann",
+    "government"
+   ],
+   "url": "https://jamaica-gleaner.com/article/news/20261103/holness-establishes-dedicated-ministry-mining-and-geology-assigns-floyd-green",
+   "sheets": [
+    "saint-ann"
+   ]
+  },
+  {
+   "date": "2018",
+   "title": "Mine Closure / Life of Mine Planning: Fact Sheet",
+   "by": "Palabora Copper",
+   "kind": "company",
+   "keywords": [
+    "South Africa",
+    "Phalaborwa",
+    "copper",
+    "closure plan",
+    "tailings"
+   ],
+   "url": "https://palabora.com/Portals/0/documents/Fact%20sheet%20-%20Mine%20Closure%202018.pdf",
+   "sheets": [
+    "phalaborwa"
+   ]
+  },
+  {
+   "date": "2017-05",
+   "title": "Forb and soil microbe diversity patterns of ultramafic tailings facilities at Phalaborwa",
+   "by": "Dawid Cornelius Smith, North-West University",
+   "kind": "study",
+   "keywords": [
+    "South Africa",
+    "Phalaborwa",
+    "copper",
+    "plants",
+    "soil",
+    "tailings"
+   ],
+   "url": "http://hdl.handle.net/10394/25817",
+   "sheets": [
+    "phalaborwa"
+   ]
+  },
+  {
+   "date": "1998",
+   "title": "National Environmental Management Act, section 24R (as amended in 2022)",
+   "by": "Republic of South Africa (unofficial copy, acts.co.za)",
+   "kind": "law",
+   "keywords": [
+    "South Africa",
+    "Phalaborwa",
+    "closure certificate"
+   ],
+   "url": "https://api.acts.co.za/national-environmental-management-act-1998/24r_mine_closure_on_environmental_authorisation.php",
+   "sheets": [
+    "phalaborwa"
+   ]
+  },
+  {
+   "date": "2026-03",
+   "title": "Financial Provisions for Mine Rehabilitation and Mine Closure in South Africa",
+   "by": "Megan Cole, Heinrich Böll Stiftung",
+   "kind": "report",
+   "keywords": [
+    "South Africa",
+    "Phalaborwa",
+    "closure money"
+   ],
+   "url": "https://za.boell.org/sites/default/files/2026-04/financial-provisions-for-mine-rehabilitation_for-web_1_0.pdf",
+   "sheets": [
+    "phalaborwa"
+   ],
+   "licence": "CC BY 4.0"
+  },
+  {
+   "date": "",
+   "title": "Lift II: underground mining growth project",
+   "by": "Palabora Copper",
+   "kind": "company",
+   "keywords": [
+    "South Africa",
+    "Phalaborwa",
+    "copper"
+   ],
+   "url": "https://palabora.com/Our-Activities/Our-operations/UG-Mining-Lift-II",
+   "sheets": [
+    "phalaborwa"
+   ]
+  },
+  {
+   "date": "2023-12-01",
+   "title": "Lift II copper project, South Africa: update",
+   "by": "Engineering News",
+   "kind": "news",
+   "keywords": [
+    "South Africa",
+    "Phalaborwa",
+    "copper"
+   ],
+   "url": "https://www.engineeringnews.co.za/print-version/lift-ii-copper-project-south-africa-update-2023-12-01",
+   "sheets": [
+    "phalaborwa"
+   ]
+  }
+ ]
+}

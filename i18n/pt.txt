@@ -1111,8 +1111,8 @@ Ground Truth e Tender Desk: rumo a uma iniciativa pan-africana, uma palestra de 
 #60399b61
 <1>¶</1>Inscrever-se
 
-#6e135dd9
-<1>Nota de privacidade</1> · <2>Termos de utilização</2> · Contacte-me no <3>LinkedIn</3> ou através <4>do formulário de contacto</4>.
+#1f11ff28
+<1>Referências</1> · <2>Nota de privacidade</2> · <3>Termos de utilização</3> · Contacte-me no <4>LinkedIn</4> ou através <5>do formulário de contacto</5>.
 
 #95e9846f
 <1>¶</1>Quem é responsável

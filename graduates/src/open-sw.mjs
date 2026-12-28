@@ -52,7 +52,7 @@ Click:'Bofya',Contribute:'Contribute',', then':', kisha','Open pull request':'Op
 'I read it and reply. Once it is accepted, your change is on the site.':'Ninaisoma na kujibu. Ikikubaliwa, badiliko lako linaonekana kwenye tovuti.',
 The:'Soma','contributing guide':'mwongozo wa wachangiaji','says which files to edit.':'(kwa Kiingereza) ili kujua faili za kuhariri.',
 'A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.':'Mradi binafsi wa Linda Angulo Lopez. Maoni yaliyo hapa ni yangu, si ya mwajiri wangu.',
-'Privacy note':'Taarifa ya faragha','Terms of use':'Masharti ya matumizi','· Contact me on':'· Wasiliana nami kupitia',LinkedIn:'LinkedIn','or through':'au','the contact form':'fomu ya mawasiliano','↑ Top':'↑ Juu'};
+References:'Marejeleo','Privacy note':'Taarifa ya faragha','Terms of use':'Masharti ya matumizi','· Contact me on':'· Wasiliana nami kupitia',LinkedIn:'LinkedIn','or through':'au','the contact form':'fomu ya mawasiliano','↑ Top':'↑ Juu'};
 const ATTR={'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.':'Jitolee kuongoza kitovu pamoja nami, kuongoza mada au kusaidia katika ukarabati wa migodi, katika vitovu 21 kote Afrika na Karibi.',
 Main:'Menyu kuu',Close:'Funga','Back to the top':'Rudi juu','Places planned for 2027':'Maeneo yaliyopangwa kwa 2027','The 21 hubs':'Vitovu 21'};
 const SAY={open:(n,h)=>`Nafasi ${n} ziko wazi katika vitovu ${h}.`,opens:(y,n)=>`kitafunguliwa ${y} · nafasi ${n} ziko wazi`,leader:n=>`Kiongozi wa vitovu vyote ${n}. Nitafanya kazi nawe, kitovu chochote utakachochagua.`,
