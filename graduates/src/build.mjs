@@ -11,6 +11,7 @@ import {e,page} from '../../hubs/src/page.mjs';
 import {translate} from './open-text.mjs';
 import fr from './open-fr.mjs';
 import pt from './open-pt.mjs';
+import sw from './open-sw.mjs';
 const SRC=dirname(fileURLToPath(import.meta.url)),OUT=process.env.OUT||dirname(SRC);
 const people=JSON.parse(readFileSync(process.env.DATA||join(SRC,'graduates.json'),'utf8'));
 // Same calculation as hubs/fingerprint.js. certName: the name on the certificate, if the profile shows another one.
@@ -206,7 +207,7 @@ const land=x=>x.split(', ').pop();
 const planned=Object.entries(hubs.filter(h=>h.abroad).flatMap(h=>[...h.places.en.map(x=>[land(h.name.en),x]),...h.abroad.en.map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
-const VERSIONS=[{lang:'en',path:'graduates/open/',read:'Read this page in English'},fr,pt];// the texts of the others are in open-fr.mjs and open-pt.mjs
+const VERSIONS=[{lang:'en',path:'graduates/open/',read:'Read this page in English'},fr,pt,sw];// the texts of the others are in open-<language>.mjs
 const openPage=page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
 main:`${SHAPE}<section class="hero">
       <h1>Could this be you?</h1>
