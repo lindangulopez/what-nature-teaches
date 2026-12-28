@@ -117,7 +117,7 @@ function body(h,l){
       <p class="question">${e(u.training)}</p>
       <p>${e(u.intro)}</p>
       <p>${e(STAGES[l])}</p>
-      <p><a class="button" href="${pdf(h,l)}">${e(u.pdf)}</a> <a class="button ghost" href="${e(FORM)}">${e(JOIN[l])}</a> <a class="button ghost" href="../../${{fr:'fr/places-a-prendre',pt:'pt/open-positions',sw:'sw/open-positions'}[l]||'graduates/open'}/#${h.slug}">${e(OPEN[l])}</a></p>
+      <p><a class="button" href="${pdf(h,l)}">${e(u.pdf)}</a> <a class="button ghost" href="${e(FORM)}">${e(JOIN[l])}</a> <a class="button ghost" href="../../${{fr:'fr/places-a-prendre',pt:'pt/open-positions',sw:'sw/open-positions',zu:'zu/open-positions'}[l]||'graduates/open'}/#${h.slug}">${e(OPEN[l])}</a></p>
       <nav class="hub-toc" aria-label="${e(u.contents)}"><strong>${e(u.contents)}</strong>
         <ol>
 ${d.parts.map((p,i)=>`          <li><a href="#${l}-part-${i+1}">${e(p.t)}</a></li>`).join('\n')}
