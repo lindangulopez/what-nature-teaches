@@ -538,12 +538,19 @@ function reportDate(d) {
   if (LANG === "zu") return `${d.getDate()} ${ZU_MONTHS[d.getMonth()]} ${d.getFullYear()}`;
   return d.toLocaleDateString({ en: "en-GB", fr: "fr-FR", pt: "pt-PT", ar: "ar-u-nu-latn" }[LANG] || LANG, { day: "numeric", month: "long", year: "numeric" });
 }
+/* The best score of each landscape. A browser can block storage, for example in a page that embeds the game:
+   the game then works as usual, and the score is not kept */
+function readBest(id) {
+  try { return Number(localStorage.getItem("groundtruth-best-" + id)) || 0; } catch { return 0; }
+}
+function saveBest(id, score) {
+  try { localStorage.setItem("groundtruth-best-" + id, score); } catch { /* not kept */ }
+}
 function showReport(final) {
   const land = landHealth();
   const total = Math.round((land + S.water + S.trust + S.know + S.wealth) / 5);
-  const key = "groundtruth-best-" + S.region.id;
-  let best = Number(localStorage.getItem(key) || 0);
-  if (final) { best = Math.max(total, best); localStorage.setItem(key, best); }
+  let best = readBest(S.region.id);
+  if (final) { best = Math.max(total, best); saveBest(S.region.id, best); }
   const title = final ? tr("Twelve seasons later: your report") : tr("Your report so far: season {n} of {m}", { n: S.season, m: MAX_SEASON });
   const buttons = final
     ? [{ label: tr("Play this landscape again"), run: () => newGame(S.region) }, { label: tr("Try another landscape"), run: showStart }]
@@ -723,7 +730,7 @@ function showStart() {
   for (const r of REGIONS) {
     const b = document.createElement("button");
     b.className = "region";
-    const best = localStorage.getItem("groundtruth-best-" + r.id);
+    const best = readBest(r.id);
     b.innerHTML = `<div class="where">${r.where}</div><h3>${r.name}</h3><div>${r.blurb}</div>${best ? `<div class="best">${tr("Your best score: {n}", { n: best })}</div>` : ""}`;
     b.onclick = () => newGame(r);
     box.appendChild(b);
