@@ -1,13 +1,9 @@
-// The French version of graduates/open/, made from the English page: fr/places-a-prendre/. The build stops if an English text has no French here.
-// The requests keep the English names of the hubs, topics and tasks: the check on GitHub and the maintainer read those.
-import {e} from '../../hubs/src/page.mjs';
+// The French texts of the open positions page, fr/places-a-prendre/. See open-text.mjs.
 const NB='\u00a0';
 const COUNTRY={'South Africa':'Afrique du Sud',Ghana:'Ghana','Democratic Republic of the Congo':'République démocratique du Congo',Kenya:'Kenya',Botswana:'Botswana',Jamaica:'Jamaïque',Senegal:'Sénégal',Ethiopia:'Éthiopie',Madagascar:'Madagascar',Nigeria:'Nigeria',Zambia:'Zambie',Namibia:'Namibie',Zimbabwe:'Zimbabwe',Rwanda:'Rwanda','Côte d’Ivoire':'Côte d’Ivoire',Guinea:'Guinée',Morocco:'Maroc',Algeria:'Algérie',Egypt:'Égypte',Mozambique:'Mozambique',Angola:'Angola',
 Barbados:'Barbade',Comoros:'Comores','French Guiana':'Guyane',Guyana:'Guyana',Liberia:'Libéria',Malawi:'Malawi','Sierra Leone':'Sierra Leone','Trinidad and Tobago':'Trinité-et-Tobago',Uganda:'Ouganda',
 'KwaZulu-Natal':'KwaZulu-Natal',Limpopo:'Limpopo',Gauteng:'Gauteng',Mpumalanga:'Mpumalanga','North West':'Nord-Ouest'};
 const TOWN={Johannesburg:'Johannesburg','Addis Ababa':'Addis-Abeba',Algiers:'Alger',Cairo:'Le Caire','Moyamba District':'District de Moyamba'};
-const town=x=>TOWN[x]||x;
-const spot=x=>{const [a,b]=x.split(', ');if(!COUNTRY[b])throw Error('No French for the place: '+x);return `${town(a)}, ${COUNTRY[b]}`};
 const TOPIC={Trust:'Confiance',Land:'Terre',Water:'Eau',Knowledge:'Savoirs','Local wealth':'Richesse locale'};
 const SPOKE={'Listen first':"D'abord écouter",'Pioneer grasses':'Herbes pionnières','Wetland filter':'Filtre de zone humide','Local knowledge':'Savoirs locaux','Local processing':'Transformer sur place'};
 const DUTY={'Meet people and listen':'Rencontrer les habitants et les écouter','Run a village or neighbourhood meeting':'Animer une réunion de village ou de quartier','Write the consent note':'Rédiger la note de consentement','Meet fishers and shellfish gatherers':'Rencontrer les pêcheurs et les personnes qui ramassent des coquillages',
@@ -59,48 +55,9 @@ Click:'Cliquez sur',Contribute:'Contribute',', then':', puis sur','Open pull req
 'Privacy note':'Note de confidentialité','Terms of use':'Conditions d\'utilisation','· Contact me on':'· Me contacter sur',LinkedIn:'LinkedIn','or through':'ou via','the contact form':'le formulaire de contact','↑ Top':'↑ Haut'};
 const ATTR={'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.':'Proposez-vous comme bénévole pour co-diriger un pôle, diriger un thème ou donner un coup de main à la réhabilitation des mines, dans 21 pôles en Afrique et dans les Caraïbes.',
 Main:'Menu principal',Close:'Fermer','Back to the top':'Retour en haut','Places planned for 2027':'Lieux prévus pour 2027','The 21 hubs':'Les 21 pôles'};
-const lower=s=>s[0].toLowerCase()+s.slice(1);
-const spaced=s=>s.replace(/ ([?!:;»])/g,NB+'$1').replace(/« /g,'«'+NB);
-export function french(html,{hubs,people}){
-  const names=new Set(people.map(p=>p.name)),hub=Object.fromEntries(hubs.map(h=>[h.name.en,spot(h.name.en)]));
-  const spots=new Set(hubs.flatMap(h=>h.abroad?[...h.places.en,...h.abroad.en]:[])),towns=new Set([...spots].map(x=>x.split(',')[0]));
-  const lost=new Set();
-  const RULES=[
-    [/^([\d,]+) places are open in (\d+) hubs\.$/,(_,a,b)=>`${a.replace(/,/g,NB)} places sont à prendre dans ${b} pôles.`],
-    [/^opens in (\d+) · (\d+) places open$/,(_,y,n)=>`ouvre en ${y} · ${n} places à prendre`],
-    [/^Leader, all (\d+) hubs\. I will be working with you, whichever hub you choose\.$/,(_,n)=>`Responsable des ${n} pôles. Je travaillerai avec vous, quel que soit le pôle choisi.`],
-    [/^is planned for (\d+), with the (.+) hub\. You can volunteer now\.$/,(_,y,h)=>`est prévu pour ${y}, avec le pôle de ${town(h)}. Vous pouvez déjà être bénévole.`],
-    [/^Places in (\d+):$/,(_,y)=>`Lieux en ${y} :`],
-    [/^(?:Language contributor|Language checker): (\w+)\. This hub opens in (\d+), and we can start to collaborate now\.$/,(m,l,y)=>LANGUAGE[l]?`Relecture de la langue : ${LANGUAGE[l]}. Ce pôle ouvre en ${y}, et nous pouvons commencer à collaborer dès maintenant.`:null],
-    [/^(.+): (.+), and more$/,(_,t,d)=>{const k=Object.keys(DUTY).find(x=>x.toLowerCase()===d);return TOPIC[t]&&k?`${TOPIC[t]} : ${lower(DUTY[k])}, et plus encore`:null}],
-    [/^(.+) \((\d{4})\)$/,(_,h,y)=>hub[h]&&`${hub[h]} (${y})`],
-    [/^(.+): (.+)$/,(_,c,t)=>COUNTRY[c]&&towns.has(t)?`${COUNTRY[c]} : ${town(t)}`:null],
-    [/^Avatar of (.+)$/,(_,n)=>`Avatar de ${n}`],
-    [/^(volunteer|lead this topic): (.+)$/,(_,a,x)=>spots.has(x)?`${TEXT[a]} : ${spot(x)}`:null]];
-  const say=(t,extra={})=>{
-    if(!/\p{L}/u.test(t))return t;if(t[0]==='§')return t.slice(1);
-    let r=extra[t]??TEXT[t]??hub[t]??(spots.has(t)?spot(t):towns.has(t)?town(t):COUNTRY[t]??(names.has(t)?t:null));
-    for(const [re,f] of RULES){if(r!=null)break;const m=t.match(re);if(m)r=f(...m)||null}
-    if(r==null){lost.add(t);return t}
-    return spaced(r)};
-  const chosen=p=>{const m=p.match(/^([^:]+): (?:([a-z ]+) \(([^)]+)\), )?(.*)$/),h=Object.keys(hub).find(n=>m[4].startsWith(n)),rest=m[4].slice(h.length).replace(/^, /,'');
-    const r=!rest?'':rest.startsWith('in ')?'lieu : '+spot(rest.slice(3)):DUTY[rest]?lower(DUTY[rest]):SHARE[rest];if(!ROLE[m[1]]||r===undefined)throw Error('No French for the request: '+p);
-    return spaced(`${ROLE[m[1]]} : ${m[2]?`${lower(TOPIC[m[2][0].toUpperCase()+m[2].slice(1)])} (${SPOKE[m[3]]}), `:''}${hub[h]}${r?', '+r:''}`)};
-  const i=html.indexOf('<script>\n');let body=html.slice(0,i),script=html.slice(i);
-  const swap=(s,a,b)=>{if(s.split(a).length!==2)throw Error('Once expected: '+a);return s.replace(a,()=>b)};
-  body=swap(body,/ \(<a [^>]*lang="fr">en français<\/a>\)/,'');
-  body=body.replace(/ *<p class="small" lang="fr">.*<\/p>\n/,'');
-  body=swap(body,'<p lang="fr"><a href="../../fr/places-a-prendre/" hreflang="fr">Lire cette page en français</a></p>','<p lang="en"><a href="../../graduates/open/" hreflang="en">§Read this page in English</a></p>');
-  body=body.replace(/>Volunteer<\/(a|button)>/g,'>§Être bénévole</$1>');
-  for(const h of hubs)body=body.replace(`<a href="../../hubs/${h.slug}/">Free training for this hub</a>`,`<a href="../../hubs/${h.slug}/">§Formation gratuite de ce pôle</a>${h.langs.includes('fr')?'':'§ (pas encore en français)'}`);
-  body=body.replace(/href="\.\.\/(?!\.\.)/g,'href="../../graduates/').replace('<html lang="en">','<html lang="fr">').replace('<footer dir="ltr" lang="en">','<footer>').replace(/(rel="canonical" href="[^"]*)graduates\/open\//,'$1fr/places-a-prendre/');
-  for(const [a,b] of [['news/#volunteer-with-github','actualites/#benevole-avec-github'],['governance/','gouvernance/'],['vocational-training/','formation-professionnelle/'],['privacy.html','confidentialite.html'],['terms.html','conditions.html'],['','']])body=body.replaceAll(`href="../../${a}"`,`href="../${b}"`);
-  body=body.replace(/href="([^"]*\/issues\/new\?[^"]*place=[^"]*)"/g,(m,u)=>`${m} data-say="§${e(chosen(new URL(u.replace(/&amp;/g,'&')).searchParams.get('place')))}"`);
-  body=body.replace(/ (aria-label|content|label|alt|data-say)="([^"]*)"/g,(m,k,v)=>v.startsWith('width=')?m:` ${k}="${say(v,ATTR)}"`);
-  body=body.replace(/>([^<>]+)</g,(m,t)=>{const a=t.match(/^\s*/)[0],b=t.trim()?t.match(/\s*$/)[0]:'';const x=t.trim();return `>${a}${x?say(x):''}${b}<`});
-  if(lost.size)throw Error('No French in graduates/src/open-fr.mjs for:\n'+[...lost].join('\n'));
-  // the lists of countries, in the French order
-  const order=a=>a.sort((x,y)=>x.replace(/<[^>]*>/g,'').trim().localeCompare(y.replace(/<[^>]*>/g,'').trim(),'fr'));
-  body=body.replace(/(<ul class="by-country">\n)([\s\S]*?)(\n *<\/ul>)/,(_,a,b,c)=>a+order(b.split('\n')).join('\n')+c).replace(/(<optgroup label="Lieux[^>]*>\n)([\s\S]*?)(\n *<\/optgroup>)/,(_,a,b,c)=>a+order(b.split('\n')).join('\n')+c);
-  script=swap(script,"'. My languages: '","'. Mes langues : '");script=swap(script,"'This place has one topic.'","'Ce lieu a un seul thème.'");script=swap(script,"'All the volunteer places are taken there. Please choose another.'","'Toutes les places de bénévoles y sont prises. Choisissez un autre lieu ou un autre thème.'");
-  return body+script}
+const SAY={open:(n,h)=>`${n.replace(/(?=\d{3}$)/,NB)} places sont à prendre dans ${h} pôles.`,opens:(y,n)=>`ouvre en ${y} · ${n} places à prendre`,leader:n=>`Responsable des ${n} pôles. Je travaillerai avec vous, quel que soit le pôle choisi.`,
+near:(y,h)=>`est prévu pour ${y}, avec le pôle de ${h}. Vous pouvez déjà être bénévole.`,places:y=>`Lieux en ${y} :`,checker:(l,y)=>`Relecture de la langue : ${l}. Ce pôle ouvre en ${y}, et nous pouvons commencer à collaborer dès maintenant.`,
+more:', et plus encore',avatar:'Avatar de',place:'lieu : ',volunteer:'Être bénévole',training:'Formation gratuite de ce pôle',notYet:' (pas encore en français)',languages:'. Mes langues : ',oneTopic:'Ce lieu a un seul thème.',full:'Toutes les places de bénévoles y sont prises. Choisissez un autre lieu ou un autre thème.'};
+export default {lang:'fr',path:'fr/places-a-prendre/',read:'Lire cette page en français',colon:' :',spaced:s=>s.replace(/ ([?!:;»])/g,NB+'$1').replace(/« /g,'«'+NB),
+links:[['news/#volunteer-with-github','actualites/#benevole-avec-github'],['governance/','gouvernance/'],['vocational-training/','formation-professionnelle/'],['privacy.html','confidentialite.html'],['terms.html','conditions.html'],['','']],
+COUNTRY,TOWN,TOPIC,SPOKE,DUTY,ROLE,SHARE,LANGUAGE,TEXT,ATTR,SAY};

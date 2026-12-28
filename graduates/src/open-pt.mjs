@@ -1,0 +1,63 @@
+// The Portuguese texts of the open positions page, pt/open-positions/. See open-text.mjs.
+const COUNTRY={'South Africa':'África do Sul',Ghana:'Gana','Democratic Republic of the Congo':'República Democrática do Congo',Kenya:'Quénia',Botswana:'Botsuana',Jamaica:'Jamaica',Senegal:'Senegal',Ethiopia:'Etiópia',Madagascar:'Madagáscar',Nigeria:'Nigéria',Zambia:'Zâmbia',Namibia:'Namíbia',Zimbabwe:'Zimbabué',Rwanda:'Ruanda','Côte d’Ivoire':'Costa do Marfim',Guinea:'Guiné',Morocco:'Marrocos',Algeria:'Argélia',Egypt:'Egito',Mozambique:'Moçambique',Angola:'Angola',
+Barbados:'Barbados',Comoros:'Comores','French Guiana':'Guiana Francesa',Guyana:'Guiana',Liberia:'Libéria',Malawi:'Maláui','Sierra Leone':'Serra Leoa','Trinidad and Tobago':'Trindade e Tobago',Uganda:'Uganda',
+'KwaZulu-Natal':'KwaZulu-Natal',Limpopo:'Limpopo',Gauteng:'Gauteng',Mpumalanga:'Mpumalanga','North West':'Noroeste'};
+const TOWN={Johannesburg:'Joanesburgo',Accra:'Acra','Addis Ababa':'Adis Abeba',Algiers:'Argel','Moyamba District':'Distrito de Moyamba'};
+const TOPIC={Trust:'Confiança',Land:'Terra',Water:'Água',Knowledge:'Saberes','Local wealth':'Riqueza local'};
+const SPOKE={'Listen first':'Ouvir primeiro','Pioneer grasses':'Gramíneas pioneiras','Wetland filter':'Filtro de zona húmida','Local knowledge':'Conhecimento local','Local processing':'Processamento local'};
+const DUTY={'Meet people and listen':'Encontrar as pessoas e ouvi-las','Run a village or neighbourhood meeting':'Conduzir uma reunião de aldeia ou de bairro','Write the consent note':'Escrever a nota de consentimento','Meet fishers and shellfish gatherers':'Encontrar pescadores e quem apanha marisco',
+'Collect native seed':'Recolher sementes de plantas nativas','Start a nursery':'Criar um viveiro','Plant and look after a site':'Plantar e cuidar de um local','Protect dunes and river banks':'Proteger as dunas e as margens dos rios',
+'Walk and map a stream':'Percorrer um ribeiro e cartografá-lo','Test the water':'Testar a água','Look after a wetland':'Cuidar de uma zona húmida','Follow the water to the sea':'Seguir a água até ao mar',
+'Record what elders agree to share':'Registar o que os anciãos aceitam partilhar','Teach the lessons':'Dar as lições','Take photos from the same point each season':'Tirar fotografias do mesmo ponto em cada estação','Map mangroves and beaches':'Cartografar mangais e praias',
+'Help local firms read a tender':'Ajudar empresas locais a ler um concurso','Price a job':'Calcular o preço de um trabalho','Start or support a cooperative':'Criar ou apoiar uma cooperativa','Find work linked to the coast':'Encontrar trabalho ligado ao litoral'};
+const ROLE={Volunteer:'Voluntário','Spoke leader':'Líder de núcleo local','Co-leader':'Colíder','Language checker':'Verificação da língua','Co-facilitator':'Cofacilitação'};
+const SHARE={'places in this country':'lugares deste país','places in the Caribbean and elsewhere in Africa':'lugares das Caraíbas e de outros países de África'};
+const LANGUAGE={Arabic:'árabe',French:'francês',Portuguese:'português',Swahili:'suaíli',isiZulu:'isiZulu',Amharic:'amárico',English:'inglês'};
+const TEXT={...TOPIC,...SPOKE,...DUTY,
+'Open positions in the 21 hubs':'Lugares abertos nos 21 polos',
+'Restoring land after mining':'Recuperar a terra depois da mineração','Vocational training':'Formação profissional',Hubs:'Polos',People:'Pessoas',Governance:'Governação',
+'Could this be you?':'E se fosse você?',
+'Volunteer to help people heal land after mining. Choose a place and a topic, then press the button.':'Seja voluntário e ajude a curar a terra depois da mineração. Escolha um lugar e um tema e carregue no botão.',
+'1. Where?':'1. Onde?','Choose a place':'Escolha um lugar','2. Which topic?':'2. Que tema?','Choose a topic':'Escolha um tema',
+'Next, you choose how to send your request: a private form, or GitHub. Nothing is sent before that.':'A seguir, escolhe como enviar o seu pedido: um formulário privado ou o GitHub. Nada é enviado antes disso.',
+'Choose a place and volunteer':'Escolher um lugar e ser voluntário',
+"You don't need a certificate or a diploma. You need to be 18 or over, to know the place or its people, and to have a little time. You can live anywhere in the country or region.":'Não precisa de certificado nem de diploma. É preciso ter 18 anos ou mais, conhecer o lugar ou as suas pessoas e ter algum tempo. Pode viver em qualquer parte do país ou da região.',
+'Would you like to lead a topic, co-lead a hub or check a language?':'Gostaria de liderar um tema, coliderar um polo ou rever uma língua?','See all the roles, hub by hub':'Ver todas as funções, polo a polo',
+'How it works':'Como funciona',
+'Choose a place and a topic above, or find your hub below and click a task, a blank profile or a button. A window opens with two ways to send your request: the private form, or GitHub. A task or a volunteer profile asks for the role of volunteer in that topic.':'Escolha um lugar e um tema acima, ou procure o seu polo mais abaixo e clique numa tarefa, num perfil vazio ou num botão. Abre-se uma janela com duas formas de enviar o seu pedido: o formulário privado ou o GitHub. Uma tarefa ou um perfil de voluntário corresponde à função de voluntário nesse tema.',
+'Never used GitHub? Use the private form: your choice is already written in it. If you know GitHub, create an issue there. Everyone can see it, so leave out your phone number, address and email. To learn GitHub,':'Nunca usou o GitHub? Use o formulário privado: a sua escolha já lá está escrita. Se conhece o GitHub, crie lá uma "issue", ou seja, um pedido público. Todos a podem ver, por isso não escreva o seu telefone, morada nem email. Para aprender a usar o GitHub,','follow this guide':'siga este guia (em inglês)',
+'I read your request, we talk, and I designate the roles. Your name then takes the place of a blank profile, if you agree.':'Leio o seu pedido, conversamos e eu atribuo as funções. O seu nome ocupa então o lugar de um perfil vazio, se concordar.',
+'All the roles are voluntary for now, and nobody pays to join. The year shown is if I lead the hub; it can open earlier if someone else commits to leading it. You can volunteer today and help to prepare it. The':'Por agora, todas as funções são voluntárias, e ninguém paga para participar. O ano indicado é válido se for eu a liderar o polo; pode abrir mais cedo se outra pessoa se comprometer a liderá-lo. Pode ser voluntário desde hoje e ajudar a prepará-lo. A','governance page':'página da governação','explains who decides what.':'explica quem decide o quê.',
+'Choose your hub':'Escolha o seu polo',
+'Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:':'Conhece um dos lugares previstos para 2027? Escolha-o aqui, para ser voluntário ou para liderar o seu tema:',
+'For another place, open the hub nearest to you:':'Para outro lugar, abra o polo mais perto de si:',
+'In Jamaica?':'Na Jamaica?',
+'Co-leaders':'Colíderes','Co-leader':'Colíder',Leader:'Líder',Volunteer:'Voluntário',volunteer:'ser voluntário','lead this topic':'liderar este tema','Lead this topic':'Liderar este tema','all places are taken':'todos os lugares estão ocupados','All places are taken.':'Todos os lugares estão ocupados.',
+'Lead the hub with me: plan its sessions and support its spoke leaders.':'Lidere o polo comigo: planear as sessões e apoiar os líderes dos núcleos locais.',
+'Lead the hub with me: plan its sessions and support its spoke leaders. The two co-leaders share the work: one for the places in this country, one for the places in the Caribbean and elsewhere in Africa.':'Lidere o polo comigo: planear as sessões e apoiar os líderes dos núcleos locais. Os dois colíderes repartem o trabalho: um para os lugares deste país, outro para os lugares das Caraíbas e de outros países de África.',
+'Co-lead this hub':'Coliderar este polo','Co-lead the places in this country':'Coliderar os lugares deste país','Co-lead the places in the Caribbean and elsewhere in Africa':'Coliderar os lugares das Caraíbas e de outros países de África',
+'Other tasks for the whole hub:':'Outras tarefas para todo o polo:','check a language':'rever uma língua','run sessions':'conduzir sessões',
+'How would you like to ask?':'Como quer enviar o seu pedido?','Your choice:':'A sua escolha:',
+'I have not used GitHub yet':'Ainda não usei o GitHub',
+"Please use the form. It is private, and you don't need an account. Your choice is already in the message box: add your languages, your name and your email.":'Use o formulário. É privado e não precisa de conta. A sua escolha já está na caixa de mensagem: acrescente as suas línguas, o seu nome e o seu email. As perguntas estão em inglês, mas pode responder em português.','Use the form':'Abrir o formulário',
+'I know how to use GitHub':'Sei usar o GitHub',
+'Create an issue to ask for this place. Your choice is already on its first line. Everyone can see an issue, so leave out your phone number, address and email.':'Crie uma "issue" para pedir este lugar. A sua escolha já está na primeira linha. Todos a podem ver, por isso não escreva o seu telefone, morada nem email. As perguntas estão em inglês, mas pode responder em português.','Create an issue':'Criar uma issue',
+'Contribute to the project too: fork it':'Contribuir também para o projeto: fazer uma cópia ("fork")',
+'An issue is enough to ask for a place. To correct a text, check a language or improve a page, work in your own copy, called a fork:':'Uma issue chega para pedir um lugar. Para corrigir um texto, rever uma língua ou melhorar uma página, trabalhe na sua própria cópia, chamada "fork":',
+'Fork the project':'Faça um fork do projeto','. You get your own copy on GitHub.':'. Fica com a sua própria cópia no GitHub.',
+'In your copy, open the file to change and click the pencil icon.':'Na sua cópia, abra o ficheiro a alterar e clique no lápis.',
+'Make your change, click':'Faça a sua alteração, clique em','Commit changes':'Commit changes','and write a short message.':'e escreva uma mensagem curta.',
+Click:'Clique em',Contribute:'Contribute',', then':' e depois em','Open pull request':'Open pull request','. Say what you changed and why, and add the number of your issue if you have one.':'. Diga o que mudou e porquê, e acrescente o número da sua issue, se tiver uma.',
+'I read it and reply. Once it is accepted, your change is on the site.':'Leio-a e respondo. Depois de aceite, a sua alteração fica no site.',
+The:'O','contributing guide':'guia de contribuição','says which files to edit.':'(em inglês) diz que ficheiros editar.',
+'A personal project by Linda Angulo Lopez. The views here are my own, not those of my employer.':'Um projeto pessoal de Linda Angulo Lopez. As opiniões aqui expressas são minhas, não do meu empregador.',
+'Privacy note':'Nota de privacidade','Terms of use':'Termos de utilização','· Contact me on':'· Contacte-me no',LinkedIn:'LinkedIn','or through':'ou através','the contact form':'do formulário de contacto','↑ Top':'↑ Topo'};
+const ATTR={'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.':'Seja voluntário para coliderar um polo, liderar um tema ou dar uma ajuda na reabilitação de minas, em 21 polos em África e nas Caraíbas.',
+Main:'Principal',Close:'Fechar','Back to the top':'Voltar ao topo','Places planned for 2027':'Lugares previstos para 2027','The 21 hubs':'Os 21 polos'};
+const SAY={open:(n,h)=>`Há ${n} lugares abertos em ${h} polos.`,opens:(y,n)=>`abre em ${y} · ${n} lugares abertos`,leader:n=>`Líder dos ${n} polos. Vou trabalhar consigo, seja qual for o polo que escolher.`,
+near:(y,h)=>`está previsto para ${y}, com o polo de ${h}. Já pode ser voluntário.`,places:y=>`Lugares em ${y}:`,checker:(l,y)=>`Verificação da língua: ${l}. Este polo abre em ${y}, e podemos começar já a colaborar.`,
+more:', e mais',avatar:'Avatar de',place:'lugar: ',volunteer:'Ser voluntário',training:'Formação gratuita deste polo',notYet:' (ainda não em português)',languages:'. As minhas línguas: ',oneTopic:'Este lugar tem um só tema.',full:'Todos os lugares de voluntário estão ocupados ali. Escolha outro lugar ou outro tema.'};
+export default {lang:'pt',path:'pt/open-positions/',read:'Ler esta página em português',colon:':',
+note:'Esta página foi traduzida com IA e ainda não foi verificada por um falante fluente. Em caso de diferença, vale a <a href="../../graduates/open/" hreflang="en">página em inglês</a>.',
+links:[['governance/','governance/'],['vocational-training/','vocational-training/'],['privacy.html','privacy.html'],['terms.html','terms.html'],['','']],
+COUNTRY,TOWN,TOPIC,SPOKE,DUTY,ROLE,SHARE,LANGUAGE,TEXT,ATTR,SAY};

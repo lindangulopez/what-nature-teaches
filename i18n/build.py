@@ -86,7 +86,8 @@ def menus(s, page, lang):
     s = re.sub(r'([ \t]*<link rel="(?:stylesheet|icon)")', lambda m: heads(page) + "\n" + m[1], s, count=1)
     return re.sub(r'(?:<details class="menu langs">.*?</details>|<a class="lang".*</a>)(?=\s*</nav>)', switch(page, lang), s, count=1, flags=re.S)
 
-def relink(s, page):
+POSITIONS = {"pt": "open-positions"}  # the open positions page in that language, written by graduates/src/build.mjs
+def relink(s, page, lang):
     """Pages live one level deeper: links to translated pages stay inside the language, the rest goes up one level"""
     here = os.path.dirname(page); known = set(PAGES) | OWN
     def fix(m):
@@ -95,6 +96,7 @@ def relink(s, page):
         path, tail = re.match(r"([^?#]*)(.*)", u, re.S).groups(); full = os.path.normpath(os.path.join(here, path or ".")).replace("\\", "/")
         page_of = full if full.endswith(".html") else ("index.html" if full == "." else full + "/index.html")
         if page_of in known: return m[0]
+        if full == "graduates/open" and lang in POSITIONS: return m[1] + "../" * page.count("/") + POSITIONS[lang] + "/" + tail + m[3]
         return m[1] + "../" * (page.count("/") + 1) + full + ("/" if path.endswith("/") else "") + tail + m[3]
     return re.sub(r'((?:href|src|poster)=")([^"]*)(")', fix, s)
 
@@ -151,7 +153,7 @@ def main():
             fixed = set(ids_in(HEAD.sub("", s)))  # anchors of sections, the same in every language
             s = convert(s, lambda t: d.get(ident(t), t)).replace('<html lang="en">', f'<html lang="{l}"' + (' dir="rtl"' if l in RTL else '') + '>'); s = anchor(s, mine.setdefault(p, {}), fixed); pages[l, p] = s
         for p in src:
-            s = relink(cross(pages[l, p], p, mine, heads_en), p).replace("hubs/accra/training-accra-en.pdf", f"hubs/{PDF[l]}/training-{PDF[l]}-{l}.pdf"); s = menus(s, p, l)
+            s = relink(cross(pages[l, p], p, mine, heads_en), p, l).replace("hubs/accra/training-accra-en.pdf", f"hubs/{PDF[l]}/training-{PDF[l]}-{l}.pdf"); s = menus(s, p, l)
             s = s.replace("</header>", "</header>\n  <p class=\"tr-note\">" + NOTE[l].format("../" + depth(p) + p.replace("index.html", "")) + "</p>", 1)
             s = s.replace('img/ground-truth-game.jpg"', f'img/ground-truth-game.{l}.jpg"')  # the game board as the game shows it in that language
             s = s.replace('<script src="../../game/game.js">', '<script src="../../game/text.js"></script>\n<script src="../../game/game.js">')

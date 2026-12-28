@@ -8,7 +8,9 @@ import {execFileSync} from 'node:child_process';
 import '../avatar.js';
 import {hubs} from '../../hubs/src/hubs.mjs';
 import {e,page} from '../../hubs/src/page.mjs';
-import {french} from './open-fr.mjs';
+import {translate} from './open-text.mjs';
+import fr from './open-fr.mjs';
+import pt from './open-pt.mjs';
 const SRC=dirname(fileURLToPath(import.meta.url)),OUT=process.env.OUT||dirname(SRC);
 const people=JSON.parse(readFileSync(process.env.DATA||join(SRC,'graduates.json'),'utf8'));
 // Same calculation as hubs/fingerprint.js. certName: the name on the certificate, if the profile shows another one.
@@ -204,6 +206,7 @@ const land=x=>x.split(', ').pop();
 const planned=Object.entries(hubs.filter(h=>h.abroad).flatMap(h=>[...h.places.en.map(x=>[land(h.name.en),x]),...h.abroad.en.map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
+const VERSIONS=[{lang:'en',path:'graduates/open/',read:'Read this page in English'},fr,pt];// the texts of the others are in open-fr.mjs and open-pt.mjs
 const openPage=page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
 main:`${SHAPE}<section class="hero">
       <h1>Could this be you?</h1>
@@ -233,7 +236,7 @@ ${SPOKES.map((s,n)=>`            <option value="${n+1}">${cap(TOPIC[s])}: ${DUTY
       <noscript><p><a class="button big" href="#hubs">Choose a place and volunteer</a></p></noscript>
       <p>You don't need a certificate or a diploma. You need to be 18 or over, to know the place or its people, and to have a little time. You can live anywhere in the country or region.</p>
       <p>Would you like to lead a topic, co-lead a hub or check a language? <a href="#hubs">See all the roles, hub by hub</a>.</p>
-      <p lang="fr"><a href="../../fr/places-a-prendre/" hreflang="fr">Lire cette page en français</a></p>
+      <!--languages-->
     </section>
     <section id="how">
       <h2>How it works</h2>
@@ -330,10 +333,12 @@ $('hubs').addEventListener('click',ev=>{
 });
 </script>
 `}).replace('hub.css"','hub.css?v=5"')// raise v when the style of the window changes, so that browsers load it
-  .replace(/(  <link rel="canonical"[^>]*>\n)/,'$1  <link rel="alternate" hreflang="en" href="https://lindangulopez.github.io/what-nature-teaches/graduates/open/">\n  <link rel="alternate" hreflang="fr" href="https://lindangulopez.github.io/what-nature-teaches/fr/places-a-prendre/">\n');
-writeFileSync(join(OUT,'open','index.html'),openPage);
-const FR=join(OUT,'..','fr','places-a-prendre');mkdirSync(FR,{recursive:true});
-writeFileSync(join(FR,'index.html'),french(openPage,{hubs,people}));// its texts are in open-fr.mjs
+  .replace(/(  <link rel="canonical"[^>]*>\n)/,(_,a)=>a+VERSIONS.map(v=>`  <link rel="alternate" hreflang="${v.lang}" href="https://lindangulopez.github.io/what-nature-teaches/${v.path}">\n`).join(''));
+const others=l=>'<p>'+VERSIONS.filter(v=>v.lang!==l).map(v=>`<a href="../../${v.path}" hreflang="${v.lang}" lang="${v.lang}">${v.read}</a>`).join(' · ')+'</p>';// every version is two folders deep
+for(const v of VERSIONS){
+  const to=join(OUT,'..',v.path);mkdirSync(to,{recursive:true});
+  writeFileSync(join(to,'index.html'),(v.lang==='en'?openPage:translate(openPage,v,{hubs,people})).replace('<!--languages-->',()=>others(v.lang)));
+}
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',
 main:`<section class="hero">
