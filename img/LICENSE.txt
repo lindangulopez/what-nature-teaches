@@ -2,7 +2,8 @@ By Linda Angulo Lopez, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/):
 fair-value-chains.jpg, ground-truth-game.jpg, reading-the-living-ground.jpg, sa-mines.png, who-reads-the-ground.jpg,
 who-reads-first-collaborators.png, who-reads-first-collaborators.fr.png,
 what-comes-back.png, what-comes-back.fr.png,
-thank-you-naomi.png, thank-you-naomi.fr.png
+thank-you-naomi.png, thank-you-naomi.fr.png,
+thank-you-mohamed.png, thank-you-mohamed.fr.png
 Map data in them by other people: see README.md.
 
 Photos by other people, under their own licences:
