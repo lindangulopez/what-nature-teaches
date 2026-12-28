@@ -10,3 +10,6 @@ video/
 # Private business playbook, never published
 playbook/
 __pycache__/
+
+# Volunteer requests with personal details, never published
+/requests/

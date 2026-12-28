@@ -8,7 +8,11 @@ Mine rehabilitation with nature and with the people who live on the land, by Lin
 
 **The site:** https://lindangulopez.github.io/what-nature-teaches/
 
-**Contributor:** [Mohamed Ahmed Marei](https://lindangulopez.github.io/what-nature-teaches/graduates/mohamed-ahmed-marei/): Arabic review, and the Arabic text search in Tender Desk.
+**Contributors:**
+
+- [Mohamed Ahmed Marei](https://lindangulopez.github.io/what-nature-teaches/graduates/mohamed-ahmed-marei/): Arabic review, and the Arabic text search in Tender Desk
+- [Angela Wallace](https://lindangulopez.github.io/what-nature-teaches/graduates/angela-wallace/): website testing, and the fact sheet on restoring bauxite land in Saint Ann, Jamaica
+- [Naomi Zurcher](https://lindangulopez.github.io/what-nature-teaches/graduates/naomi-zurcher/): comments that improved the lessons on water and plants
 
 **Cite:** Angulo Lopez, L. (2026). *What nature teaches: restoring land after mining* (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25664073
 

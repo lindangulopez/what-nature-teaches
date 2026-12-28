@@ -27,6 +27,35 @@
       "type": "Role",
       "contributor": {"id": "https://github.com/mohmad-dev"},
       "roleName": "Developer (Arabic text search in Tender Desk)"
+    },
+    {
+      "type": "Person",
+      "id": "https://www.linkedin.com/in/angelarwallace",
+      "givenName": "Angela",
+      "familyName": "Wallace",
+      "url": "https://lindangulopez.github.io/what-nature-teaches/graduates/angela-wallace/"
+    },
+    {
+      "type": "Role",
+      "contributor": {"id": "https://www.linkedin.com/in/angelarwallace"},
+      "roleName": "Website tester"
+    },
+    {
+      "type": "Role",
+      "contributor": {"id": "https://www.linkedin.com/in/angelarwallace"},
+      "roleName": "Author of the fact sheet on restoring bauxite land in Saint Ann, Jamaica"
+    },
+    {
+      "type": "Person",
+      "id": "https://www.linkedin.com/in/naomi-zurcher-arboraegis",
+      "givenName": "Naomi",
+      "familyName": "Zurcher",
+      "url": "https://lindangulopez.github.io/what-nature-teaches/graduates/naomi-zurcher/"
+    },
+    {
+      "type": "Role",
+      "contributor": {"id": "https://www.linkedin.com/in/naomi-zurcher-arboraegis"},
+      "roleName": "Reviewer of the lessons on water and plants"
     }
   ],
   "license": [
@@ -45,7 +74,7 @@
   "readme": "https://github.com/lindangulopez/what-nature-teaches/blob/main/README.md",
   "issueTracker": "https://github.com/lindangulopez/what-nature-teaches/issues",
   "dateCreated": "2026-12-16",
-  "dateModified": "2026-12-26",
+  "dateModified": "2026-12-28",
   "developmentStatus": "https://www.repostatus.org/#active",
   "applicationCategory": "Web application",
   "programmingLanguage": [
