@@ -75,7 +75,7 @@ const TOPIC={'Listen first':'trust','Pioneer grasses':'land','Wetland filter':'w
 const topic=s=>`${TOPIC[s]} (${s})`;
 // the lines of a profile, one per role: what the person does, the topic of the spoke, the hubs
 const DOES={leader:'Leads','co-leader':'Co-leads the hub','spoke-leader':'Leads the spoke',contributor:'Volunteers in the spoke',language:'Checks the language in',facilitator:'Runs sessions in',member:'Member of'};
-const line=r=>`<strong>${DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}${r.place?` · in ${e(r.place)}`:''}`;
+const line=r=>`<strong>${e(r.does||DOES[r.role])}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}${r.place?` · in ${e(r.place)}`:''}`;
 const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{dateStyle:'long'});
 const REPO='https://github.com/lindangulopez/what-nature-teaches';
 const cap=s=>s[0].toUpperCase()+s.slice(1);
