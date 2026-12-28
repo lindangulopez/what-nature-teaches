@@ -285,7 +285,7 @@ $('hubs').addEventListener('click',ev=>{
   const b=[...s.closest('.place').querySelectorAll('a.button')].filter(a=>a.dataset.role===s.parentNode.dataset.role),i=[...s.parentNode.children].indexOf(s);(b[i]||b[0])?.click();
 });
 </script>
-`}));
+`}).replace('hub.css"','hub.css?v=2"'));// raise v when the style of the window changes, so that browsers load it
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',
 main:`<section class="hero">
