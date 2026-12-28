@@ -110,6 +110,9 @@ ${hubs.map(k=>`            <option value="${k.code||k.slug.slice(0,3).toUpperCas
         <p><button class="button ghost again" type="button">${e(q.again)}</button></p>
       </section>`;
 }
+// The fact sheet about bauxite land in Saint Ann, on the pages of the hubs it concerns
+const SHEET={en:['Fact sheet: restoring bauxite land in Saint Ann, Jamaica','by Angela Wallace, checked on 28 December 2026 (PDF, 1 page)'],zu:['Ikhasi lamaqiniso: ukuvuselela umhlaba we-bauxite e-Saint Ann, eJamaica','nguAngela Wallace, lihlolwe ngo-28 Disemba 2026 (PDF, ngesiNgisi)']};
+const sheet=(h,l)=>['johannesburg','kingston'].includes(h.slug)?`        <p><a href="../johannesburg/saint-ann-fact-sheet.pdf">${e(SHEET[l][0])}</a>, ${e(SHEET[l][1])}.</p>\n`:'';
 function body(h,l){
   const d=L[l],u=d.ui;
   return `<div class="hub-lang" id="${l}" lang="${l}" dir="${d.dir}">
@@ -128,7 +131,7 @@ ${lessonStages(l)}${thanks(h,l)}      <section>
         <h2>${e(u.hub)}</h2>
         <p><strong>${e(u.opens)}:</strong> ${h.year}. ${e(u.opensNote)}</p>
         <p>${e(u.spokes)} <a href="${game(l)}">${e(u.game)}</a></p>
-${places(h,l)}        <h3>${e(facts(h,l).title)}${l==='en'?': ':l==='fr'?' : ':l==='am'?'፦ ':': '}${e(facts(h,l).site.replace(/^the /,''))}</h3>
+${places(h,l)}${sheet(h,l)}        <h3>${e(facts(h,l).title)}${l==='en'?': ':l==='fr'?' : ':l==='am'?'፦ ':': '}${e(facts(h,l).site.replace(/^the /,''))}</h3>
         ${li([...facts(h,l).items,...(bid[h.slug]?[bid[h.slug][l].item]:[])])}
         <p><strong>${e(say[l].h)}</strong></p>
         <ul>

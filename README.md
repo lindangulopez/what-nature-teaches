@@ -84,6 +84,7 @@ Copyright (c) 2026 Linda Angulo Lopez. From 19 December 2026, three sets of term
 
 These parts are by other people and keep their own licences:
 
+- The Saint Ann fact sheet, `hubs/johannesburg/saint-ann-fact-sheet.pdf`: by Angela Wallace. Ask her before you reuse it
 - PDF.js, in `tender-desk/vendor/`: Apache 2.0, see `tender-desk/vendor/LICENSE-pdfjs`
 - Photos: Paris by Yann Caradec (CC BY-SA 2.0); the forest of Fontainebleau by Thesupermat (CC BY-SA 3.0); the Indian Ocean at Margate by Bernard Dupont (CC BY-SA 2.0); zebras in Pilanesberg National Park by South African Tourism (CC BY 2.0). Some also appear in the videos
 - Map and satellite data: Natural Earth (public domain); © OpenStreetMap contributors (ODbL); modified Copernicus Sentinel-2 data (2019, 2026); list of operating mines from the South African Department of Mineral and Petroleum Resources

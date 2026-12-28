@@ -211,6 +211,7 @@ const land=x=>x.split(', ').pop();
 const planned=Object.entries(hubs.filter(h=>h.abroad).flatMap(h=>[...h.places.en.map(x=>[land(h.name.en),x]),...h.abroad.en.map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
+const SHEET={en:'Fact sheet (PDF)',fr:'Fiche d’information (PDF, en anglais)',pt:'Ficha informativa (PDF, em inglês)',sw:'Karatasi ya taarifa (PDF, kwa Kiingereza)',zu:'Ikhasi lamaqiniso (PDF, ngesiNgisi)',ar:'صحيفة حقائق (PDF، بالإنجليزية)',am:'የመረጃ ወረቀት (PDF፣ በእንግሊዝኛ)'};// about bauxite land in Saint Ann
 const VERSIONS=[{lang:'en',path:'graduates/open/',read:'Read this page in English'},fr,pt,sw,zu,ar,am];// the texts of the others are in open-<language>.mjs
 const openPage=page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
 main:`${SHAPE}<section class="hero">
@@ -280,7 +281,7 @@ ${DUTY[s].filter((_,k)=>k<3||COAST.has(h.slug)).map(t=>`            <li>${free('
           </ul>
 ${h.abroad?`          <p>Places in ${h.year}:</p>
           <ul class="in-place">
-${[h.places.en[n],h.abroad.en[n]].map(x=>`            <li id="${anchor(x)}"><strong>${e(x)}</strong>: ${inPlace(h,s,x)}</li>`).join('\n')}
+${[h.places.en[n],h.abroad.en[n]].map(x=>`            <li id="${anchor(x)}"><strong>${e(x)}</strong>: ${inPlace(h,s,x)}${x==='Saint Ann, Jamaica'?'<!--sheet-->':''}</li>`).join('\n')}
           </ul>\n`:''}          ${row('spoke-leader',h,s,'Leader')}
           ${row('contributor',h,s,'Volunteer')}
           <p>${btn('spoke-leader',h,s,'Spoke leader','Lead this topic')} ${btn('contributor',h,s,'Volunteer','Volunteer')}</p>
@@ -343,7 +344,7 @@ $('hubs').addEventListener('click',ev=>{
 const others=l=>'<p>'+VERSIONS.filter(v=>v.lang!==l).map(v=>`<a href="../../${v.path}" hreflang="${v.lang}" lang="${v.lang}">${v.read}</a>`).join(' · ')+'</p>';// every version is two folders deep
 for(const v of VERSIONS){
   const to=join(OUT,'..',v.path);mkdirSync(to,{recursive:true});
-  writeFileSync(join(to,'index.html'),(v.lang==='en'?openPage:translate(openPage,v,{hubs,people})).replace('<!--languages-->',()=>others(v.lang)));
+  writeFileSync(join(to,'index.html'),(v.lang==='en'?openPage:translate(openPage,v,{hubs,people})).replace('<!--languages-->',()=>others(v.lang)).replace('<!--sheet-->',()=>` · <a href="../../hubs/johannesburg/saint-ann-fact-sheet.pdf">${SHEET[v.lang]}</a>`));
 }
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',
