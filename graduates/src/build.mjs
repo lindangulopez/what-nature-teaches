@@ -50,6 +50,7 @@ for(const p of people){
     if(MAX[r.role]&&Array.isArray(r.hubs))for(const h of r.hubs){const k=[r.role,h,r.spoke].filter(Boolean).join(', ');(held[k]??=[]).push(p);if(held[k].length>MAX[r.role])bad.push(`${k}: already ${held[k].slice(0,-1).map(x=>x.name).join(', ')}`)}
     if(r.hubs!=='all'&&!(r.hubs?.length&&r.hubs.every(s=>hubs.some(h=>h.slug===s))))bad.push(`hubs of ${r.role}`);
     if(r.hubs==='all'&&MAX[r.role])bad.push(`name the hubs of ${r.role}`);
+    if(r.place){const h=r.hubs.length===1&&hubs.find(x=>x.slug===r.hubs[0]),n=SPOKES.indexOf(r.spoke);if(!h||!h.places||![h.places.en[n],h.abroad.en[n]].includes(r.place))bad.push(`place ${r.place}: not a place of this hub and topic`)}
   }
   for(const c of p.certificates){
     if(!/^WNT-\d{8}-[A-Z]{3}-[A-Z2-9]{8}$/.test(c.number||''))bad.push('number');
@@ -69,12 +70,12 @@ const option=h=>h.name.en.replace(/, (.*)/,' ($1)');// as in the lists of .githu
 const hubName=s=>hubs.find(h=>h.slug===s).name.en;
 const where=a=>a==='all'||a.length===hubs.length?`all ${hubs.length} hubs`:a.map(hubName).join('; ');
 const title=r=>r.title||ROLES[r.role][0];
-const role=r=>`${title(r)}${r.language?`: ${r.language}`:''}${r.spoke?`: ${topic(r.spoke)}`:''}, ${where(r.hubs)}`;
+const role=r=>`${title(r)}${r.language?`: ${r.language}`:''}${r.spoke?`: ${topic(r.spoke)}`:''}, ${where(r.hubs)}${r.place?`, in ${r.place}`:''}`;
 const TOPIC={'Listen first':'trust','Pioneer grasses':'land','Wetland filter':'water','Local knowledge':'knowledge','Local processing':'local wealth'};
 const topic=s=>`${TOPIC[s]} (${s})`;
 // the lines of a profile, one per role: what the person does, the topic of the spoke, the hubs
 const DOES={leader:'Leads','co-leader':'Co-leads the hub','spoke-leader':'Leads the spoke',contributor:'Volunteers in the spoke',language:'Checks the language in',facilitator:'Runs sessions in',member:'Member of'};
-const line=r=>`<strong>${DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}`;
+const line=r=>`<strong>${DOES[r.role]}:</strong> ${r.spoke?`${e(topic(r.spoke))} · `:''}${r.hubs==='all'?where('all'):r.hubs.map(s=>`<a href="../../hubs/${s}/">${e(hubName(s))}</a>`).join(' · ')}${r.place?` · in ${e(r.place)}`:''}`;
 const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{dateStyle:'long'});
 const REPO='https://github.com/lindangulopez/what-nature-teaches';
 const cap=s=>s[0].toUpperCase()+s.slice(1);

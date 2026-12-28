@@ -17,7 +17,7 @@
     "request": "contribution",
     "name": "Mohamed Ahmed Marei",
     "avatar": "5-6-0-0-0-0-0-0-0-1-7-1-4",
-    "roles": [{"role": "language", "title": "Language contributor", "language": "Arabic", "hubs": ["cairo"]}, {"role": "contributor", "spoke": "Local knowledge", "hubs": ["cairo"]}],
+    "roles": [{"role": "language", "title": "Language contributor", "language": "Arabic", "hubs": ["cairo"]}, {"role": "contributor", "spoke": "Local knowledge", "hubs": ["johannesburg"], "place": "Saint Andrew, Barbados"}, {"role": "contributor", "spoke": "Local knowledge", "hubs": ["accra"]}, {"role": "contributor", "spoke": "Local knowledge", "hubs": ["cairo"]}],
     "certificates": [],
     "about": "Thank you, Mohamed! As a native Arabic speaker and software engineer in Egypt, he reviewed the Arabic search words of the Tender Desk and found why some requirements in Arabic tenders were missed. The Cairo hub opens in 2036, and we can start to collaborate now.",
     "hubCard": {
