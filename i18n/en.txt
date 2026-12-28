@@ -137,6 +137,8 @@ Work with me
 Game
 #8692fa9f
 Tender app
+#c5497bca
+Events
 #15c674d7
 Talks
 #e3b98f1d

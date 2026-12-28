@@ -1791,3 +1791,5 @@ Fotos: Paris por <1>Yann Caradec</1> (CC BY-SA 2.0) e a floresta de Fontaineblea
 Onde trabalho
 #6d2ae2ad
 Veja <1>as tarefas em aberto no quadro do projeto</1> e <2>as etapas até 2037</2>, no GitHub (em inglês).
+#c5497bca
+Eventos
