@@ -8,6 +8,7 @@ import {execFileSync} from 'node:child_process';
 import '../avatar.js';
 import {hubs} from '../../hubs/src/hubs.mjs';
 import {e,page} from '../../hubs/src/page.mjs';
+import {french} from './open-fr.mjs';
 const SRC=dirname(fileURLToPath(import.meta.url)),OUT=process.env.OUT||dirname(SRC);
 const people=JSON.parse(readFileSync(process.env.DATA||join(SRC,'graduates.json'),'utf8'));
 // Same calculation as hubs/fingerprint.js. certName: the name on the certificate, if the profile shows another one.
@@ -196,14 +197,14 @@ const free=(r,h,s)=>places(r,h,s).filter(p=>!p).length;
 const btn=(r,h,s,title,label,task)=>free(r,h,s)?`<a class="button" data-role="${r}" href="${e(ask(title,s,h,task))}">${label}</a>`:'<span class="small">All places are taken.</span>';
 // the places of a hub of 2027: each one can be chosen, and the hub of the same country points to it
 const anchor=x=>'place-'+x.split(',')[0].normalize('NFD').toLowerCase().replace(/[^a-z]+/g,'-');
-const inPlace=(h,s,x)=>[['contributor','Volunteer','volunteer'],['spoke-leader','Spoke leader','lead this topic']].filter(([k])=>free(k,h,s)).map(([,t,label])=>`<a href="${e(ask(t,s,h,'in '+x))}" aria-label="${label}: ${e(x)}">${label}</a>`).join(' · ')||'all places are taken';
+const inPlace=(h,s,x)=>[['contributor','Volunteer','volunteer'],['spoke-leader','Spoke leader','lead this topic']].filter(([k])=>free(k,h,s)).map(([k,t,label])=>`<a data-role="${k}" href="${e(ask(t,s,h,'in '+x))}" aria-label="${label}: ${e(x)}">${label}</a>`).join(' · ')||'all places are taken';
 const near=h=>hubs.flatMap(o=>o===h||!o.abroad?[]:o.abroad.en.filter(x=>x.split(', ').pop()===h.name.en.split(', ').pop()).map(x=>`        <p>In ${e(x.split(', ').pop())}? <a href="#${anchor(x)}">${e(x.split(',')[0])}</a> is planned for ${o.year}, with the ${e(o.name.en.split(',')[0])} hub. You can volunteer now.</p>\n`)).join('');
 // the same places by country, for people whose country has no hub
 const land=x=>x.split(', ').pop();
 const planned=Object.entries(hubs.filter(h=>h.abroad).flatMap(h=>[...h.places.en.map(x=>[land(h.name.en),x]),...h.abroad.en.map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
-writeFileSync(join(OUT,'open','index.html'),page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
+const openPage=page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
 main:`${SHAPE}<section class="hero">
       <h1>Could this be you?</h1>
       <p class="question">${hubs.reduce((n,h)=>n+count(h),0).toLocaleString('en-GB')} places are open in 21 hubs.</p>
@@ -232,7 +233,7 @@ ${SPOKES.map((s,n)=>`            <option value="${n+1}">${cap(TOPIC[s])}: ${DUTY
       <noscript><p><a class="button big" href="#hubs">Choose a place and volunteer</a></p></noscript>
       <p>You don't need a certificate or a diploma. You need to be 18 or over, to know the place or its people, and to have a little time. You can live anywhere in the country or region.</p>
       <p>Would you like to lead a topic, co-lead a hub or check a language? <a href="#hubs">See all the roles, hub by hub</a>.</p>
-      <p lang="fr">Pour être bénévole, choisissez un lieu et un thème, puis appuyez sur « Volunteer ». Aucun certificat n'est demandé ; il faut avoir 18 ans ou plus.</p>
+      <p lang="fr"><a href="../../fr/places-a-prendre/" hreflang="fr">Lire cette page en français</a></p>
     </section>
     <section id="how">
       <h2>How it works</h2>
@@ -311,7 +312,7 @@ const show=()=>{const t=document.getElementById(location.hash.slice(1)),d=t?.clo
 addEventListener('hashchange',show);show();
 // a request link opens the window with the two ways, the form or GitHub; without JavaScript it goes to GitHub
 const $=id=>document.getElementById(id),ways=$('ways'),FORM='https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate&field:request_a_talk_or_training=Contribution&field:message=';
-const choose=a=>{const place=new URL(a.href).searchParams.get('place');$('ways-place').textContent=place;$('ways-form').href=FORM+encodeURIComponent('role, '+place+'. My languages: ');$('ways-issue').href=a.href;ways.showModal();ways.scrollTop=0};
+const choose=a=>{const place=new URL(a.href).searchParams.get('place');$('ways-place').textContent=a.dataset.say||place;$('ways-form').href=FORM+encodeURIComponent('role, '+place+'. My languages: ');$('ways-issue').href=a.href;ways.showModal();ways.scrollTop=0};
 ways.addEventListener('click',ev=>{if(ev.target!==ways)return;const b=ways.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)ways.close()});
 // a click on a blank profile does the same as the button of its role; the buttons serve the keyboard
 // the choice in the introduction clicks the link of that place or hub; a place of 2027 has one topic
@@ -320,7 +321,7 @@ const sync=()=>{const li=where.value.startsWith('place-')&&$(where.value);if(li)
 // a link such as ?hub=accra, from the maps, chooses the hub
 const asked=new URLSearchParams(location.search).get('hub');if([...where.options].some(o=>o.value&&o.value===asked))where.value=asked;
 where.addEventListener('change',sync);addEventListener('pageshow',sync);
-pick.addEventListener('submit',ev=>{ev.preventDefault();const t=$(where.value),a=t.tagName==='LI'?t.querySelector('a[aria-label^="volunteer"]'):t.querySelectorAll('.place')[what.value].querySelector('a.button[data-role="contributor"]');if(a)a.click();else $('pick-said').textContent='All the volunteer places are taken there. Please choose another.'});
+pick.addEventListener('submit',ev=>{ev.preventDefault();const t=$(where.value),a=t.tagName==='LI'?t.querySelector('a[data-role="contributor"]'):t.querySelectorAll('.place')[what.value].querySelector('a.button[data-role="contributor"]');if(a)a.click();else $('pick-said').textContent='All the volunteer places are taken there. Please choose another.'});
 $('hubs').addEventListener('click',ev=>{
   const a=ev.target.closest('a[href*="/issues/new?"]');
   if(a){if(ways.showModal&&!(ev.ctrlKey||ev.metaKey||ev.shiftKey)){ev.preventDefault();choose(a)}return}
@@ -328,7 +329,11 @@ $('hubs').addEventListener('click',ev=>{
   const b=[...s.closest('.place').querySelectorAll('a.button')].filter(a=>a.dataset.role===s.parentNode.dataset.role),i=[...s.parentNode.children].indexOf(s);(b[i]||b[0])?.click();
 });
 </script>
-`}).replace('hub.css"','hub.css?v=5"'));// raise v when the style of the window changes, so that browsers load it
+`}).replace('hub.css"','hub.css?v=5"')// raise v when the style of the window changes, so that browsers load it
+  .replace(/(  <link rel="canonical"[^>]*>\n)/,'$1  <link rel="alternate" hreflang="en" href="https://lindangulopez.github.io/what-nature-teaches/graduates/open/">\n  <link rel="alternate" hreflang="fr" href="https://lindangulopez.github.io/what-nature-teaches/fr/places-a-prendre/">\n');
+writeFileSync(join(OUT,'open','index.html'),openPage);
+const FR=join(OUT,'..','fr','places-a-prendre');mkdirSync(FR,{recursive:true});
+writeFileSync(join(FR,'index.html'),french(openPage,{hubs,people}));// its texts are in open-fr.mjs
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',
 main:`<section class="hero">
