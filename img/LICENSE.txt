@@ -4,7 +4,7 @@ who-reads-first-collaborators.png, who-reads-first-collaborators.fr.png,
 what-comes-back.png, what-comes-back.fr.png,
 thank-you-naomi.png, thank-you-naomi.fr.png,
 thank-you-mohamed.png, thank-you-mohamed.fr.png,
-thank-you-angie.png, thank-you-angie.fr.png
+thank-you-angela.png, thank-you-angela.fr.png
 Map data in them by other people: see README.md.
 
 Photos by other people, under their own licences:
