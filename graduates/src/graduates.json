@@ -4,7 +4,7 @@
     "request": "owner",
     "name": "Linda Angulo Lopez",
     "avatar": "3-7-0-0-0-1-0-0-0-3-0-0-0",
-    "roles": [{"role": "leader", "hubs": "all"}],
+    "roles": [{"role": "leader", "hubs": "all"}, {"role": "language", "language": "English", "hubs": "all"}, {"role": "language", "language": "French", "hubs": ["kinshasa", "dakar", "antananarivo", "kigali", "abidjan", "conakry"]}],
     "certificates": [],
     "about": "Functional ecologist working in open science. I grew up in Port Shepstone, South Africa, and I live in Fontainebleau, France. From 1997 to 2002, at South Africa's Department of Minerals and Energy, I oversaw the environmental side of the Palabora copper mine and of mines in the Bushveld platinum complex, and led post-mining land restoration.",
     "skills": ["post-mining land restoration", "calls for tender for mine rehabilitation", "GIS and satellite data", "training and mentoring"],
