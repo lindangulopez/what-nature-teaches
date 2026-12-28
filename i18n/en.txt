@@ -29,6 +29,8 @@ The 21 planned hubs and the year each one opens. The years are if I lead the hub
 New: a 21st hub, in the Caribbean, <1>Kingston, Jamaica</1>, planned for 2029.
 #f31369c5
 <1>Choose a place and volunteer</1>
+#6d2ae2ad
+See <1>the open tasks on the project board</1> and <2>the milestones to 2037</2>, on GitHub.
 #711f4075
 Also on YouTube: <1>watch the video on YouTube</1>.
 #580512bd
@@ -1032,8 +1034,6 @@ Some of this work is free, so that people who live on mined land can take part: 
 Use the form and write "sponsor", "grant" or "validator" in the message. I will reply with a short proposal.
 #f69f2726
 <1>New:</1> <2>the 2027 call for collaborators, partners and sponsors</2>, on GitHub.
-#6d2ae2ad
-See <1>the open tasks on the project board</1> and <2>the milestones to 2037</2>, on GitHub.
 #55abdc8f
 The 21 planned hubs and the year each one opens. To volunteer, choose a hub on the map, then a topic on the next page. Map by the author; borders: Natural Earth.
 #9eba3a66
