@@ -16,7 +16,7 @@
     ['Clothes colour', 'Couleur des vêtements', PAINT, 'paint'],
     ['Background', 'Fond', [['sand', '#ead9b8'], ['leaf', '#bcd8b0'], ['sky', '#b9d9e8'], ['clay', '#e2b39a'], ['lilac', '#d8cbe6'], ['sun', '#f5d77a']], 'paint'],
     ['Topic', 'Thème', ['none', 'trust', 'land', 'water', 'knowledge', 'local wealth']],
-    ['Drawing style', 'Style du dessin', ['simple', 'modern']]
+    ['Drawing style', 'Style du dessin', ['simple', 'modern', 'modern, plain']]
   ];
   const START = '3-1-0-0-0-0-0-0-0-0-0-0-0';
   const shade = (hex, k) => '#' + [1, 3, 5].map(i => Math.max(0, Math.min(255, Math.round(parseInt(hex.slice(i, i + 2), 16) * k))).toString(16).padStart(2, '0')).join('');
@@ -35,7 +35,7 @@
     const p = (d, f, more = '') => `<path d="${d}" fill="${f}" ${more}/>`, o = (x, y, a, b, f) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}"/>`;
     const l = (d, c, w, more = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" ${more}/>`;
     const wrapped = hat === 'hijab', covered = hat !== 'none';
-    const modern = pick(13) === 'modern', light = shade(skin, 1.16);
+    const modern = n[13] > 0, plain = n[13] === 2, light = shade(skin, 1.16);
     let s = `<rect width="200" height="200" fill="${col(11)}"/>`;
     // hair behind the head
     if (!wrapped) {
@@ -57,7 +57,7 @@
     if (cl === 'safety vest') s += p('M52 160 L76 151 L92 200 H44Z M148 160 L124 151 L108 200 H156Z', '#f47b20') + p('M61 157 L69 154 L82 200 H72Z M139 157 L131 154 L118 200 H128Z', '#f2f0d0') + p('M46 184 H87 L90 193 H45Z M154 184 H113 L110 193 H155Z', '#f2f0d0');
     if (cl === 'printed cloth') s += l('M42 174 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l8 7', '#f5d77a', 3.5) + l('M30 192 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8 l10 -8 l10 8', '#f4f1e8', 3.5) + l('M84 149 Q100 166 116 149', '#f5d77a', 4);
     // head
-    if (modern) s += p('M84 126 Q100 148 116 126 V139 Q100 156 84 139Z', '#000', 'opacity=".16"') + o(66, 95, 4.5, 8, dark) + o(134, 95, 4.5, 8, dark) + p('M66 82 C66 54 81 46 100 46 C119 46 134 54 134 82 C134 104 127 120 114 131 Q100 141 86 131 C73 120 66 104 66 82Z', skin) + p('M118 50 C130 56 134 68 134 82 C134 104 127 120 114 131 Q107 136.5 100 137 C116 126 125 100 118 50Z', '#000', 'opacity=".07"') + o(79, 105, 7, 4.5, light + '88') + o(121, 105, 7, 4.5, light + '66');
+    if (modern) s += p('M84 126 Q100 148 116 126 V139 Q100 156 84 139Z', '#000', 'opacity=".16"') + o(66, 95, 4.5, 8, dark) + o(134, 95, 4.5, 8, dark) + p('M66 82 C66 54 81 46 100 46 C119 46 134 54 134 82 C134 104 127 120 114 131 Q100 141 86 131 C73 120 66 104 66 82Z', skin) + p('M118 50 C130 56 134 68 134 82 C134 104 127 120 114 131 Q107 136.5 100 137 C116 126 125 100 118 50Z', '#000', 'opacity=".07"') + (plain ? '' : o(79, 105, 7, 4.5, light + '88') + o(121, 105, 7, 4.5, light + '66'));
     else s += o(64, 97, 7, 10, dark) + o(136, 97, 7, 10, dark) + p('M64 84 C64 54 80 46 100 46 C120 46 136 54 136 84 C136 118 120 138 100 138 C80 138 64 118 64 84Z', skin);
     const beard = pick(6), lip = n[0] < 3 ? '#c4756a' : '#a14b43';
     if (beard === 'full beard') s += p('M64 92 C64 130 82 150 100 150 C118 150 136 130 136 92 C131 108 122 110 114 108 Q100 103 86 108 C78 110 69 108 64 92Z', hc);
@@ -65,12 +65,12 @@
     if (beard !== 'none') s += p('M82 113 Q91 104 100 108 Q109 104 118 113 Q108 113 100 112 Q92 113 82 113Z', hc);
     // face
     if (modern) {
-      const brow = hair === 'none' && n[2] === 6 ? dark : shade(hc, 0.9), line = shade(skin, 0.36), mid = shade(skin, 0.68), up = n[0] < 3 ? '#8f4a48' : '#8c3f3d', low = n[0] < 3 ? '#b56a66' : '#b05a55', face = pick(5);
+      const brow = hair === 'none' && n[2] === 6 ? dark : shade(hc, 0.9), line = shade(skin, 0.36), mid = shade(skin, 0.68), up = plain ? shade(skin, 0.62) : n[0] < 3 ? '#8f4a48' : '#8c3f3d', low = plain ? shade(skin, 0.8) : n[0] < 3 ? '#b56a66' : '#b05a55', face = pick(5);
       const both = d => d + `<g transform="matrix(-1 0 0 1 200 0)">${d}</g>`;
-      s += both(p('M74.5 82.5 Q82 75.5 92 79.5 Q92.6 81.6 91.4 82 Q82.5 79 74.5 82.5Z', brow) + p('M76.5 91.5 Q84 84.5 91.5 92.5 Q84 96.5 76.5 91.5Z', '#fbf7f2') + o(84.2, 91, 3.3, 3.5, '#2a1810') + o(85.2, 89.8, 0.9, 0.9, '#fff') + l('M75 91 Q83.5 83.8 91.8 92.3', line, 2.2) + l('M78 85.5 Q84 82.3 90 86.5', mid, 1));
+      s += both(p(plain ? 'M74 82.5 Q82 74.5 92.5 78.5 Q93.2 81.8 92 82.6 Q82.5 79.6 74 82.5Z' : 'M74.5 82.5 Q82 75.5 92 79.5 Q92.6 81.6 91.4 82 Q82.5 79 74.5 82.5Z', brow) + p('M76.5 91.5 Q84 84.5 91.5 92.5 Q84 96.5 76.5 91.5Z', '#fbf7f2') + o(84.2, 91, 3.3, 3.5, '#2a1810') + o(85.2, 89.8, 0.9, 0.9, '#fff') + l('M75 91 Q83.5 83.8 91.8 92.3', line, plain ? 1.5 : 2.2) + (plain ? '' : l('M78 85.5 Q84 82.3 90 86.5', mid, 1)));
       s += l('M94.5 107 Q97 110 100 109 Q103 110 105.5 107', mid, 2) + l('M103.5 92 Q104.5 99 105 103', mid, 1.2, 'opacity=".45"');
       if (face === 'big smile') s += p('M87 117.5 Q100 121 113 117.5 Q109 128.5 100 128.5 Q91 128.5 87 117.5Z', up) + p('M89.5 118.8 Q100 121.6 110.5 118.8 Q107.5 124.6 100 124.6 Q92.5 124.6 89.5 118.8Z', '#fff');
-      else { const y = face === 'calm' ? 120.5 : 117, d = face === 'calm' ? 3 : 7; s += p(`M86.5 ${y} Q95 117.5 100 118.8 Q105 117.5 113.5 ${y} Q100 ${y + d} 86.5 ${y}Z`, up) + p(`M86.5 ${y} Q100 ${y + d} 113.5 ${y} Q108 128 100 128 Q92 128 86.5 ${y}Z`, low) + (face === 'calm' ? '' : both(l('M85.5 115.5 Q84.8 117 85.8 118.5', mid, 1.4))); }
+      else { const y = face === 'calm' ? 120.5 : 117, d = face === 'calm' ? 3 : 7, bottom = plain ? y + d + 2 : 128; s += p(`M86.5 ${y} Q95 117.5 100 118.8 Q105 117.5 113.5 ${y} Q100 ${y + d} 86.5 ${y}Z`, up) + p(`M86.5 ${y} Q100 ${y + d} 113.5 ${y} Q108 ${bottom} 100 ${bottom} Q92 ${bottom} 86.5 ${y}Z`, low) + (face === 'calm' ? '' : both(l('M85.5 115.5 Q84.8 117 85.8 118.5', mid, 1.4))); }
     } else {
       s += l('M77 80 Q84 75 91 79', hair === 'none' && n[2] === 6 ? dark : shade(hc, 0.9), 3) + l('M109 79 Q116 75 123 80', shade(hc, 0.9), 3);
       s += [84, 116].map(x => o(x, 90, 5.4, 5, '#fff') + o(x, 90, 3.3, 3.5, '#22150f') + o(x + 1.2, 88.8, 1, 1, '#fff')).join('');
