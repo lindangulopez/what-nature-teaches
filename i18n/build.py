@@ -86,7 +86,7 @@ def menus(s, page, lang):
     s = re.sub(r'([ \t]*<link rel="(?:stylesheet|icon)")', lambda m: heads(page) + "\n" + m[1], s, count=1)
     return re.sub(r'(?:<details class="menu langs">.*?</details>|<a class="lang".*</a>)(?=\s*</nav>)', switch(page, lang), s, count=1, flags=re.S)
 
-POSITIONS = {"pt": "open-positions", "sw": "open-positions", "zu": "open-positions"}  # the open positions page in that language, written by graduates/src/build.mjs
+POSITIONS = {"pt": "open-positions", "sw": "open-positions", "zu": "open-positions", "ar": "open-positions"}  # the open positions page in that language, written by graduates/src/build.mjs
 def relink(s, page, lang):
     """Pages live one level deeper: links to translated pages stay inside the language, the rest goes up one level"""
     here = os.path.dirname(page); known = set(PAGES) | OWN

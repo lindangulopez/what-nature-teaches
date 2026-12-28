@@ -3,8 +3,8 @@
 import {e} from '../../hubs/src/page.mjs';
 const lower=s=>s[0].toLowerCase()+s.slice(1);
 export function translate(html,L,{hubs,people}){
-  const {COUNTRY,TOWN,TOPIC,SPOKE,DUTY,ROLE,SHARE,LANGUAGE,TEXT,ATTR,SAY}=L,spaced=L.spaced||(s=>s),town=x=>TOWN[x]||x;
-  const spot=x=>{const [a,b]=x.split(', ');if(!COUNTRY[b])throw Error(`No ${L.lang} for the place: ${x}`);return `${town(a)}, ${COUNTRY[b]}`};
+  const {COUNTRY,TOWN,TOPIC,SPOKE,DUTY,ROLE,SHARE,LANGUAGE,TEXT,ATTR,SAY}=L,spaced=L.spaced||(s=>s),comma=L.comma||', ',town=x=>TOWN[x]||x;
+  const spot=x=>{const [a,b]=x.split(', ');if(!COUNTRY[b])throw Error(`No ${L.lang} for the place: ${x}`);return town(a)+comma+COUNTRY[b]};
   const names=new Set(people.map(p=>p.name)),hub=Object.fromEntries(hubs.map(h=>[h.name.en,spot(h.name.en)]));
   const spots=new Set(hubs.flatMap(h=>h.abroad?[...h.places.en,...h.abroad.en]:[])),towns=new Set([...spots].map(x=>x.split(',')[0]));
   const lost=new Set();
@@ -28,14 +28,14 @@ export function translate(html,L,{hubs,people}){
     return spaced(r)};
   const chosen=p=>{const m=p.match(/^([^:]+): (?:([a-z ]+) \(([^)]+)\), )?(.*)$/),h=Object.keys(hub).find(n=>m[4].startsWith(n)),rest=m[4].slice(h.length).replace(/^, /,'');
     const r=!rest?'':rest.startsWith('in ')?SAY.place+spot(rest.slice(3)):DUTY[rest]?lower(DUTY[rest]):SHARE[rest];if(!ROLE[m[1]]||r===undefined)throw Error(`No ${L.lang} for the request: ${p}`);
-    return spaced(`${ROLE[m[1]]}${L.colon} ${m[2]?`${lower(TOPIC[m[2][0].toUpperCase()+m[2].slice(1)])} (${SPOKE[m[3]]}), `:''}${hub[h]}${r?', '+r:''}`)};
+    return spaced(`${ROLE[m[1]]}${L.colon} ${m[2]?`${lower(TOPIC[m[2][0].toUpperCase()+m[2].slice(1)])} (${SPOKE[m[3]]})${comma}`:''}${hub[h]}${r?comma+r:''}`)};
   const i=html.indexOf('<script>\n');let body=html.slice(0,i),script=html.slice(i);
   const swap=(s,a,b)=>{if(s.split(a).length!==2)throw Error('Once expected: '+a);return s.replace(a,()=>b)};
   body=swap(body,/ \(<a [^>]*lang="fr">en français<\/a>\)/,'');
   body=body.replace(/ *<p class="small" lang="fr">.*<\/p>\n/,'');
   body=body.replace(/>Volunteer<\/(a|button)>/g,`>§${SAY.volunteer}</$1>`);
   for(const h of hubs)body=body.replace(`<a href="../../hubs/${h.slug}/">Free training for this hub</a>`,`<a href="../../hubs/${h.slug}/">§${SAY.training}</a>${h.langs.includes(L.lang)?'':'§'+SAY.notYet}`);
-  body=body.replace(/href="\.\.\/(?!\.\.)/g,'href="../../graduates/').replace('<html lang="en">',`<html lang="${L.lang}">`).replace('<footer dir="ltr" lang="en">','<footer>').replace(/(rel="canonical" href="[^"]*)graduates\/open\//,'$1'+L.path);
+  body=body.replace(/href="\.\.\/(?!\.\.)/g,'href="../../graduates/').replace('<html lang="en">',`<html lang="${L.lang}"${L.dir?` dir="${L.dir}"`:''}>`).replace('<footer dir="ltr" lang="en">','<footer>').replace(/(rel="canonical" href="[^"]*)graduates\/open\//,'$1'+L.path);
   for(const [a,b] of L.links)body=body.replaceAll(`href="../../${a}"`,`href="../${b}"`);
   body=body.replace(/href="([^"]*\/issues\/new\?[^"]*place=[^"]*)"/g,(m,u)=>`${m} data-say="§${e(chosen(new URL(u.replace(/&amp;/g,'&')).searchParams.get('place')))}"`);
   body=body.replace(/ (aria-label|content|label|alt|data-say)="([^"]*)"/g,(m,k,v)=>v.startsWith('width=')?m:` ${k}="${say(v,ATTR)}"`);
