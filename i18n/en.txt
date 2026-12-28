@@ -13,16 +13,16 @@ Tools and events
 <1></1>EN
 #506849ca
 When a mine closes, who heals the land? And who decides?
+#aef865f7
+Search the whole site
+#bce06414
+Search
 #d72995e7
 Mining is more than the day a mine closes. It includes prospecting, planning and daily work, and each stage can harm the land and the water, or protect them. Rehabilitation has to be part of all of them. <1>What to do at each stage</1>
 #d16d90c6
 Would you like to help? You can volunteer now, and you don't need a diploma.
 #d43c4f45
 <1>Choose a place and volunteer</1> <2>Work with me</2>
-#aef865f7
-Search the whole site
-#bce06414
-Search
 #b1def223
 <1>¶</1>Work with me
 #c253a7d8
