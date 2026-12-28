@@ -53,6 +53,7 @@
     "certificates": [],
     "about": "Thank you, Angela! She tried the website and told me what was hard to use. She could not open the page to volunteer without a GitHub account. The page now offers a form that needs no account, and a simpler way to choose a place.",
     "work": [{"label": "Helped with testing", "text": "Test of the open positions page, December 2026", "link": "https://lindangulopez.github.io/what-nature-teaches/graduates/open/"}, {"label": "Contributes to a milestone", "text": "Site, tools and languages checked, July 2027", "link": "https://github.com/lindangulopez/what-nature-teaches/milestone/1"}],
+    "languages": ["English"],
     "link": "https://www.linkedin.com/in/angelarwallace"
   }
 ]
