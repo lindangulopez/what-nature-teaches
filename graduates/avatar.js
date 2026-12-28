@@ -4,7 +4,7 @@
   const PAINT = [['green', '#2e6b3a'], ['red earth', '#a8452c'], ['ochre', '#d99a2b'], ['blue', '#2a5f9e'], ['purple', '#6b3f86'], ['pink', '#d0648a'], ['white', '#f4f1e8'], ['black', '#2b2b2b']];
   const GROUPS = [
     ['Skin', 'Peau', [['deepest', '#3b2219'], ['deep', '#54301f'], ['dark brown', '#6f4329'], ['brown', '#8d5a36'], ['light brown', '#ad7748'], ['tan', '#c99566'], ['light', '#e3b68d'], ['lightest', '#f3d3b6']], 'paint'],
-    ['Hair', 'Cheveux', ['none', 'short', 'afro', 'braids', 'locs', 'cornrows', 'curls', 'bun', 'bob', 'long']],
+    ['Hair', 'Cheveux', ['none', 'short', 'afro', 'braids', 'locs', 'cornrows', 'curls', 'bun', 'bob', 'long', 'long curls']],
     ['Hair colour', 'Couleur des cheveux', [['black', '#1d1613'], ['dark brown', '#3d2519'], ['brown', '#6b4226'], ['auburn', '#8f3f1f'], ['blond', '#cfa157'], ['grey', '#8b8a87'], ['white', '#e6e3dc'], ['henna red', '#a52f22']], 'paint'],
     ['Headwear', 'Coiffe', ['none', 'hard hat', 'sun hat', 'cap', 'headwrap', 'hijab', 'kufi', 'turban']],
     ['Headwear colour', 'Couleur de la coiffe', PAINT, 'paint'],
@@ -40,6 +40,7 @@
       if (hair === 'afro') s += covered ? o(100, 94, 54, 34, hc) : o(100, 74, 56, 54, hc);
       if (hair === 'curls') s += [[60, 104], [57, 86], [62, 68], [138, 68], [143, 86], [140, 104], [66, 118], [134, 118]].map(([x, y]) => o(x, y, 14, 14, hc)).join('');
       if (hair === 'long') s += p('M58 84 C54 40 146 40 142 84 L148 160 L52 160Z', hc);
+      if (hair === 'long curls') s += p('M54 70 C50 36 150 36 146 70 L160 156 L40 156Z', hc) + [[54, 72], [48, 88], [44, 104], [40, 120], [38, 136], [42, 152], [54, 162], [68, 160], [146, 72], [152, 88], [156, 104], [160, 120], [162, 136], [158, 152], [146, 162], [132, 160]].map(([x, y]) => o(x, y, 13, 12, hc)).join('') + [50, 60, 140, 150].map(x => l(`M${x} 78 q-7 8 0 16 q7 8 0 16 q-7 8 0 16 q7 8 0 16 q-7 8 0 14`, hs, 2.5)).join('');
       if (hair === 'bob') s += p('M57 84 C54 40 146 40 143 84 L146 122 Q136 132 124 126 L76 126 Q64 132 54 122Z', hc);
       if (hair === 'braids') s += [56, 66, 76, 124, 134, 144].map(x => l(`M${x < 100 ? 72 : 128} 74 Q${x} 90 ${x} 164`, hc, 9) + l(`M${x} 100 V162`, hs, 3, 'stroke-dasharray="1 8"')).join('');
       if (hair === 'locs') s += [52, 61, 70, 79, 121, 130, 139, 148].map((x, i) => l(`M${x < 100 ? 74 : 126} 70 Q${x} 84 ${x} ${i % 2 ? 138 : 146}`, hc, 9)).join('');
@@ -69,6 +70,7 @@
     if (!wrapped && hair !== 'none') {
       const cap = 'M62 92 C56 52 78 40 100 40 C122 40 144 52 138 92 C136 76 130 68 120 63 Q100 57 80 63 C70 68 64 76 62 92Z';
       if (hair === 'curls') s += [[68, 66], [77, 54], [90, 47], [104, 46], [118, 50], [129, 61], [84, 62], [100, 59], [116, 62]].map(([x, y]) => o(x, y, 11, 10, hc)).join('');
+      else if (hair === 'long curls') s += p('M61 100 C52 46 78 36 100 36 C122 36 148 46 139 100 C138 80 130 66 104 54 C84 62 68 74 61 100Z', hc) + [[66, 62], [76, 49], [90, 41], [106, 40], [121, 46], [133, 60], [61, 76], [139, 76], [59, 92], [141, 92], [58, 108], [142, 108]].map(([x, y]) => o(x, y, 10, 9, hc)).join('');
       else if (hair === 'long' || hair === 'bob') s += p('M61 98 C54 50 78 38 100 38 C122 38 146 50 139 98 C137 78 128 68 108 58 C96 70 72 72 61 98Z', hc);
       else s += p(cap, hc);
       if (hair === 'cornrows' || hair === 'braids') s += [78, 89, 100, 111, 122].map(x => l(`M${x} 62 Q${100 + (x - 100) * 0.8} 50 ${100 + (x - 100) * 0.55} 42`, shade(skin, 0.9), 1.8)).join('');
