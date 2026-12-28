@@ -21,7 +21,7 @@ export function translate(html,L,{hubs,people}){
     [/^Avatar of (.+)$/,(_,n)=>`${SAY.avatar} ${n}`],
     [/^(volunteer|lead this topic): (.+)$/,(_,a,x)=>spots.has(x)?`${TEXT[a]}${L.colon} ${spot(x)}`:null]];
   const say=(t,extra={})=>{
-    if(!/\p{L}/u.test(t))return t;if(t[0]==='§')return t.slice(1);
+    if(t==='.'&&L.stop)return L.stop;if(!/\p{L}/u.test(t))return t;if(t[0]==='§')return t.slice(1);
     let r=extra[t]??TEXT[t]??hub[t]??(spots.has(t)?spot(t):towns.has(t)?town(t):COUNTRY[t]??(names.has(t)?t:null));
     for(const [re,f] of RULES){if(r!=null)break;const m=t.match(re);if(m)r=f(...m)||null}
     if(r==null){lost.add(t);return t}
