@@ -1,0 +1,6 @@
+/* References page */
+.ref { padding: 0.9rem 0; border-top: 1px solid var(--line); }
+.ref h3 { margin: 0 0 0.2rem; }
+.ref p { margin: 0.3rem 0; }
+.ref-keys button { font: inherit; color: var(--text); background: var(--accent-soft); border: 0; border-radius: 6px; padding: 0.2rem 0.55rem; margin: 0.15rem 0.1rem 0.15rem 0; cursor: pointer; }
+.ref[hidden], .ref-year[hidden] { display: none; }

@@ -2,7 +2,7 @@
 """Build references/index.html from references.json, abstracts.txt and archive.txt.
 
 Run from anywhere: python3 references/src/build.py
-abstracts.txt: "<id>|<abstract in our own words>"; a leading "!" marks a document we could not open.
+abstracts.txt: "<id>|<abstract in our own words>". Every source needs a link and an abstract, or the build stops.
 archive.txt:   "<id> <timestamp>" of a copy found in the Internet Archive's Wayback Machine.
 No copy of a source is stored here: each entry is a link and an abstract.
 """
@@ -16,7 +16,20 @@ KINDS = {"news": "News article", "study": "Study", "law": "Law or regulation", "
 SHEETS = {"saint-ann": ("Saint Ann fact sheet", "../hubs/johannesburg/saint-ann-fact-sheet.pdf"),
           "phalaborwa": ("Phalaborwa fact sheet", "../hubs/johannesburg/phalaborwa-fact-sheet.pdf")}
 MONTHS = "January February March April May June July August September October November December".split()
+COUNTRY = {"South Africa": "johannesburg", "Ghana": "accra", "DR Congo": "kinshasa", "Kenya": "nairobi", "Botswana": "gaborone", "Jamaica": "kingston",
+           "Senegal": "dakar", "Ethiopia": "addis-ababa", "Madagascar": "antananarivo", "Nigeria": "abuja", "Zambia": "lusaka", "Namibia": "windhoek",
+           "Zimbabwe": "harare", "Rwanda": "kigali", "Côte d'Ivoire": "abidjan", "Guinea": "conakry", "Morocco": "rabat", "Algeria": "algiers",
+           "Egypt": "cairo", "Mozambique": "maputo", "Angola": "luanda"}
+# Official sites that hubs/src/sites.mjs does not have: [environment, mines]
+EXTRA = {"Sierra Leone": ["", "https://www.nma.gov.sl/"], "Senegal": ["https://www.denv.gouv.sn/", "https://energie.gouv.sn/"]}
 e = html.escape
+
+
+def government():
+    """Country -> [environment authority, mining authority], from the official sites of the hub pages."""
+    text = (ROOT / "hubs/src/sites.mjs").read_text().split("export const bid")[0]
+    hubs = {k: re.findall(r"'([^']*)'", v) for k, v in re.findall(r"^'?([a-z-]+)'?:\[(.*?)\]", text, re.M)}
+    return {c: hubs[h][:2] for c, h in COUNTRY.items()} | EXTRA
 
 
 def day(d):
@@ -51,24 +64,26 @@ def main():
     sources = json.loads((SRC / "references.json").read_text())["sources"]
     abstracts = dict(l.split("|", 1) for l in (SRC / "abstracts.txt").read_text().splitlines() if l)
     archive = dict(l.split() for l in (SRC / "archive.txt").read_text().splitlines() if l)
-    site = pages()
+    site, gov = pages(), government()
     sources.sort(key=lambda s: s["title"])
     sources.sort(key=lambda s: s["date"] or "0", reverse=True)
     body, year = [], None
     for s in sources:
         key = hashlib.sha1(s["url"].encode()).hexdigest()[:10]
         text = abstracts[key]
-        unread = text.startswith("!")
         y = s["date"][:4] if s["date"] else "Date not known"
         if y != year:
             body.append(("</section>\n" if year else "") + f'<section class="ref-year"><h2 id="y{y if s["date"] else "-unknown"}">{y}</h2>')
             year = y
         notes = []
-        if unread:
-            notes.append("We could not open this document when we made this page, so this is not a summary of it.")
+        url = s["url"]
         if s.get("gone"):
-            notes.append("The original link no longer works.")
+            url = f'https://web.archive.org/web/{archive[key]}/{url}'
+            notes.append("The original link no longer works: this one opens the archived copy.")
         links = []
+        offices = next((gov[k] for k in s["keywords"] if k in gov), None)
+        if offices and (s["kind"] == "law" or {"law", "mining law"} & set(s["keywords"])):
+            links += [f'<a href="{e(o)}">Government: {n}</a>' for n, o in (("mines", offices[1]), ("environment", offices[0])) if o]
         if key in archive:
             t = archive[key]
             links.append(f'<a href="https://web.archive.org/web/{t}/{e(s["url"])}">Archived copy, {day(f"{t[:4]}-{t[4:6]}-{t[6:8]}")}</a>')
@@ -79,16 +94,16 @@ def main():
         if used:
             links.append("Used in: " + ", ".join(used))
         body.append(f'''<article class="ref" id="r-{key}">
-<h3><a href="{e(s["url"])}">{e(s["title"])}</a></h3>
+<h3><a href="{e(url)}">{e(s["title"])}</a></h3>
 <p class="small">{e(day(s["date"]))} · {e(s["by"])} · {KINDS[s["kind"]]}</p>
-<p>{e(text.lstrip("!"))}{" <em>" + " ".join(notes) + "</em>" if notes else ""}</p>
+<p>{e(text)}{" <em>" + " ".join(notes) + "</em>" if notes else ""}</p>
 <p class="small ref-links">{" · ".join(links)}</p>
 <p class="small ref-keys">{" ".join(f'<button type="button">{e(k)}</button>' for k in s["keywords"])}</p>
 </article>'''.replace('<p class="small ref-links"></p>\n', ""))
     body.append("</section>")
     page = (SRC / "page.html").read_text().replace("{{COUNT}}", str(len(sources))).replace("{{LIST}}", "\n".join(body))
     (SRC.parent / "index.html").write_text(page)
-    print(len(sources), "sources,", len(archive), "archived copies,", sum(a.startswith("!") for a in abstracts.values()), "not opened")
+    print(len(sources), "sources,", len(archive), "archived copies")
 
 
 main()

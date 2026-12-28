@@ -27,15 +27,16 @@
    "url": "https://agris.fao.org/search/en/records/65de248d4c5aef494fda46da"
   },
   {
-   "date": "",
-   "title": "Article on plants and mines in Côte d'Ivoire",
-   "by": "Journal of Applied Biosciences",
+   "date": "2024-06",
+   "title": "Impacts potentiels de l'exploitation minière sur les principales composantes de la flore et de la végétation dans le département de Boundiali",
+   "by": "Doffou et al., Journal of Applied Biosciences",
    "kind": "study",
+   "url": "https://doi.org/10.35759/JABs.197.1",
    "keywords": [
     "Côte d'Ivoire",
-    "plants"
-   ],
-   "url": "https://ajol.info/index.php/jab/article/view/238401/225285"
+    "plants",
+    "mining"
+   ]
   },
   {
    "date": "2025-04-15",
@@ -212,16 +213,15 @@
    "url": "https://eg.andersen.com/wp-content/uploads/2025/12/Law-No.-198-of-2014.pdf"
   },
   {
-   "date": "2022",
-   "title": "Invasive alien species",
-   "by": "Environmental Management Agency, Zimbabwe",
+   "date": "",
+   "title": "Zimbabwe's Action on IAS (invasive alien species)",
+   "by": "Convention on Biological Diversity website",
    "kind": "guide",
+   "url": "https://www.cbd.int/invasive/doc/legislation/Zimbabwe.pdf",
    "keywords": [
     "Zimbabwe",
     "invasive plants"
-   ],
-   "url": "https://ema.co.zw/wp-content/uploads/2022/12/Invasive-Allien-Species.pdf",
-   "gone": true
+   ]
   },
   {
    "date": "",
@@ -251,12 +251,15 @@
    "licence": "CC BY-SA 4.0"
   },
   {
-   "date": "",
-   "title": "Thesis on mining in Madagascar",
-   "by": "McGill University",
+   "date": "2013-12",
+   "title": "Erosion and stream sedimentation due to pipeline construction in laterite soils, Madagascar",
+   "by": "Hasina Harivelo Andriamanamihaja Rakoto, McGill University",
    "kind": "study",
    "keywords": [
-    "Madagascar"
+    "Madagascar",
+    "soil",
+    "erosion",
+    "water"
    ],
    "url": "https://escholarship.mcgill.ca/downloads/zs25xc877"
   },
@@ -1107,16 +1110,16 @@
    "url": "https://www.responsiblejewellery.com/wp-content/uploads/RJC_Standards_Guidance_2013_eng_Provision_40.pdf"
   },
   {
-   "date": "",
-   "title": "Zimbabwe to make ESG compliance a condition for mining rights",
-   "by": "Skillings Mining Review",
-   "kind": "news",
+   "date": "2025-08-06",
+   "title": "Overview of the provisions of the Mines and Minerals Bill, 2025",
+   "by": "Takudzwa Mashingaidze, MMM Law Firm",
+   "kind": "guide",
+   "url": "https://www.mmmlawfirm.co.zw/overview-of-the-provisions-of-the-mines-and-minerals-bill-2025/",
    "keywords": [
     "Zimbabwe",
-    "law"
-   ],
-   "url": "https://www.skillings.net/zimbabwe-to-make-esg-compliance-a-condition-for-mining-rights/",
-   "gone": true
+    "mining law",
+    "closure plan"
+   ]
   },
   {
    "date": "2020-01-17",
@@ -1154,16 +1157,17 @@
    "url": "https://www.vie-publique.sn/documents/11231/decret-2015-641-fonds-rehabilitation-sites-miniers-senegal-2015"
   },
   {
-   "date": "2023-11-02",
-   "title": "Arsenic in groundwater: Ghana",
-   "by": "British Geological Survey",
-   "kind": "guide",
+   "date": "1996",
+   "title": "Arsenic in rural groundwater in Ghana",
+   "by": "P. L. Smedley, British Geological Survey, Journal of African Earth Sciences",
+   "kind": "study",
+   "url": "https://nora.nerc.ac.uk/id/eprint/13241/",
    "keywords": [
     "Ghana",
     "arsenic",
-    "groundwater"
-   ],
-   "url": "https://www2.bgs.ac.uk/groundwater/health/arsenic/Ghana.html"
+    "groundwater",
+    "gold"
+   ]
   },
   {
    "date": "2026-04-23",
