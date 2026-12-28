@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//What Nature Teaches//Events//EN
+BEGIN:VEVENT
+UID:tender-desk-demo-2027-02-20@what-nature-teaches
+DTSTAMP:20261229T000000Z
+DTSTART:20270220T100000Z
+DTEND:20270220T104500Z
+SUMMARY:Who gets to bid? A live demo of Tender Desk
+DESCRIPTION:A free online demo by Linda Angulo Lopez. Join: https://meet.
+ google.com/qaf-mvmi-sso
+LOCATION:https://meet.google.com/qaf-mvmi-sso
+URL:https://lindangulopez.github.io/what-nature-teaches/events/
+END:VEVENT
+END:VCALENDAR

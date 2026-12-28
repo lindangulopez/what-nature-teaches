@@ -7,7 +7,8 @@ thank-you-mohamed.png, thank-you-mohamed.fr.png,
 thank-you-angela.png, thank-you-angela.fr.png,
 modern-avatars.png, modern-avatars.fr.png,
 saint-ann-fact-sheet.png, saint-ann-fact-sheet.fr.png,
-phalaborwa-talk.png, phalaborwa-talk.fr.png
+phalaborwa-talk.png, phalaborwa-talk.fr.png,
+tender-desk-demo.png, tender-desk-demo.fr.png
 Map data in them by other people: see README.md.
 
 Photos by other people, under their own licences:
