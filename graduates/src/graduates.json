@@ -38,7 +38,7 @@
     "roles": [{"role": "contributor", "spoke": "Wetland filter", "hubs": ["johannesburg"]}, {"role": "contributor", "spoke": "Pioneer grasses", "hubs": ["johannesburg"]}],
     "certificates": [],
     "about": "Thank you, Naomi! She is an urban forester and consulting arborist, and the owner of Arbor Aegis. Her comments made the lessons on water and plants better: stop the damage first, know the limits of wetlands, and test polluted ground before choosing the plants.",
-    "work": [{"label": "Helped with the lessons", "text": "Comments on the lessons on water and plants, December 2026", "link": "https://lindangulopez.github.io/what-nature-teaches/hubs/johannesburg/"}],
+    "work": [{"label": "Helped with the lessons", "text": "Comments on the lessons on water and plants, December 2026", "link": "https://lindangulopez.github.io/what-nature-teaches/hubs/johannesburg/"}, {"label": "Contributes to a milestone", "text": "Site, tools and languages checked, July 2027", "link": "https://github.com/lindangulopez/what-nature-teaches/milestone/1"}],
     "skills": ["urban forestry", "arboriculture", "site assessment"],
     "languages": ["English"],
     "link": "https://www.linkedin.com/in/naomi-zurcher-arboraegis"
