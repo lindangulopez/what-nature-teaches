@@ -56,6 +56,18 @@
       "type": "Role",
       "contributor": {"id": "https://www.linkedin.com/in/naomi-zurcher-arboraegis"},
       "roleName": "Reviewer of the lessons on water and plants"
+    },
+    {
+      "type": "Person",
+      "id": "https://www.linkedin.com/in/emmaboakye",
+      "givenName": "Emmanuel",
+      "familyName": "Boakye",
+      "url": "https://lindangulopez.github.io/what-nature-teaches/graduates/emmanuel-boakye/"
+    },
+    {
+      "type": "Role",
+      "contributor": {"id": "https://www.linkedin.com/in/emmaboakye"},
+      "roleName": "Strategic advisor, funding and network"
     }
   ],
   "license": [
