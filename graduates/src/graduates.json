@@ -56,5 +56,17 @@
     "work": [{"label": "Wrote the fact sheet", "text": "Restoring bauxite land in Saint Ann, Jamaica (PDF)", "link": "https://lindangulopez.github.io/what-nature-teaches/hubs/johannesburg/saint-ann-fact-sheet.pdf"}, {"label": "Helped with testing", "text": "Test of the open positions page, December 2026", "link": "https://lindangulopez.github.io/what-nature-teaches/graduates/open/"}, {"label": "Contributes to a milestone", "text": "Site, tools and languages checked, July 2027", "link": "https://github.com/lindangulopez/what-nature-teaches/milestone/1"}],
     "languages": ["English"],
     "link": "https://www.linkedin.com/in/angelarwallace"
+  },
+  {
+    "slug": "emmanuel-boakye",
+    "request": "contribution",
+    "name": "Emmanuel Boakye",
+    "avatar": "2-1-0-0-0-0-0-0-0-1-3-1-4-2",
+    "roles": [{"role": "member", "title": "Strategic advisor, funding and network", "does": "Advises, as a volunteer, on funding and network for", "hubs": "all"}],
+    "certificates": [],
+    "about": "Thank you, Emmanuel! Founder of the African Reproducibility Network (AREN), in Accra, Ghana, he helped to scope the funding for the vocational training.",
+    "work": [{"label": "Helped with the funding", "text": "Scoping of the funding for the vocational training, December 2026", "link": "https://lindangulopez.github.io/what-nature-teaches/vocational-training/"}],
+    "skills": ["open science", "reproducible research", "research capacity building"],
+    "link": "https://www.linkedin.com/in/emmaboakye"
   }
 ]
