@@ -91,10 +91,10 @@ Group sessions and workshops are for 5 to 10 people. Each offer page gives the d
 <1>Request a scoping call, talk or training</1>
 #ebacca50
 <1>¶</1>Special offers
-#a6da3ade
-<1>¶</1>Free talks, spring 2027
-#c6207e06
-Three short talks, in English and online, from April to June 2027: how nature heals a mine, who decides how the land heals, and fair value chains.
+#19f93134
+<1>¶</1>Free talks in 2027
+#c09d6c02
+One free online event a month in 2027, in English: talks, live demos and a call for volunteers.
 #7d837361
 <1>See the talks</1>
 #0a5a015b
@@ -903,8 +903,8 @@ The summer camp is paid. Dates, programme and price will go to the sign-up list 
 Signing up is free. Read how I use your details in the <1>privacy note</1>.
 #971a79b6
 Before the camp, see how the recovery of dug land is written into a tender: <1>the Musanza tender</1>, an invented call for a whole closed copper mine, in Tender Desk, the free bid app.
-#16840302
-<1>Free talks, spring 2027</1>, or <2>other ways to work with me</2>.
+#8b13eaa7
+<1>Free talks in 2027</1>, or <2>other ways to work with me</2>.
 #50709060
 A small in-person summer camp in the forest of Fontainebleau on how land recovers after quarrying, by Linda Angulo Lopez, functional ecologist.
 ; value-chains/index.html
@@ -995,12 +995,12 @@ Use the form and write "sponsor", "grant" or "validator" in the message. I will 
 The 21 planned hubs and the year each one opens. To volunteer, choose a hub on the map, then a topic on the next page. Map by the author; borders: Natural Earth.
 #9eba3a66
 <1>¶</1>What your support pays for
-#cada1479
-April to June 2027
+#88733ee6
+One a month in 2027
 #bb6c387e
 <1>¶</1><2>Free talks</2>
-#1dca3b5a
-Three short talks, online, free and open to everyone.
+#7b83bfcf
+Online, free and open to everyone.
 #209f2fef
 Free for groups
 #27295be1

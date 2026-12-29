@@ -54,8 +54,8 @@ As sessões de grupo e as oficinas são para 5 a 10 pessoas. Cada página de ofe
 <1>Pedir uma chamada de enquadramento, palestra ou formação</1>
 #9ff20156
 Ofertas especiais
-#c6207e06
-Três palestras curtas, em inglês e online, de abril a junho de 2027: como a natureza cura uma mina, quem decide como a terra se cura, e cadeias de valor justas.
+#c09d6c02
+Um evento online gratuito por mês em 2027, em inglês: palestras, demonstrações ao vivo e uma reunião para voluntários.
 #7d837361
 <1>Ver as palestras</1>
 #9b89bdeb
@@ -676,8 +676,8 @@ O campo de verão é pago. As datas, o programa e o preço serão enviados prime
 <1>Saber primeiro do campo de verão</1>
 #9e9ad466
 A inscrição é gratuita. Leia como uso os seus dados na <1>nota de privacidade</1>.
-#16840302
-<1>Palestras gratuitas, primavera de 2027</1>, ou <2>outras formas de trabalhar comigo</2>.
+#8b13eaa7
+<1>Palestras gratuitas em 2027</1>, ou <2>outras formas de trabalhar comigo</2>.
 #50709060
 Um pequeno campo de verão presencial na floresta de Fontainebleau sobre como a terra recupera depois da exploração de pedreiras, por Linda Angulo Lopez, ecóloga funcional.
 #e4cca76d
@@ -779,14 +779,14 @@ Use o formulário e escreva "patrocinador", "financiamento" ou "revisor" na mens
 #c1b47853
 O que o seu apoio paga
 
-#cada1479
-De abril a junho de 2027
+#88733ee6
+Uma por mês em 2027
 
 #34358164
 <1>Palestras gratuitas</1>
 
-#1dca3b5a
-Três palestras curtas, online, gratuitas e abertas a todas as pessoas.
+#7b83bfcf
+Online, gratuitas e abertas a todas as pessoas.
 
 #209f2fef
 Gratuito para grupos
@@ -1047,8 +1047,8 @@ Ground Truth e Tender Desk: rumo a uma iniciativa pan-africana, uma palestra de 
 #ebacca50
 <1>¶</1>Ofertas especiais
 
-#a6da3ade
-<1>¶</1>Palestras gratuitas, primavera de 2027
+#19f93134
+<1>¶</1>Palestras gratuitas em 2027
 
 #0a5a015b
 <1>¶</1>Campo de verão, Fontainebleau, verão de 2027

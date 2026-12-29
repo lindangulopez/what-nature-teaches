@@ -50,8 +50,8 @@ Vikao vya vikundi na warsha ni kwa watu 5 hadi 10. Kila ukurasa wa huduma una ma
 <1>Omba mazungumzo ya awali, mhadhara au mafunzo</1>
 #9ff20156
 Matukio maalum
-#c6207e06
-Mihadhara mitatu mifupi, kwa Kiingereza na mtandaoni, kuanzia Aprili hadi Juni 2027: jinsi asili inavyoponya mgodi, nani anaamua jinsi ardhi inavyopona, na minyororo ya thamani yenye haki.
+#c09d6c02
+Tukio moja la bure mtandaoni kila mwezi mwaka 2027, kwa Kiingereza: mihadhara, maonyesho ya moja kwa moja na mkutano wa wanaojitolea.
 #7d837361
 <1>Tazama mihadhara</1>
 #9b89bdeb
@@ -630,8 +630,8 @@ Kambi ya kiangazi ni ya kulipia. Tarehe, ratiba na bei zitatumwa kwanza kwa wali
 <1>Uwe wa kwanza kusikia kuhusu kambi</1>
 #9e9ad466
 Kujiandikisha ni bure. Soma jinsi ninavyotumia taarifa zako katika <1>taarifa ya faragha</1>.
-#16840302
-<1>Mihadhara ya bure, Aprili hadi Juni 2027</1>, au <2>njia nyingine za kufanya kazi nami</2>.
+#8b13eaa7
+<1>Mihadhara ya bure mwaka 2027</1>, au <2>njia nyingine za kufanya kazi nami</2>.
 #50709060
 Kambi ndogo ya ana kwa ana katika msitu wa Fontainebleau kuhusu jinsi ardhi inavyopona baada ya uchimbaji wa mawe, na Linda Angulo Lopez, mwanaikolojia wa utendaji.
 #e4cca76d
@@ -779,14 +779,14 @@ Tumia fomu na uandike "mfadhili", "ruzuku" au "mhakiki" kwenye ujumbe. Nitakujib
 #c1b47853
 Msaada wako unalipia nini
 
-#cada1479
-Aprili hadi Juni 2027
+#88733ee6
+Mmoja kila mwezi mwaka 2027
 
 #34358164
 <1>Mihadhara ya bure</1>
 
-#1dca3b5a
-Mihadhara mitatu mifupi, mtandaoni, ya bure na iliyo wazi kwa kila mtu.
+#7b83bfcf
+Mtandaoni, ya bure na iliyo wazi kwa kila mtu.
 
 #209f2fef
 Bure kwa vikundi
@@ -1047,8 +1047,8 @@ Ground Truth na Tender Desk: kuelekea mpango wa Afrika nzima, hotuba ya dakika 1
 #ebacca50
 <1>¶</1>Matukio maalum
 
-#a6da3ade
-<1>¶</1>Mihadhara ya bure, Aprili hadi Juni 2027
+#19f93134
+<1>¶</1>Mihadhara ya bure mwaka 2027
 
 #0a5a015b
 <1>¶</1>Kambi ya kiangazi, Fontainebleau, Juni hadi Agosti 2027
