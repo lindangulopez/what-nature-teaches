@@ -50,8 +50,8 @@ Amaseshini amaqembu namawekshophu angawabantu abangu-5 kuya ku-10. Ikhasi lensiz
 <1>Cela ingxoxo yokuqala, inkulumo noma ukuqeqeshwa</1>
 #9ff20156
 Okukhethekile
-#c09d6c02
-Umcimbi owodwa wamahhala ku-inthanethi njalo ngenyanga ngo-2027, ngesiNgisi: izinkulumo, imiboniso ebukhoma nomhlangano wamavolontiya.
+#09a5c218
+Umcimbi owodwa wamahhala ku-inthanethi njalo ngenyanga, kusukela kuJanuwari kuya kuJulayi 2027, ngesiNgisi: izinkulumo, imiboniso ebukhoma, nokuhlolwa okunesitifiketi.
 #7d837361
 <1>Bona izinkulumo</1>
 #9b89bdeb
@@ -773,8 +773,8 @@ Sebenzisa ifomu bese ubhala ethi "umxhasi", "isibonelelo" noma "umhloli" kumlaye
 #c1b47853
 Okukhokhelwa ukwesekwa kwakho
 
-#88733ee6
-Eyodwa ngenyanga ngo-2027
+#4df21c6b
+UJanuwari kuya kuJulayi 2027
 
 #34358164
 <1>Izinkulumo zamahhala</1>

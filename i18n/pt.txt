@@ -54,8 +54,8 @@ As sessões de grupo e as oficinas são para 5 a 10 pessoas. Cada página de ofe
 <1>Pedir uma chamada de enquadramento, palestra ou formação</1>
 #9ff20156
 Ofertas especiais
-#c09d6c02
-Um evento online gratuito por mês em 2027, em inglês: palestras, demonstrações ao vivo e uma reunião para voluntários.
+#09a5c218
+Um evento online gratuito por mês, de janeiro a julho de 2027, em inglês: palestras, demonstrações ao vivo e um teste com certificado.
 #7d837361
 <1>Ver as palestras</1>
 #9b89bdeb
@@ -779,8 +779,8 @@ Use o formulário e escreva "patrocinador", "financiamento" ou "revisor" na mens
 #c1b47853
 O que o seu apoio paga
 
-#88733ee6
-Uma por mês em 2027
+#4df21c6b
+De janeiro a julho de 2027
 
 #34358164
 <1>Palestras gratuitas</1>

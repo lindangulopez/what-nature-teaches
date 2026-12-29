@@ -10,7 +10,8 @@ saint-ann-fact-sheet.png, saint-ann-fact-sheet.fr.png,
 phalaborwa-talk.png, phalaborwa-talk.fr.png,
 tender-desk-demo.png, tender-desk-demo.fr.png,
 ground-truth-demo.png, ground-truth-demo.fr.png,
-fair-value-chains-talk.png, fair-value-chains-talk.fr.png
+fair-value-chains-talk.png, fair-value-chains-talk.fr.png,
+test-and-certificate.png, test-and-certificate.fr.png
 Map data in them by other people: see README.md.
 
 Photos by other people, under their own licences:

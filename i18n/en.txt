@@ -93,8 +93,8 @@ Group sessions and workshops are for 5 to 10 people. Each offer page gives the d
 <1>¶</1>Special offers
 #19f93134
 <1>¶</1>Free talks in 2027
-#c09d6c02
-One free online event a month in 2027, in English: talks, live demos and a call for volunteers.
+#09a5c218
+One free online event a month, from January to July 2027, in English: talks, live demos, and a test with a certificate.
 #7d837361
 <1>See the talks</1>
 #0a5a015b
@@ -995,8 +995,8 @@ Use the form and write "sponsor", "grant" or "validator" in the message. I will 
 The 21 planned hubs and the year each one opens. To volunteer, choose a hub on the map, then a topic on the next page. Map by the author; borders: Natural Earth.
 #9eba3a66
 <1>¶</1>What your support pays for
-#88733ee6
-One a month in 2027
+#4df21c6b
+January to July 2027
 #bb6c387e
 <1>¶</1><2>Free talks</2>
 #7b83bfcf

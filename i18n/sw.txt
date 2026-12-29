@@ -50,8 +50,8 @@ Vikao vya vikundi na warsha ni kwa watu 5 hadi 10. Kila ukurasa wa huduma una ma
 <1>Omba mazungumzo ya awali, mhadhara au mafunzo</1>
 #9ff20156
 Matukio maalum
-#c09d6c02
-Tukio moja la bure mtandaoni kila mwezi mwaka 2027, kwa Kiingereza: mihadhara, maonyesho ya moja kwa moja na mkutano wa wanaojitolea.
+#09a5c218
+Tukio moja la bure mtandaoni kila mwezi, kuanzia Januari hadi Julai 2027, kwa Kiingereza: mihadhara, maonyesho ya moja kwa moja, na mtihani wenye cheti.
 #7d837361
 <1>Tazama mihadhara</1>
 #9b89bdeb
@@ -779,8 +779,8 @@ Tumia fomu na uandike "mfadhili", "ruzuku" au "mhakiki" kwenye ujumbe. Nitakujib
 #c1b47853
 Msaada wako unalipia nini
 
-#88733ee6
-Mmoja kila mwezi mwaka 2027
+#4df21c6b
+Januari hadi Julai 2027
 
 #34358164
 <1>Mihadhara ya bure</1>
