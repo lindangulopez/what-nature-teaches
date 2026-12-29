@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//What Nature Teaches//Events//EN
+BEGIN:VEVENT
+UID:ground-truth-demo-2027-04-17@what-nature-teaches
+DTSTAMP:20261229T000000Z
+DTSTART:20270417T090000Z
+DTEND:20270417T094500Z
+SUMMARY:Ground Truth demo: How nature heals a mine
+DESCRIPTION:A free online talk by Linda Angulo Lopez. Join: https://meet.
+ google.com/sxs-bwin-cmg
+LOCATION:https://meet.google.com/sxs-bwin-cmg
+URL:https://lindangulopez.github.io/what-nature-teaches/events/
+END:VEVENT
+END:VCALENDAR
