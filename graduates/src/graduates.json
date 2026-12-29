@@ -62,9 +62,9 @@
     "request": "contribution",
     "name": "Emmanuel Boakye",
     "avatar": "2-1-0-0-0-0-0-0-0-1-3-1-4-2",
-    "roles": [{"role": "member", "title": "Strategic advisor, funding and network", "does": "Advises, as a volunteer, on funding and network for", "hubs": "all"}],
+    "roles": [{"role": "member", "title": "Strategic advisor, funding and network", "does": "Advises, as a volunteer, on funding and network for", "hubs": "all"}, {"role": "contributor", "spoke": "Listen first", "hubs": ["accra"], "place": "Nkroful, Ghana"}, {"role": "contributor", "spoke": "Pioneer grasses", "hubs": ["accra"], "place": "Kenyasi, Ghana"}, {"role": "contributor", "spoke": "Wetland filter", "hubs": ["accra"], "place": "Keta, Ghana"}, {"role": "contributor", "spoke": "Local knowledge", "hubs": ["accra"], "place": "Tarkwa, Ghana"}, {"role": "contributor", "spoke": "Local processing", "hubs": ["accra"], "place": "Obuasi, Ghana"}],
     "certificates": [],
-    "about": "Thank you, Emmanuel! Founder of the African Reproducibility Network (AREN), in Accra, Ghana, he helped to scope the funding for the vocational training.",
+    "about": "Thank you, Emmanuel! Founder of the African Reproducibility Network (AREN), in Accra, Ghana, he helped to scope the funding for the vocational training. He also volunteers for the five topics in Ghana: trust, land, water, knowledge and local wealth.",
     "work": [{"label": "Helped with the funding", "text": "Scoping of the funding for the vocational training, December 2026", "link": "https://lindangulopez.github.io/what-nature-teaches/vocational-training/"}],
     "skills": ["open science", "reproducible research", "research capacity building"],
     "link": "https://www.linkedin.com/in/emmaboakye"
