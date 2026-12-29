@@ -12,9 +12,14 @@ SRC = pathlib.Path(__file__).parent
 ROOT = SRC.parent.parent
 SITE = "https://lindangulopez.github.io/what-nature-teaches"
 KINDS = {"news": "News article", "study": "Study", "law": "Law or regulation", "guide": "Guide", "report": "Report",
-         "company": "Company page", "tender": "Tender", "data": "Data or map", "encyclopedia": "Encyclopedia"}
+         "company": "Company page", "tender": "Tender", "data": "Data or map", "encyclopedia": "Encyclopedia",
+         "book": "Book", "policy": "Policy or strategy", "essay": "Essay or speech", "review": "Book review", "project": "Project page"}
 SHEETS = {"saint-ann": ("Saint Ann fact sheet", "../hubs/johannesburg/saint-ann-fact-sheet.pdf"),
-          "phalaborwa": ("Phalaborwa fact sheet", "../hubs/johannesburg/phalaborwa-fact-sheet.pdf")}
+          "phalaborwa": ("Phalaborwa fact sheet", "../hubs/johannesburg/phalaborwa-fact-sheet.pdf"),
+          "decolonising": ("Decolonising technology, on one page", "../news/decolonising-technology.pdf")}
+# A source with the keyword "decolonising technology" links to these pages
+DECOLONISING = [("Decolonising technology, the talk on fair value chains", "../news/#decolonising-technology-fair-value-chains"),
+                ("Decolonising technology in four questions, the article on LinkedIn", "https://www.linkedin.com/pulse/decolonising-technology-four-questions-linda-angulo-lopez-xs0ae")]
 MONTHS = "January February March April May June July August September October November December".split()
 COUNTRY = {"South Africa": "johannesburg", "Ghana": "accra", "DR Congo": "kinshasa", "Kenya": "nairobi", "Botswana": "gaborone", "Jamaica": "kingston",
            "Senegal": "dakar", "Ethiopia": "addis-ababa", "Madagascar": "antananarivo", "Nigeria": "abuja", "Zambia": "lusaka", "Namibia": "windhoek",
@@ -93,6 +98,8 @@ def main():
             used = used[:3] + [f"and {len(used) - 3} more pages"]
         if used:
             links.append("Used in: " + ", ".join(used))
+        if "decolonising technology" in s["keywords"]:
+            links.append("Read with: " + ", ".join(f'<a href="{u}">{t}</a>' for t, u in DECOLONISING))
         body.append(f'''<article class="ref" id="r-{key}">
 <h3><a href="{e(url)}">{e(s["title"])}</a></h3>
 <p class="small">{e(day(s["date"]))} · {e(s["by"])} · {KINDS[s["kind"]]}</p>

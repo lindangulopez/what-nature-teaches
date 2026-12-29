@@ -23,6 +23,9 @@
 
   input.closest(".posts-search").hidden = false;
   input.addEventListener("input", search);
+  // A link such as references/?q=mercury opens the page with this search.
+  const asked = new URLSearchParams(location.search).get("q");
+  if (asked) { input.value = asked; search(); }
   for (const b of document.querySelectorAll(".ref-keys button")) b.addEventListener("click", () => {
     input.value = b.textContent;
     search();
