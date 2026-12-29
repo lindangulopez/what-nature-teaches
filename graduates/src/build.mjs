@@ -101,7 +101,7 @@ ${people.length?`      <form class="posts-panel posts-search" id="filter"><label
         <label>Role <select name="role"><option value="">All roles</option>${Object.entries(ROLES).filter(([k])=>people.some(p=>p.roles.some(r=>r.role===k))).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select></label></form>
       <p id="none" hidden>No profile matches.</p>
       <ul class="hub-list">
-${people.map(card).join('\n')}
+${[...people].sort((a,b)=>a.name.localeCompare(b.name,'en')).map(card).join('\n')}
       </ul>`:`      <p>No profiles yet. <a href="#publish">Be the first</a>.</p>`}
       <p class="small">Profiles are published at the person's request, or to thank someone for a contribution. The test is taken online, without supervision.</p>
     </section>
