@@ -93,8 +93,8 @@ Group sessions and workshops are for 5 to 10 people. Each offer page gives the d
 <1>¶</1>Special offers
 #a6da3ade
 <1>¶</1>Free talks, spring 2027
-#60aee9a6
-Three short talks, in English, recorded and online, from April to June 2027: how nature heals a mine, who decides how the land heals, and fair value chains.
+#c6207e06
+Three short talks, in English and online, from April to June 2027: how nature heals a mine, who decides how the land heals, and fair value chains.
 #7d837361
 <1>See the talks</1>
 #0a5a015b
@@ -143,8 +143,6 @@ Game
 Tender app
 #c5497bca
 Events
-#15c674d7
-Talks
 #e3b98f1d
 News and blog
 #4141c2a6
@@ -909,53 +907,6 @@ Before the camp, see how the recovery of dug land is written into a tender: <1>t
 <1>Free talks, spring 2027</1>, or <2>other ways to work with me</2>.
 #50709060
 A small in-person summer camp in the forest of Fontainebleau on how land recovers after quarrying, by Linda Angulo Lopez, functional ecologist.
-; talks/index.html
-#d01a3d0d
-Free talks, spring 2027
-#146b2db9
-How does land heal after mining, and who decides?
-#93c2bc54
-Three short talks, in English, recorded and online. Sign up and I will tell you when each one is out.
-#5ec5a9af
-<1>¶</1>The three talks
-#1cd25105
-Reading the living ground. Map by the author.
-#c9a99ca1
-Who reads the ground first? Map by the author.
-#b0b66cbf
-Talk 1
-#b298294a
-<1>¶</1>How nature heals a mine
-#67e24b13
-What functional ecology teaches about restoring disturbed land: pioneer plants that hold and build the soil, many species doing the same job, and water that stays on the land.
-#36d5d2a8
-Talk 2
-#bc82f8e6
-<1>¶</1>Who decides how the land heals?
-#83ea4608
-Restoration that the people who live on the land own: consent, local knowledge, and who reads the ground.
-#3dd5f7cd
-Talk 3
-#bb25335b
-<1>¶</1>Fair value chains
-#275e8f19
-From Palabora to the Copperbelt: how mining regions and the companies and countries that buy their metals can both gain.
-#9ec839ff
-While you wait for the talks, try their ideas on <1>the Musanza tender</1>, an invented call for a whole closed copper mine, in Tender Desk, the free bid app.
-#e2eef74b
-<1>A Ground Truth session</1> for your group, or <2>other ways to work with me</2>.
-#3b110796
-April 2027
-#71ed189f
-May 2027
-#28c39071
-June 2027
-#6f1e5a19
-Three free online talks on restoring land after mining, by Linda Angulo Lopez, functional ecologist.
-#afffdfd6
-Map: reading the living ground
-#5b33b415
-Map: who reads the ground
 ; value-chains/index.html
 #30e3c4e0
 Fair value chains
@@ -1048,8 +999,8 @@ The 21 planned hubs and the year each one opens. To volunteer, choose a hub on t
 April to June 2027
 #bb6c387e
 <1>¶</1><2>Free talks</2>
-#9ab736d8
-Three short recorded talks, online, free for anyone to watch and share.
+#1dca3b5a
+Three short talks, online, free and open to everyone.
 #209f2fef
 Free for groups
 #27295be1

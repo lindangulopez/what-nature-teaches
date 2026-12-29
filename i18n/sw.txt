@@ -50,10 +50,8 @@ Vikao vya vikundi na warsha ni kwa watu 5 hadi 10. Kila ukurasa wa huduma una ma
 <1>Omba mazungumzo ya awali, mhadhara au mafunzo</1>
 #9ff20156
 Matukio maalum
-#d01a3d0d
-Mihadhara ya bure, Aprili hadi Juni 2027
-#60aee9a6
-Mihadhara mitatu mifupi, kwa Kiingereza, iliyorekodiwa na kuwekwa mtandaoni, kuanzia Aprili hadi Juni 2027: jinsi asili inavyoponya mgodi, nani anaamua jinsi ardhi inavyopona, na minyororo ya thamani yenye haki.
+#c6207e06
+Mihadhara mitatu mifupi, kwa Kiingereza na mtandaoni, kuanzia Aprili hadi Juni 2027: jinsi asili inavyoponya mgodi, nani anaamua jinsi ardhi inavyopona, na minyororo ya thamani yenye haki.
 #7d837361
 <1>Tazama mihadhara</1>
 #9b89bdeb
@@ -80,8 +78,6 @@ Mipango
 Mchezo
 #8692fa9f
 Programu ya zabuni
-#15c674d7
-Mihadhara
 #4141c2a6
 Kambi ya kiangazi
 #6b21fb79
@@ -638,42 +634,14 @@ Kujiandikisha ni bure. Soma jinsi ninavyotumia taarifa zako katika <1>taarifa ya
 <1>Mihadhara ya bure, Aprili hadi Juni 2027</1>, au <2>njia nyingine za kufanya kazi nami</2>.
 #50709060
 Kambi ndogo ya ana kwa ana katika msitu wa Fontainebleau kuhusu jinsi ardhi inavyopona baada ya uchimbaji wa mawe, na Linda Angulo Lopez, mwanaikolojia wa utendaji.
-#146b2db9
-Ardhi inaponaje baada ya uchimbaji, na nani anaamua?
-#93c2bc54
-Mihadhara mitatu mifupi, kwa Kiingereza, iliyorekodiwa na kuwekwa mtandaoni. Jiandikishe nami nitakuambia kila mmoja unapotoka.
 #e4cca76d
 Mihadhara mitatu
-#1cd25105
-Kuisoma ardhi iliyo hai. Ramani na mwandishi.
-#c9a99ca1
-Nani anaisoma ardhi kwanza? Ramani na mwandishi.
-#b0b66cbf
-Mhadhara 1
 #7382c065
 Jinsi asili inavyoponya mgodi
-#67e24b13
-Ikolojia ya utendaji inafundisha nini kuhusu kurejesha ardhi iliyoharibiwa: mimea tangulizi inayoshikilia na kujenga udongo, spishi nyingi zinazofanya kazi ileile, na maji yanayobaki kwenye ardhi.
-#36d5d2a8
-Mhadhara 2
 #c805c708
 Nani anaamua jinsi ardhi inavyopona?
-#83ea4608
-Urejeshaji unaomilikiwa na watu wanaoishi kwenye ardhi: ridhaa, maarifa ya wenyeji, na nani anaisoma ardhi.
-#3dd5f7cd
-Mhadhara 3
 #30e3c4e0
 Minyororo ya thamani yenye haki
-#275e8f19
-Kutoka Palabora hadi Copperbelt: jinsi maeneo ya uchimbaji na kampuni na nchi zinazonunua metali zao zinavyoweza kunufaika pamoja.
-#e2eef74b
-<1>Kikao cha Ground Truth</1> kwa kikundi chako, au <2>njia nyingine za kufanya kazi nami</2>.
-#6f1e5a19
-Mihadhara mitatu ya bure mtandaoni kuhusu kurejesha ardhi baada ya uchimbaji, na Linda Angulo Lopez, mwanaikolojia wa utendaji.
-#afffdfd6
-Ramani: kuisoma ardhi iliyo hai
-#5b33b415
-Ramani: nani anaisoma ardhi
 #2bacebb2
 Metali inaondoka mgodini. Thamani yake inatengenezwa wapi, na nani anabaki nayo?
 #37a93aa1
@@ -750,12 +718,6 @@ Niliposimamia urejeshaji wa migodi
 Savana
 #c7bbad3a
 Chagua mbinu, kisha mraba kwenye ramani. Vitendo vyako vikiisha, maliza msimu.
-#3b110796
-Aprili 2027
-#71ed189f
-Mei 2027
-#28c39071
-Juni 2027
 #7c263dd4
 Zana na matukio
 #26d4df72
@@ -823,8 +785,8 @@ Aprili hadi Juni 2027
 #34358164
 <1>Mihadhara ya bure</1>
 
-#9ab736d8
-Mihadhara mitatu mifupi iliyorekodiwa, mtandaoni, bure kwa yeyote kutazama na kushiriki.
+#1dca3b5a
+Mihadhara mitatu mifupi, mtandaoni, ya bure na iliyo wazi kwa kila mtu.
 
 #209f2fef
 Bure kwa vikundi
@@ -1028,9 +990,6 @@ Zabuni za mfano
 #1fa60bd0
 Soma zabuni ya mfano katika lugha yako, ukianza na <1>zabuni ya Musanza</1>, eneo zima la mgodi katika zabuni moja ya kubuni, na useme zabuni halisi katika nchi yako ingeandika nini kwa namna tofauti. Tafsiri za zabuni za mfano zilifanywa kwa AI na bado hakuna aliyezikagua.
 
-#9ec839ff
-Unaposubiri mihadhara, jaribu mawazo yake kwa <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, katika Tender Desk, programu ya bure ya zabuni.
-
 #971a79b6
 Kabla ya kambi, ona jinsi urejeshaji wa ardhi iliyochimbwa unavyoandikwa katika zabuni: <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, katika Tender Desk, programu ya bure ya zabuni.
 
@@ -1216,18 +1175,6 @@ Tovuti hii inahifadhiwa kwenye GitHub Pages. Haiweki vidakuzi. Inahesabu ziara k
 
 #3aa1cfcd
 <1>¶</1>Anza kidogo: jamii moja, eneo moja
-
-#5ec5a9af
-<1>¶</1>Mihadhara mitatu
-
-#b298294a
-<1>¶</1>Jinsi asili inavyoponya mgodi
-
-#bc82f8e6
-<1>¶</1>Nani anaamua jinsi ardhi inavyopona?
-
-#bb25335b
-<1>¶</1>Minyororo ya thamani yenye haki
 
 #242f32dc
 <1>¶</1>Kikao au mhadhara

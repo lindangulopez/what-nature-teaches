@@ -50,10 +50,8 @@ Amaseshini amaqembu namawekshophu angawabantu abangu-5 kuya ku-10. Ikhasi lensiz
 <1>Cela ingxoxo yokuqala, inkulumo noma ukuqeqeshwa</1>
 #9ff20156
 Okukhethekile
-#d01a3d0d
-Izinkulumo zamahhala, ngo-Ephreli kuya kuJuni 2027
-#60aee9a6
-Izinkulumo ezintathu ezimfushane, ngesiNgisi, eziqoshiwe ezitholakala ku-inthanethi, kusukela ku-Ephreli kuya kuJuni 2027: indlela imvelo eyelapha ngayo imayini, ubani onqumayo ukuthi umhlaba welapheka kanjani, nochungechunge lwenani olunobulungiswa.
+#c6207e06
+Izinkulumo ezintathu ezimfushane, ngesiNgisi naku-inthanethi, kusukela ku-Ephreli kuya kuJuni 2027: indlela imvelo eyelapha ngayo imayini, ubani onqumayo ukuthi umhlaba welapheka kanjani, nochungechunge lwenani olunobulungiswa.
 #7d837361
 <1>Bona izinkulumo</1>
 #9b89bdeb
@@ -80,8 +78,6 @@ Izinhlelo
 Umdlalo
 #8692fa9f
 Uhlelo lwamathenda
-#15c674d7
-Izinkulumo
 #4141c2a6
 Ikamu yasehlobo
 #6b21fb79
@@ -638,42 +634,14 @@ Ukubhalisa kumahhala. Funda indlela engisebenzisa ngayo imininingwane yakho <1>e
 <1>Izinkulumo zamahhala, ngo-Ephreli kuya kuJuni 2027</1>, noma <2>ezinye izindlela zokusebenza nami</2>.
 #50709060
 Ikamu encane yobuso nobuso ehlathini laseFontainebleau ngendlela umhlaba olulama ngayo ngemva kwezinkwali, noLinda Angulo Lopez, isazi se-ikholoji yokusebenza.
-#146b2db9
-Umhlaba welapheka kanjani ngemva kokumbiwa, futhi ubani onqumayo?
-#93c2bc54
-Izinkulumo ezintathu ezimfushane, ngesiNgisi, eziqoshiwe ezitholakala ku-inthanethi. Bhalisa, ngizokwazisa lapho ngayinye isiphumile.
 #e4cca76d
 Izinkulumo ezintathu
-#1cd25105
-Ukufunda umhlaba ophilayo. Imephu ngumbhali.
-#c9a99ca1
-Ubani ofunda umhlaba kuqala? Imephu ngumbhali.
-#b0b66cbf
-Inkulumo 1
 #7382c065
 Indlela imvelo eyelapha ngayo imayini
-#67e24b13
-Okufundiswa yi-ikholoji yokusebenza ngokuvuselela umhlaba owonakele: izitshalo zokuqala ezibamba futhi zakhe umhlabathi, izinhlobo eziningi ezenza umsebenzi ofanayo, namanzi ahlala emhlabeni.
-#36d5d2a8
-Inkulumo 2
 #c805c708
 Ubani onqumayo ukuthi umhlaba welapheka kanjani?
-#83ea4608
-Ukuvuselela okungokwabantu abahlala emhlabeni: imvume, ulwazi lwendawo, nokuthi ubani ofunda umhlaba.
-#3dd5f7cd
-Inkulumo 3
 #30e3c4e0
 Uchungechunge lwenani olunobulungiswa
-#275e8f19
-Ukusuka ePalabora kuya e-Copperbelt: indlela izifunda zezimayini nezinkampani namazwe athenga izinsimbi zazo ezingazuza ngayo ndawonye.
-#e2eef74b
-<1>Iseshini ye-Ground Truth</1> yeqembu lakho, noma <2>ezinye izindlela zokusebenza nami</2>.
-#6f1e5a19
-Izinkulumo ezintathu zamahhala ku-inthanethi ngokuvuselela umhlaba ngemva kokumbiwa, noLinda Angulo Lopez, isazi se-ikholoji yokusebenza.
-#afffdfd6
-Imephu: ukufunda umhlaba ophilayo
-#5b33b415
-Imephu: ubani ofunda umhlaba
 #2bacebb2
 Insimbi iphuma emayini. Inani layo lakhiwa kuphi, futhi ubani osala nalo?
 #37a93aa1
@@ -750,12 +718,6 @@ Lapho ngengamele khona ukuvuselelwa kwezimayini
 Ithafa le-savanna
 #c7bbad3a
 Khetha isu, bese ukhetha isikwele emephini. Lapho izenzo zakho seziphelile, qeda inkathi.
-#3b110796
-Ephreli 2027
-#71ed189f
-Meyi 2027
-#28c39071
-Juni 2027
 #7c263dd4
 Amathuluzi nemicimbi
 #26d4df72
@@ -817,8 +779,8 @@ U-Ephreli kuya kuJuni 2027
 #34358164
 <1>Izinkulumo zamahhala</1>
 
-#9ab736d8
-Izinkulumo ezintathu ezimfushane eziqoshiwe, ku-inthanethi, zamahhala ukuze noma ubani azibuke futhi azabelane.
+#1dca3b5a
+Izinkulumo ezintathu ezimfushane, ku-inthanethi, zamahhala futhi zivulelekile kuwo wonke umuntu.
 
 #209f2fef
 Mahhala emaqenjini
@@ -1023,9 +985,6 @@ Amathenda ayizibonelo
 #1fa60bd0
 Funda ithenda eyisibonelo ngolimi lwakho, uqale <1>ngethenda yaseMusanza</1>, indawo yonke yemayini ethendeni eyodwa eqanjiwe, bese usho ukuthi ithenda yangempela ezweni lakho ingakubhala kanjani ngendlela ehlukile. Izinguqulo zamathenda ayizibonelo zenziwe nge-AI futhi akekho osezihlolile.
 
-#9ec839ff
-Ngenkathi ulinde izinkulumo, zama imibono yazo <1>ngethenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, ku-Tender Desk, uhlelo lwamahhala lwamathenda.
-
 #971a79b6
 Ngaphambi kwekamu, bona ukuthi ukululama komhlaba owembiwe kubhalwa kanjani ethendeni: <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, ku-Tender Desk, uhlelo lwamahhala lwamathenda.
 
@@ -1211,18 +1170,6 @@ Le webhusayithi isingathwa ku-GitHub Pages. Ayibeki amakhukhi. Ibala ukuvakashel
 
 #3aa1cfcd
 <1>¶</1>Qala kancane: umphakathi owodwa, indawo eyodwa
-
-#5ec5a9af
-<1>¶</1>Izinkulumo ezintathu
-
-#b298294a
-<1>¶</1>Indlela imvelo eyelapha ngayo imayini
-
-#bc82f8e6
-<1>¶</1>Ubani onqumayo ukuthi umhlaba welapheka kanjani?
-
-#bb25335b
-<1>¶</1>Uchungechunge lwenani olunobulungiswa
 
 #242f32dc
 <1>¶</1>Iseshini noma inkulumo

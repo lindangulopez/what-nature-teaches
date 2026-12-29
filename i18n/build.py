@@ -11,8 +11,8 @@ Heading anchors: i18n/anchors.json, English anchor to translated anchor. An anch
 The French pages and terms.html are written by hand in each language."""
 import hashlib, html, json, os, re, sys, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ["index.html", "privacy.html", "about/index.html", "decolonising-technology/index.html", "emp/index.html", "game/index.html", "ground-truth-session/index.html", "restoration/index.html", "summer-camp/index.html", "talks/index.html", "value-chains/index.html", "support/index.html", "vocational-training/index.html", "governance/index.html"]
-FR = {"index.html": "fr/", "privacy.html": "fr/confidentialite.html", "about/index.html": "fr/a-propos/", "decolonising-technology/index.html": "fr/decoloniser-la-technologie/", "emp/index.html": "fr/pge/", "game/index.html": "fr/jeu/", "ground-truth-session/index.html": "fr/seance-ground-truth/", "restoration/index.html": "fr/restauration/", "summer-camp/index.html": "fr/stage-ete/", "talks/index.html": "fr/conferences/", "value-chains/index.html": "fr/chaines-de-valeur/", "support/index.html": "fr/soutenir/", "vocational-training/index.html": "fr/formation-professionnelle/", "governance/index.html": "fr/gouvernance/"}
+PAGES = ["index.html", "privacy.html", "about/index.html", "decolonising-technology/index.html", "emp/index.html", "game/index.html", "ground-truth-session/index.html", "restoration/index.html", "summer-camp/index.html", "value-chains/index.html", "support/index.html", "vocational-training/index.html", "governance/index.html"]
+FR = {"index.html": "fr/", "privacy.html": "fr/confidentialite.html", "about/index.html": "fr/a-propos/", "decolonising-technology/index.html": "fr/decoloniser-la-technologie/", "emp/index.html": "fr/pge/", "game/index.html": "fr/jeu/", "ground-truth-session/index.html": "fr/seance-ground-truth/", "restoration/index.html": "fr/restauration/", "summer-camp/index.html": "fr/stage-ete/", "value-chains/index.html": "fr/chaines-de-valeur/", "support/index.html": "fr/soutenir/", "vocational-training/index.html": "fr/formation-professionnelle/", "governance/index.html": "fr/gouvernance/"}
 SITE = "https://lindangulopez.github.io/what-nature-teaches/"
 NAMES = {"en": "EN", "fr": "FR", "pt": "PT", "sw": "SW", "zu": "ZU", "ar": "AR", "am": "AM"}
 FULL = {"en": "English", "fr": "Français", "pt": "Português", "sw": "Kiswahili", "zu": "isiZulu", "ar": "العربية", "am": "አማርኛ"}
@@ -44,7 +44,7 @@ def unpack(text, tags):
 def read(name):
     p = os.path.join(ROOT, "i18n", name); d = {}
     if os.path.exists(p):
-        for b in re.split(r"^#", open(p, encoding="utf-8").read(), flags=re.M)[1:]:
+        for b in re.split(r"^#", re.sub(r"^; .*\n?", "", open(p, encoding="utf-8").read(), flags=re.M), flags=re.M)[1:]:  # lines that start with "; " are notes, as in en.txt
             k, _, v = b.partition("\n"); d[k.strip()] = squash(v)
     return d
 def has_words(t): return bool(re.search(r"[A-Za-z]{2}", re.sub(r"<[^>]*>", "", t)))
