@@ -3345,6 +3345,109 @@
    "sheets": [
     "kingston-20"
    ]
+  },
+  {
+   "date": "2025-05-12",
+   "title": "Sustainable Fisheries Management and Development (Seafood Markets and Businesses) Act, 2025-11",
+   "by": "Parliament of Barbados, on FAOLEX",
+   "kind": "law",
+   "keywords": [
+    "Barbados",
+    "ocean",
+    "trawling",
+    "fishing",
+    "law"
+   ],
+   "url": "https://faolex.fao.org/docs/pdf/bar236562.pdf",
+   "sheets": [
+    "kingston-20",
+    "trawling"
+   ]
+  },
+  {
+   "date": "2023-05",
+   "title": "An assessment of the inshore trawl fishery in South Africa",
+   "by": "Rees, Hutchings and Clark, Anchor Environmental, for WILDOCEANS",
+   "kind": "report",
+   "keywords": [
+    "South Africa",
+    "ocean",
+    "trawling",
+    "fishing",
+    "local wealth"
+   ],
+   "url": "https://oceanimpact.co.za/wp-content/uploads/2024/05/WILDTRUST-_-South-African-Inshore-Trawl-Fishery-Assessment-Report.pdf",
+   "sheets": [
+    "kingston-20",
+    "trawling"
+   ]
+  },
+  {
+   "date": "2021-07-27",
+   "title": "Fishing With New Regulations: Prohibitions & Licences",
+   "by": "Julia Rawlins-Bentham, Barbados Government Information Service",
+   "kind": "news",
+   "keywords": [
+    "Barbados",
+    "ocean",
+    "trawling",
+    "fishing",
+    "law"
+   ],
+   "url": "https://gisbarbados.gov.bb/blog/fishing-with-new-regulations-prohibitions-licences/",
+   "sheets": [
+    "trawling"
+   ]
+  },
+  {
+   "date": "2019-05-23",
+   "title": "Regulations for the Management of the Protea Banks Marine Protected Area",
+   "by": "Government Gazette of South Africa, no. 42479, notice 793",
+   "kind": "law",
+   "keywords": [
+    "South Africa",
+    "ocean",
+    "trawling",
+    "marine protected area",
+    "law"
+   ],
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201905/42479rg-10950gon793.pdf",
+   "sheets": [
+    "trawling"
+   ]
+  },
+  {
+   "date": "2025-09-23",
+   "title": "Who lives where and why – a look at the benthic fauna of the demersal trawl grounds off KwaZulu-Natal, South Africa",
+   "by": "Everett and Fennessy, WIO Journal of Marine Science",
+   "kind": "study",
+   "keywords": [
+    "South Africa",
+    "ocean",
+    "trawling",
+    "fishing",
+    "biodiversity"
+   ],
+   "url": "https://www.vliz.be/imisdocs/publications/417297.pdf",
+   "sheets": [
+    "trawling"
+   ]
+  },
+  {
+   "date": "2017",
+   "title": "Global analysis of depletion and recovery of seabed biota after bottom trawling disturbance",
+   "by": "Hiddink et al., PNAS",
+   "kind": "study",
+   "keywords": [
+    "ocean",
+    "trawling",
+    "biodiversity",
+    "restoration"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5547586",
+   "sheets": [
+    "trawling"
+   ]
   }
  ]
 }

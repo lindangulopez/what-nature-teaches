@@ -18,6 +18,7 @@ SHEETS = {"saint-ann": ("Saint Ann fact sheet", "../hubs/johannesburg/saint-ann-
           "phalaborwa": ("Phalaborwa fact sheet", "../hubs/johannesburg/phalaborwa-fact-sheet.pdf"),
           "kingston": ("Five places for the Kingston hub", "../hubs/kingston/five-places.pdf"),
           "kingston-20": ("20 places for the Kingston hub, fact sheet", "../hubs/kingston/twenty-places-fact-sheet.pdf"),
+          "trawling": ("Bottom trawling, fact sheet", "../hubs/kingston/bottom-trawling-fact-sheet.pdf"),
           "decolonising": ("Decolonising technology, on one page", "../news/decolonising-technology.pdf")}
 # A source with the keyword "decolonising technology" links to these pages
 DECOLONISING = [("Decolonising technology, the talk on fair value chains", "../news/#decolonising-technology-fair-value-chains"),
