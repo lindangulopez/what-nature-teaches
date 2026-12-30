@@ -45,14 +45,18 @@ const OPEN={en:'Open positions in this hub',fr:'Places à prendre dans ce pôle'
 const PLACES={en:['Where the spokes start:',['Community trust','Land health','Clean water','Shared knowledge','Local wealth'],'These places are planned. No partner has joined there yet: would you like to be the first?','And in the Caribbean and elsewhere in Africa, with the second co-leader:'],
 zu:['Lapho amagatsha aqala khona:',['Ukwethenjwa ngumphakathi','Impilo yomhlaba','Amanzi ahlanzekile','Ulwazi okwabelwana ngalo','Umnotho wendawo'],'Lezi zindawo zihleliwe. Akukabikho mlingani osejoyinile lapho: ungathanda ukuba ngowokuqala?','NaseCaribbean nakwezinye izindawo zase-Afrika, nomholi ongumlekeleli wesibili:']};
 // The same for Kingston, which has one set of places: [intro, the five topics, note, link to the summary]
-const REGION={en:['Where the spokes start, with the co-leader who speaks English and Spanish:',PLACES.en[1],PLACES.en[2],'Why these five places? (PDF, in English and Spanish)'],
-es:['Dónde empiezan los núcleos locales, con la persona corresponsable que habla inglés y español:',['Confianza de la comunidad','Salud de la tierra','Agua limpia','Conocimiento compartido','Riqueza local'],'Estos lugares están previstos. Todavía no se ha unido ninguna organización allí: ¿le gustaría ser la primera?','¿Por qué estos cinco lugares? (PDF, en inglés y en español)']};
-const five=(h,l)=>{const [a,t,b,c]=REGION[l];return `        <p>${e(a)}</p>
+const REGION={en:['Where the spokes start, with the co-leader who speaks English and Spanish:',PLACES.en[1],PLACES.en[2],'Why these five places? (PDF, in English and Spanish)','See the map of the 20 places'],
+es:['Dónde empiezan los núcleos locales, con la persona corresponsable que habla inglés y español:',['Confianza de la comunidad','Salud de la tierra','Agua limpia','Conocimiento compartido','Riqueza local'],'Estos lugares están previstos. Todavía no se ha unido ninguna organización allí: ¿le gustaría ser la primera?','¿Por qué estos cinco lugares? (PDF, en inglés y en español)','Ver el mapa de los 20 lugares (en inglés)']};
+const five=(h,l)=>{const [a,t,b,c,d]=REGION[l];return `        <p>${e(a)}</p>
         <ul>
 ${h.region[l].map((p,i)=>`          <li><strong>${e(t[i])}:</strong> ${e(p)}</li>`).join('\n')}
         </ul>
-        <p>${e(b)}</p>
-        <p><a href="five-places.pdf">${e(c)}</a></p>\n`};
+        <p><a href="five-places.pdf">${e(c)}</a></p>
+${(h.sets||[]).map(s=>`        <p>${e(s.title[l])}:</p>
+        <ul>
+${s[l].map((p,i)=>`          <li><strong>${e(t[i])}:</strong> ${e(p)}</li>`).join('\n')}
+        </ul>\n`).join('')}        <p>${e(b)}</p>
+        <p><a href="../../news/#kingston-twenty-places">${e(d)}</a></p>\n`};
 const places=(h,l)=>{if(h.region)return five(h,l);if(!h.places)return '';const [a,t,b,c]=PLACES[l];return [[a,h.places],[c,h.abroad]].map(([x,s])=>`        <p>${e(x)}</p>
         <ul>
 ${s[l].map((p,i)=>`          <li><strong>${e(t[i])}:</strong> ${e(p)}</li>`).join('\n')}

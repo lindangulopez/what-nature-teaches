@@ -31,7 +31,7 @@ language:['Language checker','Speaks a language of the hub fluently, and checks 
 facilitator:['Co-facilitator','Runs the sessions in a hub, on site or online.'],
 member:['Member','Belongs to a hub, takes part and meets the others.']};
 const SPOKES=['Listen first','Pioneer grasses','Wetland filter','Local knowledge','Local processing'];
-const spots=(h,n)=>[h.places,h.abroad,h.region].filter(Boolean).map(s=>s.en[n]);// the places of a hub for one topic
+const spots=(h,n)=>[h.places,h.abroad,h.region,...(h.sets||[])].filter(Boolean).map(s=>s.en[n]);// the places of a hub for one topic
 const held={},MAX={'co-leader':2,'spoke-leader':3,contributor:10};// the limits: per hub for co-leaders, per spoke of each hub for the others
 // A profile from GitHub is built only if Linda has put the label "approved" on its request.
 const approved=n=>{try{return JSON.parse(execFileSync('gh',['issue','view',String(n),'--repo','lindangulopez/what-nature-teaches','--json','labels'],{encoding:'utf8',stdio:['ignore','pipe','ignore']})).labels.some(l=>l.name==='approved')}catch{return false}};
@@ -210,7 +210,7 @@ const inPlace=(h,s,x)=>[['contributor','Volunteer','volunteer'],['spoke-leader',
 const near=h=>hubs.flatMap(o=>o===h||!o.abroad?[]:o.abroad.en.filter(x=>x.split(', ').pop()===h.name.en.split(', ').pop()).map(x=>`        <p>In ${e(x.split(', ').pop())}? <a href="#${anchor(x)}">${e(x.split(',')[0])}</a> is planned for ${o.year}, with the ${e(o.name.en.split(',')[0])} hub. You can volunteer now.</p>\n`)).join('');
 // the same places by country, for people whose country has no hub
 const land=x=>x.split(', ').pop();
-const planned=y=>Object.entries(hubs.filter(h=>h.year===y).flatMap(h=>[...(h.places?.en||[]).map(x=>[land(h.name.en),x]),...[h.abroad,h.region].flatMap(s=>s?.en||[]).map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
+const planned=y=>Object.entries(hubs.filter(h=>h.year===y).flatMap(h=>[...(h.places?.en||[]).map(x=>[land(h.name.en),x]),...[h.abroad,h.region,...(h.sets||[])].flatMap(s=>s?.en||[]).map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
 const YEARS=[...new Set(hubs.filter(h=>spots(h,0).length).map(h=>h.year))];
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
@@ -273,10 +273,10 @@ ${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class=
         <summary><strong>${e(h.name.en)}</strong> <span>opens in ${h.year} · ${count(h)} places open</span></summary>
 ${near(h)}${people.flatMap(p=>p.roles.filter(r=>r.role==='language'&&(r.hubs==='all'||r.hubs.includes(h.slug))).map(r=>`        <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>${e(title(r))}${r.language?`: ${e(r.language)}`:''}. This hub opens in ${h.year}, and we can start to collaborate now.</p>\n`)).join('')}        <div class="place">
           <h3>Co-leaders</h3>
-          <p>Lead the hub with me: plan its sessions and support its spoke leaders.${h.abroad?' The two co-leaders share the work: one for the places in this country, one for the places in the Caribbean and elsewhere in Africa.':h.region?' One of the two co-leaders looks after the five places below, and speaks English and Spanish fluently.':''}</p>
+          <p>Lead the hub with me: plan its sessions and support its spoke leaders.${h.abroad?' The two co-leaders share the work: one for the places in this country, one for the places in the Caribbean and elsewhere in Africa.':h.region?' One of the two co-leaders looks after five of the places, in Puerto Rico, Jamaica and the Dominican Republic, and speaks English and Spanish fluently.':''}</p>
           ${row('co-leader',h,'','Co-leader')}
           <p>${h.abroad?`${btn('co-leader',h,'','Co-leader','Co-lead the places in this country','places in this country')} ${btn('co-leader',h,'','Co-leader','Co-lead the places in the Caribbean and elsewhere in Africa','places in the Caribbean and elsewhere in Africa')}`:`${btn('co-leader',h,'','Co-leader','Co-lead this hub')}${h.region?` ${btn('co-leader',h,'','Co-leader','Co-lead the five places','the five places, in English and Spanish')}`:''}`}</p>${h.region?`
-          <p>These five places are planned. No partner has joined there yet. <a href="../../hubs/${h.slug}/five-places.pdf">Why these five places? (PDF, in English and Spanish)</a></p>`:''}
+          <p>This hub has 20 planned places, four for each topic. No partner has joined there yet. <a href="../../news/#${h.slug}-twenty-places">See the map of the 20 places</a> · <a href="../../hubs/${h.slug}/five-places.pdf">Why these five places? (PDF, in English and Spanish)</a></p>`:''}
           <p class="small">Other tasks for the whole hub: <a href="${e(ask('Language checker','',h))}">check a language</a> · <a href="${e(ask('Co-facilitator','',h))}">run sessions</a></p>
         </div>
 ${SPOKES.map((s,n)=>`        <div class="place">

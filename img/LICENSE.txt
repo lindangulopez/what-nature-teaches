@@ -14,7 +14,8 @@ ground-truth-demo.png, ground-truth-demo.fr.png,
 fair-value-chains-talk.png, fair-value-chains-talk.fr.png,
 test-and-certificate.png, test-and-certificate.fr.png,
 who-decides-talk.png, who-decides-talk.fr.png,
-kingston-five-places.png, kingston-five-places.fr.png
+kingston-five-places.png, kingston-five-places.fr.png,
+kingston-twenty-places.png, kingston-twenty-places.fr.png, kingston-twenty-places.svg, kingston-twenty-places.fr.svg
 Map data in them by other people: see README.md.
 
 Photos by other people, under their own licences:

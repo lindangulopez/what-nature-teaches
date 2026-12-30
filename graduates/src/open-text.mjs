@@ -6,7 +6,7 @@ export function translate(html,L,{hubs,people}){
   const {COUNTRY,TOWN,TOPIC,SPOKE,DUTY,ROLE,SHARE,LANGUAGE,TEXT,ATTR,SAY}=L,spaced=L.spaced||(s=>s),comma=L.comma||', ',town=x=>TOWN[x]||x;
   const spot=x=>{const [a,b]=x.split(', ');if(!COUNTRY[b])throw Error(`No ${L.lang} for the place: ${x}`);return town(a)+comma+COUNTRY[b]};
   const names=new Set(people.map(p=>p.name)),hub=Object.fromEntries(hubs.map(h=>[h.name.en,spot(h.name.en)]));
-  const spots=new Set(hubs.flatMap(h=>[h.places,h.abroad,h.region].flatMap(s=>s?.en||[]))),towns=new Set([...spots].map(x=>x.split(',')[0]));
+  const spots=new Set(hubs.flatMap(h=>[h.places,h.abroad,h.region,...(h.sets||[])].flatMap(s=>s?.en||[]))),towns=new Set([...spots].map(x=>x.split(',')[0]));
   const lost=new Set();
   const RULES=[
     [/^([\d,]+) places are open in (\d+) hubs\.$/,(_,a,b)=>SAY.open(a.replace(/,/g,''),b)],
