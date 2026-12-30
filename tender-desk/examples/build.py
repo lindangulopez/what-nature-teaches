@@ -2,7 +2,7 @@
 """Builds the five invented example tenders, one for each measure of the game Ground Truth.
 
   python3 tender-desk/examples/build.py      writes land.pdf, water.pdf, trust.pdf, knowledge.pdf, wealth.pdf (needs Google Chrome),
-                                             and the French, Portuguese and Swahili versions, land.fr.pdf and so on (texts in lang_*.py);
+                                             and the French, Spanish, Portuguese and Swahili versions, land.fr.pdf and so on (texts in lang_*.py);
                                              and the Arabic, Amharic and isiZulu versions (land.ar.pdf, land.am.pdf, land.zu.pdf and so on)
   python3 tender-desk/examples/build.py land.ar.pdf    writes only the files named
 
@@ -218,14 +218,14 @@ def build(t, u=EN):
     return f'<!doctype html><html lang="{u["lang"]}"' + (f' dir="{u["dir"]}"' if u.get("dir") else "") + f'><meta charset="utf-8"><title>{e(u["title"] + t["title"])}</title><style>{CSS}</style>' + "".join(page(b, i) for i, b in enumerate([p1, p2, p3, p4], 1)) + "</html>"
 
 def versions():
-    """English, then French, Portuguese and Swahili (lang_fr.py, lang_pt.py, lang_sw.py), then Arabic, Amharic and isiZulu for the tenders they have: file name, tender, page texts"""
+    """English, then French, Spanish, Portuguese and Swahili (lang_fr.py, lang_es.py, lang_pt.py, lang_sw.py), then Arabic, Amharic and isiZulu for the tenders they have: file name, tender, page texts"""
     import importlib, sys; sys.path.insert(0, HERE)
     for k, t in TENDERS.items(): yield k + ".pdf", t, EN
-    for l in ("fr", "pt", "sw", "ar", "am", "zu"):
+    for l in ("fr", "es", "pt", "sw", "ar", "am", "zu"):
         m = importlib.import_module("lang_" + l)
         for k, t in TENDERS.items():
             if k not in m.T: continue
-            x = m.T[k]; assert len(x["notes"]) == len(t["sources"]) and [a[1] for a in x["actions"]] == [a[1].replace(" to ", {"fr": " à ", "pt": " a ", "sw": " hadi ", "ar": " إلى ", "am": " እስከ ", "zu": " kuya ku-"}[l]) for a in t["actions"]], (l, k)
+            x = m.T[k]; assert len(x["notes"]) == len(t["sources"]) and [a[1] for a in x["actions"]] == [a[1].replace(" to ", {"fr": " à ", "es": " a ", "pt": " a ", "sw": " hadi ", "ar": " إلى ", "am": " እስከ ", "zu": " kuya ku-"}[l]) for a in t["actions"]], (l, k)
             yield f"{k}.{l}.pdf", dict(t, **{a: b for a, b in x.items() if a != "notes"}, sources=[(a, u, c) for (a, u, _), c in zip(t["sources"], x["notes"])]), m.UI
 
 if __name__ == "__main__":

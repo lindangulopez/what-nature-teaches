@@ -1,4 +1,4 @@
-/* Checks the commitments mode on the example plans (English, French, Portuguese, Swahili, isiZulu, Arabic, Amharic): the programme start found, every commitment marked C(...) in plan.py found,
+/* Checks the commitments mode on the example plans (English, French, Spanish, Portuguese, Swahili, isiZulu, Arabic, Amharic): the programme start found, every commitment marked C(...) in plan.py found,
    no sentence marked N(...) found, and no found item holding two commitments.
      node tender-desk/examples/plan_check.cjs          all three
      node tender-desk/examples/plan_check.cjs fr       only the files whose name contains "fr" */

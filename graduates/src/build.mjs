@@ -10,6 +10,7 @@ import {hubs} from '../../hubs/src/hubs.mjs';
 import {e,page} from '../../hubs/src/page.mjs';
 import {translate} from './open-text.mjs';
 import fr from './open-fr.mjs';
+import es from './open-es.mjs';
 import pt from './open-pt.mjs';
 import sw from './open-sw.mjs';
 import zu from './open-zu.mjs';
@@ -211,8 +212,8 @@ const land=x=>x.split(', ').pop();
 const planned=Object.entries(hubs.filter(h=>h.abroad).flatMap(h=>[...h.places.en.map(x=>[land(h.name.en),x]),...h.abroad.en.map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
-const SHEET={en:'Fact sheet (PDF)',fr:'Fiche d’information (PDF, en anglais)',pt:'Ficha informativa (PDF, em inglês)',sw:'Karatasi ya taarifa (PDF, kwa Kiingereza)',zu:'Ikhasi lamaqiniso (PDF, ngesiNgisi)',ar:'صحيفة حقائق (PDF، بالإنجليزية)',am:'የመረጃ ወረቀት (PDF፣ በእንግሊዝኛ)'};// about bauxite land in Saint Ann
-const VERSIONS=[{lang:'en',path:'graduates/open/',read:'Read this page in English'},fr,pt,sw,zu,ar,am];// the texts of the others are in open-<language>.mjs
+const SHEET={en:'Fact sheet (PDF)',fr:'Fiche d’information (PDF, en anglais)',es:'Ficha informativa (PDF, en inglés)',pt:'Ficha informativa (PDF, em inglês)',sw:'Karatasi ya taarifa (PDF, kwa Kiingereza)',zu:'Ikhasi lamaqiniso (PDF, ngesiNgisi)',ar:'صحيفة حقائق (PDF، بالإنجليزية)',am:'የመረጃ ወረቀት (PDF፣ በእንግሊዝኛ)'};// about bauxite land in Saint Ann
+const VERSIONS=[{lang:'en',path:'graduates/open/',read:'Read this page in English'},fr,es,pt,sw,zu,ar,am];// the texts of the others are in open-<language>.mjs
 const openPage=page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
 main:`${SHAPE}<section class="hero">
       <h1>Could this be you?</h1>
@@ -359,6 +360,7 @@ const others=l=>'<p>'+VERSIONS.filter(v=>v.lang!==l).map(v=>`<a href="../../${v.
 // the search box of the page: label, none, one, many
 const FIND={en:['Search a place, a topic or a task, for example "nursery"','No place found','1 hub found','{n} hubs found'],
 fr:['Chercher un lieu, un thème ou une tâche, par exemple « pépinière »','Aucun lieu trouvé','1 pôle trouvé','{n} pôles trouvés'],
+es:['Buscar un lugar, un tema o una tarea, por ejemplo «vivero»','No se ha encontrado ningún lugar','1 polo encontrado','{n} polos encontrados'],
 pt:['Pesquisar um lugar, um tema ou uma tarefa, por exemplo «viveiro»','Nenhum lugar encontrado','1 polo encontrado','{n} polos encontrados'],
 sw:['Tafuta mahali, mada au kazi, kwa mfano “kitalu”','Hakuna mahali palipopatikana','Kituo 1 kimepatikana','Vituo {n} vimepatikana'],
 zu:['Sesha indawo, isihloko noma umsebenzi, isibonelo “inasari”','Ayikho indawo etholakele','Kutholakale isizinda esingu-1','Kutholakale izizinda ezingu-{n}'],

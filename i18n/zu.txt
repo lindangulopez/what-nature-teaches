@@ -158,8 +158,8 @@ Ingqalasizinda yethu yedijithali igcina ulwazi lukabani, futhi ubani ofunda umhl
 Okwamanyuvesi, imitapo yolwazi, iminyuziyamu nezinhlangano ezakha ingqalasizinda yedijithali. Inkulumo noma iwekshophu ngokuthi ingqalasizinda yethu igcina ulwazi lukabani, ubani oqashelwayo nobani oshiywa ngaphandle, nokuthi yini esingayakha esikhundleni salokho, ukuze ithimba lakho lihambe noshintsho olulodwa oluphathekayo emsebenzini walo.
 #8a57ee26
 <1>Bhukha inkulumo noma iwekshophu</1> <2>Ezinye izinsizakalo</2> <3>Bona izindleko</3>
-#6a231a3a
-Ku-inthanethi noma ubuso nobuso, ngesiNgisi noma ngesiFulentshi.
+#36721b90
+Ku-inthanethi noma ubuso nobuso, ngesiNgisi, ngesiFulentshi noma ngeSpanishi.
 #8ac7aa17
 Okutholayo
 #28fb6834
@@ -502,8 +502,8 @@ Izinkathi eziyishumi nambili zokuvuselela imayini evaliwe. Ithimba lakho lingath
 Okothisha, abaphathi bokuqeqesha nabahleli bezinkomfa. Iqembu lakho lidlala <1>I-Ground Truth</1> ndawonye: imayini ivaliwe emaphethelweni epaki likazwelonke, futhi abadlali banquma ukuthi bawuvuselela kanjani umhlaba, nobani, nokuthi insimbi ihamba iluhlaza noma icutshungulwa ekhaya. Bese sixoxa ngezinqumo. Abantu bakhumbula isinqumo okudingeke basithathe bona.
 #87c6624a
 <1>Bhukha iseshini</1> <2>Ezinye izinsizakalo</2> <3>Bona izindleko</3>
-#36c66929
-Amaseshini abantu abangu-5 kuya ku-10, ku-inthanethi noma ubuso nobuso, ngesiNgisi noma ngesiFulentshi.
+#ae6cbe46
+Amaseshini abantu abangu-5 kuya ku-10, ku-inthanethi noma ubuso nobuso, ngesiNgisi, ngesiFulentshi noma ngeSpanishi.
 #0d2f22e4
 Imayini iyavalwa emaphethelweni epaki likazwelonke eNingizimu Afrika. Imvelo ibingawelapha kanjani umhlaba, futhi abantu abahlala khona nabasebenzisa insimbi bangazuza kanjani bobabili? Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Isithombe: amadube e-Pilanesberg National Park, South African Tourism, CC BY 2.0. Amamephu ngumbhali; idatha ivela ku-Natural Earth.
 #d34fec1e
@@ -728,8 +728,8 @@ Amathuluzi nemicimbi
 Ividiyo iphetha ngesigatshana sesibonelo sethenda, esiqanjiwe, nangezindleko zami.
 #c799df1d
 Ingabe ukhona obuzile emizaneni? Ukukhetha okukodwa emdlalweni, bese kuba umthetho ofanayo esibonelweni sethenda, esiqanjiwe. Iphetha ngezinsizakalo zami nezindleko zami. Ilandiswa ngezwi likaLinda, ingxenye yalo yenziwe nge-AI. Isithombe: South African Tourism, CC BY 2.0.
-#06bb8fb9
-I-<1>Tender Desk</1>, uhlelo lwamahhala lokulungisa amabhidi, lufunda amathenda ngezilimi eziyisikhombisa:
+#1a263ddc
+I-<1>Tender Desk</1>, uhlelo lwamahhala lokulungisa amabhidi, lufunda amathenda ngezilimi eziyisishiyagalombili:
 #71b0e075
 Ubizo lwabaxhasi nabalingani bezibonelelo
 #e3cf9bd3
@@ -793,8 +793,8 @@ Izinkulumo nezikhathi zamahhala zamaqembu omphakathi nabafundi.
 #47cfb9d7
 Kudingeka: abahloli bezilimi
 
-#f4878844
-Ezinye izingxenye zaleli sayithi zihunyushwe nge-AI, futhi i-Tender Desk manje ifunda amathenda ngezilimi eziyisikhombisa. Izikhulumi eziphelele kufanele zihlole kokubili, ukuze kungabikho muntu oncika egameni elingalungile.
+#164a7a22
+Ezinye izingxenye zaleli sayithi zihunyushwe nge-AI, futhi i-Tender Desk manje ifunda amathenda ngezilimi eziyisishiyagalombili. Izikhulumi eziphelele kufanele zihlole kokubili, ukuze kungabikho muntu oncika egameni elingalungile.
 
 #ae7c985d
 IsiSwahili, isiZulu
@@ -814,14 +814,14 @@ Amagama i-Tender Desk ewafunayo
 #8563e79c
 Uhlu olufushane lwamagama nemisho esetshenziswa amathenda, njengokuthi "kufanele", "usuku lokuvala" noma "kuzolahlwa". Ngitshele okungalungile nokushodayo. Ukwazi amathenda kahulumeni kuyasiza.
 
-#bfc1d571
-IsiFulentshi, isiPutukezi
+#fcf27e86
+IsiFulentshi, isiPutukezi, iSpanishi
 
 #2f543f6a
 Ulimi lwamathenda, ngabantu abaphendula amathenda
 
-#8fdb9e22
-Uhlu olufanayo ngesiFulentshi nangesiPutukezi, luhlolwe ngamathenda owaziyo, ezweni lakho.
+#39e9ceae
+Uhlu olufanayo ngesiFulentshi, ngesiPutukezi nangeSpanishi, luhlolwe ngamathenda owaziyo, ezweni lakho.
 
 #2c0b5ad5
 <1>Ukuzithandela, kungcono ku-GitHub:</1> iminikelo okwamanje ingeyokuzithandela. Yenza i-fork yephrojekthi, ulungise imibhalo ngolimi lwakho, bese uvula i-pull request. <2>Izinyathelo zisemhlahlandleleni wabanikeli</2>.
@@ -922,8 +922,8 @@ Abalingani bezibonelelo
 #60fcffc2
 Uma inhlangano yakho ibhala isicelo sesibonelelo esihlanganisa ukubuyisela umhlaba nemiphakathi, ukuvuselelwa kwezimayini, ukuqeqeshwa noma amaketango enani alungile, ungangibala kuso njengomqeqeshi noma umeluleki. Isibonelo, i-NGO, inyuvesi noma isikhwama sokulondoloza.
 
-#bbb0574a
-<1>Engikulethayo:</1> <2>izinsiza zaleli sayithi</2>, zilungiselelwe iphrojekthi yakho, ngesiNgisi noma ngesiFulentshi.
+#0066b232
+<1>Engikulethayo:</1> <2>izinsiza zaleli sayithi</2>, zilungiselelwe iphrojekthi yakho, ngesiNgisi, ngesiFulentshi noma ngeSpanishi.
 
 #c41880f8
 <1>Nini ukubuza:</1> izibonelelo zithatha izinyanga ukunqunywa, ngakho xhumana nami ngenkathi ubhala isiphakamiso, hhayi ngemva kokuba sesixhasiwe.
@@ -976,8 +976,8 @@ Kusuka emdlalweni kuya emsebenzini wangempela: <1>indawo yonke yemayini ethenden
 #d0293484
 Lowo msebenzi, kuhlanganise namathenda okuvuselela izimayini ezishiywe zingenamuntu, uyisisekelo samathuluzi amahhala akule sayithi: <1>umdlalo i-Ground Truth</1> ne-<2>Tender Desk</2>, uhlelo lokuphendula amathenda okuvuselela izimayini. Luzame <3>ngethenda yaseMusanza</3>, ithenda eqanjiwe yemayini yethusi evaliwe yonke.
 
-#3adbc94c
-Zonke izilimi eziyisithupha
+#0675ff16
+Zonke izilimi eziyisikhombisa
 
 #b3eca0e7
 Amathenda ayizibonelo
@@ -997,8 +997,8 @@ Ngendawo yonke, bona <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethu
 #b6a87fd8
 Ukuze ubone ubufakazi inkontileka engabucela, vula <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, ku-Tender Desk: u-60% wokumbozwa yizitshalo ezinqwabeni ngenyanga ye-18, umbiko wenqubekelaphambili onamabalazwe endawo etshaliwe njalo ezinyangeni ezintathu, nayo yonke idatha yasensimini ngefomethi evulekile (izigatshana 4.3, 6.1 no-6.2).
 
-#71549f1f
-Isibonelo esincane: <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, itholakala ngezilimi eziyisikhombisa, kuhlanganise nesiSwahili, isiZulu nesi-Amharic, futhi icela ukuthi yonke idatha yasensimini inikezwe ngefomethi evulekile (isigatshana 6.2). Ivuleka ku-Tender Desk, ngolimi lwakho. Izinguqulo zayo zenziwe nge-AI futhi zisadinga ukuhlolwa yizikhulumi ezisazi kahle lezi zilimi: <2>ungasiza?</2>
+#bd1f9807
+Isibonelo esincane: <1>ithenda yaseMusanza</1>, ithenda eqanjiwe yemayini yethusi evaliwe yonke, itholakala ngezilimi eziyisishiyagalombili, kuhlanganise nesiSwahili, isiZulu nesi-Amharic, futhi icela ukuthi yonke idatha yasensimini inikezwe ngefomethi evulekile (isigatshana 6.2). Ivuleka ku-Tender Desk, ngolimi lwakho. Izinguqulo zayo zenziwe nge-AI futhi zisadinga ukuhlolwa yizikhulumi ezisazi kahle lezi zilimi: <2>ungasiza?</2>
 
 #bb7ecc6c
 <1>Abuja <2>en</2></1> <3>PDF en</3>
@@ -1417,8 +1417,8 @@ Izikole zamakhono, izikhungo zokuqeqesha, izinhlangano zomphakathi, izimayini ne
 <1>Yiba umlingani wokuqeqesha</1>
 #c6279fac
 Ukuqeqeshelwa umsebenzi wokuvuselela izimayini, kwabantu abahlala nabasebenza eduze kwezimayini kulo lonke elase-Afrika. Kusalungiswa, kufunwa abaxhasi nabalingani bokuqeqesha.
-#04093c42
-Bhukha iseshini noLinda Angulo Lopez, isazi se-ikholoji yokusebenza: Izinhlelo Zokuphathwa Kwemvelo nge-GeoAI, ukuvuselela nemiphakathi, uchungechunge lwenani olunobulungiswa, izinkulumo, ama-workshop nokuqeqeshelwa umsebenzi. Ku-inthanethi noma ubuso nobuso, ngesiNgisi noma ngesiFulentshi.
+#78f2c215
+Bhukha iseshini noLinda Angulo Lopez, isazi se-ikholoji yokusebenza: Izinhlelo Zokuphathwa Kwemvelo nge-GeoAI, ukuvuselela nemiphakathi, uchungechunge lwenani olunobulungiswa, izinkulumo, ama-workshop nokuqeqeshelwa umsebenzi. Ku-inthanethi noma ubuso nobuso, ngesiNgisi, ngesiFulentshi noma ngeSpanishi.
 #633e7bd4
 <1><2>Ukuqeqeshelwa umsebenzi wokuvuselela izimayini</2></1><3>Kwabahlala nabasebenza eduze kwezimayini kulo lonke elase-Afrika. <4>Izifundo zamahhala ku-inthanethi nokuhlolwa okunesitifiketi</4>, kwezizinda ezingu-20. Izifundo zasendaweni uqobo zisalungiswa: kufunwa abaxhasi nabalingani bokuqeqesha.</3>
 #691455ba
@@ -1437,8 +1437,8 @@ Izifundo sezivele ziku-inthanethi futhi zimahhala: <1>khetha esisodwa sezizinda 
 #a45fd07c
 <1>¶</1>Izizinda ezingu-21
 
-#f7fef42d
-<1>Sengikhona:</1> ngijoyina zonke izizinda ezingu-21 ngikude, ngisuka eFrance. Ezizindeni zesiNgisi nesiFulentshi ngihlola lezo zilimi; e-Addis Ababa, eLuanda naseMaputo ngisebenza ngesiNgisi nesiFulentshi. Kuze kujoyine abantu bendawo, ngiqhuba izikhathi ku-inthanethi.
+#96e1175f
+<1>Sengikhona:</1> ngijoyina zonke izizinda ezingu-21 ngikude, ngisuka eFrance. Ngihlola imibhalo yesiNgisi, yesiFulentshi neyeSpanishi; e-Addis Ababa, eLuanda naseMaputo ngisebenza ngesiNgisi nesiFulentshi. Kuze kujoyine abantu bendawo, ngiqhuba izikhathi ku-inthanethi.
 
 #8d234455
 <1><2>Ukuqeqeshelwa umsebenzi wokuvuselela izimayini</2></1><3>Kwabahlala nabasebenza eduze kwezimayini kulo lonke elase-Afrika. <4>Izifundo zamahhala ku-inthanethi nokuhlolwa okunesitifiketi</4>, kwezizinda ezingu-21. Izifundo zasendaweni uqobo zisalungiswa: kufunwa abaxhasi nabalingani bokuqeqesha.</3>
@@ -1455,8 +1455,8 @@ Izizinda ezingu-21
 #70470d4a
 Okusha: isizinda sama-21, eCaribbean, <1>iKingston, eJamaica</1>, sihlelelwe u-2029.
 
-#dff46a7f
-<1>iKingston <2>en</2></1> <3>PDF en</3>
+#ccf82a53
+<1>iKingston <2>en · es</2></1> <3>PDF es</3> <4>PDF en</4>
 
 #c356782c
 Imephu yase-Afrika neCaribbean enezizinda ezingu-21 ezihleliwe nonyaka esivulwa ngawo ngasinye.
@@ -1734,3 +1734,5 @@ Imicimbi
 Sesha kuyo yonke isayithi
 #bce06414
 Sesha
+#2001ca08
+Español

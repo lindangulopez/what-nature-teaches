@@ -14,7 +14,7 @@ const DUTY={'Meet people and listen':'ከሰዎች ጋር መገናኘትና ማ
 'Help local firms read a tender':'የአካባቢ ድርጅቶች ጨረታ እንዲያነቡ መርዳት','Price a job':'የሥራ ዋጋ መተመን','Start or support a cooperative':'የኅብረት ሥራ ማኅበር መጀመር ወይም መደገፍ','Find work linked to the coast':'ከባሕር ዳርቻ ጋር የተያያዘ ሥራ ማግኘት'};
 const ROLE={Volunteer:'በጎ ፈቃደኛ','Spoke leader':'የቅርንጫፍ መሪ','Co-leader':'ተባባሪ መሪ','Language checker':'የቋንቋ መርማሪ','Co-facilitator':'ተባባሪ አመቻች'};
 const SHARE={'places in this country':'የዚህ አገር ቦታዎች','places in the Caribbean and elsewhere in Africa':'በካሪቢያንና በሌሎች የአፍሪካ አገሮች ያሉ ቦታዎች'};
-const LANGUAGE={Arabic:'አረብኛ',French:'ፈረንሳይኛ',Portuguese:'ፖርቱጋልኛ',Swahili:'ስዋሂሊ',isiZulu:'ዙሉ',Amharic:'አማርኛ',English:'እንግሊዝኛ'};
+const LANGUAGE={Spanish:'ስፓኒሽ',Arabic:'አረብኛ',French:'ፈረንሳይኛ',Portuguese:'ፖርቱጋልኛ',Swahili:'ስዋሂሊ',isiZulu:'ዙሉ',Amharic:'አማርኛ',English:'እንግሊዝኛ'};
 const TEXT={...TOPIC,...SPOKE,...DUTY,
 "See":"","the open tasks on the project board":"ክፍት ሥራዎችን በፕሮጀክቱ ሰሌዳ ላይ","and":"እና","the milestones to 2037":"እስከ 2037 ያሉትን ዋና ዋና ምዕራፎች",", on GitHub.":" በGitHub ላይ ይመልከቱ (በእንግሊዝኛ)።",
 'Open positions in the 21 hubs':'በ21 ማዕከላት ክፍት ቦታዎች',

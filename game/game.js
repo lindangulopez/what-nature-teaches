@@ -536,7 +536,7 @@ function finish() { S.over = true; showReport(true); }
 const ZU_MONTHS = ["Januwari", "Februwari", "Mashi", "Ephreli", "Meyi", "Juni", "Julayi", "Agasti", "Septhemba", "Okthoba", "Novemba", "Disemba"];
 function reportDate(d) {
   if (LANG === "zu") return `${d.getDate()} ${ZU_MONTHS[d.getMonth()]} ${d.getFullYear()}`;
-  return d.toLocaleDateString({ en: "en-GB", fr: "fr-FR", pt: "pt-PT", ar: "ar-u-nu-latn" }[LANG] || LANG, { day: "numeric", month: "long", year: "numeric" });
+  return d.toLocaleDateString({ en: "en-GB", fr: "fr-FR", es: "es-ES", pt: "pt-PT", ar: "ar-u-nu-latn" }[LANG] || LANG, { day: "numeric", month: "long", year: "numeric" });
 }
 /* The best score of each landscape. A browser can block storage, for example in a page that embeds the game:
    the game then works as usual, and the score is not kept */

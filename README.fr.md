@@ -22,7 +22,7 @@ La réhabilitation minière avec la nature et avec les personnes qui vivent sur 
 - **Ground Truth** (`game/`, `fr/jeu/`) : un jeu de stratégie gratuit, douze saisons pour restaurer la terre après la mine, avec le consentement de la communauté.
 - **Tender Desk** (`tender-desk/`) : une application gratuite qui lit les appels d'offres et les plans de réhabilitation minière sur votre propre appareil. Notes pour les développeurs : [tender-desk/README.fr.md](tender-desk/README.fr.md).
 - **Les pages** : offres et tarifs, conférences gratuites, stage d'été, actualités et soutien.
-- **Sept langues** : l'anglais et le français sont écrits à la main. Le portugais, le swahili, l'isiZulu, l'arabe et l'amharique ont été traduits avec l'IA et doivent encore être vérifiés par une personne qui parle couramment la langue.
+- **Huit langues** : l'anglais et le français sont écrits à la main. L'espagnol a été traduit avec l'IA, et Linda, qui travaille en espagnol, doit encore le vérifier. Le portugais, le swahili, l'isiZulu, l'arabe et l'amharique ont été traduits avec l'IA et doivent encore être vérifiés par une personne qui parle couramment la langue.
 - **Formation professionnelle** (`fr/formation-professionnelle/`, `hubs/`) : des leçons gratuites sur la réhabilitation des mines pour 21 pôles, du sol à l'océan, avec un test de 40 questions et un certificat, en ligne et en PDF.
 - **Un réseau à travers l'Afrique** : 20 pôles de 2027 à 2037, chacun avec cinq relais, et un dans les Caraïbes (Kingston, en Jamaïque, 2029) ([issue #14](https://github.com/lindangulopez/what-nature-teaches/issues/14)).
 - **Le lancement, prévu pour 2027** : deux pôles, Accra et Johannesburg, chacun avec deux places de coresponsable, cinq lieux dans les terres et cinq sur la côte. Partenaires, sponsors et bénévoles sont recherchés ([issue #18](https://github.com/lindangulopez/what-nature-teaches/issues/18)).
@@ -37,13 +37,13 @@ HTML, CSS et JavaScript simples, publiés avec GitHub Pages. Pas de framework, r
 | `emp/`, `restoration/`, `value-chains/`, `ground-truth-session/`, `decolonising-technology/` (en français : `fr/pge/`, `fr/restauration/`, `fr/chaines-de-valeur/`, `fr/seance-ground-truth/`, `fr/decoloniser-la-technologie/`) | Une page par offre, avec les tarifs |
 | `summer-camp/` (`fr/stage-ete/`) | Le stage d'été à Fontainebleau |
 | `references/` | Tous les documents utilisés par le site, avec un lien et un court résumé (en anglais), et une recherche par mot-clé. Modifiez `references/src/`, puis lancez `python3 references/src/build.py`. Aucune copie des documents n'est conservée |
-| `search/` | Recherche sur tout le site, en sept langues. **Après toute modification d'une page, lancer `python3 search/build.py` en dernier** ; `--check` dit si les listes sont à jour |
+| `search/` | Recherche sur tout le site, en huit langues. **Après toute modification d'une page, lancer `python3 search/build.py` en dernier** ; `--check` dit si les listes sont à jour |
 | `events/`, `fr/evenements/` | Les prochains événements, avec un fichier d'agenda pour chacun |
 | `news/`, `fr/actualites/` | Actualités et blog : conférences, compte rendu de l'appel aux partenaires et sa carte |
 | `support/`, `fr/soutenir/` | Mécènes, relecteurs de langue et réseau de pôles |
 | `about/`, `fr/a-propos/` | Biographie |
 | `game/`, `tender-desk/` | Les deux outils |
-| `pt/`, `sw/`, `zu/`, `ar/`, `am/` | Pages générées : **ne pas modifier à la main** |
+| `es/`, `pt/`, `sw/`, `zu/`, `ar/`, `am/` | Pages générées : **ne pas modifier à la main** |
 | `i18n/` | Textes des pages générées, et `build.py` |
 | `img/`, `media/` | Images, cartes, icônes et vidéos |
 | `style.css`, `privacy.html`, `terms.html` | Styles ; note de confidentialité ; conditions d'utilisation |

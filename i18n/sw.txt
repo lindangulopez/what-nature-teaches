@@ -158,8 +158,8 @@ Miundombinu yetu ya kidijitali inahifadhi maarifa ya nani, na nani anaisoma ardh
 Kwa vyuo vikuu, maktaba, makumbusho na mashirika yanayojenga miundombinu ya kidijitali. Mhadhara au warsha kuhusu maarifa ya nani yanahifadhiwa na miundombinu yetu, nani anatambuliwa na nani anaachwa nje, na tungeweza kujenga nini badala yake, ili timu yako iondoke na badiliko moja dhahiri katika kazi yake.
 #8a57ee26
 <1>Panga mhadhara au warsha</1> <2>Huduma nyingine</2> <3>Tazama ada</3>
-#6a231a3a
-Mtandaoni au ana kwa ana, kwa Kiingereza au Kifaransa.
+#36721b90
+Mtandaoni au ana kwa ana, kwa Kiingereza, Kifaransa au Kihispania.
 #8ac7aa17
 Unachopata
 #28fb6834
@@ -502,8 +502,8 @@ Misimu kumi na miwili ya kurejesha mgodi uliofungwa. Timu yako ingeamua nini?
 Kwa walimu, wasimamizi wa mafunzo na waandaaji wa mikutano. Kikundi chako kinacheza <1>Ground Truth</1> pamoja: mgodi umefungwa kando ya hifadhi ya taifa, na wachezaji wanaamua jinsi ya kurejesha ardhi, pamoja na nani, na kama madini yataondoka yakiwa ghafi au yatachakatwa nyumbani. Kisha tunajadili maamuzi. Watu hukumbuka uamuzi waliolazimika kuufanya wenyewe.
 #87c6624a
 <1>Panga kikao</1> <2>Huduma nyingine</2> <3>Tazama ada</3>
-#36c66929
-Vikao vya watu 5 hadi 10, mtandaoni au ana kwa ana, kwa Kiingereza au Kifaransa.
+#ae6cbe46
+Vikao vya watu 5 hadi 10, mtandaoni au ana kwa ana, kwa Kiingereza, Kifaransa au Kihispania.
 #0d2f22e4
 Mgodi unafungwa kando ya hifadhi ya taifa nchini Afrika Kusini. Asili ingeiponyaje ardhi, na je, watu wanaoishi hapo na watu wanaotumia metali hiyo wanawezaje kunufaika pamoja? Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Picha: punda milia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0. Ramani na mwandishi; data kutoka Natural Earth.
 #d34fec1e
@@ -728,8 +728,8 @@ Zana na matukio
 Video inaishia na kifungu cha zabuni ya mfano, ambayo ni ya kubuni, na ada zangu.
 #c799df1d
 Je, kuna mtu aliyewauliza wanavijiji? Chaguo moja katika mchezo, kisha kanuni ileile katika zabuni ya mfano, ambayo ni ya kubuni. Inaishia na huduma zangu na ada zangu. Simulizi kwa sauti ya Linda, kwa sehemu imetengenezwa kwa AI. Picha: South African Tourism, CC BY 2.0.
-#06bb8fb9
-<1>Tender Desk</1>, programu ya bure ya zabuni, inasoma zabuni kwa lugha saba:
+#1a263ddc
+<1>Tender Desk</1>, programu ya bure ya zabuni, inasoma zabuni kwa lugha nane:
 #71b0e075
 Wito kwa wafadhili na washirika wa ruzuku
 #e3cf9bd3
@@ -799,8 +799,8 @@ Mihadhara na vikao vya bure kwa vikundi vya jamii na wanafunzi.
 #47cfb9d7
 Wanatafutwa: wahakiki wa lugha
 
-#f4878844
-Sehemu za tovuti hii zilitafsiriwa kwa AI, na Tender Desk sasa inasoma zabuni kwa lugha saba. Wazungumzaji fasaha wanahitaji kukagua vyote viwili, ili mtu asitegemee neno lisilo sahihi.
+#164a7a22
+Sehemu za tovuti hii zilitafsiriwa kwa AI, na Tender Desk sasa inasoma zabuni kwa lugha nane. Wazungumzaji fasaha wanahitaji kukagua vyote viwili, ili mtu asitegemee neno lisilo sahihi.
 
 #ae7c985d
 Kiswahili, isiZulu
@@ -820,14 +820,14 @@ Maneno ambayo Tender Desk inatafuta
 #8563e79c
 Orodha fupi ya maneno na misemo inayotumiwa na zabuni, kama "lazima", "tarehe ya mwisho" au "zitakataliwa". Niambie kilicho kibaya na kinachokosekana. Kujua zabuni za umma kunasaidia.
 
-#bfc1d571
-Kifaransa, Kireno
+#fcf27e86
+Kifaransa, Kireno, Kihispania
 
 #2f543f6a
 Lugha ya zabuni, na watu wanaojibu zabuni
 
-#8fdb9e22
-Orodha hiyo hiyo kwa Kifaransa na Kireno, ikilinganishwa na zabuni unazozijua, katika nchi yako.
+#39e9ceae
+Orodha hiyo hiyo kwa Kifaransa, Kireno na Kihispania, ikilinganishwa na zabuni unazozijua, katika nchi yako.
 
 #2c0b5ad5
 <1>Kujitolea, ikiwezekana kwenye GitHub:</1> michango kwa sasa ni ya kujitolea. Fanya fork ya mradi, rekebisha maandishi katika lugha yako, na ufungue pull request. <2>Hatua ziko kwenye mwongozo wa wachangiaji</2>.
@@ -928,8 +928,8 @@ Washirika wa ruzuku
 #60fcffc2
 Ikiwa shirika lako linaandika ombi la ruzuku linalojumuisha urejeshaji pamoja na jamii, ukarabati wa migodi, mafunzo au minyororo ya thamani ya haki, unaweza kunitaja ndani yake kama mkufunzi au mshauri. Kwa mfano, NGO, chuo kikuu au mfuko wa uhifadhi.
 
-#bbb0574a
-<1>Ninacholeta:</1> <2>huduma za tovuti hii</2>, zilizorekebishwa kwa mradi wako, kwa Kiingereza au Kifaransa.
+#0066b232
+<1>Ninacholeta:</1> <2>huduma za tovuti hii</2>, zilizorekebishwa kwa mradi wako, kwa Kiingereza, Kifaransa au Kihispania.
 
 #c41880f8
 <1>Wakati wa kuuliza:</1> maombi ya ruzuku huchukua miezi kuamuliwa, kwa hivyo wasiliana nami unapoandika pendekezo, si baada ya kufadhiliwa.
@@ -981,8 +981,8 @@ Kutoka mchezoni hadi kazi halisi: <1>eneo zima la mgodi katika zabuni moja</1>, 
 #d0293484
 Kazi hiyo, ikiwemo zabuni za ukarabati wa migodi iliyotelekezwa, ndiyo chanzo cha zana za bure za tovuti hii: <1>mchezo wa Ground Truth</1> na <2>Tender Desk</2>, programu ya kujibu zabuni za ukarabati wa migodi. Ijaribu kwa <3>zabuni ya Musanza</3>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa.
 
-#3adbc94c
-Lugha zote sita
+#0675ff16
+Lugha zote saba
 
 #b3eca0e7
 Zabuni za mfano
@@ -1002,8 +1002,8 @@ Kwa eneo zima, tazama <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi wa sha
 #b6a87fd8
 Kuona ushahidi ambao mkataba unaweza kudai, fungua <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, katika Tender Desk: asilimia 60 ya mfuniko wa mimea kwenye marundo ifikapo mwezi wa 18, ripoti ya maendeleo yenye ramani za eneo lililopandwa kila baada ya miezi mitatu, na data zote za uwandani katika muundo wazi (vifungu 4.3, 6.1 na 6.2).
 
-#71549f1f
-Mfano mdogo: <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, iko katika lugha saba, zikiwemo Kiswahili, isiZulu na Kiamhari, na inataka data zote za uwandani zikabidhiwe katika muundo wazi (kifungu 6.2). Inafunguka katika Tender Desk, kwa lugha yako. Tafsiri zake zilifanywa kwa AI na bado zinahitaji kukaguliwa na wazungumzaji fasaha: <2>unaweza kusaidia?</2>
+#bd1f9807
+Mfano mdogo: <1>zabuni ya Musanza</1>, zabuni ya kubuni ya mgodi mzima wa shaba uliofungwa, iko katika lugha nane, zikiwemo Kiswahili, isiZulu na Kiamhari, na inataka data zote za uwandani zikabidhiwe katika muundo wazi (kifungu 6.2). Inafunguka katika Tender Desk, kwa lugha yako. Tafsiri zake zilifanywa kwa AI na bado zinahitaji kukaguliwa na wazungumzaji fasaha: <2>unaweza kusaidia?</2>
 
 #bb7ecc6c
 <1>Abuja <2>en</2></1> <3>PDF en</3>
@@ -1416,8 +1416,8 @@ Shule za ufundi, vituo vya mafunzo, mashirika ya kijamii, migodi na taasisi za u
 <1>Kuwa mshirika wa mafunzo</1>
 #c6279fac
 Mafunzo ya ufundi ya ukarabati wa migodi, kwa watu wanaoishi na kufanya kazi karibu na migodi kote Afrika. Yanaandaliwa, na yanatafuta wafadhili na washirika wa mafunzo.
-#04093c42
-Panga kikao na Linda Angulo Lopez, mwanaikolojia wa utendaji: Mipango ya Usimamizi wa Mazingira kwa GeoAI, urejeshaji wa ardhi pamoja na jamii, minyororo ya thamani yenye haki, mihadhara, warsha na mafunzo ya ufundi. Mtandaoni au ana kwa ana, kwa Kiingereza au Kifaransa.
+#78f2c215
+Panga kikao na Linda Angulo Lopez, mwanaikolojia wa utendaji: Mipango ya Usimamizi wa Mazingira kwa GeoAI, urejeshaji wa ardhi pamoja na jamii, minyororo ya thamani yenye haki, mihadhara, warsha na mafunzo ya ufundi. Mtandaoni au ana kwa ana, kwa Kiingereza, Kifaransa au Kihispania.
 #633e7bd4
 <1><2>Mafunzo ya ufundi ya ukarabati wa migodi</2></1><3>Kwa watu wanaoishi na kufanya kazi karibu na migodi kote Afrika. <4>Masomo ya bure mtandaoni na jaribio lenye cheti</4>, kwa vitovu 20. Kozi za kwenye eneo zinaandaliwa: wafadhili na washirika wa mafunzo wanahitajika.</3>
 #691455ba
@@ -1436,8 +1436,8 @@ Masomo tayari yako mtandaoni na ni ya bure: <1>chagua kimoja cha vitovu 20</1> u
 #a45fd07c
 <1>¶</1>Vitovu 21
 
-#f7fef42d
-<1>Tayari nimo:</1> ninajiunga kwa mbali, kutoka Ufaransa, na vitovu vyote 21. Katika vitovu vya Kiingereza na Kifaransa ninakagua lugha hizo; Addis Ababa, Luanda na Maputo ninafanya kazi kwa Kiingereza na Kifaransa. Hadi watu wa mashinani watakapojiunga, ninaendesha vikao mtandaoni.
+#96e1175f
+<1>Tayari nimo:</1> ninajiunga kwa mbali, kutoka Ufaransa, na vitovu vyote 21. Ninakagua maandishi ya Kiingereza, Kifaransa na Kihispania; Addis Ababa, Luanda na Maputo ninafanya kazi kwa Kiingereza na Kifaransa. Hadi watu wa mashinani watakapojiunga, ninaendesha vikao mtandaoni.
 
 #8d234455
 <1><2>Mafunzo ya ufundi ya ukarabati wa migodi</2></1><3>Kwa watu wanaoishi na kufanya kazi karibu na migodi kote Afrika. <4>Masomo ya bure mtandaoni na jaribio lenye cheti</4>, kwa vitovu 21. Kozi za kwenye eneo zinaandaliwa: wafadhili na washirika wa mafunzo wanahitajika.</3>
@@ -1454,8 +1454,8 @@ Vitovu 21
 #70470d4a
 Kipya: kitovu cha 21, katika Karibi, <1>Kingston, Jamaika</1>, kimepangwa kufunguliwa mwaka 2029.
 
-#dff46a7f
-<1>Kingston <2>en</2></1> <3>PDF en</3>
+#ccf82a53
+<1>Kingston <2>en · es</2></1> <3>PDF es</3> <4>PDF en</4>
 
 #c356782c
 Ramani ya Afrika na Karibi yenye vitovu 21 vilivyopangwa na mwaka ambao kila kimoja kitafunguliwa.
@@ -1733,3 +1733,5 @@ Matukio
 Tafuta katika tovuti nzima
 #bce06414
 Tafuta
+#2001ca08
+Español

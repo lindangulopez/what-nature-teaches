@@ -12,7 +12,7 @@ const DUTY={'Meet people and listen':'Kukutana na watu na kuwasikiliza','Run a v
 'Help local firms read a tender':'Kusaidia kampuni za wenyeji kusoma zabuni','Price a job':'Kukadiria bei ya kazi','Start or support a cooperative':'Kuanzisha au kusaidia ushirika','Find work linked to the coast':'Kutafuta kazi zinazohusiana na pwani'};
 const ROLE={Volunteer:'Mjitoleaji','Spoke leader':'Kiongozi wa tawi','Co-leader':'Kiongozi mwenza','Language checker':'Mkaguzi wa lugha','Co-facilitator':'Mwezeshaji mwenza'};
 const SHARE={'places in this country':'maeneo ya nchi hii','places in the Caribbean and elsewhere in Africa':'maeneo ya Karibi na kwingineko Afrika'};
-const LANGUAGE={Arabic:'Kiarabu',French:'Kifaransa',Portuguese:'Kireno',Swahili:'Kiswahili',isiZulu:'isiZulu',Amharic:'Kiamhari',English:'Kiingereza'};
+const LANGUAGE={Spanish:'Kihispania',Arabic:'Kiarabu',French:'Kifaransa',Portuguese:'Kireno',Swahili:'Kiswahili',isiZulu:'isiZulu',Amharic:'Kiamhari',English:'Kiingereza'};
 const TEXT={...TOPIC,...SPOKE,...DUTY,
 "See":"Tazama","the open tasks on the project board":"kazi zilizo wazi kwenye ubao wa mradi","and":"na","the milestones to 2037":"hatua kuu hadi 2037",", on GitHub.":", kwenye GitHub (kwa Kiingereza).",
 'Open positions in the 21 hubs':'Nafasi zilizo wazi katika vitovu 21',

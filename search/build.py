@@ -10,8 +10,8 @@ import json, pathlib, re, subprocess, sys
 from html.parser import HTMLParser
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-LANGS = ["en", "fr", "pt", "sw", "zu", "ar", "am"]
-LESSONS = {"en": "accra", "fr": "kinshasa", "pt": "maputo", "sw": "nairobi", "zu": "johannesburg", "ar": "cairo", "am": "addis-ababa"}
+LANGS = ["en", "fr", "es", "pt", "sw", "zu", "ar", "am"]
+LESSONS = {"en": "accra", "fr": "kinshasa", "es": "kingston", "pt": "maputo", "sw": "nairobi", "zu": "johannesburg", "ar": "cairo", "am": "addis-ababa"}
 SKIP_TAGS = {"script", "style", "svg", "nav", "header", "footer", "select", "form", "dialog", "noscript", "button", "video"}
 SKIP_CLASS = {"headerlink", "posts-panel", "posts-search", "hub-test", "hub-tabs", "tr-note", "to-top", "ref-keys", "ref-links", "slots", "cta", "hub-map"}
 VOID = {"area", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}

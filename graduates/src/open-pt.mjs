@@ -12,7 +12,7 @@ const DUTY={'Meet people and listen':'Encontrar as pessoas e ouvi-las','Run a vi
 'Help local firms read a tender':'Ajudar empresas locais a ler um concurso','Price a job':'Calcular o preço de um trabalho','Start or support a cooperative':'Criar ou apoiar uma cooperativa','Find work linked to the coast':'Encontrar trabalho ligado ao litoral'};
 const ROLE={Volunteer:'Voluntário','Spoke leader':'Líder de núcleo local','Co-leader':'Colíder','Language checker':'Verificação da língua','Co-facilitator':'Cofacilitação'};
 const SHARE={'places in this country':'lugares deste país','places in the Caribbean and elsewhere in Africa':'lugares das Caraíbas e de outros países de África'};
-const LANGUAGE={Arabic:'árabe',French:'francês',Portuguese:'português',Swahili:'suaíli',isiZulu:'isiZulu',Amharic:'amárico',English:'inglês'};
+const LANGUAGE={Spanish:'espanhol',Arabic:'árabe',French:'francês',Portuguese:'português',Swahili:'suaíli',isiZulu:'isiZulu',Amharic:'amárico',English:'inglês'};
 const TEXT={...TOPIC,...SPOKE,...DUTY,
 "See":"Veja","the open tasks on the project board":"as tarefas em aberto no quadro do projeto","and":"e","the milestones to 2037":"as etapas até 2037",", on GitHub.":", no GitHub (em inglês).",
 'Open positions in the 21 hubs':'Lugares abertos nos 21 polos',

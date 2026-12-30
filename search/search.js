@@ -5,6 +5,7 @@
   const SAY = {
     en: ["Search the site", "Search the whole site", "Language", "Search", "No result", "1 result", "{n} results", "Show more", "", "The search did not load. Please try again."],
     fr: ["Chercher sur le site", "Chercher dans tout le site", "Langue", "Chercher", "Aucun résultat", "1 résultat", "{n} résultats", "Voir plus", "Chercher en anglais", "La recherche ne s'est pas chargée. Essayez encore."],
+    es: ["Buscar en el sitio", "Buscar en todo el sitio", "Idioma", "Buscar", "Ningún resultado", "1 resultado", "{n} resultados", "Ver más", "Buscar en inglés", "No se ha cargado la búsqueda. Inténtelo de nuevo."],
     pt: ["Pesquisar no site", "Pesquisar em todo o site", "Língua", "Pesquisar", "Nenhum resultado", "1 resultado", "{n} resultados", "Ver mais", "Pesquisar em inglês", "A pesquisa não carregou. Tente outra vez."],
     sw: ["Tafuta kwenye tovuti", "Tafuta katika tovuti nzima", "Lugha", "Tafuta", "Hakuna matokeo", "Tokeo 1", "Matokeo {n}", "Onyesha zaidi", "Tafuta kwa Kiingereza", "Utafutaji haukupakia. Tafadhali jaribu tena."],
     zu: ["Sesha kusayithi", "Sesha kuyo yonke isayithi", "Ulimi", "Sesha", "Ayikho imiphumela", "Umphumela ongu-1", "Imiphumela engu-{n}", "Bonisa okwengeziwe", "Sesha ngesiNgisi", "Ukusesha akulayishwanga. Sicela uzame futhi."],

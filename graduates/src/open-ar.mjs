@@ -14,7 +14,7 @@ const DUTY={'Meet people and listen':'لقاء الناس والاستماع إ�
 'Help local firms read a tender':'مساعدة شركات محلية على قراءة مناقصة','Price a job':'تسعير عمل','Start or support a cooperative':'إنشاء تعاونية أو دعمها','Find work linked to the coast':'إيجاد عمل مرتبط بالساحل'};
 const ROLE={Volunteer:'متطوع','Spoke leader':'قائد فرع','Co-leader':'قائد مشارك','Language checker':'مدقق اللغة','Co-facilitator':'ميسّر مشارك'};
 const SHARE={'places in this country':'أماكن هذا البلد','places in the Caribbean and elsewhere in Africa':'أماكن الكاريبي وأماكن أخرى في أفريقيا'};
-const LANGUAGE={Arabic:'العربية',French:'الفرنسية',Portuguese:'البرتغالية',Swahili:'السواحيلية',isiZulu:'الزولو',Amharic:'الأمهرية',English:'الإنجليزية'};
+const LANGUAGE={Spanish:'الإسبانية',Arabic:'العربية',French:'الفرنسية',Portuguese:'البرتغالية',Swahili:'السواحيلية',isiZulu:'الزولو',Amharic:'الأمهرية',English:'الإنجليزية'};
 const TEXT={...TOPIC,...SPOKE,...DUTY,
 "See":"اطّلعوا على","the open tasks on the project board":"المهام المفتوحة على لوحة المشروع","and":"وعلى","the milestones to 2037":"المراحل حتى عام 2037",", on GitHub.":"، على GitHub (بالإنجليزية).",
 'Open positions in the 21 hubs':'الأماكن المتاحة في المحاور الـ 21',

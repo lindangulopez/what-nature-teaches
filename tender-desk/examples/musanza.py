@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Builds the Musanza example tender, "A whole mine site", in seven languages.
+"""Builds the Musanza example tender, "A whole mine site", in eight languages.
 
   python3 tender-desk/examples/musanza.py      writes tender-desk/example-tender.pdf (English) and example-tender.fr.pdf,
-                                            .pt, .sw, .zu, .ar and .am beside it (needs Google Chrome)
+                                            .es, .pt, .sw, .zu, .ar and .am beside it (needs Google Chrome)
   python3 tender-desk/examples/musanza.py ../example-tender.fr.pdf    writes only the files named
 
 The mine, the buyer and the numbers are invented. Unlike the five game tenders (build.py), it has no game page and no
@@ -66,6 +66,29 @@ S = {
   score=[("Méthode pour le sol, l'eau et les plantes", 35), ("Expérience de l'équipe", 25), ("Travail avec les communautés", 20), ("Prix", 20)],
   questions="10 mars 2027", h5="5. Les personnes", h6="6. Rapports", h7="7. Notation des offres", h8="8. Questions",
   footer="Document fictif, pour tester. Ce n'est pas un vrai appel d'offres. Page {n}"),
+"es": dict(title="Rehabilitación de la mina de cobre cerrada de Musanza, Provincia del Copperbelt, Zambia",
+  box="Documento ficticio, escrito para probar la aplicación Tender Desk. La mina, la entidad contratante y la licitación no existen. No presente ninguna oferta.",
+  buyer="Oficina de Restauración de Tierras de Musanza", closing="31 de marzo de 2027, 12:00", length="18 meses",
+  background=["La mina de Musanza cerró en 2014. El emplazamiento ocupa 64 hectáreas: dos escombreras de estériles, una zona de relaves secos y suelo desnudo junto a un arroyo estacional. El viento lleva polvo hasta la aldea de Musanza, a 900 metros.",
+              "Este contrato tiene por objeto remodelar las escombreras, sujetar el suelo, recuperar la vegetación y hacer que la tierra sea segura para las personas que viven cerca."],
+  bid=["Los licitadores deben presentar un certificado válido de estar al corriente de los impuestos. Las ofertas sin este certificado serán descalificadas.",
+       "Los licitadores deben presentar un certificado de constitución de la sociedad.",
+       "El licitador debe haber terminado al menos 2 proyectos de rehabilitación de 10 hectáreas o más en los últimos 8 años.",
+       "La persona que dirige el equipo debe tener al menos 7 años de experiencia en rehabilitación minera.",
+       "El equipo debe incluir una persona especialista en suelos y otra encargada de las relaciones con la comunidad.",
+       "La ausencia en la visita obligatoria al emplazamiento del 2 de marzo de 2027 supone la descalificación."],
+  work=["El adjudicatario debe retirar y almacenar la tierra vegetal separada de los estériles, y volver a usarla en el emplazamiento.",
+        "El adjudicatario debe plantar únicamente especies autóctonas. Las semillas deben proceder de un radio de 100 kilómetros alrededor del emplazamiento.",
+        "El adjudicatario debe alcanzar al menos un 60 % de cubierta vegetal en las escombreras al final del mes 18.",
+        "El adjudicatario debe analizar la calidad del agua del arroyo antes de los trabajos, cada tres meses durante los trabajos y al final.",
+        "El adjudicatario debe controlar la erosión en todos los taludes de más de 18 grados."],
+  people=["El adjudicatario debe celebrar una reunión con la aldea de Musanza antes de empezar los trabajos, y después cada tres meses.",
+          "Al menos el 40 % de los trabajadores debe proceder de las aldeas vecinas."],
+  reports=["El adjudicatario debe presentar un informe de avance cada tres meses, con mapas de la superficie plantada.",
+           "El adjudicatario debe entregar todos los datos de campo en un formato abierto."],
+  score=[("Método para el suelo, el agua y las plantas", 35), ("Experiencia del equipo", 25), ("Trabajo con las comunidades", 20), ("Precio", 20)],
+  questions="10 de marzo de 2027", h5="5. Las personas", h6="6. Informes", h7="7. Cómo se puntúan las ofertas", h8="8. Preguntas",
+  footer="Documento ficticio, para hacer pruebas. No es una licitación real. Página {n}"),
 "pt": dict(title="Reabilitação da mina de cobre encerrada de Musanza, Província do Copperbelt, Zâmbia",
   box="Documento fictício, escrito para testar a aplicação Tender Desk. A mina, a entidade contratante e o concurso não existem. Não apresente proposta.",
   buyer="Gabinete de Recuperação de Terras de Musanza", closing="31 de março de 2027, 12h00", length="18 meses",

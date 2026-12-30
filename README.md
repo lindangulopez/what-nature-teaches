@@ -22,7 +22,7 @@ Mine rehabilitation with nature and with the people who live on the land, by Lin
 - **Ground Truth** (`game/`): a free strategy game, twelve seasons to restore land after mining, with the community's consent.
 - **Tender Desk** (`tender-desk/`): a free app that reads mine rehabilitation tenders and plans on your own device. Notes for developers: [tender-desk/README.md](tender-desk/README.md).
 - **The pages**: offers and fees, free talks, the summer camp, news, and support.
-- **Seven languages**: English and French are written by hand. Portuguese, Swahili, isiZulu, Arabic and Amharic were translated with AI and still need a check by a fluent speaker.
+- **Eight languages**: English and French are written by hand. Spanish was translated with AI, and Linda, who works in Spanish, still has to check it. Portuguese, Swahili, isiZulu, Arabic and Amharic were translated with AI and still need a check by a fluent speaker.
 - **Vocational training** (`vocational-training/`, `hubs/`): free lessons in mine rehabilitation for 21 hubs, from the soil to the ocean, with a 40-question test and a certificate, online and as PDF.
 - **A network across Africa**: 20 hubs from 2027 to 2037, each with five spokes, and one in the Caribbean (Kingston, Jamaica, 2029) ([issue #14](https://github.com/lindangulopez/what-nature-teaches/issues/14)).
 - **The start, planned for 2027**: two hubs, Accra and Johannesburg, each with room for two co-leaders, five places inland and five on the coast. Partners, sponsors and volunteers are wanted ([issue #18](https://github.com/lindangulopez/what-nature-teaches/issues/18)).
@@ -41,14 +41,14 @@ Plain HTML, CSS and JavaScript, published with GitHub Pages. No framework, nothi
 | `graduates/` | Public profiles, roles and certificates of the people who asked to be published: see `graduates/README.md` |
 | `governance/` | Who does what in the network, how decisions are made and how to ask for a role |
 | `references/` | All the documents the site uses, with a link and a short abstract, and a keyword search. Edit `references/src/`, then run `python3 references/src/build.py`. No copies of the documents are stored |
-| `search/` | Search of the whole site, in seven languages. **After any change to a page, run `python3 search/build.py` last**; `--check` says whether the lists are up to date |
+| `search/` | Search of the whole site, in eight languages. **After any change to a page, run `python3 search/build.py` last**; `--check` says whether the lists are up to date |
 | `events/` | The next events, with a calendar file for each |
 | `news/` | News and blog: talks, the partners call report and its map |
 | `support/` | Sponsors, language checkers and the hub network |
 | `about/` | Biography |
 | `game/`, `tender-desk/` | The two tools |
 | `fr/` | French pages, edited by hand |
-| `pt/`, `sw/`, `zu/`, `ar/`, `am/` | Generated pages: **do not edit by hand** |
+| `es/`, `pt/`, `sw/`, `zu/`, `ar/`, `am/` | Generated pages: **do not edit by hand** |
 | `i18n/` | Texts for the generated pages, and `build.py` |
 | `img/`, `media/` | Images, maps, icons and videos |
 | `style.css`, `privacy.html`, `terms.html` | Styles; privacy note; terms of use |

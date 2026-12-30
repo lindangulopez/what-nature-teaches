@@ -568,5 +568,119 @@
    "money-and-independence": "ገንዘብና-ነጻነት",
    "problems-and-changes": "ችግሮችና-ለውጦች"
   }
+ },
+ "es": {
+  "index.html": {
+   "work-with-me": "trabajar-conmigo",
+   "special-offers": "ofertas-especiales",
+   "free-talks-spring-2027": "charlas-gratuitas-en-2027",
+   "summer-camp-fontainebleau-summer-2027": "campamento-de-verano-fontainebleau-verano-de-2027",
+   "vocational-training-sponsors-wanted": "formacion-profesional-se-buscan-patrocinadores",
+   "call-for-sponsors-and-grant-partners": "llamamiento-a-patrocinadores-y-socios-de-subvencion",
+   "sign-up": "inscribirse"
+  },
+  "privacy.html": {
+   "who-is-responsible": "quien-es-responsable",
+   "what-i-collect-and-why": "que-recojo-y-por-que",
+   "where-your-details-are-kept": "donde-se-guardan-sus-datos",
+   "how-long-i-keep-them": "cuanto-tiempo-los-conservo",
+   "your-rights": "sus-derechos",
+   "this-website": "este-sitio-web"
+  },
+  "about/index.html": {
+   "how-this-project-started": "como-empezo-este-proyecto",
+   "why-a-sprout": "por-que-un-brote",
+   "from-mines-to-open-science": "de-las-minas-a-la-ciencia-abierta",
+   "people-and-roles": "personas-y-funciones"
+  },
+  "decolonising-technology/index.html": {
+   "what-you-get": "que-obtiene",
+   "talk": "charla",
+   "workshop": "taller",
+   "reading-group": "grupo-de-lectura",
+   "start-small-one-workshop": "empezar-en-pequeno-un-taller",
+   "what-this-is-not": "lo-que-esto-no-es",
+   "fees": "tarifas",
+   "why-me": "por-que-yo"
+  },
+  "emp/index.html": {
+   "who-it-is-for": "para-quien-es",
+   "when-to-start": "cuando-empezar-antes-del-primer-sondeo",
+   "what-you-get": "que-obtiene",
+   "baseline-brief": "informe-del-estado-inicial",
+   "plan-review": "revision-del-plan",
+   "rehabilitation-record": "registro-de-rehabilitacion",
+   "footprint-watch": "footprint-watch",
+   "ground-motion-screening": "deteccion-de-movimientos-del-terreno",
+   "writing-the-plan": "redaccion-del-plan",
+   "tender-desk": "tender-desk",
+   "how-i-check-and-what-geoai-means-here": "como-compruebo-y-que-significa-aqui-geoai",
+   "start-small-one-site-eight-weeks": "empezar-en-pequeno-un-emplazamiento-ocho-semanas",
+   "what-this-is-not": "lo-que-esto-no-es",
+   "fees": "tarifas",
+   "why-me": "por-que-yo",
+   "where-i-can-work": "donde-puedo-trabajar"
+  },
+  "game/index.html": {},
+  "ground-truth-session/index.html": {
+   "what-you-get": "que-obtiene",
+   "play-and-debrief": "partida-y-puesta-en-comun",
+   "talk-play-and-debrief": "charla-partida-y-puesta-en-comun",
+   "conference-workshop": "taller-en-un-congreso",
+   "fees": "tarifas",
+   "play-ground-truth": "jugar-ground-truth",
+   "start-small-one-session": "empezar-en-pequeno-una-sesion",
+   "what-this-is-not": "lo-que-esto-no-es",
+   "why-me": "por-que-yo"
+  },
+  "restoration/index.html": {
+   "what-you-get": "que-obtiene",
+   "restoration-workshop": "taller-de-restauracion",
+   "restoration-co-design": "codiseno-de-la-restauracion",
+   "one-to-one-follow-up": "seguimiento-individual",
+   "start-small-one-community-one-site": "empezar-en-pequeno-una-comunidad-un-lugar",
+   "what-this-is-not": "lo-que-esto-no-es",
+   "fees": "tarifas",
+   "why-me": "por-que-yo"
+  },
+  "summer-camp/index.html": {},
+  "value-chains/index.html": {
+   "what-you-get": "que-obtiene",
+   "session-or-talk": "sesion-o-charla",
+   "regional-brief": "informe-regional",
+   "workshop": "taller",
+   "start-small-one-region-one-metal-eight-weeks": "empezar-en-pequeno-una-region-un-metal-ocho-semanas",
+   "what-this-is-not": "lo-que-esto-no-es",
+   "fees": "tarifas",
+   "why-me": "por-que-yo"
+  },
+  "support/index.html": {
+   "what-your-support-pays-for": "que-se-paga-con-su-apoyo",
+   "free-talks": "charlas-gratuitas",
+   "community-and-student-sessions": "sesiones-para-comunidades-y-estudiantes",
+   "vocational-training": "formacion-profesional",
+   "wanted-language-validators": "se-buscan-revisores-de-idiomas",
+   "the-site-the-game-and-tender-desk": "el-sitio-el-juego-y-tender-desk",
+   "the-words-tender-desk-looks-for": "las-palabras-que-busca-tender-desk",
+   "tender-wording-by-people-who-answer-tenders": "el-lenguaje-de-las-licitaciones-por-quienes-responden-a-ellas",
+   "the-example-tenders": "las-licitaciones-de-ejemplo",
+   "hubs-and-spokes-across-africa": "polos-y-nucleos-locales-en-toda-africa",
+   "the-20-hubs": "los-21-polos",
+   "sponsors": "patrocinadores",
+   "grant-partners": "socios-de-subvencion"
+  },
+  "vocational-training/index.html": {
+   "what-people-will-learn": "que-se-aprendera",
+   "the-certificate": "el-certificado",
+   "sponsors-wanted": "se-buscan-patrocinadores",
+   "training-partners-wanted": "se-buscan-socios-de-formacion"
+  },
+  "governance/index.html": {
+   "the-roles": "las-funciones",
+   "how-decisions-are-made": "como-se-toman-las-decisiones",
+   "taking-and-leaving-a-role": "asumir-y-dejar-una-funcion",
+   "money-and-independence": "dinero-e-independencia",
+   "problems-and-changes": "problemas-y-cambios"
+  }
  }
 }

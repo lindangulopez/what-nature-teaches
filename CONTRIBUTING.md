@@ -6,7 +6,7 @@ The rule of the game is Ubuntu: nothing about the land without the people who li
 
 ## Ways to help
 
-- **Check a language you speak well.** Most texts in Portuguese, Swahili, isiZulu, Arabic and Amharic were written with AI and have not been checked yet. This is the most useful help, and the easiest place to start.
+- **Check a language you speak well.** Most texts in Portuguese, Swahili, isiZulu, Arabic and Amharic were written with AI and have not been checked yet. This is the most useful help, and the easiest place to start. The Spanish was also written with AI: Linda checks it, and corrections are welcome.
 - **Report a problem.** A wrong word, a broken link, a page that is hard to read on a phone, a tender the app reads badly: open an [issue](https://github.com/lindangulopez/what-nature-teaches/issues/new/choose) and pick "Something is broken" or "Language check".
 - **Share an idea or ask a question.** Use the [discussions](https://github.com/lindangulopez/what-nature-teaches/discussions), for example [how to start contributing](https://github.com/lindangulopez/what-nature-teaches/discussions/11) or [which language should come next](https://github.com/lindangulopez/what-nature-teaches/discussions/13).
 - **Work together** on a talk, a workshop or a game session: see [Collaboration](https://github.com/lindangulopez/what-nature-teaches/discussions/12).
@@ -33,17 +33,17 @@ Every pull request gets a reply. If something needs to change, the reply says wh
 
 | What | Languages | File | How it is written |
 |---|---|---|---|
-| Site pages | Portuguese, Swahili, isiZulu, Arabic, Amharic | `i18n/pt.txt`, `i18n/sw.txt`, `i18n/zu.txt`, `i18n/ar.txt`, `i18n/am.txt` | Blocks of `#id`, then the text. The English text with the same `#id` is in `i18n/en.txt` |
+| Site pages | Spanish, Portuguese, Swahili, isiZulu, Arabic, Amharic | `i18n/es.txt`, `i18n/pt.txt`, `i18n/sw.txt`, `i18n/zu.txt`, `i18n/ar.txt`, `i18n/am.txt` | Blocks of `#id`, then the text. The English text with the same `#id` is in `i18n/en.txt` |
 | Site pages in French | French | `fr/` | Ordinary HTML pages, edited by hand |
-| Ground Truth game | French, Portuguese, Swahili, isiZulu, Arabic, Amharic | French: `game/game.js` (`FR`); the others: `game/text.js` | `"English text": "translation",` |
-| Tender Desk menus | French, Swahili, isiZulu, Portuguese, Arabic, Amharic | `tender-desk/text.js` | One list per text: `["English", "French", "Swahili", "isiZulu", "Portuguese", "Arabic", "Amharic"]` |
-| Words Tender Desk looks for in tenders | French, Portuguese, Arabic, Swahili, Amharic, isiZulu | `tender-desk/core.js`, `PACKS` (requirements) and `SITE_WORDS` (the 14 site points) | Words separated by `\|`. `rule`: words that mark a requirement ("must", "closing date"); the three `groups`: eligibility, format and deadline, price; `knock`: words for clauses that exclude a bid |
-| Example tenders that the game links to (land, water, trust, knowledge, wealth) | English, French, Portuguese, Swahili, isiZulu, Arabic, Amharic | `tender-desk/examples/build.py` (English), `lang_fr.py`, `lang_pt.py`, `lang_sw.py`, `lang_zu.py`, `lang_ar.py`, `lang_am.py` | Python lists of sentences, one clause per line |
-| The Musanza tender, "A whole mine site" (`tender-desk/example-tender.pdf` and its translations) | English, French, Portuguese, Swahili, isiZulu, Arabic, Amharic | `tender-desk/examples/musanza.py`, all seven languages in one file (section names and the fixed clauses of section 3 come from `build.py` and the `lang_*.py` files) | Python lists of sentences, one clause per line |
+| Ground Truth game | French, Spanish, Portuguese, Swahili, isiZulu, Arabic, Amharic | French: `game/game.js` (`FR`); the others: `game/text.js` | `"English text": "translation",` |
+| Tender Desk menus | French, Swahili, isiZulu, Portuguese, Arabic, Amharic, Spanish | `tender-desk/text.js` | One list per text: `["English", "French", "Swahili", "isiZulu", "Portuguese", "Arabic", "Amharic", "Spanish"]` |
+| Words Tender Desk looks for in tenders | French, Spanish, Portuguese, Arabic, Swahili, Amharic, isiZulu | `tender-desk/core.js`, `PACKS` (requirements) and `SITE_WORDS` (the 14 site points) | Words separated by `\|`. `rule`: words that mark a requirement ("must", "closing date"); the three `groups`: eligibility, format and deadline, price; `knock`: words for clauses that exclude a bid |
+| Example tenders that the game links to (land, water, trust, knowledge, wealth) | English, French, Spanish, Portuguese, Swahili, isiZulu, Arabic, Amharic | `tender-desk/examples/build.py` (English), `lang_fr.py`, `lang_es.py`, `lang_pt.py`, `lang_sw.py`, `lang_zu.py`, `lang_ar.py`, `lang_am.py` | Python lists of sentences, one clause per line |
+| The Musanza tender, "A whole mine site" (`tender-desk/example-tender.pdf` and its translations) | English, French, Spanish, Portuguese, Swahili, isiZulu, Arabic, Amharic | `tender-desk/examples/musanza.py`, all eight languages in one file (section names and the fixed clauses of section 3 come from `build.py` and the `lang_*.py` files) | Python lists of sentences, one clause per line |
 
 If the code in `core.js` is hard to read, list the wrong and the missing words in your pull request or in an issue: they will be added for you.
 
-**Do not edit** `pt/`, `sw/`, `zu/`, `ar/` and `am/` by hand: these pages are generated from the English pages and the files in `i18n/`, and any change there is lost at the next build.
+**Do not edit** `es/`, `pt/`, `sw/`, `zu/`, `ar/` and `am/` by hand: these pages are generated from the English pages and the files in `i18n/`, and any change there is lost at the next build.
 
 ## When you check a language
 
@@ -66,7 +66,7 @@ After a change to an English page or to a file in `i18n/`:
 
 ```bash
 python3 i18n/build.py list       # texts that still need a translation, and tags or numbers that differ
-python3 i18n/build.py            # writes the pages in pt/, sw/, zu/, ar/ and am/
+python3 i18n/build.py            # writes the pages in es/, pt/, sw/, zu/, ar/ and am/
 python3 search/build.py          # the search lists: run it last, after the pages
 ```
 

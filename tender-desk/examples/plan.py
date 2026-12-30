@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Builds the invented example management plan for the commitments mode of Tender Desk, in English, French, Portuguese, Swahili, isiZulu, Arabic and Amharic.
+"""Builds the invented example management plan for the commitments mode of Tender Desk, in English, French, Spanish, Portuguese, Swahili, isiZulu, Arabic and Amharic.
 
-  python3 tender-desk/examples/plan.py                writes plan.pdf and plan.fr.pdf, .pt, .sw, .zu, .ar and .am (needs Google Chrome)
+  python3 tender-desk/examples/plan.py                writes plan.pdf and plan.fr.pdf, .es, .pt, .sw, .zu, .ar and .am (needs Google Chrome)
   python3 tender-desk/examples/plan.py plan.fr.pdf    writes only the files named
   python3 tender-desk/examples/plan.py --json         prints what the app should find in each, for plan_check.cjs
 
@@ -9,7 +9,7 @@ The mine, the holder, the places and the numbers are invented; the mine is the o
 The sources on the last page are real. Chapters 1 and 2 describe the project, with "will" (and its futures in the other
 languages) on purpose: the app should start at chapter 3, the programme. In it, C(...) marks a commitment
 the app must find, N(...) a sentence it must leave out, and plain strings are not checked.
-The French, Portuguese, Swahili, isiZulu, Arabic and Amharic were written with AI and still need a check by a fluent speaker."""
+The French, Spanish, Portuguese, Swahili, isiZulu, Arabic and Amharic were written with AI and still need a check by a fluent speaker."""
 import html, json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from build import CSS, LARSSA, LARSSA_U, GNR, GNR_U
@@ -132,6 +132,64 @@ FR = dict(
      ("table", ["Objectif", "Cible"], ["Talus stables", "Aucune ravine de plus de 0,5 m de profondeur"], ["Couvert vivant", "60 % du couvert d'un site de référence voisin"], ["Eau de la rivière", "Cuivre et sulfates dans la rivière sous la valeur guide"]),
      ("h2", "5. Sources"), ("p", "Les sources ci-dessous sont réelles. La mine, les chiffres et les cibles de ce plan sont inventés."), ("sources",)]],
   licence="Linda Angulo Lopez, CC BY 4.0.", footer="Document fictif, pour apprendre. Ce n'est pas un vrai plan. Page {n}", title="Plan fictif : mine de cuivre fermée de Motswedira")
+
+ES = dict(
+  h1="Programa de Gestión Ambiental", sub="Mina de cobre cerrada de Motswedira: rehabilitación y cuidados posteriores",
+  box="Documento ficticio, escrito para la aplicación Tender Desk. La mina, el titular y el plan no existen.",
+  facts=[("Titular", "Fondo de Restauración de Tierras de Motswedira (ficticio)"), ("Emplazamiento", "Mina de cobre de Motswedira, 312 ha"), ("Versión", "Borrador 2, para comentarios"), ("Fecha", "Marzo de 2027")],
+  contents="Índice", toc=["1. Descripción del proyecto", "2. Situación ambiental de partida", "3. Programa de gestión ambiental", "4. Objetivos de cierre", "5. Fuentes"],
+  pages=[
+    [("h2", "1. Descripción del proyecto"), ("p",
+      "La mina cerró en 2019, después de 41 años de extracción de cobre a cielo abierto.",
+      "La rehabilitación abarcará 312 ha: la corta, dos escombreras, un depósito de relaves y la zona de la planta.",
+      "Los estériles se transportarán en camión de la escombrera este a la corta, por la antigua pista minera.",
+      "Los edificios de la planta se demolerán, y el hormigón se triturará en el lugar.",
+      "Dos antiguos pozos de mina para la ventilación siguen abiertos cerca de la zona de la planta.",
+      "A veces hay minería artesanal de cobre en la escombrera este.",
+      "La rehabilitación está cubierta por la autorización ambiental emitida en 2024.",
+      "Los trabajos durarán unos tres años, seguidos de cinco años de cuidados."),
+     ("h2", "2. Situación ambiental de partida"), ("p",
+      "La precipitación media anual es de 480 mm, sobre todo entre noviembre y marzo. Las temperaturas medias mensuales van de 12 °C en julio a 27 °C en enero.",
+      "La sabana que rodea la mina es bushveld mixto, con gramíneas, acacias y marulas. Las vacas y las cabras de la aldea de Motswedira pastan hasta la valla de la mina.",
+      "El arroyo Motswedira corre 600 m al sur del depósito de relaves. El agua subterránea se encuentra entre 18 y 25 m de profundidad.",
+      "El cobre y los sulfatos del arroyo superaron el valor de referencia de calidad del agua en 2021 y 2022, aguas abajo del depósito de relaves.")],
+    [("h2", "3. PROGRAMA DE GESTIÓN AMBIENTAL"), ("p", N("Este capítulo presenta las medidas de rehabilitación y cuidados, con quién las lleva a cabo y cuándo.")),
+     ("h2", "3.1 Tierra vegetal y movimientos de tierras"), ("p", N("La mayor parte de la tierra vegetal se perdió cuando se construyeron las escombreras. Lo que queda está en la zona de la planta y a lo largo de la pista minera.")),
+     ("table", ["Impacto", "Medida", "Responsable", "Calendario"],
+      ["Pérdida de tierra vegetal", C("Retirar la tierra vegetal restante hasta 300 mm de profundidad antes de cualquier movimiento de tierras."), "Contratista de tierras", "Año 1"],
+      ["Pérdida de tierra vegetal", C("Almacenar la tierra vegetal en montones de 2 m de altura como máximo, lejos de las líneas de drenaje."), "Contratista de tierras", "Año 1"],
+      ["Erosión de los taludes", C("Remodelar las escombreras con taludes de 18 grados como máximo."), "Contratista de tierras", "Años 1 y 2"],
+      ["Erosión de los taludes", C("Extender al menos 200 mm de tierra vegetal sobre los taludes remodelados."), "Contratista de tierras", "Años 1 y 2"]),
+     ("h2", "3.2 Revegetación"), ("ul",
+      C("Sembrar una mezcla de gramíneas locales en el mes siguiente a la extensión de la tierra vegetal."),
+      C("Plantar arbustos nodriza de especies locales, a razón de 400 por hectárea, en los taludes de las escombreras."),
+      C("Recoger semillas en la sabana que rodea la mina, y no comprar semillas de fuera de la región."),
+      C("El titular sustituirá las plantas muertas cada otoño durante los tres primeros años."))],
+    [("h2", "3.3 Agua"), ("p", N("El depósito de relaves ocupa 46 ha y no tiene revestimiento impermeable.")),
+     ("ul", C("Desviar las aguas pluviales limpias alrededor del depósito de relaves."),
+      C("Las filtraciones del depósito de relaves se recogerán en la balsa impermeabilizada y se bombearán de vuelta."),
+      C("El agua de la corta no debe verterse en ningún caso al arroyo.")),
+     ("h2", "3.4 Seguimiento"), ("p", N("La tabla indica qué se mide, dónde y con qué frecuencia.")),
+     ("table", ["Parámetro", "Lugar", "Frecuencia"],
+      [C("Calidad de las aguas superficiales: pH, sulfatos y cobre"), "Tres puntos del arroyo Motswedira", "Mensual"],
+      [C("Nivel y calidad de las aguas subterráneas"), "Cuatro piezómetros alrededor del depósito de relaves", "Trimestral"],
+      [C("Cubierta vegetal y especies"), "Doce parcelas fijas en las zonas rehabilitadas", "Anual, al final de la estación de lluvias"],
+      [C("Erosión de los taludes de las escombreras"), "Todos los taludes remodelados", "Trimestral, y después de cada tormenta de más de 40 mm"]),
+     ("p", C("Si un resultado supera su límite, el responsable ambiental informará al titular en un plazo de 48 horas, y la muestra se tomará de nuevo en el plazo de una semana."))],
+    [("h2", "3.5 Comunidades vecinas"), ("ul",
+      C("El titular se reunirá con el comité de la aldea de Motswedira cada tres meses durante los trabajos."),
+      C("Emplear a personas de la aldea de Motswedira en al menos el 60 % de los puestos de trabajo de la rehabilitación."),
+      C("Mantener el ganado fuera de las zonas rehabilitadas hasta que la cubierta de hierba alcance el 50 %.")),
+     ("h2", "3.6 Funciones e informes"), ("ul",
+      C("El titular debe nombrar a un responsable ambiental independiente antes de que empiecen los trabajos."),
+      C("El responsable ambiental inspeccionará el emplazamiento cada semana durante los movimientos de tierras y, después, cada mes."),
+      C("Formar a todos los trabajadores sobre este programa antes de que empiecen en el emplazamiento."),
+      C("El titular entregará un informe anual de rehabilitación al ministerio antes del 31 de marzo de cada año."),
+      C("Se realizará una auditoría externa de este programa cada dos años."))],
+    [("h2", "4. Objetivos de cierre"), ("p", "El objetivo de la rehabilitación es una tierra segura y estable, que la aldea pueda usar para el pastoreo."),
+     ("table", ["Objetivo", "Meta"], ["Taludes estables", "Ninguna cárcava de más de 0,5 m de profundidad"], ["Cubierta viva", "60 % de la cubierta de un lugar de referencia cercano"], ["Agua del arroyo", "Cobre y sulfatos del arroyo por debajo del valor de referencia"]),
+     ("h2", "5. Fuentes"), ("p", "Las fuentes siguientes son reales. La mina, las cifras y las metas de este plan son inventadas."), ("sources",)]],
+  licence="Linda Angulo Lopez, CC BY 4.0.", footer="Documento ficticio, para aprender. No es un plan real. Página {n}", title="Plan ficticio: mina de cobre cerrada de Motswedira")
 
 PT = dict(
   h1="Programa de Gestão Ambiental", sub="Mina de cobre encerrada de Motswedira: reabilitação e acompanhamento pós-obra",
@@ -424,7 +482,7 @@ AM = dict(
      ("h2", "5. ምንጮች"), ("p", "ከዚህ በታች ያሉት ምንጮች እውነተኛ ናቸው። ማዕድን ማውጫው፣ ቁጥሮቹና በዚህ ዕቅድ ውስጥ ያሉት ግቦች የተፈጠሩ ናቸው።"), ("sources",)]],
   licence="Linda Angulo Lopez, CC BY 4.0.", footer="ለመማሪያ የተዘጋጀ ምናባዊ ሰነድ። እውነተኛ ዕቅድ አይደለም። ገጽ {n}", title="ምናባዊ ዕቅድ፦ የተዘጋው የሞትስዌዲራ የመዳብ ማዕድን ማውጫ")
 
-VERSIONS = {"plan.pdf": ("en", EN), "plan.fr.pdf": ("fr", FR), "plan.pt.pdf": ("pt", PT), "plan.sw.pdf": ("sw", SW), "plan.zu.pdf": ("zu", ZU), "plan.ar.pdf": ("ar", AR), "plan.am.pdf": ("am", AM)}
+VERSIONS = {"plan.pdf": ("en", EN), "plan.fr.pdf": ("fr", FR), "plan.es.pdf": ("es", ES), "plan.pt.pdf": ("pt", PT), "plan.sw.pdf": ("sw", SW), "plan.zu.pdf": ("zu", ZU), "plan.ar.pdf": ("ar", AR), "plan.am.pdf": ("am", AM)}
 
 def block(b):
     k, *xs = b

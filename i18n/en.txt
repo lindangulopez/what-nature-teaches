@@ -39,14 +39,14 @@ See <1>the open tasks on the project board</1> and <2>the milestones to 2037</2>
 Also on YouTube: <1>watch the video on YouTube</1>.
 #580512bd
 134 volunteer places are open in Accra, Johannesburg and the Caribbean: a 110-second video in English, with captions (27 December 2026). Narration in Linda's voice, partly generated with AI. Photo: zebras in Pilanesberg National Park, South African Tourism, CC BY 2.0. <1>Rate and comment</1>. <2>Watch the 15-minute talk of 23 December 2026</2>.
-#04093c42
-Book a session with Linda Angulo Lopez, functional ecologist: Environmental Management Plans with GeoAI, restoration with communities, fair value chains, talks, workshops and vocational training. Online or in person, in English or French.
+#78f2c215
+Book a session with Linda Angulo Lopez, functional ecologist: Environmental Management Plans with GeoAI, restoration with communities, fair value chains, talks, workshops and vocational training. Online or in person, in English, French or Spanish.
 #01d1815f
 <1>Book a session</1> <2>See the offer and fees</2>
 #b4772809
 Start with a one-hour scoping call, €50.
-#06bb8fb9
-<1>Tender Desk</1>, the free bid app, reads tenders in seven languages:
+#1a263ddc
+<1>Tender Desk</1>, the free bid app, reads tenders in eight languages:
 #910b4e9c
 <1><2>Commitments mode:</2> list what an environmental management plan promises</1>
 #5b184e51
@@ -157,6 +157,8 @@ Sign up
 English
 #2ca514eb
 Français
+#2001ca08
+Español
 #053aa1d8
 Português
 #1fa52793
@@ -350,16 +352,16 @@ Whose knowledge do our digital infrastructures keep, and who reads the ground?
 For universities, libraries, museums and organisations that build digital infrastructure. A talk or workshop on whose knowledge our infrastructures keep, who is credited and who is left out, and what we could build instead, so your team leaves with one concrete change to its own practice.
 #8a57ee26
 <1>Book a talk or workshop</1> <2>Other offers</2> <3>See the fees</3>
-#6a231a3a
-Online or in person, in English or French.
+#36721b90
+Online or in person, in English, French or Spanish.
 #a9491f4b
 <1>¶</1>What you get
 #28fb6834
 Whose knowledge do our digital infrastructures keep, and who reads the ground? A story in thirteen maps. Narration in Linda's voice, partly generated with AI. Maps by the author; data from Natural Earth.
 #33f9eac6
 The video ends with a clause from an example tender, which is invented, and with my fees.
-#71549f1f
-A small example: <1>the Musanza tender</1>, an invented call for a whole closed copper mine, is in seven languages, Swahili, isiZulu and Amharic among them, and asks that all field data be handed over in an open format (clause 6.2). It opens in Tender Desk, in your language. Its translations were made with AI and still need a check by fluent speakers: <2>can you help?</2>
+#bd1f9807
+A small example: <1>the Musanza tender</1>, an invented call for a whole closed copper mine, is in eight languages, Swahili, isiZulu and Amharic among them, and asks that all field data be handed over in an open format (clause 6.2). It opens in Tender Desk, in your language. Its translations were made with AI and still need a check by fluent speakers: <2>can you help?</2>
 #dd12f86d
 You get one change your team writes down before the session ends: who it credits, which data it keeps, or who it designs with.
 #9878377d
@@ -753,8 +755,8 @@ Twelve seasons to restore a closed mine. What would your team decide?
 For teachers, training managers and conference organisers. Your group plays <1>Ground Truth</1> together: a mine has closed on the edge of a national park, and the players decide how to restore the land, with whom, and whether the ore leaves raw or is processed at home. Then we talk through the choices. People remember a decision they had to make themselves.
 #87c6624a
 <1>Book a session</1> <2>Other offers</2> <3>See the fees</3>
-#36c66929
-Sessions for 5 to 10 people, online or in person, in English or French.
+#ae6cbe46
+Sessions for 5 to 10 people, online or in person, in English, French or Spanish.
 #0d2f22e4
 A mine closes on the edge of a national park in South Africa. How would nature heal the land, and how can the people who live there and the people who use the metal both gain? Narration in Linda's voice, partly generated with AI. Photo: zebras in Pilanesberg National Park, South African Tourism, CC BY 2.0. Maps by the author; data from Natural Earth.
 #d34fec1e
@@ -1015,8 +1017,8 @@ Sponsors wanted
 Places, local trainers, tools and assessment, so that trainees from mining communities do not have to pay.
 #f1f780ca
 <1>¶</1>Wanted: language validators
-#f4878844
-Parts of this site were translated with AI, and Tender Desk now reads tenders in seven languages. Fluent speakers need to check both, so that nobody relies on a wrong word.
+#164a7a22
+Parts of this site were translated with AI, and Tender Desk now reads tenders in eight languages. Fluent speakers need to check both, so that nobody relies on a wrong word.
 #ae7c985d
 Swahili, isiZulu
 #d16b8840
@@ -1029,14 +1031,14 @@ Arabic, Swahili, Amharic
 <1>¶</1>The words Tender Desk looks for
 #8563e79c
 A short list of words and phrases that tenders use, such as "must", "closing date" or "will be rejected". Tell me what is wrong and what is missing. Knowing public tenders helps.
-#bfc1d571
-French, Portuguese
+#fcf27e86
+French, Portuguese, Spanish
 #c473a949
 <1>¶</1>Tender wording, by people who answer tenders
-#8fdb9e22
-The same list in French and Portuguese, checked against the tenders you know, in your country.
-#3adbc94c
-All six languages
+#39e9ceae
+The same list in French, Portuguese and Spanish, checked against the tenders you know, in your country.
+#0675ff16
+All seven languages
 #e102ff81
 <1>¶</1>The example tenders
 #1fa60bd0
@@ -1109,10 +1111,10 @@ The free lessons of each hub can be downloaded as PDF, in the languages shown ne
 <1>Gaborone <2>en</2></1> <3>PDF en</3>
 #a7025bd9
 <1>Harare <2>en</2></1> <3>PDF en</3>
-#dff46a7f
-<1>Kingston <2>en</2></1> <3>PDF en</3>
-#f7fef42d
-<1>Already in:</1> I join all 21 hubs remotely, from France. In the English and French hubs I check those languages; in Addis Ababa, Luanda and Maputo I work in English and French. Until local people join, I run sessions online.
+#ccf82a53
+<1>Kingston <2>en · es</2></1> <3>PDF es</3> <4>PDF en</4>
+#96e1175f
+<1>Already in:</1> I join all 21 hubs remotely, from France. I check the English, French and Spanish texts; in Addis Ababa, Luanda and Maputo I work in English and French. Until local people join, I run sessions online.
 #4353deea
 <1>What comes back:</1> language corrections, local tender examples, and stories shared with consent.
 #84398db1
@@ -1141,8 +1143,8 @@ A sponsor pays for one of the items above, for example one talk or one community
 <1>¶</1>Grant partners
 #60fcffc2
 If your organisation is writing a grant that includes restoration with communities, mine rehabilitation, training or fair value chains, you can name me in it as trainer or consultant. For example, an NGO, a university or a conservation trust.
-#bbb0574a
-<1>What I bring:</1> the <2>offers on this site</2>, adapted to your project, in English or French.
+#0066b232
+<1>What I bring:</1> the <2>offers on this site</2>, adapted to your project, in English, French or Spanish.
 #c41880f8
 <1>When to ask:</1> grants take months to decide, so contact me while you write the proposal, not after it is funded.
 #13b481ce

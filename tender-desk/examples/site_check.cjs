@@ -17,7 +17,7 @@ const read = async f => { const doc = await pdfjsLib.getDocument({ data: new Uin
   for (const ex of ["land", "water", "trust", "knowledge", "wealth", "musanza"]) {
     const base = TD.siteCheck(await read(path.join(HERE, file(ex))));
     console.log(`${ex.padEnd(10)} English    ${base.map(x => x.page ? "x" : ".").join("")}`);
-    for (const l of ["fr", "pt", "sw", "zu", "ar", "am"]) {
+    for (const l of ["fr", "es", "pt", "sw", "zu", "ar", "am"]) {
       const f = path.join(HERE, file(ex, l)); if (!fs.existsSync(f)) continue;
       const pages = await read(f), lang = TD.tenderLang(pages);
       if (!TD.canCheckSite(pages)) { console.log(`${"".padEnd(10)} ${lang.padEnd(10)} (not checked)`); continue; }
@@ -30,7 +30,7 @@ const read = async f => { const doc = await pdfjsLib.getDocument({ data: new Uin
   /* The example plans mention all 14 points, in every language */
   /* and each of their commitments speaks of the same site points as in English (what the commitments export shows) */
   let enTags;
-  for (const l of ["", "fr.", "pt.", "sw.", "zu.", "ar.", "am."]) {
+  for (const l of ["", "fr.", "es.", "pt.", "sw.", "zu.", "ar.", "am."]) {
     const pages = await read(path.join(HERE, `plan.${l}pdf`)), s = TD.siteCheck(pages), missed = s.filter(x => !x.page).map(x => x.name);
     const lang = TD.tenderLang(pages), tags = TD.commitments(pages, TD.programmeStart(pages), pages.length).map(c => [TD.siteTags(c.quote, lang).join("; "), c.quote]);
     enTags = enTags || tags;

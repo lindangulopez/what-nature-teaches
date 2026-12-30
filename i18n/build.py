@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Builds the pages in pt/, sw/, zu/, ar/ and am/ from the English pages.
+"""Builds the pages in es/, pt/, sw/, zu/, ar/ and am/ from the English pages.
 
   python3 i18n/build.py list    prints the English texts that still lack a translation, and updates i18n/en.txt
   python3 i18n/build.py         writes the pages, unless a text is missing or an anchor (#...) would disappear
   python3 i18n/build.py --drop-anchors    the same, but lets anchors go: only for a section you removed on purpose
 
-Translations: i18n/pt.txt, sw.txt, zu.txt, ar.txt and am.txt, blocks of "#id", then the text. <1>..</1> stand for the links and bold of the English text.
+Translations: i18n/es.txt, pt.txt, sw.txt, zu.txt, ar.txt and am.txt, blocks of "#id", then the text. <1>..</1> stand for the links and bold of the English text.
 English texts: i18n/en.txt, written by this script with the same ids, so a reviewer can compare the two files.
 Heading anchors: i18n/anchors.json, English anchor to translated anchor. An anchor stays the same when the wording of its heading changes, so shared links keep working.
 The French pages and terms.html are written by hand in each language."""
@@ -14,10 +14,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = ["index.html", "privacy.html", "about/index.html", "decolonising-technology/index.html", "emp/index.html", "game/index.html", "ground-truth-session/index.html", "restoration/index.html", "summer-camp/index.html", "value-chains/index.html", "support/index.html", "vocational-training/index.html", "governance/index.html"]
 FR = {"index.html": "fr/", "privacy.html": "fr/confidentialite.html", "about/index.html": "fr/a-propos/", "decolonising-technology/index.html": "fr/decoloniser-la-technologie/", "emp/index.html": "fr/pge/", "game/index.html": "fr/jeu/", "ground-truth-session/index.html": "fr/seance-ground-truth/", "restoration/index.html": "fr/restauration/", "summer-camp/index.html": "fr/stage-ete/", "value-chains/index.html": "fr/chaines-de-valeur/", "support/index.html": "fr/soutenir/", "vocational-training/index.html": "fr/formation-professionnelle/", "governance/index.html": "fr/gouvernance/"}
 SITE = "https://lindangulopez.github.io/what-nature-teaches/"
-NAMES = {"en": "EN", "fr": "FR", "pt": "PT", "sw": "SW", "zu": "ZU", "ar": "AR", "am": "AM"}
-FULL = {"en": "English", "fr": "Français", "pt": "Português", "sw": "Kiswahili", "zu": "isiZulu", "ar": "العربية", "am": "አማርኛ"}
+NAMES = {"en": "EN", "fr": "FR", "es": "ES", "pt": "PT", "sw": "SW", "zu": "ZU", "ar": "AR", "am": "AM"}
+FULL = {"en": "English", "fr": "Français", "es": "Español", "pt": "Português", "sw": "Kiswahili", "zu": "isiZulu", "ar": "العربية", "am": "አማርኛ"}
 RTL = {"ar"}
-PDF = {"pt": "maputo", "sw": "nairobi", "zu": "johannesburg", "ar": "cairo", "am": "addis-ababa"}  # the lessons in PDF, in place of the English ones of Accra
+PDF = {"es": "kingston", "pt": "maputo", "sw": "nairobi", "zu": "johannesburg", "ar": "cairo", "am": "addis-ababa"}  # the lessons in PDF, in place of the English ones of Accra
 BLOCK = re.compile(r'(<(title|h[1-6]|p|li|td|th|caption|figcaption|summary|label|button|option|legend)\b[^>]*>|<(div) class="(?:num|label|time)"[^>]*>)(.*?)(</(?:\2|\3)>)', re.S)
 NAVA = re.compile(r'(<a\b[^>]*>)([^<]+)(</a>)')
 ATTR = re.compile(r'((?:alt|aria-label|content)=")([^"]*)(")')
@@ -86,7 +86,7 @@ def menus(s, page, lang):
     s = re.sub(r'([ \t]*<link rel="(?:stylesheet|icon)")', lambda m: heads(page) + "\n" + m[1], s, count=1)
     return re.sub(r'(?:<details class="menu langs">.*?</details>|<a class="lang".*</a>)(?=\s*</nav>)', switch(page, lang), s, count=1, flags=re.S)
 
-POSITIONS = {"pt": "open-positions", "sw": "open-positions", "zu": "open-positions", "ar": "open-positions", "am": "open-positions"}  # the open positions page in that language, written by graduates/src/build.mjs
+POSITIONS = {"es": "open-positions", "pt": "open-positions", "sw": "open-positions", "zu": "open-positions", "ar": "open-positions", "am": "open-positions"}  # the open positions page in that language, written by graduates/src/build.mjs
 def relink(s, page, lang):
     """Pages live one level deeper: links to translated pages stay inside the language, the rest goes up one level"""
     here = os.path.dirname(page); known = set(PAGES) | OWN
@@ -128,7 +128,7 @@ def cross(s, page, anchors, heads_en):
         return m[1] + m[2] + "#" + (anchors.get(to, {}).get(m[3], m[3]) if m[3] in heads_en.get(to, ()) else m[3]) + m[4]
     return re.sub(r'(href=")((?!https?:|mailto:)[^"#?]+)#([^"]+)(")', fix, s)
 
-NOTE = {"ar": 'تُرجمت هذه الصفحة بالذكاء الاصطناعي ولم يراجعها بعد متحدث يتقن العربية. مقاطع الفيديو بالإنجليزية. في حال وجود اختلاف، يُعتمد <a href="{}" hreflang="en">النص الإنجليزي</a>.', "am": 'ይህ ገጽ በAI የተተረጎመ ሲሆን ገና አማርኛን አቀላጥፎ በሚናገር ሰው አልተፈተሸም። ቪዲዮዎቹ በእንግሊዝኛ ናቸው። ልዩነት ካለ <a href="{}" hreflang="en">የእንግሊዝኛው ገጽ</a> ተቀባይነት አለው።', "pt": 'Esta página foi traduzida com IA e ainda não foi verificada por um falante fluente. Os vídeos estão em inglês. Em caso de diferença, vale a <a href="{}" hreflang="en">página em inglês</a>.', "sw": 'Ukurasa huu ulitafsiriwa kwa AI na bado haujakaguliwa na mzungumzaji fasaha. Video ni za Kiingereza. Ikiwa kuna tofauti, <a href="{}" hreflang="en">ukurasa wa Kiingereza</a> ndio unaotumika.', "zu": 'Leli khasi lihunyushwe nge-AI futhi alikahlolwa umuntu okhuluma kahle isiZulu. Amavidiyo angesiNgisi. Uma kukhona umehluko, kusebenza <a href="{}" hreflang="en">ikhasi lesiNgisi</a>.'}
+NOTE = {"es": 'Esta página se tradujo con IA. Linda Angulo Lopez, que también trabaja en español, todavía tiene que revisarla. Los vídeos están en inglés. En caso de diferencia, prevalece la <a href="{}" hreflang="en">página en inglés</a>.', "ar": 'تُرجمت هذه الصفحة بالذكاء الاصطناعي ولم يراجعها بعد متحدث يتقن العربية. مقاطع الفيديو بالإنجليزية. في حال وجود اختلاف، يُعتمد <a href="{}" hreflang="en">النص الإنجليزي</a>.', "am": 'ይህ ገጽ በAI የተተረጎመ ሲሆን ገና አማርኛን አቀላጥፎ በሚናገር ሰው አልተፈተሸም። ቪዲዮዎቹ በእንግሊዝኛ ናቸው። ልዩነት ካለ <a href="{}" hreflang="en">የእንግሊዝኛው ገጽ</a> ተቀባይነት አለው።', "pt": 'Esta página foi traduzida com IA e ainda não foi verificada por um falante fluente. Os vídeos estão em inglês. Em caso de diferença, vale a <a href="{}" hreflang="en">página em inglês</a>.', "sw": 'Ukurasa huu ulitafsiriwa kwa AI na bado haujakaguliwa na mzungumzaji fasaha. Video ni za Kiingereza. Ikiwa kuna tofauti, <a href="{}" hreflang="en">ukurasa wa Kiingereza</a> ndio unaotumika.', "zu": 'Leli khasi lihunyushwe nge-AI futhi alikahlolwa umuntu okhuluma kahle isiZulu. Amavidiyo angesiNgisi. Uma kukhona umehluko, kusebenza <a href="{}" hreflang="en">ikhasi lesiNgisi</a>.'}
 def main():
     texts, where = {}, {}
     def collect(t): texts.setdefault(ident(t), t); return t
