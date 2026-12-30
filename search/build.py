@@ -121,6 +121,9 @@ def build():
             f = f"hubs/johannesburg/{s}-fact-sheet.pdf"
             text = subprocess.run(["pdftotext", str(ROOT / f), "-"], capture_output=True, text=True, check=True).stdout
             index[l].append([f, "Fact sheet (PDF)", s.replace("-", " ").title() + " fact sheet", clean(re.sub(r"(?:\b\w\s+){5,}", "", text))])
+    text = [clean(subprocess.run(["pdftotext", "-f", n, "-l", n, str(ROOT / "hubs/kingston/five-places.pdf"), "-"], capture_output=True, text=True, check=True).stdout) for n in "12"]
+    index["en"].append(["hubs/kingston/five-places.pdf", "Summary (PDF)", "Five places for the Kingston hub", text[0]])
+    index["es"].append(["hubs/kingston/five-places.pdf#page=2", "Resumen (PDF)", "Cinco lugares para el polo de Kingston", text[1]])
     return {l: "[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in v) + "\n]\n" for l, v in index.items()}
 
 

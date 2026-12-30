@@ -31,6 +31,7 @@ language:['Language checker','Speaks a language of the hub fluently, and checks 
 facilitator:['Co-facilitator','Runs the sessions in a hub, on site or online.'],
 member:['Member','Belongs to a hub, takes part and meets the others.']};
 const SPOKES=['Listen first','Pioneer grasses','Wetland filter','Local knowledge','Local processing'];
+const spots=(h,n)=>[h.places,h.abroad,h.region].filter(Boolean).map(s=>s.en[n]);// the places of a hub for one topic
 const held={},MAX={'co-leader':2,'spoke-leader':3,contributor:10};// the limits: per hub for co-leaders, per spoke of each hub for the others
 // A profile from GitHub is built only if Linda has put the label "approved" on its request.
 const approved=n=>{try{return JSON.parse(execFileSync('gh',['issue','view',String(n),'--repo','lindangulopez/what-nature-teaches','--json','labels'],{encoding:'utf8',stdio:['ignore','pipe','ignore']})).labels.some(l=>l.name==='approved')}catch{return false}};
@@ -51,7 +52,7 @@ for(const p of people){
     if(MAX[r.role]&&Array.isArray(r.hubs))for(const h of r.hubs){const k=[r.role,h,r.spoke].filter(Boolean).join(', ');(held[k]??=[]).push(p);if(held[k].length>MAX[r.role])bad.push(`${k}: already ${held[k].slice(0,-1).map(x=>x.name).join(', ')}`)}
     if(r.hubs!=='all'&&!(r.hubs?.length&&r.hubs.every(s=>hubs.some(h=>h.slug===s))))bad.push(`hubs of ${r.role}`);
     if(r.hubs==='all'&&MAX[r.role])bad.push(`name the hubs of ${r.role}`);
-    if(r.place){const h=r.hubs.length===1&&hubs.find(x=>x.slug===r.hubs[0]),n=SPOKES.indexOf(r.spoke);if(!h||!h.places||![h.places.en[n],h.abroad.en[n]].includes(r.place))bad.push(`place ${r.place}: not a place of this hub and topic`)}
+    if(r.place){const h=r.hubs.length===1&&hubs.find(x=>x.slug===r.hubs[0]),n=SPOKES.indexOf(r.spoke);if(!h||!spots(h,n).includes(r.place))bad.push(`place ${r.place}: not a place of this hub and topic`)}
   }
   for(const c of p.certificates){
     if(!/^WNT-\d{8}-[A-Z]{3}-[A-Z2-9]{8}$/.test(c.number||''))bad.push('number');
@@ -203,13 +204,14 @@ const slot=(p,name)=>p?`<li class="slot"><span class="avatar">${p.avatar?WNTAvat
 const row=(r,h,s,name)=>`<ul class="slots ${r}" data-role="${r}">${places(r,h,s).map(p=>slot(p,name)).join('')}</ul>`;
 const free=(r,h,s)=>places(r,h,s).filter(p=>!p).length;
 const btn=(r,h,s,title,label,task)=>free(r,h,s)?`<a class="button" data-role="${r}" href="${e(ask(title,s,h,task))}">${label}</a>`:'<span class="small">All places are taken.</span>';
-// the places of a hub of 2027: each one can be chosen, and the hub of the same country points to it
-const anchor=x=>'place-'+x.split(',')[0].normalize('NFD').toLowerCase().replace(/[^a-z]+/g,'-');
+// the places of a hub: each one can be chosen, and the hub of the same country points to it
+const anchor=x=>'place-'+x.split(',')[0].normalize('NFD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^a-z]+/g,'-');
 const inPlace=(h,s,x)=>[['contributor','Volunteer','volunteer'],['spoke-leader','Spoke leader','lead this topic']].filter(([k])=>free(k,h,s)).map(([k,t,label])=>`<a data-role="${k}" href="${e(ask(t,s,h,'in '+x))}" aria-label="${label}: ${e(x)}">${label}</a>`).join(' · ')||'all places are taken';
 const near=h=>hubs.flatMap(o=>o===h||!o.abroad?[]:o.abroad.en.filter(x=>x.split(', ').pop()===h.name.en.split(', ').pop()).map(x=>`        <p>In ${e(x.split(', ').pop())}? <a href="#${anchor(x)}">${e(x.split(',')[0])}</a> is planned for ${o.year}, with the ${e(o.name.en.split(',')[0])} hub. You can volunteer now.</p>\n`)).join('');
 // the same places by country, for people whose country has no hub
 const land=x=>x.split(', ').pop();
-const planned=Object.entries(hubs.filter(h=>h.abroad).flatMap(h=>[...h.places.en.map(x=>[land(h.name.en),x]),...h.abroad.en.map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
+const planned=y=>Object.entries(hubs.filter(h=>h.year===y).flatMap(h=>[...(h.places?.en||[]).map(x=>[land(h.name.en),x]),...[h.abroad,h.region].flatMap(s=>s?.en||[]).map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
+const YEARS=[...new Set(hubs.filter(h=>spots(h,0).length).map(h=>h.year))];
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
 const SHEET={en:'Fact sheet (PDF)',fr:'Fiche d’information (PDF, en anglais)',es:'Ficha informativa (PDF, en inglés)',pt:'Ficha informativa (PDF, em inglês)',sw:'Karatasi ya taarifa (PDF, kwa Kiingereza)',zu:'Ikhasi lamaqiniso (PDF, ngesiNgisi)',ar:'صحيفة حقائق (PDF، بالإنجليزية)',am:'የመረጃ ወረቀት (PDF፣ በእንግሊዝኛ)'};// about bauxite land in Saint Ann
@@ -223,10 +225,10 @@ main:`${SHAPE}<section class="hero">
         <label>1. Where?
           <select id="pick-where" required>
             <option value="">Choose a place</option>
-            <optgroup label="Places planned for 2027">
-${planned.flatMap(([c,a])=>a.map(x=>`              <option value="${anchor(x)}">${e(c)}: ${e(x.split(',')[0])}</option>`)).join('\n')}
+${YEARS.map(y=>`            <optgroup label="Places planned for ${y}">
+${planned(y).flatMap(([c,a])=>a.map(x=>`              <option value="${anchor(x)}">${e(c)}: ${e(x.split(',')[0])}</option>`)).join('\n')}
             </optgroup>
-            <optgroup label="The 21 hubs">
+`).join('')}            <optgroup label="The 21 hubs">
 ${hubs.map(h=>`              <option value="${h.slug}">${e(h.name.en)} (${h.year})</option>`).join('\n')}
             </optgroup>
           </select>
@@ -258,11 +260,11 @@ ${SPOKES.map((s,n)=>`            <option value="${n+1}">${cap(TOPIC[s])}: ${DUTY
     <section id="hubs">
       <h2>Choose your hub</h2>
 <!--search-->
-      <p id="places-2027">Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:</p>
+${YEARS.map(y=>`      <p id="places-${y}">Do you know one of the places planned for ${y}? Choose it here, to volunteer there or to lead its topic:</p>
       <ul class="by-country">
-${planned.map(([c,a])=>`        <li><strong>${e(c)}</strong>: ${a.map(x=>`<a href="#${anchor(x)}">${e(x.split(',')[0])}</a>`).join(' · ')}</li>`).join('\n')}
+${planned(y).map(([c,a])=>`        <li><strong>${e(c)}</strong>: ${a.map(x=>`<a href="#${anchor(x)}">${e(x.split(',')[0])}</a>`).join(' · ')}</li>`).join('\n')}
       </ul>
-      <p>For another place, open the hub nearest to you:</p>
+`).join('')}      <p>For another place, open the hub nearest to you:</p>
 ${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class="hub-open lead-card">
         <span class="avatar">${p.avatar?WNTAvatar.draw(p.avatar,`Avatar of ${p.name}`):BLANK}</span>
         <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>Leader, all ${hubs.length} hubs. I will be working with you, whichever hub you choose.</p>
@@ -271,9 +273,10 @@ ${people.filter(p=>p.roles.some(r=>r.role==='leader')).map(p=>`      <div class=
         <summary><strong>${e(h.name.en)}</strong> <span>opens in ${h.year} · ${count(h)} places open</span></summary>
 ${near(h)}${people.flatMap(p=>p.roles.filter(r=>r.role==='language'&&(r.hubs==='all'||r.hubs.includes(h.slug))).map(r=>`        <p><strong><a href="../${p.slug}/">${e(p.name)}</a></strong><br>${e(title(r))}${r.language?`: ${e(r.language)}`:''}. This hub opens in ${h.year}, and we can start to collaborate now.</p>\n`)).join('')}        <div class="place">
           <h3>Co-leaders</h3>
-          <p>Lead the hub with me: plan its sessions and support its spoke leaders.${h.abroad?' The two co-leaders share the work: one for the places in this country, one for the places in the Caribbean and elsewhere in Africa.':''}</p>
+          <p>Lead the hub with me: plan its sessions and support its spoke leaders.${h.abroad?' The two co-leaders share the work: one for the places in this country, one for the places in the Caribbean and elsewhere in Africa.':h.region?' One of the two co-leaders looks after the five places below, and speaks English and Spanish fluently.':''}</p>
           ${row('co-leader',h,'','Co-leader')}
-          <p>${h.abroad?`${btn('co-leader',h,'','Co-leader','Co-lead the places in this country','places in this country')} ${btn('co-leader',h,'','Co-leader','Co-lead the places in the Caribbean and elsewhere in Africa','places in the Caribbean and elsewhere in Africa')}`:btn('co-leader',h,'','Co-leader','Co-lead this hub')}</p>
+          <p>${h.abroad?`${btn('co-leader',h,'','Co-leader','Co-lead the places in this country','places in this country')} ${btn('co-leader',h,'','Co-leader','Co-lead the places in the Caribbean and elsewhere in Africa','places in the Caribbean and elsewhere in Africa')}`:`${btn('co-leader',h,'','Co-leader','Co-lead this hub')}${h.region?` ${btn('co-leader',h,'','Co-leader','Co-lead the five places','the five places, in English and Spanish')}`:''}`}</p>${h.region?`
+          <p>These five places are planned. No partner has joined there yet. <a href="../../hubs/${h.slug}/five-places.pdf">Why these five places? (PDF, in English and Spanish)</a></p>`:''}
           <p class="small">Other tasks for the whole hub: <a href="${e(ask('Language checker','',h))}">check a language</a> · <a href="${e(ask('Co-facilitator','',h))}">run sessions</a></p>
         </div>
 ${SPOKES.map((s,n)=>`        <div class="place">
@@ -281,9 +284,9 @@ ${SPOKES.map((s,n)=>`        <div class="place">
           <ul class="tasks">
 ${DUTY[s].filter((_,k)=>k<3||COAST.has(h.slug)).map(t=>`            <li>${free('contributor',h,s)?`<a href="${e(ask('Volunteer',s,h,t))}">${t}</a>`:t}</li>`).join('\n')}
           </ul>
-${h.abroad?`          <p>Places in ${h.year}:</p>
+${spots(h,n).length?`          <p>Places in ${h.year}:</p>
           <ul class="in-place">
-${[h.places.en[n],h.abroad.en[n]].map(x=>`            <li id="${anchor(x)}"><strong>${e(x)}</strong>: ${inPlace(h,s,x)}${x==='Saint Ann, Jamaica'?'<!--sheet-->':''}</li>`).join('\n')}
+${spots(h,n).map(x=>`            <li id="${anchor(x)}"><strong>${e(x)}</strong>: ${inPlace(h,s,x)}${x==='Saint Ann, Jamaica'?'<!--sheet-->':''}</li>`).join('\n')}
           </ul>\n`:''}          ${row('spoke-leader',h,s,'Leader')}
           ${row('contributor',h,s,'Volunteer')}
           <p>${btn('spoke-leader',h,s,'Spoke leader','Lead this topic')} ${btn('contributor',h,s,'Volunteer','Volunteer')}</p>
@@ -327,7 +330,7 @@ const $=id=>document.getElementById(id),ways=$('ways'),FORM='https://survey123.a
 const choose=a=>{const place=new URL(a.href).searchParams.get('place');$('ways-place').textContent=a.dataset.say||place;$('ways-form').href=FORM+encodeURIComponent('role, '+place+'. My languages: ');$('ways-issue').href=a.href;ways.showModal();ways.scrollTop=0};
 ways.addEventListener('click',ev=>{if(ev.target!==ways)return;const b=ways.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)ways.close()});
 // a click on a blank profile does the same as the button of its role; the buttons serve the keyboard
-// the choice in the introduction clicks the link of that place or hub; a place of 2027 has one topic
+// the choice in the introduction clicks the link of that place or hub; a place has one topic
 const pick=$('pick'),where=$('pick-where'),what=$('pick-topic');pick.hidden=false;
 const sync=()=>{const li=where.value.startsWith('place-')&&$(where.value);if(li)what.value=[...li.closest('details').querySelectorAll('.place')].indexOf(li.closest('.place'));else if(what.disabled)what.value='';what.disabled=!!li;$('pick-said').textContent=li?'This place has one topic.':''};
 // a link such as ?hub=accra, from the maps, chooses the hub
@@ -337,12 +340,11 @@ pick.addEventListener('submit',ev=>{ev.preventDefault();const t=$(where.value),a
 // the search box keeps the topics that contain every word typed, with the name of their hub, and opens the hubs when there are three or fewer
 const find=$('find'),plain=t=>t.normalize('NFD').replace(/\\p{M}/gu,'').replace(/\u2019/g,"'").toLowerCase(),view=(el,ok)=>{el.style.display=ok?'':'none'};
 const hubs=[...document.querySelectorAll('details.hub-open')].map(d=>({d,open:d.open,places:[...d.querySelectorAll('.place')].map(p=>({p,text:plain(d.querySelector('summary').textContent+' '+p.textContent)}))}));
-const list=[...document.querySelectorAll('.by-country li')].map(li=>({li,text:plain(li.textContent)}));
+const lists=[...document.querySelectorAll('.by-country')].map(ul=>({ul,lis:[...ul.children].map(li=>({li,text:plain(li.textContent)}))}));
 const seek=()=>{const words=plain(find.value).split(/\\s+/).filter(Boolean),has=t=>words.every(w=>t.includes(w)),c=$('find-count').dataset;
   const kept=hubs.filter(h=>{let any=false;for(const {p,text} of h.places){const ok=has(text);view(p,ok);any||=ok}view(h.d,any);return any}),n=kept.length;
   for(const h of hubs)h.d.open=words.length?n<=3&&kept.includes(h):h.open;
-  let near=0;for(const {li,text} of list){const ok=has(text);view(li,ok);near+=ok}
-  for(const el of [$('places-2027'),document.querySelector('.by-country')])view(el,near);
+  for(const {ul,lis} of lists){let near=0;for(const {li,text} of lis){const ok=has(text);view(li,ok);near+=ok}for(const el of [ul,ul.previousElementSibling])view(el,near)}
   $('find-count').textContent=!words.length?'':n===0?c.none:n===1?c.one:c.many.replace('{n}',n)};
 find.parentNode.hidden=false;find.addEventListener('input',seek);if(find.value)seek();
 // a link to a hub or a place that the search hides shows everything again

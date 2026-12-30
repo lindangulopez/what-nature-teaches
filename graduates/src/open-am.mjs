@@ -1,8 +1,8 @@
 // The Amharic texts of the open positions page, am/open-positions/. See open-text.mjs.
 const COUNTRY={'South Africa':'ደቡብ አፍሪካ',Ghana:'ጋና','Democratic Republic of the Congo':'ዴሞክራሲያዊ ሪፐብሊክ ኮንጎ',Kenya:'ኬንያ',Botswana:'ቦትስዋና',Jamaica:'ጃማይካ',Senegal:'ሴኔጋል',Ethiopia:'ኢትዮጵያ',Madagascar:'ማዳጋስካር',Nigeria:'ናይጄሪያ',Zambia:'ዛምቢያ',Namibia:'ናሚቢያ',Zimbabwe:'ዚምባብዌ',Rwanda:'ሩዋንዳ','Côte d’Ivoire':'ኮት ዲቯር',Guinea:'ጊኒ',Morocco:'ሞሮኮ',Algeria:'አልጄሪያ',Egypt:'ግብፅ',Mozambique:'ሞዛምቢክ',Angola:'አንጎላ',
-Barbados:'ባርቤዶስ',Comoros:'ኮሞሮስ','French Guiana':'የፈረንሳይ ጉያና',Guyana:'ጉያና',Liberia:'ላይቤሪያ',Malawi:'ማላዊ','Sierra Leone':'ሴራሊዮን','Trinidad and Tobago':'ትሪኒዳድና ቶቤጎ',Uganda:'ኡጋንዳ',
+'Puerto Rico':"ፖርቶ ሪኮ",'Dominican Republic':"ዶሚኒካን ሪፐብሊክ",Barbados:'ባርቤዶስ',Comoros:'ኮሞሮስ','French Guiana':'የፈረንሳይ ጉያና',Guyana:'ጉያና',Liberia:'ላይቤሪያ',Malawi:'ማላዊ','Sierra Leone':'ሴራሊዮን','Trinidad and Tobago':'ትሪኒዳድና ቶቤጎ',Uganda:'ኡጋንዳ',
 'KwaZulu-Natal':'ክዋዙሉ-ናታል',Limpopo:'ሊምፖፖ',Gauteng:'ጋውቴንግ',Mpumalanga:'ምፑማላንጋ','North West':'ሰሜን ምዕራብ'};
-const TOWN={Johannesburg:'ጆሃንስበርግ',Accra:'አክራ',Kinshasa:'ኪንሻሳ',Nairobi:'ናይሮቢ',Gaborone:'ጋቦሮኔ',Kingston:'ኪንግስተን',Dakar:'ዳካር','Addis Ababa':'አዲስ አበባ',Antananarivo:'አንታናናሪቮ',Abuja:'አቡጃ',Lusaka:'ሉሳካ',Windhoek:'ዊንድሁክ',Harare:'ሐራሬ',Kigali:'ኪጋሊ',Abidjan:'አቢጃን',Conakry:'ኮናክሪ',Rabat:'ራባት',Algiers:'አልጀርስ',Cairo:'ካይሮ',Maputo:'ማፑቶ',Luanda:'ሉዋንዳ',
+const TOWN={Adjuntas:'አድሁንታስ',Content:'ኮንተንት','Cotuí':'ኮቱዪ',Pedernales:'ፔዴርናሌስ',Barahona:'ባራኦና',Johannesburg:'ጆሃንስበርግ',Accra:'አክራ',Kinshasa:'ኪንሻሳ',Nairobi:'ናይሮቢ',Gaborone:'ጋቦሮኔ',Kingston:'ኪንግስተን',Dakar:'ዳካር','Addis Ababa':'አዲስ አበባ',Antananarivo:'አንታናናሪቮ',Abuja:'አቡጃ',Lusaka:'ሉሳካ',Windhoek:'ዊንድሁክ',Harare:'ሐራሬ',Kigali:'ኪጋሊ',Abidjan:'አቢጃን',Conakry:'ኮናክሪ',Rabat:'ራባት',Algiers:'አልጀርስ',Cairo:'ካይሮ',Maputo:'ማፑቶ',Luanda:'ሉዋንዳ',
 'Richards Bay':'ሪቻርድስ ቤይ',Phalaborwa:'ፋላቦርዋ',Krugersdorp:'ክሩገርስዶርፕ',eMalahleni:'ኢማላህሌኒ',Rustenburg:'ሩስተንበርግ',Nkroful:'ንክሮፉል',Kenyasi:'ኬንያሲ',Keta:'ኬታ',Tarkwa:'ታርክዋ',Obuasi:'ኦቡዋሲ',
 'Saint Ann':'ሴንት አን',Nioumachioi:'ኒዩማሺዋ','Saint-Laurent-du-Maroni':'ሳን-ሎራን-ዱ-ማሮኒ','Saint Andrew':'ሴንት አንድሩ',Karonga:'ካሮንጋ','Moyamba District':'የሞያምባ አውራጃ',Guaico:'ጓይኮ',Kasese:'ካሴሴ',Yekepa:'ዬኬፓ',Linden:'ሊንደን'};
 const TOPIC={Trust:'እምነት',Land:'መሬት',Water:'ውሃ',Knowledge:'ዕውቀት','Local wealth':'የአካባቢ ሀብት'};
@@ -13,7 +13,7 @@ const DUTY={'Meet people and listen':'ከሰዎች ጋር መገናኘትና ማ
 'Record what elders agree to share':'ሽማግሌዎች ለማካፈል የፈቀዱትን መመዝገብ','Teach the lessons':'ትምህርቶቹን ማስተማር','Take photos from the same point each season':'በየወቅቱ ከአንድ ቦታ ፎቶ ማንሳት','Map mangroves and beaches':'የማንግሮቭ ደኖችንና የባሕር ዳርቻዎችን ካርታ መሥራት',
 'Help local firms read a tender':'የአካባቢ ድርጅቶች ጨረታ እንዲያነቡ መርዳት','Price a job':'የሥራ ዋጋ መተመን','Start or support a cooperative':'የኅብረት ሥራ ማኅበር መጀመር ወይም መደገፍ','Find work linked to the coast':'ከባሕር ዳርቻ ጋር የተያያዘ ሥራ ማግኘት'};
 const ROLE={Volunteer:'በጎ ፈቃደኛ','Spoke leader':'የቅርንጫፍ መሪ','Co-leader':'ተባባሪ መሪ','Language checker':'የቋንቋ መርማሪ','Co-facilitator':'ተባባሪ አመቻች'};
-const SHARE={'places in this country':'የዚህ አገር ቦታዎች','places in the Caribbean and elsewhere in Africa':'በካሪቢያንና በሌሎች የአፍሪካ አገሮች ያሉ ቦታዎች'};
+const SHARE={'the five places, in English and Spanish':"አምስቱ ቦታዎች፣ በእንግሊዝኛና በስፓኒሽ",'places in this country':'የዚህ አገር ቦታዎች','places in the Caribbean and elsewhere in Africa':'በካሪቢያንና በሌሎች የአፍሪካ አገሮች ያሉ ቦታዎች'};
 const LANGUAGE={Spanish:'ስፓኒሽ',Arabic:'አረብኛ',French:'ፈረንሳይኛ',Portuguese:'ፖርቱጋልኛ',Swahili:'ስዋሂሊ',isiZulu:'ዙሉ',Amharic:'አማርኛ',English:'እንግሊዝኛ'};
 const TEXT={...TOPIC,...SPOKE,...DUTY,
 "See":"","the open tasks on the project board":"ክፍት ሥራዎችን በፕሮጀክቱ ሰሌዳ ላይ","and":"እና","the milestones to 2037":"እስከ 2037 ያሉትን ዋና ዋና ምዕራፎች",", on GitHub.":" በGitHub ላይ ይመልከቱ (በእንግሊዝኛ)።",
@@ -37,6 +37,7 @@ const TEXT={...TOPIC,...SPOKE,...DUTY,
 'In Jamaica?':'ጃማይካ ውስጥ ነዎት?',
 'Co-leaders':'ተባባሪ መሪዎች','Co-leader':'ተባባሪ መሪ',Leader:'መሪ',Volunteer:'በጎ ፈቃደኛ',volunteer:'በጎ ፈቃደኛ ይሁኑ','lead this topic':'ይህን ርዕስ ይምሩ','Lead this topic':'ይህን ርዕስ ይምሩ','all places are taken':'ሁሉም ቦታዎች ተይዘዋል','All places are taken.':'ሁሉም ቦታዎች ተይዘዋል።',
 'Lead the hub with me: plan its sessions and support its spoke leaders.':'ማዕከሉን ከእኔ ጋር ይምሩ፦ ስብሰባዎቹን ያቅዱ፣ የቅርንጫፍ መሪዎቹንም ይደግፉ።',
+"Lead the hub with me: plan its sessions and support its spoke leaders. One of the two co-leaders looks after the five places below, and speaks English and Spanish fluently.":"ማዕከሉን ከእኔ ጋር ይምሩ፦ ስብሰባዎቹን ያቅዱ፣ የቅርንጫፍ መሪዎቹንም ይደግፉ። ከሁለቱ ተባባሪ መሪዎች አንዱ ከታች ያሉትን አምስት ቦታዎች ይከታተላል፣ እንግሊዝኛና ስፓኒሽም አቀላጥፎ ይናገራል።","Co-lead the five places":"አምስቱን ቦታዎች በጋራ ይምሩ","These five places are planned. No partner has joined there yet.":"እነዚህ አምስት ቦታዎች ታቅደዋል። እስካሁን እዚያ የተቀላቀለ አጋር የለም።","Why these five places? (PDF, in English and Spanish)":"ለምን እነዚህ አምስት ቦታዎች? (PDF፣ በእንግሊዝኛና በስፓኒሽ)",
 'Lead the hub with me: plan its sessions and support its spoke leaders. The two co-leaders share the work: one for the places in this country, one for the places in the Caribbean and elsewhere in Africa.':'ማዕከሉን ከእኔ ጋር ይምሩ፦ ስብሰባዎቹን ያቅዱ፣ የቅርንጫፍ መሪዎቹንም ይደግፉ። ሁለቱ ተባባሪ መሪዎች ሥራውን ይከፋፈላሉ፦ አንዱ ለዚህ አገር ቦታዎች፣ ሌላው በካሪቢያንና በሌሎች የአፍሪካ አገሮች ላሉ ቦታዎች።',
 'Co-lead this hub':'ይህን ማዕከል በጋራ ይምሩ','Co-lead the places in this country':'የዚህን አገር ቦታዎች በጋራ ይምሩ','Co-lead the places in the Caribbean and elsewhere in Africa':'በካሪቢያንና በሌሎች የአፍሪካ አገሮች ያሉ ቦታዎችን በጋራ ይምሩ',
 'Other tasks for the whole hub:':'ለመላው ማዕከል ሌሎች ተግባራት፦','check a language':'ቋንቋ ይመርምሩ','run sessions':'ስብሰባዎችን ያካሂዱ',

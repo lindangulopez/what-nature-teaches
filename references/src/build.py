@@ -16,6 +16,7 @@ KINDS = {"news": "News article", "study": "Study", "law": "Law or regulation", "
          "book": "Book", "policy": "Policy or strategy", "essay": "Essay or speech", "review": "Book review", "project": "Project page"}
 SHEETS = {"saint-ann": ("Saint Ann fact sheet", "../hubs/johannesburg/saint-ann-fact-sheet.pdf"),
           "phalaborwa": ("Phalaborwa fact sheet", "../hubs/johannesburg/phalaborwa-fact-sheet.pdf"),
+          "kingston": ("Five places for the Kingston hub", "../hubs/kingston/five-places.pdf"),
           "decolonising": ("Decolonising technology, on one page", "../news/decolonising-technology.pdf")}
 # A source with the keyword "decolonising technology" links to these pages
 DECOLONISING = [("Decolonising technology, the talk on fair value chains", "../news/#decolonising-technology-fair-value-chains"),
@@ -26,7 +27,7 @@ COUNTRY = {"South Africa": "johannesburg", "Ghana": "accra", "DR Congo": "kinsha
            "Zimbabwe": "harare", "Rwanda": "kigali", "Côte d'Ivoire": "abidjan", "Guinea": "conakry", "Morocco": "rabat", "Algeria": "algiers",
            "Egypt": "cairo", "Mozambique": "maputo", "Angola": "luanda"}
 # Official sites that hubs/src/sites.mjs does not have: [environment, mines]
-EXTRA = {"Sierra Leone": ["", "https://www.nma.gov.sl/"], "Senegal": ["https://www.denv.gouv.sn/", "https://energie.gouv.sn/"]}
+EXTRA = {"Dominican Republic": ["https://ambiente.gob.do/", "https://mem.gob.do/"], "Sierra Leone": ["", "https://www.nma.gov.sl/"], "Senegal": ["https://www.denv.gouv.sn/", "https://energie.gouv.sn/"]}
 e = html.escape
 
 

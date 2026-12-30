@@ -6,7 +6,7 @@ export function translate(html,L,{hubs,people}){
   const {COUNTRY,TOWN,TOPIC,SPOKE,DUTY,ROLE,SHARE,LANGUAGE,TEXT,ATTR,SAY}=L,spaced=L.spaced||(s=>s),comma=L.comma||', ',town=x=>TOWN[x]||x;
   const spot=x=>{const [a,b]=x.split(', ');if(!COUNTRY[b])throw Error(`No ${L.lang} for the place: ${x}`);return town(a)+comma+COUNTRY[b]};
   const names=new Set(people.map(p=>p.name)),hub=Object.fromEntries(hubs.map(h=>[h.name.en,spot(h.name.en)]));
-  const spots=new Set(hubs.flatMap(h=>h.abroad?[...h.places.en,...h.abroad.en]:[])),towns=new Set([...spots].map(x=>x.split(',')[0]));
+  const spots=new Set(hubs.flatMap(h=>[h.places,h.abroad,h.region].flatMap(s=>s?.en||[]))),towns=new Set([...spots].map(x=>x.split(',')[0]));
   const lost=new Set();
   const RULES=[
     [/^([\d,]+) places are open in (\d+) hubs\.$/,(_,a,b)=>SAY.open(a.replace(/,/g,''),b)],
@@ -24,6 +24,7 @@ export function translate(html,L,{hubs,people}){
     if(t==='.'&&L.stop)return L.stop;if(!/\p{L}/u.test(t))return t;if(t[0]==='§')return t.slice(1);
     let r=extra[t]??TEXT[t]??hub[t]??(spots.has(t)?spot(t):towns.has(t)?town(t):COUNTRY[t]??(names.has(t)?t:null));
     for(const [re,f] of RULES){if(r!=null)break;const m=t.match(re);if(m)r=f(...m)||null}
+    if(r==null&&/2029/.test(t)){const u=t.replace('2029','2027');r=(extra[u]??TEXT[u])?.replace('2027','2029')}// the sentences about the places of 2027 serve for 2029 too
     if(r==null){lost.add(t);return t}
     return spaced(r)};
   const chosen=p=>{const m=p.match(/^([^:]+): (?:([a-z ]+) \(([^)]+)\), )?(.*)$/),h=Object.keys(hub).find(n=>m[4].startsWith(n)),rest=m[4].slice(h.length).replace(/^, /,'');
@@ -43,7 +44,7 @@ export function translate(html,L,{hubs,people}){
   if(lost.size)throw Error(`No ${L.lang} in graduates/src/open-${L.lang}.mjs for:\n${[...lost].join('\n')}`);
   // the lists of countries, in the order of the language (the first group of the menu, then the list)
   const order=a=>a.sort((x,y)=>x.replace(/<[^>]*>/g,'').trim().localeCompare(y.replace(/<[^>]*>/g,'').trim(),L.lang));
-  body=body.replace(/(<ul class="by-country">\n)([\s\S]*?)(\n *<\/ul>)/,(_,a,b,c)=>a+order(b.split('\n')).join('\n')+c).replace(/(<optgroup [^>]*>\n)([\s\S]*?)(\n *<\/optgroup>)/,(_,a,b,c)=>a+order(b.split('\n')).join('\n')+c);
+  body=body.replace(/(<ul class="by-country">\n)([\s\S]*?)(\n *<\/ul>)/g,(_,a,b,c)=>a+order(b.split('\n')).join('\n')+c).replace(/(<optgroup [^>]*>\n)([\s\S]*?)(\n *<\/optgroup>)/g,(m,a,b,c)=>b.includes('value="accra"')?m:a+order(b.split('\n')).join('\n')+c);
   script=swap(script,"'. My languages: '",`'${SAY.languages}'`);script=swap(script,"'This place has one topic.'",`'${SAY.oneTopic}'`);script=swap(script,"'All the volunteer places are taken there. Please choose another.'",`'${SAY.full}'`);
   if(L.note)body=body.replace('</header>',()=>`</header>\n  <p class="tr-note">${L.note}</p>`);
   return body+script}
