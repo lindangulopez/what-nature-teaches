@@ -954,8 +954,8 @@ umhloli wolimi nomqhubi
 
 #b539cb57
 Xhasa izinkulumo zamahhala nezikhathi zomphakathi zokuBuyisela umhlaba ngemva kwezimayini, noma ubale u-Linda Angulo Lopez njengomqeqeshi noma umeluleki esicelweni sakho sesibonelelo.
-#473543a6
-Amagatsha angu-5 esizinda ngasinye
+#ff95b5fb
+Izihloko ezingu-5 zesizinda ngasinye
 
 #20ad4907
 <1>Sengikhona:</1> ngijoyina zonke izizinda ezingu-10 ngikude, ngisuka eFrance. Ezizindeni zesiNgisi nesiFulentshi ngihlola lezo zilimi; e-Addis Ababa, eLuanda naseMaputo ngisebenza ngesiNgisi nesiFulentshi. Kuze kujoyine abantu bendawo, ngiqhuba izikhathi ku-inthanethi.
@@ -1207,8 +1207,8 @@ Le webhusayithi isingathwa ku-GitHub Pages. Ayibeki amakhukhi. Ibala ukuvakashel
 #d2583a68
 <1>¶</1>Izizinda namagatsha kulo lonke elase-Afrika
 
-#ac3734a6
-Ukuze kufinyelelwe kubantu kulo lonke elase-Afrika ngezilimi zabo, umdlalo, i-Tender Desk nesayithi kudinga abantu abasendaweni: <1>izizinda zesifunda ezingu-20</1>, ngasinye ezweni elikhuluma ulimi lwe-Tender Desk, kanye <2>namagatsha angu-5 esizindeni ngasinye</2>, elilodwa kumaphuzu ngamunye <3>omdlalo i-Ground Truth</3>.
+#82f58bbd
+Ukuze kufinyelelwe kubantu kulo lonke elase-Afrika ngezilimi zabo, umdlalo, i-Tender Desk nesayithi kudinga abantu abasendaweni: <1>izizinda zesifunda ezingu-20</1>, ngasinye ezweni elikhuluma ulimi lwe-Tender Desk, kanye <2>namagatsha asuka esizindeni ngasinye</2>, anezihloko ezingu-5, esisodwa kumaphuzu ngamunye <3>omdlalo i-Ground Truth</3>.
 
 #487bf47e
 <1><2>Lalela kuqala</2> <3>ukwethembana komphakathi</3></1>
@@ -1499,8 +1499,8 @@ Uhola isizinda kanye nami: uhlela izikhathi zaso, usekela abaholi bamagatsha fut
 1 egatsheni ngalinye, 5 esizindeni ngasinye, 105 sebebonke
 #c6a099c3
 Umholi wegatsha
-#306bb7f1
-Unakekela elilodwa <1>lamagatsha angu-5</1> esizinda: wamukela ababambe iqhaza, wabe umsebenzi futhi azise umholi ongumlekeleli.
+#0130c081
+Unakekela esisodwa <1>sezihloko ezingu-5</1> zesizinda: wamukela ababambe iqhaza, wabe umsebenzi futhi azise umholi ongumlekeleli.
 #10850b93
 Awukho umkhawulo
 #eab0e952
@@ -1734,3 +1734,5 @@ Sesha kuyo yonke isayithi
 Sesha
 #2001ca08
 Español
+#40ad54d1
+<1>Ukukhula:</1> unyaka ngamunye omusha wengeza izindawo ezingu-20, ngaphandle kuka-2028, owengeza ezingu-40, ngoba abantu abaningi babonise intshisekelo. Indawo ngayinye entsha ixhunyaniswa nendawo esivele ikhona kunethiwekhi. Lokho kwenza izindawo ezingu-20 ngo-2027, ezingu-60 ngo-2028, ezingu-80 ngo-2029, nezingu-240 ngo-2037. Le nethiwekhi ingeyase-Afrika yonkana, futhi ivulekele abantu bomdabu wase-Afrika noma ngabe bahlala kuphi emhlabeni. Inhloso ukufinyelela emazweni angu-70: angu-54 e-Afrika nangu-16 eCaribbean (amazwe azimele angu-14 e-CARICOM, iDominican Republic neCuba). Izindawo ezifana neMartinique nePuerto Rico nazo ziyingxenye. EHaiti naseCuba, besingaqala ku-inthanethi kuphela.

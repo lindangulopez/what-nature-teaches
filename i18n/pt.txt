@@ -960,8 +960,8 @@ um revisor da língua e um co-facilitador
 
 #b539cb57
 Patrocine as palestras gratuitas e as sessões comunitárias de Restaurar a terra depois da mineração, ou inclua Linda Angulo Lopez como formadora ou consultora na sua candidatura.
-#473543a6
-Os 5 raios de cada polo
+#ff95b5fb
+Os 5 temas de cada polo
 
 #20ad4907
 <1>Já presente:</1> junto-me à distância, a partir de França, aos 10 polos. Nos polos de língua inglesa e francesa reviso essas línguas; em Adis Abeba, Luanda e Maputo trabalho em inglês e francês. Até se juntarem pessoas no terreno, conduzo sessões online.
@@ -1212,8 +1212,8 @@ Este sítio está alojado no GitHub Pages. Não usa cookies. Conta as visitas co
 #d2583a68
 <1>¶</1>Polos e raios em toda a África
 
-#ac3734a6
-Para chegar às pessoas em toda a África nas suas próprias línguas, o jogo, o Tender Desk e o site precisam de pessoas no terreno: <1>20 polos regionais</1>, cada um num país que fala uma língua do Tender Desk, e <2>5 raios por polo</2>, um para cada pontuação do <3>jogo Ground Truth</3>.
+#82f58bbd
+Para chegar às pessoas em toda a África nas suas próprias línguas, o jogo, o Tender Desk e o site precisam de pessoas no terreno: <1>20 polos regionais</1>, cada um num país que fala uma língua do Tender Desk, e <2>raios que partem de cada polo</2>, com 5 temas, um para cada pontuação do <3>jogo Ground Truth</3>.
 
 #487bf47e
 <1><2>Ouvir primeiro</2> <3>confiança da comunidade</3></1>
@@ -1498,8 +1498,8 @@ Lidera um polo comigo: planeia as sessões, apoia os líderes dos núcleos locai
 1 por núcleo local, 5 por polo, 105 no total
 #c6a099c3
 Líder de núcleo local
-#306bb7f1
-Cuida de um dos <1>5 núcleos locais</1> do polo: acolhe os contribuidores, reparte o trabalho e mantém o colíder informado.
+#0130c081
+Cuida de um dos <1>5 temas</1> do polo: acolhe os contribuidores, reparte o trabalho e mantém o colíder informado.
 #10850b93
 Sem limite
 #eab0e952
@@ -1733,3 +1733,5 @@ Pesquisar em todo o site
 Pesquisar
 #2001ca08
 Español
+#40ad54d1
+<1>Crescimento:</1> cada novo ano acrescenta 20 lugares, exceto 2028, que acrescenta 40, porque mais pessoas mostraram interesse. Cada novo lugar é ligado a um lugar que já está na rede. São 20 lugares em 2027, 60 em 2028, 80 em 2029 e 240 em 2037. A rede é pan-africana e está aberta à diáspora africana em todo o mundo. O objetivo é chegar a 70 países: 54 em África e 16 nas Caraíbas (os 14 Estados independentes da CARICOM, a República Dominicana e Cuba). Territórios como a Martinica e Porto Rico também fazem parte. No Haiti e em Cuba, começaríamos apenas em linha.

@@ -112,7 +112,7 @@ ${[...people].sort((a,b)=>a.name.localeCompare(b.name,'en')).map(card).join('\n'
       <ul>
 ${Object.values(ROLES).map(([n,d])=>`        <li><strong>${n}:</strong> ${d}</li>`).join('\n')}
       </ul>
-      <p>Each hub has five spokes, one per topic: ${SPOKES.map(topic).join(', ')}.</p>
+      <p>Spokes reach out from each hub to other places. Each one has one of five topics: ${SPOKES.map(topic).join(', ')}.</p>
       <p><strong>Still open:</strong> ${hubs.length*2-taken('co-leader')} of ${hubs.length*2} co-leaders, ${hubs.length*15-taken('spoke-leader')} of ${hubs.length*15} spoke leaders and ${(hubs.length*50-taken('contributor')).toLocaleString('en-GB')} of ${(hubs.length*50).toLocaleString('en-GB')} volunteers. <a href="open/">See each open position</a>. The <a href="../governance/">governance page</a> explains who decides what.</p>
       <p>You can ask for any role except Leader, for one hub or several. I read each request and designate the roles myself, after we have talked. A role can change or end at any time, if you or I ask.</p>
       <p>For now, the roles are voluntary. When <a href="../support/">sponsorship</a> comes in, co-facilitators will be paid a fair fee per session.</p>

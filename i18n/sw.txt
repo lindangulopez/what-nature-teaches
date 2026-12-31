@@ -960,8 +960,8 @@ mhakiki wa lugha na mwezeshaji-mwenza
 
 #b539cb57
 Fadhili mihadhara ya bure na vikao vya jamii vya Kurejesha ardhi baada ya uchimbaji madini, au mtaje Linda Angulo Lopez kama mkufunzi au mshauri katika ombi lako la ruzuku.
-#473543a6
-Matawi 5 ya kila kitovu
+#ff95b5fb
+Mada 5 za kila kitovu
 
 #20ad4907
 <1>Tayari nimo:</1> ninajiunga kwa mbali, kutoka Ufaransa, na vitovu vyote 10. Katika vitovu vya Kiingereza na Kifaransa ninakagua lugha hizo; Addis Ababa, Luanda na Maputo ninafanya kazi kwa Kiingereza na Kifaransa. Hadi watu wa mashinani watakapojiunga, ninaendesha vikao mtandaoni.
@@ -1212,8 +1212,8 @@ Tovuti hii inahifadhiwa kwenye GitHub Pages. Haiweki vidakuzi. Inahesabu ziara k
 #d2583a68
 <1>¶</1>Vitovu na matawi kote Afrika
 
-#ac3734a6
-Ili kuwafikia watu kote Afrika kwa lugha zao wenyewe, mchezo, Tender Desk na tovuti vinahitaji watu mashinani: <1>vitovu 20 vya kikanda</1>, kila kimoja katika nchi inayozungumza lugha ya Tender Desk, na <2>matawi 5 kwa kila kitovu</2>, moja kwa kila alama katika <3>mchezo wa Ground Truth</3>.
+#82f58bbd
+Ili kuwafikia watu kote Afrika kwa lugha zao wenyewe, mchezo, Tender Desk na tovuti vinahitaji watu mashinani: <1>vitovu 20 vya kikanda</1>, kila kimoja katika nchi inayozungumza lugha ya Tender Desk, na <2>matawi yanayotoka kwenye kila kitovu</2>, yenye mada 5, moja kwa kila alama katika <3>mchezo wa Ground Truth</3>.
 
 #487bf47e
 <1><2>Sikiliza kwanza</2> <3>imani ya jamii</3></1>
@@ -1498,8 +1498,8 @@ Anaongoza kitovu pamoja nami: anapanga vikao vyake, anawasaidia viongozi wa mata
 1 kwa kila tawi, 5 kwa kila kitovu, 105 kwa jumla
 #c6a099c3
 Kiongozi wa tawi
-#306bb7f1
-Anasimamia moja ya <1>matawi 5</1> ya kitovu: anawakaribisha wachangiaji, anagawa kazi na kumjulisha kiongozi mwenza.
+#0130c081
+Anasimamia moja ya <1>mada 5</1> za kitovu: anawakaribisha wachangiaji, anagawa kazi na kumjulisha kiongozi mwenza.
 #10850b93
 Bila kikomo
 #eab0e952
@@ -1733,3 +1733,5 @@ Tafuta katika tovuti nzima
 Tafuta
 #2001ca08
 Español
+#40ad54d1
+<1>Ukuaji:</1> kila mwaka mpya unaongeza maeneo 20, isipokuwa mwaka 2028, unaoongeza 40, kwa sababu watu wengi zaidi wameonyesha nia. Kila eneo jipya linaunganishwa na eneo ambalo tayari liko kwenye mtandao. Hivyo kuna maeneo 20 mwaka 2027, 60 mwaka 2028, 80 mwaka 2029, na 240 mwaka 2037. Mtandao huu ni wa Afrika nzima, na uko wazi kwa Waafrika walio ughaibuni popote walipo. Lengo ni kufikia nchi 70: 54 barani Afrika na 16 katika Karibi (nchi 14 huru za CARICOM, Jamhuri ya Dominika na Kuba). Maeneo kama Martinique na Puerto Rico pia ni sehemu yake. Nchini Haiti na Kuba, tungeanza mtandaoni tu.

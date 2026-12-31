@@ -1051,8 +1051,8 @@ Read an example tender in your language, starting with <1>the Musanza tender</1>
 <1>Contribute on GitHub</1> <2>Offer to check a language</2>
 #d2583a68
 <1>¶</1>Hubs and spokes across Africa
-#ac3734a6
-To reach people across Africa in their own languages, the game, Tender Desk and the site need people on the ground: <1>20 regional hubs</1>, each in a country that speaks a Tender Desk language, and <2>5 spokes per hub</2>, one for each score in the <3>Ground Truth game</3>.
+#82f58bbd
+To reach people across Africa in their own languages, the game, Tender Desk and the site need people on the ground: <1>20 regional hubs</1>, each in a country that speaks a Tender Desk language, and <2>spokes that reach out from each hub</2>, with 5 topics, one for each score in the <3>Ground Truth game</3>.
 #487bf47e
 <1><2>Listen first</2> <3>community trust</3></1>
 #1e8f9ba8
@@ -1117,6 +1117,8 @@ The free lessons of each hub can be downloaded as PDF, in the languages shown ne
 <1>What comes back:</1> language corrections, local tender examples, and stories shared with consent.
 #38dab4b6
 <1>Order:</1> Johannesburg and Accra in 2027; Kingston and Lusaka in 2028; Kinshasa and Nairobi in 2029; Gaborone and Dakar in 2030; Addis Ababa and Antananarivo in 2031; Abuja and Windhoek in 2032; Harare and Kigali in 2033; Abidjan and Conakry in 2034; Rabat and Algiers in 2035; Cairo and Maputo in 2036; Luanda in 2037. These dates are if I lead the hubs; a hub can open earlier if someone else commits to leading it. A hub opens once its language has been checked.
+#40ad54d1
+<1>Growth:</1> each new year adds 20 places, except 2028, which adds 40, because more people have shown interest. Each new place is linked back to a place already in the network. That makes 20 places in 2027, 60 in 2028, 80 in 2029, and 240 in 2037. The network is Pan-African, and open to the African diaspora everywhere. The aim is to cover 70 countries: 54 in Africa and 16 in the Caribbean (the 14 independent CARICOM states, the Dominican Republic and Cuba). Territories such as Martinique and Puerto Rico are part of it too. In Haiti and Cuba, we would start online only.
 #1c8e5ef4
 <1>First spokes, 2027, in the countries of the two hubs:</1> with Accra: Nkroful, Kenyasi, Keta, Tarkwa and Obuasi (Ghana); with Johannesburg: Richards Bay, Phalaborwa, Krugersdorp, eMalahleni and Rustenburg (South Africa). These places are planned: no partner has joined there yet.
 #9794df78
@@ -1157,8 +1159,8 @@ the site, the game, Tender Desk
 a language checker and a co-facilitator
 #b539cb57
 Sponsor the free talks and the community sessions of Restoring land after mining, or name Linda Angulo Lopez as trainer or consultant in your grant.
-#473543a6
-The 5 spokes of every hub
+#ff95b5fb
+The 5 topics of every hub
 ; vocational-training/index.html
 #c654b37d
 Vocational training in mine rehabilitation
@@ -1341,8 +1343,8 @@ Leads a hub with me: plans its sessions, supports its spoke leaders and speaks f
 Up to 3 per spoke, 15 per hub, 315 in all
 #c6a099c3
 Spoke leader
-#306bb7f1
-Looks after one of the hub's <1>5 spokes</1>: welcomes its contributors, shares out the work and keeps the co-leader informed.
+#0130c081
+Looks after one of the hub's <1>5 topics</1>: welcomes its contributors, shares out the work and keeps the co-leader informed.
 #5460934d
 Up to 10 per spoke, 50 per hub, 1,050 in all
 #f2bc2b06

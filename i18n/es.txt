@@ -1038,8 +1038,8 @@ Lea una licitación de ejemplo en su idioma, empezando por <1>la licitación de 
 <1>Colaborar en GitHub</1> <2>Ofrecerse a revisar un idioma</2>
 #d2583a68
 <1>¶</1>Polos y núcleos locales en toda África
-#ac3734a6
-Para llegar a personas de toda África en sus propios idiomas, el juego, Tender Desk y el sitio necesitan gente sobre el terreno: <1>20 polos regionales</1>, cada uno en un país donde se habla un idioma de Tender Desk, y <2>5 núcleos locales por polo</2>, uno por cada indicador del <3>juego Ground Truth</3>.
+#82f58bbd
+Para llegar a personas de toda África en sus propios idiomas, el juego, Tender Desk y el sitio necesitan gente sobre el terreno: <1>20 polos regionales</1>, cada uno en un país donde se habla un idioma de Tender Desk, y <2>núcleos locales que parten de cada polo</2>, con 5 temas, uno por cada indicador del <3>juego Ground Truth</3>.
 #487bf47e
 <1><2>Escuchar primero</2> <3>confianza de la comunidad</3></1>
 #1e8f9ba8
@@ -1144,8 +1144,8 @@ el sitio, el juego, Tender Desk
 una persona que revisa el idioma y otra que cofacilita
 #b539cb57
 Patrocine las charlas gratuitas y las sesiones comunitarias de Restaurar la tierra después de la minería, o nombre a Linda Angulo Lopez como formadora o consultora en su subvención.
-#473543a6
-Los 5 núcleos locales de cada polo
+#ff95b5fb
+Los 5 temas de cada polo
 #c654b37d
 Formación profesional en rehabilitación minera
 #28801c0f
@@ -1326,8 +1326,8 @@ Dirige un polo conmigo: planifica sus sesiones, apoya a los responsables de sus 
 Hasta 3 por núcleo local, 15 por polo, 315 en total
 #c6a099c3
 Responsable de núcleo local
-#306bb7f1
-Cuida uno de los <1>5 núcleos locales</1> del polo: acoge a quienes colaboran en él, reparte el trabajo e informa a la persona corresponsable.
+#0130c081
+Cuida uno de los <1>5 temas</1> del polo: acoge a quienes colaboran en él, reparte el trabajo e informa a la persona corresponsable.
 #5460934d
 Hasta 10 por núcleo local, 50 por polo, 1050 en total
 #f2bc2b06
@@ -1390,3 +1390,5 @@ Una misma persona puede tener varias funciones, en varios polos, con o sin certi
 Quién hace qué en la red de 21 polos, cómo se toman las decisiones y cómo solicitar una función.
 #2001ca08
 Español
+#40ad54d1
+<1>Crecimiento:</1> cada nuevo año añade 20 lugares, excepto 2028, que añade 40, porque más personas han mostrado interés. Cada nuevo lugar se vincula con un lugar que ya está en la red. Son 20 lugares en 2027, 60 en 2028, 80 en 2029 y 240 en 2037. La red es panafricana y está abierta a la diáspora africana, viva donde viva. El objetivo es llegar a 70 países: 54 en África y 16 en el Caribe (los 14 Estados independientes de la CARICOM, la República Dominicana y Cuba). También forman parte territorios como Martinica y Puerto Rico. En Haití y en Cuba, empezaríamos solo en línea.
