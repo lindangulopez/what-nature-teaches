@@ -272,10 +272,8 @@ Ecóloga funcional
 Fotos: París, de <1>Yann Caradec</1> (CC BY-SA 2.0), y el bosque de Fontainebleau, de <2>Thesupermat</2> (CC BY-SA 3.0), a través de Wikidata; el océano Índico en Margate, en la costa sur cerca de Port Shepstone, de <3>Bernard Dupont</3> (CC BY-SA 2.0); cebras en el Parque Nacional de Pilanesberg, dentro del complejo de Bushveld, de <4>South African Tourism</4> (CC BY 2.0), a través de Flickr.
 #ab5b8405
 <1>¶</1>Cómo empezó este proyecto
-#0361145e
-Este proyecto nació en diciembre de 2026, durante una formación que <1>Olusoji Ajao</1> imparte con Afrocentric Connect: el Business Diplomacy Certification Course, segunda promoción (Batch 2).
-#a2bfc789
-Olusoji, que escribe sobre los negocios y el comercio en África, me dio después un buen consejo en un <1>comentario público en LinkedIn</1>: pensar en el retorno de la inversión, para que el trabajo pueda durar. Estoy de acuerdo, y se lo agradezco. La formación gratuita necesita una fuente de ingresos estable. Pero cuando restauramos la tierra después de la minería, ¿quién debería recibir el retorno? Mi primera respuesta está en la entrada <2>¿Qué vuelve, y a quién?</2>
+#8d19dff7
+Este proyecto nació en diciembre de 2026. La formación gratuita necesita una fuente de ingresos estable. Pero cuando restauramos la tierra después de la minería, ¿quién debería recibir el retorno? Mi primera respuesta está en la entrada <1>¿Qué vuelve, y a quién?</1>
 #862c92da
 <1>¶</1>¿Por qué un brote?
 #343fc811
