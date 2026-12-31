@@ -25,7 +25,7 @@ Mine rehabilitation with nature and with the people who live on the land, by Lin
 - **Eight languages**: English and French are written by hand. Spanish was translated with AI, and Linda, who works in Spanish, still has to check it. Portuguese, Swahili, isiZulu, Arabic and Amharic were translated with AI and still need a check by a fluent speaker.
 - **Vocational training** (`vocational-training/`, `hubs/`): free lessons in mine rehabilitation for 21 hubs, from the soil to the ocean, with a 40-question test and a certificate, online and as PDF.
 - **A network across Africa**: 20 hubs from 2027 to 2037, and one in the Caribbean (Kingston, Jamaica, 2028), with spokes that reach out from each hub to other places ([issue #14](https://github.com/lindangulopez/what-nature-teaches/issues/14)).
-- **The start, planned for 2027**: two hubs, Accra and Johannesburg, each with room for two co-leaders, five places inland and five on the coast. Partners, sponsors and volunteers are wanted ([issue #18](https://github.com/lindangulopez/what-nature-teaches/issues/18)).
+- **The start, planned for 2027**: two hubs, Accra and Johannesburg, each with room for two co-leaders, and 20 places in 11 countries and French Guiana: five in Ghana, five in South Africa, and ten in the Caribbean and elsewhere in Africa. Kingston and Lusaka follow in 2028. Partners, sponsors and volunteers are wanted ([issue #18](https://github.com/lindangulopez/what-nature-teaches/issues/18)).
 
 Plain HTML, CSS and JavaScript, published with GitHub Pages. No framework, nothing to install.
 

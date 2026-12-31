@@ -25,7 +25,7 @@ La réhabilitation minière avec la nature et avec les personnes qui vivent sur 
 - **Huit langues** : l'anglais et le français sont écrits à la main. L'espagnol a été traduit avec l'IA, et Linda, qui travaille en espagnol, doit encore le vérifier. Le portugais, le swahili, l'isiZulu, l'arabe et l'amharique ont été traduits avec l'IA et doivent encore être vérifiés par une personne qui parle couramment la langue.
 - **Formation professionnelle** (`fr/formation-professionnelle/`, `hubs/`) : des leçons gratuites sur la réhabilitation des mines pour 21 pôles, du sol à l'océan, avec un test de 40 questions et un certificat, en ligne et en PDF.
 - **Un réseau à travers l'Afrique** : 20 pôles de 2027 à 2037, et un dans les Caraïbes (Kingston, en Jamaïque, 2028), avec des relais qui partent de chaque pôle vers d’autres lieux ([issue #14](https://github.com/lindangulopez/what-nature-teaches/issues/14)).
-- **Le lancement, prévu pour 2027** : deux pôles, Accra et Johannesburg, chacun avec deux places de coresponsable, cinq lieux dans les terres et cinq sur la côte. Partenaires, sponsors et bénévoles sont recherchés ([issue #18](https://github.com/lindangulopez/what-nature-teaches/issues/18)).
+- **Le lancement, prévu pour 2027** : deux pôles, Accra et Johannesburg, chacun avec deux places de coresponsable, et 20 lieux dans 11 pays et en Guyane : cinq au Ghana, cinq en Afrique du Sud, et dix dans les Caraïbes et ailleurs en Afrique. Kingston et Lusaka suivent en 2028. Partenaires, sponsors et bénévoles sont recherchés ([issue #18](https://github.com/lindangulopez/what-nature-teaches/issues/18)).
 
 HTML, CSS et JavaScript simples, publiés avec GitHub Pages. Pas de framework, rien à installer.
 
@@ -87,6 +87,7 @@ Copyright (c) 2026 Linda Angulo Lopez. Depuis le 19 décembre 2026, trois régim
 
 Ces éléments sont l'œuvre d'autres personnes et gardent leur propre licence :
 
+- La fiche d'information sur Saint Ann, `hubs/johannesburg/saint-ann-fact-sheet.pdf` : par Angela Wallace. Demandez-lui avant de la réutiliser
 - PDF.js, dans `tender-desk/vendor/` : Apache 2.0, voir `tender-desk/vendor/LICENSE-pdfjs`
 - Photos : Paris par Yann Caradec (CC BY-SA 2.0) ; la forêt de Fontainebleau par Thesupermat (CC BY-SA 3.0) ; l'océan Indien à Margate par Bernard Dupont (CC BY-SA 2.0) ; des zèbres dans le parc national de Pilanesberg par South African Tourism (CC BY 2.0). Certaines apparaissent aussi dans les vidéos
 - Données cartographiques et satellitaires : Natural Earth (domaine public) ; © les contributeurs d'OpenStreetMap (ODbL) ; données Copernicus Sentinel-2 modifiées (2019, 2026) ; liste des mines en activité du ministère sud-africain des Ressources minérales et pétrolières (Department of Mineral and Petroleum Resources)
