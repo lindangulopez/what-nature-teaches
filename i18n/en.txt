@@ -29,8 +29,8 @@ Would you like to help? You can volunteer now, and you don't need a diploma.
 From 1997 to 2002 I oversaw the environmental side of copper and platinum mines in South Africa, including post-mining land restoration. I help mining companies, consultancies, public bodies and communities rehabilitate mined land with nature and with the people who live on it.
 #54f3d0be
 The 21 planned hubs and the year each one opens. The years are if I lead the hubs; a hub can open earlier if someone else commits to leading it. To volunteer, choose a hub on the map, then a topic on the next page. Map by the author; borders: Natural Earth.
-#70470d4a
-New: a 21st hub, in the Caribbean, <1>Kingston, Jamaica</1>, planned for 2029.
+#e198c16c
+New: a 21st hub, in the Caribbean, <1>Kingston, Jamaica</1>, planned for 2028.
 #f31369c5
 <1>Choose a place and volunteer</1>
 #6d2ae2ad
@@ -1115,8 +1115,8 @@ The free lessons of each hub can be downloaded as PDF, in the languages shown ne
 <1>Already in:</1> I join all 21 hubs remotely, from France. I check the English, French and Spanish texts; in Addis Ababa, Luanda and Maputo I work in English and French. Until local people join, I run sessions online.
 #4353deea
 <1>What comes back:</1> language corrections, local tender examples, and stories shared with consent.
-#84398db1
-<1>Order:</1> Johannesburg and Accra in 2027; Kinshasa and Nairobi in 2028; Gaborone and Kingston in 2029; Dakar and Addis Ababa in 2030; Antananarivo and Abuja in 2031; Lusaka and Windhoek in 2032; Harare and Kigali in 2033; Abidjan and Conakry in 2034; Rabat and Algiers in 2035; Cairo and Maputo in 2036; Luanda in 2037. These dates are if I lead the hubs; a hub can open earlier if someone else commits to leading it. A hub opens once its language has been checked.
+#f20767ba
+<1>Order:</1> Johannesburg and Accra in 2027; Kinshasa, Nairobi, Kingston and Lusaka in 2028; Gaborone in 2029; Dakar and Addis Ababa in 2030; Antananarivo and Abuja in 2031; Windhoek in 2032; Harare and Kigali in 2033; Abidjan and Conakry in 2034; Rabat and Algiers in 2035; Cairo and Maputo in 2036; Luanda in 2037. These dates are if I lead the hubs; a hub can open earlier if someone else commits to leading it. A hub opens once its language has been checked.
 #1c8e5ef4
 <1>First spokes, 2027, in the countries of the two hubs:</1> with Accra: Nkroful, Kenyasi, Keta, Tarkwa and Obuasi (Ghana); with Johannesburg: Richards Bay, Phalaborwa, Krugersdorp, eMalahleni and Rustenburg (South Africa). These places are planned: no partner has joined there yet.
 #9794df78

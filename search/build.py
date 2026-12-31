@@ -121,7 +121,7 @@ def build():
             f = f"hubs/johannesburg/{s}-fact-sheet.pdf"
             text = subprocess.run(["pdftotext", str(ROOT / f), "-"], capture_output=True, text=True, check=True).stdout
             index[l].append([f, "Fact sheet (PDF)", s.replace("-", " ").title() + " fact sheet", clean(re.sub(r"(?:\b\w\s+){5,}", "", text))])
-    for f, name in (("hubs/kingston/twenty-places-fact-sheet.pdf", "20 places for the Kingston hub"), ("hubs/kingston/bottom-trawling-fact-sheet.pdf", "Mining fish: bottom trawling, from Barbados to Mossel Bay")):
+    for f, name in (("hubs/kingston/twenty-places-fact-sheet.pdf", "20 places for the Kingston hub"), ("hubs/lusaka/twenty-places-fact-sheet.pdf", "20 places for the Lusaka hub"), ("hubs/kingston/bottom-trawling-fact-sheet.pdf", "Mining fish: bottom trawling, from Barbados to Mossel Bay")):
         index["en"].append([f, "Fact sheet (PDF)", name, clean(subprocess.run(["pdftotext", str(ROOT / f), "-"], capture_output=True, text=True, check=True).stdout)])
     text = [clean(subprocess.run(["pdftotext", "-f", n, "-l", n, str(ROOT / "hubs/kingston/five-places.pdf"), "-"], capture_output=True, text=True, check=True).stdout) for n in "12"]
     index["en"].append(["hubs/kingston/five-places.pdf", "Summary (PDF)", "Five places for the Kingston hub", text[0]])

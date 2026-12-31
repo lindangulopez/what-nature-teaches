@@ -196,7 +196,7 @@ ${existsSync(join(OUT,'certificates',c.number+'.png'))?`      <p><a href="../cer
 const SHAPE='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="blank" viewBox="0 0 200 200"><rect width="200" height="200" fill="#e4dfd0"/><circle cx="100" cy="84" r="36" fill="#b9b29d"/><path d="M28 200C28 156 62 138 100 138S172 156 172 200Z" fill="#b9b29d"/></symbol></svg>',BLANK='<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#blank"/></svg>';
 // The tasks of each topic. A click on a task asks for the role of volunteer, with the task in the request. The last one is for the coast.
 const DUTY={'Listen first':['Meet people and listen','Run a village or neighbourhood meeting','Write the consent note','Meet fishers and shellfish gatherers'],'Pioneer grasses':['Collect native seed','Start a nursery','Plant and look after a site','Protect dunes and river banks'],'Wetland filter':['Walk and map a stream','Test the water','Look after a wetland','Follow the water to the sea'],'Local knowledge':['Record what elders agree to share','Teach the lessons','Take photos from the same point each season','Map mangroves and beaches'],'Local processing':['Help local firms read a tender','Price a job','Start or support a cooperative','Find work linked to the coast']};
-const COAST=new Set(['accra','johannesburg','kinshasa','nairobi','kingston','dakar','antananarivo','abuja','windhoek','abidjan','conakry','rabat','algiers','cairo','maputo','luanda']);// hubs whose country has a coast
+const COAST=new Set(['lusaka','accra','johannesburg','kinshasa','nairobi','kingston','dakar','antananarivo','abuja','windhoek','abidjan','conakry','rabat','algiers','cairo','maputo','luanda']);// hubs whose country has a coast, and Lusaka, which has places by the ocean
 const places=(r,h,s)=>{const a=held[[r,h.slug,s].filter(Boolean).join(', ')]||[];return [...a,...Array(MAX[r]-a.length).fill(null)]};
 // GitHub fills in text lines from a link, but not lists: the line "place" carries the choice
 const ask=(title,s,h,task)=>{const place=`${title}: ${s?`${topic(s)}, `:''}${h.name.en}${task?`, ${task}`:''}`;return `${REPO}/issues/new?`+new URLSearchParams({template:'graduate.yml',title:place,place})};
@@ -207,7 +207,7 @@ const btn=(r,h,s,title,label,task)=>free(r,h,s)?`<a class="button" data-role="${
 // the places of a hub: each one can be chosen, and the hub of the same country points to it
 const anchor=x=>'place-'+x.split(',')[0].normalize('NFD').toLowerCase().replace(/\p{M}/gu,'').replace(/[^a-z]+/g,'-');
 const inPlace=(h,s,x)=>[['contributor','Volunteer','volunteer'],['spoke-leader','Spoke leader','lead this topic']].filter(([k])=>free(k,h,s)).map(([k,t,label])=>`<a data-role="${k}" href="${e(ask(t,s,h,'in '+x))}" aria-label="${label}: ${e(x)}">${label}</a>`).join(' · ')||'all places are taken';
-const near=h=>hubs.flatMap(o=>o===h||!o.abroad?[]:o.abroad.en.filter(x=>x.split(', ').pop()===h.name.en.split(', ').pop()).map(x=>`        <p>In ${e(x.split(', ').pop())}? <a href="#${anchor(x)}">${e(x.split(',')[0])}</a> is planned for ${o.year}, with the ${e(o.name.en.split(',')[0])} hub. You can volunteer now.</p>\n`)).join('');
+const near=h=>hubs.flatMap(o=>o===h?[]:[o.abroad,...(o.region?[]:o.sets||[])].flatMap(s=>s?.en||[]).filter(x=>x.split(', ').pop()===h.name.en.split(', ').pop()).map(x=>`        <p>In ${e(x.split(', ').pop())}? <a href="#${anchor(x)}">${e(x.split(',')[0])}</a> is planned for ${o.year}, with the ${e(o.name.en.split(',')[0])} hub. You can volunteer now.</p>\n`)).join('');
 // the same places by country, for people whose country has no hub
 const land=x=>x.split(', ').pop();
 const planned=y=>Object.entries(hubs.filter(h=>h.year===y).flatMap(h=>[...(h.places?.en||[]).map(x=>[land(h.name.en),x]),...[h.abroad,h.region,...(h.sets||[]),h.twins].flatMap(s=>s?.en||[]).filter(Boolean).map(x=>[land(x),x])]).reduce((o,[c,x])=>((o[c]??=[]).push(x),o),{})).sort(([a],[b])=>a.localeCompare(b));
@@ -215,6 +215,10 @@ const YEARS=[...new Set(hubs.filter(h=>spots(h,0).length).map(h=>h.year))];
 const count=h=>free('co-leader',h)+SPOKES.reduce((n,s)=>n+free('spoke-leader',h,s)+free('contributor',h,s),0);
 mkdirSync(join(OUT,'open'),{recursive:true});
 const SHEET={en:'Fact sheet (PDF)',fr:'Fiche d’information (PDF, en anglais)',es:'Ficha informativa (PDF, en inglés)',pt:'Ficha informativa (PDF, em inglês)',sw:'Karatasi ya taarifa (PDF, kwa Kiingereza)',zu:'Ikhasi lamaqiniso (PDF, ngesiNgisi)',ar:'صحيفة حقائق (PDF، بالإنجليزية)',am:'የመረጃ ወረቀት (PDF፣ በእንግሊዝኛ)'};// about bauxite land in Saint Ann
+// the post about the places of a hub: [English, French]
+const WHY={accra:['accra-ten-places','accra-dix-lieux'],johannesburg:['johannesburg-ten-places','johannesburg-dix-lieux'],lusaka:['lusaka-twenty-places','lusaka-vingt-lieux']};
+const READ={en:'Why these places? Read the post, with maps',fr:'Pourquoi ces lieux ? Lire le billet, avec des cartes',es:'¿Por qué estos lugares? Leer el artículo, con mapas (en inglés)',pt:'Porquê estes lugares? Ler o artigo, com mapas (em inglês)',sw:'Kwa nini maeneo haya? Soma makala yenye ramani (kwa Kiingereza)',zu:'Kungani kukhethwe lezi zindawo? Funda okuthunyelwe, okunamamephu (ngesiNgisi)',ar:'لماذا هذه الأماكن؟ اقرأ المقال مع الخرائط (بالإنجليزية)',am:'እነዚህ ቦታዎች ለምን ተመረጡ? ካርታዎች ያሉትን ጽሑፍ ያንብቡ (በእንግሊዝኛ)'};
+const why=(s,l)=>`<a href="../../${l==='fr'?`fr/actualites/#${WHY[s][1]}`:`news/#${WHY[s][0]}`}">${READ[l]}</a>${s==='lusaka'?` · <a href="../../hubs/lusaka/twenty-places-fact-sheet.pdf">${SHEET[l]}</a>`:''}`;
 const VERSIONS=[{lang:'en',path:'graduates/open/',read:'Read this page in English'},fr,es,pt,sw,zu,ar,am];// the texts of the others are in open-<language>.mjs
 const openPage=page({path:'graduates/open/',up:'../../',lang:'en',title:'Open positions in the 21 hubs',desc:'Volunteer to co-lead a hub, lead a topic or lend a hand in mine rehabilitation, in 21 hubs across Africa and the Caribbean.',
 main:`${SHAPE}<section class="hero">
@@ -278,7 +282,9 @@ ${near(h)}${people.flatMap(p=>p.roles.filter(r=>r.role==='language'&&(r.hubs==='
           <p>${h.abroad?`${btn('co-leader',h,'','Co-leader','Co-lead the places in this country','places in this country')} ${btn('co-leader',h,'','Co-leader','Co-lead the places in the Caribbean and elsewhere in Africa','places in the Caribbean and elsewhere in Africa')}`:`${btn('co-leader',h,'','Co-leader','Co-lead this hub')}${h.region?` ${btn('co-leader',h,'','Co-leader','Co-lead the five places','the five places, in English and Spanish')}`:''}`}</p>${h.region?`
           <p>This hub has 20 planned places, four for each topic. No partner has joined there yet.</p>
           <p>Some of them are linked to places in Africa: Cape Coast, Conakry and Mossel Bay, in the list below, and Obuasi and Tarkwa, with the Accra hub.</p>
-          <p><a href="../../news/#${h.slug}-twenty-places">See the map of the 20 places</a> · <a href="../../hubs/${h.slug}/five-places.pdf">Why these five places? (PDF, in English and Spanish)</a></p>`:''}
+          <p><a href="../../news/#${h.slug}-twenty-places">See the map of the 20 places</a> · <a href="../../hubs/${h.slug}/five-places.pdf">Why these five places? (PDF, in English and Spanish)</a></p>`:''}${h.sets&&!h.region?`
+          <p>This hub has 20 planned places, four for each topic. No partner has joined there yet.</p>`:''}${WHY[h.slug]?`
+          <p><!--why-${h.slug}--></p>`:''}
           <p class="small">Other tasks for the whole hub: <a href="${e(ask('Language checker','',h))}">check a language</a> · <a href="${e(ask('Co-facilitator','',h))}">run sessions</a></p>
         </div>
 ${SPOKES.map((s,n)=>`        <div class="place">
@@ -377,7 +383,7 @@ const finder=l=>{const [label,none,one,many]=FIND[l].map(e);return `      <div c
       </div>`};
 for(const v of VERSIONS){
   const to=join(OUT,'..',v.path);mkdirSync(to,{recursive:true});
-  writeFileSync(join(to,'index.html'),(v.lang==='en'?openPage:translate(openPage,v,{hubs,people})).replace('<!--languages-->',()=>others(v.lang)).replace('<!--search-->',()=>finder(v.lang)).replace('<!--sheet-->',()=>` · <a href="../../hubs/johannesburg/saint-ann-fact-sheet.pdf">${SHEET[v.lang]}</a>`));
+  writeFileSync(join(to,'index.html'),(v.lang==='en'?openPage:translate(openPage,v,{hubs,people})).replace('<!--languages-->',()=>others(v.lang)).replace('<!--search-->',()=>finder(v.lang)).replace(/<!--why-([a-z]+)-->/g,(_,s)=>why(s,v.lang)).replace('<!--sheet-->',()=>` · <a href="../../hubs/johannesburg/saint-ann-fact-sheet.pdf">${SHEET[v.lang]}</a>`));
 }
 mkdirSync(join(OUT,'avatar'),{recursive:true});
 writeFileSync(join(OUT,'avatar','index.html'),page({path:'graduates/avatar/',up:'../../',lang:'en',title:'Make your avatar',desc:'Draw an avatar of yourself for your profile in the network of 21 hubs. No photo needed.',

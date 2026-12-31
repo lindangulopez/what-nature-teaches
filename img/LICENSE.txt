@@ -17,6 +17,9 @@ who-decides-talk.png, who-decides-talk.fr.png,
 kingston-five-places.png, kingston-five-places.fr.png,
 kingston-twenty-places.png, kingston-twenty-places.fr.png, kingston-twenty-places.svg, kingston-twenty-places.fr.svg,
 kingston-africa-links.svg, kingston-africa-links.fr.svg,
+lusaka-places.svg, lusaka-places.fr.svg, lusaka-links.svg, lusaka-links.fr.svg,
+accra-places.svg, accra-places.fr.svg, accra-links.svg, accra-links.fr.svg,
+johannesburg-places.svg, johannesburg-places.fr.svg, johannesburg-links.svg, johannesburg-links.fr.svg,
 bottom-trawling.png, bottom-trawling.fr.png, bottom-trawling.svg, bottom-trawling.fr.svg
 Map data in them by other people: see README.md.
 

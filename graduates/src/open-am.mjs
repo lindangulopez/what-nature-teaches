@@ -1,8 +1,8 @@
 // The Amharic texts of the open positions page, am/open-positions/. See open-text.mjs.
-const COUNTRY={'South Africa':'ደቡብ አፍሪካ',Ghana:'ጋና','Democratic Republic of the Congo':'ዴሞክራሲያዊ ሪፐብሊክ ኮንጎ',Kenya:'ኬንያ',Botswana:'ቦትስዋና',Jamaica:'ጃማይካ',Senegal:'ሴኔጋል',Ethiopia:'ኢትዮጵያ',Madagascar:'ማዳጋስካር',Nigeria:'ናይጄሪያ',Zambia:'ዛምቢያ',Namibia:'ናሚቢያ',Zimbabwe:'ዚምባብዌ',Rwanda:'ሩዋንዳ','Côte d’Ivoire':'ኮት ዲቯር',Guinea:'ጊኒ',Morocco:'ሞሮኮ',Algeria:'አልጄሪያ',Egypt:'ግብፅ',Mozambique:'ሞዛምቢክ',Angola:'አንጎላ',
+const COUNTRY={Tanzania:'ታንዛኒያ','British Virgin Islands':'የብሪታንያ ቨርጂን ደሴቶች','South Africa':'ደቡብ አፍሪካ',Ghana:'ጋና','Democratic Republic of the Congo':'ዴሞክራሲያዊ ሪፐብሊክ ኮንጎ',Kenya:'ኬንያ',Botswana:'ቦትስዋና',Jamaica:'ጃማይካ',Senegal:'ሴኔጋል',Ethiopia:'ኢትዮጵያ',Madagascar:'ማዳጋስካር',Nigeria:'ናይጄሪያ',Zambia:'ዛምቢያ',Namibia:'ናሚቢያ',Zimbabwe:'ዚምባብዌ',Rwanda:'ሩዋንዳ','Côte d’Ivoire':'ኮት ዲቯር',Guinea:'ጊኒ',Morocco:'ሞሮኮ',Algeria:'አልጄሪያ',Egypt:'ግብፅ',Mozambique:'ሞዛምቢክ',Angola:'አንጎላ',
 'Haiti':'ሄይቲ','Suriname':'ሱሪናም','Grenada':'ግሬናዳ','Martinique':'ማርቲኒክ','Saint Lucia':'ሴንት ሉሲያ','Puerto Rico':"ፖርቶ ሪኮ",'Dominican Republic':"ዶሚኒካን ሪፐብሊክ",Barbados:'ባርቤዶስ',Comoros:'ኮሞሮስ','French Guiana':'የፈረንሳይ ጉያና',Guyana:'ጉያና',Liberia:'ላይቤሪያ',Malawi:'ማላዊ','Sierra Leone':'ሴራሊዮን','Trinidad and Tobago':'ትሪኒዳድና ቶቤጎ',Uganda:'ኡጋንዳ',
 'KwaZulu-Natal':'ክዋዙሉ-ናታል',Limpopo:'ሊምፖፖ',Gauteng:'ጋውቴንግ',Mpumalanga:'ምፑማላንጋ','North West':'ሰሜን ምዕራብ'};
-const TOWN={'Cape Coast':'ኬፕ ኮስት','Mossel Bay':'ሞሰል ቤይ','Nain':'ናይን','Kirkvine':'ከርክቫይን','Ewarton':'ኢዋርተን','Lydford':'ሊድፎርድ','Mocho':'ሞቾ','Speightstown':'ስፔትስታውን','Paillant':'ፓያን','Taluen':'ታሉወን','Nieuw Aurora':'ኒው ኦሮራ','Oistins':'ኦይስቲንስ','Bull Bay':'ቡል ቤይ','Petit Carenage':'ፕቲ ካሬናዥ','Le Robert':'ለ ሮበር','Folkestone':'ፎክስተን','Praslin':'ፕራላን',Adjuntas:'አድሁንታስ',Content:'ኮንተንት','Cotuí':'ኮቱዪ',Pedernales:'ፔዴርናሌስ',Barahona:'ባራኦና',Johannesburg:'ጆሃንስበርግ',Accra:'አክራ',Kinshasa:'ኪንሻሳ',Nairobi:'ናይሮቢ',Gaborone:'ጋቦሮኔ',Kingston:'ኪንግስተን',Dakar:'ዳካር','Addis Ababa':'አዲስ አበባ',Antananarivo:'አንታናናሪቮ',Abuja:'አቡጃ',Lusaka:'ሉሳካ',Windhoek:'ዊንድሁክ',Harare:'ሐራሬ',Kigali:'ኪጋሊ',Abidjan:'አቢጃን',Conakry:'ኮናክሪ',Rabat:'ራባት',Algiers:'አልጀርስ',Cairo:'ካይሮ',Maputo:'ማፑቶ',Luanda:'ሉዋንዳ',
+const TOWN={'Kabwe':'ካብዌ','Mufulira':'ሙፉሊራ','Chambishi':'ቻምቢሺ','Ndola':'ንዶላ','Kalomo':'ካሎሞ','Durban':'ደርባን','Bamburi':'ባምቡሪ','Walvis Bay':'ዋልቪስ ቤይ','Dar es Salaam':'ዳሬሰላም','Tôlanaro':'ቶላናሮ','Bellas Gate':'ቤላስ ጌት','Saint-Élie':'ሴንት ኤሊ','Omai':'ኦማይ','Virgin Gorda':'ቨርጂን ጎርዳ','Moengo':'ሞኤንጎ','Kolwezi':'ኮልዌዚ','Kipushi':'ኪፑሺ','Selebi-Phikwe':'ሴሌቢ ፊክዌ','Tsumeb':'ጹመብ','Voi':'ቮይ','Cape Coast':'ኬፕ ኮስት','Mossel Bay':'ሞሰል ቤይ','Nain':'ናይን','Kirkvine':'ከርክቫይን','Ewarton':'ኢዋርተን','Lydford':'ሊድፎርድ','Mocho':'ሞቾ','Speightstown':'ስፔትስታውን','Paillant':'ፓያን','Taluen':'ታሉወን','Nieuw Aurora':'ኒው ኦሮራ','Oistins':'ኦይስቲንስ','Bull Bay':'ቡል ቤይ','Petit Carenage':'ፕቲ ካሬናዥ','Le Robert':'ለ ሮበር','Folkestone':'ፎክስተን','Praslin':'ፕራላን',Adjuntas:'አድሁንታስ',Content:'ኮንተንት','Cotuí':'ኮቱዪ',Pedernales:'ፔዴርናሌስ',Barahona:'ባራኦና',Johannesburg:'ጆሃንስበርግ',Accra:'አክራ',Kinshasa:'ኪንሻሳ',Nairobi:'ናይሮቢ',Gaborone:'ጋቦሮኔ',Kingston:'ኪንግስተን',Dakar:'ዳካር','Addis Ababa':'አዲስ አበባ',Antananarivo:'አንታናናሪቮ',Abuja:'አቡጃ',Lusaka:'ሉሳካ',Windhoek:'ዊንድሁክ',Harare:'ሐራሬ',Kigali:'ኪጋሊ',Abidjan:'አቢጃን',Conakry:'ኮናክሪ',Rabat:'ራባት',Algiers:'አልጀርስ',Cairo:'ካይሮ',Maputo:'ማፑቶ',Luanda:'ሉዋንዳ',
 'Richards Bay':'ሪቻርድስ ቤይ',Phalaborwa:'ፋላቦርዋ',Krugersdorp:'ክሩገርስዶርፕ',eMalahleni:'ኢማላህሌኒ',Rustenburg:'ሩስተንበርግ',Nkroful:'ንክሮፉል',Kenyasi:'ኬንያሲ',Keta:'ኬታ',Tarkwa:'ታርክዋ',Obuasi:'ኦቡዋሲ',
 'Saint Ann':'ሴንት አን',Nioumachioi:'ኒዩማሺዋ','Saint-Laurent-du-Maroni':'ሳን-ሎራን-ዱ-ማሮኒ','Saint Andrew':'ሴንት አንድሩ',Karonga:'ካሮንጋ','Moyamba District':'የሞያምባ አውራጃ',Guaico:'ጓይኮ',Kasese:'ካሴሴ',Yekepa:'ዬኬፓ',Linden:'ሊንደን'};
 const TOPIC={Trust:'እምነት',Land:'መሬት',Water:'ውሃ',Knowledge:'ዕውቀት','Local wealth':'የአካባቢ ሀብት'};
@@ -34,6 +34,12 @@ const TEXT={...TOPIC,...SPOKE,...DUTY,
 'Choose your hub':'ማዕከልዎን ይምረጡ',
 'Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:':'ለ2027 ከታቀዱት ቦታዎች አንዱን ያውቃሉ? እዚያ በጎ ፈቃደኛ ለመሆን ወይም ርዕሱን ለመምራት እዚህ ይምረጡት፦',
 'For another place, open the hub nearest to you:':'ለሌላ ቦታ፣ ለእርስዎ ቅርብ የሆነውን ማዕከል ይክፈቱ፦',
+'In South Africa?':'ደቡብ አፍሪካ ውስጥ ነዎት?',
+'In Democratic Republic of the Congo?':'ዴሞክራሲያዊ ሪፐብሊክ ኮንጎ ውስጥ ነዎት?',
+'In Kenya?':'ኬንያ ውስጥ ነዎት?',
+'In Botswana?':'ቦትስዋና ውስጥ ነዎት?',
+'In Madagascar?':'ማዳጋስካር ውስጥ ነዎት?',
+'In Namibia?':'ናሚቢያ ውስጥ ነዎት?',
 'In Jamaica?':'ጃማይካ ውስጥ ነዎት?',
 'Co-leaders':'ተባባሪ መሪዎች','Co-leader':'ተባባሪ መሪ',Leader:'መሪ',Volunteer:'በጎ ፈቃደኛ',volunteer:'በጎ ፈቃደኛ ይሁኑ','lead this topic':'ይህን ርዕስ ይምሩ','Lead this topic':'ይህን ርዕስ ይምሩ','all places are taken':'ሁሉም ቦታዎች ተይዘዋል','All places are taken.':'ሁሉም ቦታዎች ተይዘዋል።',
 'Lead the hub with me: plan its sessions and support its spoke leaders.':'ማዕከሉን ከእኔ ጋር ይምሩ፦ ስብሰባዎቹን ያቅዱ፣ የቅርንጫፍ መሪዎቹንም ይደግፉ።',

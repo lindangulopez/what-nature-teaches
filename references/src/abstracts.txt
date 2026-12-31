@@ -264,3 +264,49 @@ a86b43e75b|Part V of this act is on trawling. Nobody may trawl without a licence
 e9aa9802ce|A study of the boats that trawl for hake and sole on the south coast of South Africa, between Cape Agulhas and Gqeberha, mostly from Mossel Bay and Gqeberha. Bottom trawling and small line-fishing boats overlap most within 15 km of the coast around Mossel Bay. It was made for WILDOCEANS, a conservation programme.
 99a026c7b5|A report on a consultation with fishers about draft rules. A biologist of the Fisheries Division says that the bottom trawl net is not used in Barbados and would be banned, because of the damage that it can do to coral reefs. The act of 2025 came later.
 13028c9c3a|The authors put together studies of trawling on sand, mud and gravel. An otter trawl removes about 6% of the seabed animals in one pass, a hydraulic dredge 41%. The median time to go from 50% to 95% of their former mass is 1.9 to 6.4 years.
+31d48e21f6|The lead mine of Kabwe closed in 1994 and its waste was never cleaned up. This report says that up to 200,000 people are exposed to lead, and that new licences to work the waste make the danger worse, above all for children.
+31fd8672e1|Reporters look at a clean-up project for Kabwe and ask what it changed. Residents say that the dust is still there and that children are still sick.
+64b22bc7fc|The authors measured metals in mine waste and in the soil around it, in two towns of the Copperbelt. Wind and water can spread the polluted soil. On the tailings dam called TD10, the clean-up that had started was partly successful.
+cffbe5db5b|A historian describes the archives of the Copperbelt mining companies, which are kept in Ndola. Access became narrower when the mines were privatised.
+5ea3165126|The company that owns the mining archives in Ndola asked for bids to supply and install equipment to digitise them. The page does not say what happened next.
+98e75d6142|This report describes small mines in southern Africa. One case is an amethyst mine owned by a woman, started in 1987, which sold stones at gem fairs in Europe and Asia. The information is old.
+e9f6608b51|A plan to help small-scale miners in Zambia to work legally and to run a business. It describes the work of women, who dig, crush, wash and sort stones.
+9adc5464b3|A report on how Zambia could gain more from its copper and other minerals. One table shows the ports that the copper leaves from: Durban, Dar es Salaam, Walvis Bay and Beira.
+19349309fb|The port of Durban plans to grow. The South Durban Community Environmental Alliance says that the plan must consider the people who live next to it.
+aa788664b3|The story of a cement quarry near Mombasa, replanted from 1971. René Haller planted casuarina trees first, and life came back to the soil little by little. The page is from a site for visitors.
+549b9734b9|The port of Walvis Bay lies next to a protected lagoon. Namport presents a three-year study with the University of Namibia, from 2025 to 2027, on the life and the water of the bay.
+97f10cd0a8|Near Mombasa, a cement quarry was turned into a park. Casuarina trees were among the few that survived in the quarry, and millipedes broke down their needles, which made soil.
+9ff99a3821|The railway between Dar es Salaam in Tanzania and Kapiri Mposhi in Zambia is 1,860 kilometres long. It opened in 1976, to carry Zambian copper to the sea.
+9a3c13f885|A history of the TAZARA railway and of the people who built it and live along it. The author explains that the official building records were not open in Dar es Salaam, and that important files are in the National Archives of Zambia.
+e858c565a7|Scientists worked with a mining company in the south-east of Madagascar to limit the harm to the forest. The article also tells of women who weave mats from a reed called mahampy, and of a trial wetland paid for by the mine.
+45f358f4bf|A report on the ilmenite mine near Tôlanaro and the villages around it. Villagers say that the mine destroyed the reeds that they used for weaving.
+c5ec9a00bf|A company looks for copper and gold in central Jamaica and plans more drilling from October 2026. No deposit worth mining is confirmed. The company counted 62 old shafts and tunnels near Bellas Gate.
+c94cfd4c56|Replanting after gold mining is still new in French Guiana. A mine at Saint-Élie grows its own seedlings and brings good soil. The forestry office says that one mining company in two does not replant.
+bd279bb6ad|An editorial on mining dams that fail. It recalls Omai, in Guyana, where in August 1995 about four million cubic metres of cyanide waste reached the Omai and Essequibo rivers.
+31a9a88d03|The article asks who will pay when the gold mines of Guyana close. For the new project at Omai, the closure is estimated at 41 million US dollars.
+36f0ba7cd5|Miners from Cornwall and local workers dug copper on Virgin Gorda from 1837 to 1862. The ruins are now a protected site. No plan of the tunnels is known.
+1fa1c618cc|A portrait of the artist Marcel Pinas, who set up a studio and an art park in Moengo, a former bauxite town. The studio is in the old hospital of the mining company.
+ad0664ff8e|A railway that carries minerals from the south of the Democratic Republic of the Congo to the coast is being repaired. In Kolwezi, the authors counted 700 to 1,200 buildings at risk, where about 3,500 to 6,500 people live.
+c8a75a5e64|In 2005, 1.5 hectares of trees were planted on mine waste near homes. Fifteen years later, ten species were still alive. The authors look at which trees grow best and what they do to the metals.
+dea3b7c3a7|The author asks why so little is said about mine waste in southern Africa. In Selebi-Phikwe, the waste of the old copper mine is acidic and there are signs that it seeps into the ground.
+7c09089bad|A short page on the museum of Tsumeb, open since 1975. It shows the mining history of the town.
+77b2c1748b|The president of Kenya says that the country wants to process its minerals before it sells them. He says that the gemstone centre in Voi is open.
+6b0820b190|The government of Ghana started to repair 800 acres of land by the River Subri, damaged by illegal gold mining.
+e2619ec1d2|After a protest, the gold company Adamus says that it gave land to local groups, with 25 acres for a small-scale mining association in Nkroful. This is the view of the company.
+b1d8e55da1|The company describes its gold mines in Ghana. At Ahafo, it says that it has replanted land since 2009, with more than 150 hectares by the end of 2018.
+6e4ac782c1|Between 2010 and 2014, three companies received leases for salt on more than 20,000 acres of the Keta lagoon. One of them used salt water from underground, and this harmed the water of the people who live there.
+13a7f3dbcd|Researchers shared their results at the University of Mines and Technology in Tarkwa. Community mining met some of its aims in part, but not environmental sustainability.
+a33cfc9b0d|The company says that since 2019 it has paid two US dollars for each ounce of gold into a trust fund for the community.
+b0f08a7155|A study of the committees that decide how mining money is used for communities in Sierra Leone. Men are 80% of the members.
+18213d456b|A policy brief on the waste of the Kilembe copper mine, which worked from 1956 to 1982. Metals from the waste are found in the soil and the water around it.
+6416be854a|Sixty young people start a three-year training at the academy of a mining company in Yekepa, Liberia.
+d55c82f170|A politician criticises the government about the town of Linden. The article recalls that more than 90% of households once had a bauxite worker, and fewer than 10% by 2012. The article takes a political side.
+364ef488cd|A committee of Parliament says that a dispute about a community mining trust in Richards Bay is moving forward.
+4444f9f059|The company explains how it restores its waste. It covers the tailings with 250 to 300 millimetres of vermiculite waste, then adds fertiliser and seeds.
+9a9c4ca492|Acid water from old gold mines flows into the Tweelopiespruit stream, west of Johannesburg. The article describes the danger for people and animals downstream.
+27fc90b906|Researchers spoke with communities in a coal region. People say that they are not informed about new mines, abandoned mines and closures.
+33d0083e41|The Royal Bafokeng Nation presents itself: about 128,000 people in 29 villages, on 1,200 square kilometres of land near Rustenburg.
+a0e3139e79|The largest mangrove of the Comoros covers 65 hectares. Digging for sand, allowed by the local authorities, threatens it.
+766fdbe229|In May 2026, a court recognised that people on the Upper Maroni river are contaminated with mercury, but found no fault of the French state. The associations appeal.
+9f45074475|A former sand quarry of 277 acres on the east coast of Barbados is now a nature reserve, with education programmes.
+50447f41cf|The company that runs the Kayelekera uranium mine agrees to give 0.45% of its yearly sales to the communities around it.

@@ -1,5 +1,5 @@
 // The Spanish (Spain) texts of the open positions page, es/open-positions/. See open-text.mjs.
-const COUNTRY={'South Africa':'Sudáfrica',Ghana:'Ghana','Democratic Republic of the Congo':'República Democrática del Congo',Kenya:'Kenia',Botswana:'Botsuana',Jamaica:'Jamaica',Senegal:'Senegal',Ethiopia:'Etiopía',Madagascar:'Madagascar',Nigeria:'Nigeria',Zambia:'Zambia',Namibia:'Namibia',Zimbabwe:'Zimbabue',Rwanda:'Ruanda','Côte d’Ivoire':'Costa de Marfil',Guinea:'Guinea',Morocco:'Marruecos',Algeria:'Argelia',Egypt:'Egipto',Mozambique:'Mozambique',Angola:'Angola',
+const COUNTRY={Tanzania:'Tanzania','British Virgin Islands':'Islas Vírgenes Británicas','South Africa':'Sudáfrica',Ghana:'Ghana','Democratic Republic of the Congo':'República Democrática del Congo',Kenya:'Kenia',Botswana:'Botsuana',Jamaica:'Jamaica',Senegal:'Senegal',Ethiopia:'Etiopía',Madagascar:'Madagascar',Nigeria:'Nigeria',Zambia:'Zambia',Namibia:'Namibia',Zimbabwe:'Zimbabue',Rwanda:'Ruanda','Côte d’Ivoire':'Costa de Marfil',Guinea:'Guinea',Morocco:'Marruecos',Algeria:'Argelia',Egypt:'Egipto',Mozambique:'Mozambique',Angola:'Angola',
 'Haiti':'Haití','Suriname':'Surinam','Grenada':'Granada','Martinique':'Martinica','Saint Lucia':'Santa Lucía','Puerto Rico':"Puerto Rico",'Dominican Republic':"República Dominicana",Barbados:'Barbados',Comoros:'Comoras','French Guiana':'Guayana Francesa',Guyana:'Guyana',Liberia:'Liberia',Malawi:'Malaui','Sierra Leone':'Sierra Leona','Trinidad and Tobago':'Trinidad y Tobago',Uganda:'Uganda',
 'KwaZulu-Natal':'KwaZulu-Natal',Limpopo:'Limpopo',Gauteng:'Gauteng',Mpumalanga:'Mpumalanga','North West':'Noroeste'};
 const TOWN={Johannesburg:'Johannesburgo','Addis Ababa':'Adís Abeba',Algiers:'Argel',Abuja:'Abuya',Abidjan:'Abiyán',Cairo:'El Cairo','Moyamba District':'Distrito de Moyamba'};
@@ -32,6 +32,12 @@ const TEXT={...TOPIC,...SPOKE,...DUTY,
 'Choose your hub':'Elija su polo',
 'Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:':'¿Conoce alguno de los lugares previstos para 2027? Elíjalo aquí, para hacer voluntariado en él o ser responsable de su tema:',
 'For another place, open the hub nearest to you:':'Para otro lugar, abra el polo más cercano a usted:',
+'In South Africa?':'¿En Sudáfrica?',
+'In Democratic Republic of the Congo?':'¿En la República Democrática del Congo?',
+'In Kenya?':'¿En Kenia?',
+'In Botswana?':'¿En Botsuana?',
+'In Madagascar?':'¿En Madagascar?',
+'In Namibia?':'¿En Namibia?',
 'In Jamaica?':'¿En Jamaica?',
 'Co-leaders':'Corresponsables','Co-leader':'Corresponsable',Leader:'Responsable',Volunteer:'Voluntariado',volunteer:'hacer voluntariado','lead this topic':'ser responsable de este tema','Lead this topic':'Ser responsable de este tema','all places are taken':'todas las plazas están ocupadas','All places are taken.':'Todas las plazas están ocupadas.',
 'Lead the hub with me: plan its sessions and support its spoke leaders.':'Dirija el polo conmigo: planificar sus sesiones y apoyar a los responsables de sus núcleos locales.',

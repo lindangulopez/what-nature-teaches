@@ -1,5 +1,5 @@
 // The Swahili texts of the open positions page, sw/open-positions/. See open-text.mjs.
-const COUNTRY={'South Africa':'Afrika Kusini',Ghana:'Ghana','Democratic Republic of the Congo':'Jamhuri ya Kidemokrasia ya Kongo',Kenya:'Kenya',Botswana:'Botswana',Jamaica:'Jamaika',Senegal:'Senegali',Ethiopia:'Ethiopia',Madagascar:'Madagaska',Nigeria:'Nigeria',Zambia:'Zambia',Namibia:'Namibia',Zimbabwe:'Zimbabwe',Rwanda:'Rwanda','Côte d’Ivoire':'Côte d’Ivoire',Guinea:'Guinea',Morocco:'Moroko',Algeria:'Algeria',Egypt:'Misri',Mozambique:'Msumbiji',Angola:'Angola',
+const COUNTRY={Tanzania:'Tanzania','British Virgin Islands':'Visiwa vya Virgin vya Uingereza','South Africa':'Afrika Kusini',Ghana:'Ghana','Democratic Republic of the Congo':'Jamhuri ya Kidemokrasia ya Kongo',Kenya:'Kenya',Botswana:'Botswana',Jamaica:'Jamaika',Senegal:'Senegali',Ethiopia:'Ethiopia',Madagascar:'Madagaska',Nigeria:'Nigeria',Zambia:'Zambia',Namibia:'Namibia',Zimbabwe:'Zimbabwe',Rwanda:'Rwanda','Côte d’Ivoire':'Côte d’Ivoire',Guinea:'Guinea',Morocco:'Moroko',Algeria:'Algeria',Egypt:'Misri',Mozambique:'Msumbiji',Angola:'Angola',
 'Haiti':'Haiti','Suriname':'Suriname','Grenada':'Grenada','Martinique':'Martinique','Saint Lucia':'Saint Lucia','Puerto Rico':"Puerto Rico",'Dominican Republic':"Jamhuri ya Dominika",Barbados:'Barbados',Comoros:'Komoro','French Guiana':'Guyana ya Kifaransa',Guyana:'Guyana',Liberia:'Liberia',Malawi:'Malawi','Sierra Leone':'Sierra Leone','Trinidad and Tobago':'Trinidad na Tobago',Uganda:'Uganda',
 'KwaZulu-Natal':'KwaZulu-Natal',Limpopo:'Limpopo',Gauteng:'Gauteng',Mpumalanga:'Mpumalanga','North West':'Kaskazini Magharibi'};
 const TOWN={'Moyamba District':'Wilaya ya Moyamba'};
@@ -32,6 +32,12 @@ const TEXT={...TOPIC,...SPOKE,...DUTY,
 'Choose your hub':'Chagua kitovu chako',
 'Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:':'Je, unajua mojawapo ya maeneo yaliyopangwa kwa 2027? Lichague hapa, ili kujitolea huko au kuongoza mada yake:',
 'For another place, open the hub nearest to you:':'Kwa eneo lingine, fungua kitovu kilicho karibu nawe zaidi:',
+'In South Africa?':'Uko Afrika Kusini?',
+'In Democratic Republic of the Congo?':'Uko Jamhuri ya Kidemokrasia ya Kongo?',
+'In Kenya?':'Uko Kenya?',
+'In Botswana?':'Uko Botswana?',
+'In Madagascar?':'Uko Madagaska?',
+'In Namibia?':'Uko Namibia?',
 'In Jamaica?':'Uko Jamaika?',
 'Co-leaders':'Viongozi wenza','Co-leader':'Kiongozi mwenza',Leader:'Kiongozi',Volunteer:'Mjitoleaji',volunteer:'jitolee','lead this topic':'ongoza mada hii','Lead this topic':'Ongoza mada hii','all places are taken':'nafasi zote zimejaa','All places are taken.':'Nafasi zote zimejaa.',
 'Lead the hub with me: plan its sessions and support its spoke leaders.':'Ongoza kitovu pamoja nami: kupanga vikao vyake na kuwasaidia viongozi wa matawi.',

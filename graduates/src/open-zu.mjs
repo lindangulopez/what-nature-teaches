@@ -1,5 +1,5 @@
 // The isiZulu texts of the open positions page, zu/open-positions/. See open-text.mjs.
-const same=['Ghana','Democratic Republic of the Congo','Kenya','Botswana','Jamaica','Senegal','Ethiopia','Madagascar','Nigeria','Zambia','Namibia','Zimbabwe','Rwanda','Côte d’Ivoire','Guinea','Morocco','Algeria','Egypt','Mozambique','Angola','Barbados','Comoros','French Guiana','Guyana','Liberia','Malawi','Sierra Leone','Trinidad and Tobago','Uganda','Puerto Rico','Dominican Republic','Haiti','Suriname','Grenada','Martinique','Saint Lucia','Limpopo','Gauteng','Mpumalanga','North West'];// written as in English on the other isiZulu pages
+const same=['Ghana','Democratic Republic of the Congo','Kenya','Botswana','Jamaica','Senegal','Ethiopia','Madagascar','Nigeria','Zambia','Namibia','Zimbabwe','Rwanda','Côte d’Ivoire','Guinea','Morocco','Algeria','Egypt','Mozambique','Angola','Barbados','Comoros','French Guiana','Guyana','Liberia','Malawi','Sierra Leone','Trinidad and Tobago','Uganda','Puerto Rico','Dominican Republic','Haiti','Suriname','Grenada','Martinique','Saint Lucia','Tanzania','British Virgin Islands','Limpopo','Gauteng','Mpumalanga','North West'];// written as in English on the other isiZulu pages
 const COUNTRY={...Object.fromEntries(same.map(x=>[x,x])),'South Africa':'Ningizimu Afrika','KwaZulu-Natal':'KwaZulu-Natali'};
 const TOWN={Johannesburg:'EGoli (Johannesburg)'};
 const TOPIC={Trust:'Ukwethembana',Land:'Umhlaba',Water:'Amanzi',Knowledge:'Ulwazi','Local wealth':'Umcebo wendawo'};
@@ -31,6 +31,12 @@ const TEXT={...TOPIC,...SPOKE,...DUTY,
 'Choose your hub':'Khetha isizinda sakho',
 'Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:':'Uyayazi enye yezindawo ezihlelelwe u-2027? Yikhethe lapha, ukuze uvolontiye khona noma uhole isihloko sayo:',
 'For another place, open the hub nearest to you:':'Uma kungenye indawo, vula isizinda esiseduze kakhulu nawe:',
+'In South Africa?':'Uhlala eNingizimu Afrika?',
+'In Democratic Republic of the Congo?':'Uhlala eDemocratic Republic of the Congo?',
+'In Kenya?':'Uhlala eKenya?',
+'In Botswana?':'Uhlala eBotswana?',
+'In Madagascar?':'Uhlala eMadagascar?',
+'In Namibia?':'Uhlala eNamibia?',
 'In Jamaica?':'Uhlala eJamaica?',
 'Co-leaders':'Abaholi abangabalekeleli','Co-leader':'Umholi ongumlekeleli',Leader:'Umholi',Volunteer:'Ivolontiya',volunteer:'volontiya','lead this topic':'hola lesi sihloko','Lead this topic':'Hola lesi sihloko','all places are taken':'zonke izikhala zigcwele','All places are taken.':'Zonke izikhala zigcwele.',
 'Lead the hub with me: plan its sessions and support its spoke leaders.':'Hola isizinda kanye nami: hlela izikhathi zaso futhi usekele abaholi bamagatsha.',

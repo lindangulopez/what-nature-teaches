@@ -1,5 +1,5 @@
 // The Portuguese texts of the open positions page, pt/open-positions/. See open-text.mjs.
-const COUNTRY={'South Africa':'África do Sul',Ghana:'Gana','Democratic Republic of the Congo':'República Democrática do Congo',Kenya:'Quénia',Botswana:'Botsuana',Jamaica:'Jamaica',Senegal:'Senegal',Ethiopia:'Etiópia',Madagascar:'Madagáscar',Nigeria:'Nigéria',Zambia:'Zâmbia',Namibia:'Namíbia',Zimbabwe:'Zimbabué',Rwanda:'Ruanda','Côte d’Ivoire':'Costa do Marfim',Guinea:'Guiné',Morocco:'Marrocos',Algeria:'Argélia',Egypt:'Egito',Mozambique:'Moçambique',Angola:'Angola',
+const COUNTRY={Tanzania:'Tanzânia','British Virgin Islands':'Ilhas Virgens Britânicas','South Africa':'África do Sul',Ghana:'Gana','Democratic Republic of the Congo':'República Democrática do Congo',Kenya:'Quénia',Botswana:'Botsuana',Jamaica:'Jamaica',Senegal:'Senegal',Ethiopia:'Etiópia',Madagascar:'Madagáscar',Nigeria:'Nigéria',Zambia:'Zâmbia',Namibia:'Namíbia',Zimbabwe:'Zimbabué',Rwanda:'Ruanda','Côte d’Ivoire':'Costa do Marfim',Guinea:'Guiné',Morocco:'Marrocos',Algeria:'Argélia',Egypt:'Egito',Mozambique:'Moçambique',Angola:'Angola',
 'Haiti':'Haiti','Suriname':'Suriname','Grenada':'Granada','Martinique':'Martinica','Saint Lucia':'Santa Lúcia','Puerto Rico':"Porto Rico",'Dominican Republic':"República Dominicana",Barbados:'Barbados',Comoros:'Comores','French Guiana':'Guiana Francesa',Guyana:'Guiana',Liberia:'Libéria',Malawi:'Maláui','Sierra Leone':'Serra Leoa','Trinidad and Tobago':'Trindade e Tobago',Uganda:'Uganda',
 'KwaZulu-Natal':'KwaZulu-Natal',Limpopo:'Limpopo',Gauteng:'Gauteng',Mpumalanga:'Mpumalanga','North West':'Noroeste'};
 const TOWN={Johannesburg:'Joanesburgo',Accra:'Acra','Addis Ababa':'Adis Abeba',Algiers:'Argel','Moyamba District':'Distrito de Moyamba'};
@@ -32,6 +32,12 @@ const TEXT={...TOPIC,...SPOKE,...DUTY,
 'Choose your hub':'Escolha o seu polo',
 'Do you know one of the places planned for 2027? Choose it here, to volunteer there or to lead its topic:':'Conhece um dos lugares previstos para 2027? Escolha-o aqui, para ser voluntário ou para liderar o seu tema:',
 'For another place, open the hub nearest to you:':'Para outro lugar, abra o polo mais perto de si:',
+'In South Africa?':'Na África do Sul?',
+'In Democratic Republic of the Congo?':'Na República Democrática do Congo?',
+'In Kenya?':'No Quénia?',
+'In Botswana?':'No Botsuana?',
+'In Madagascar?':'Em Madagáscar?',
+'In Namibia?':'Na Namíbia?',
 'In Jamaica?':'Na Jamaica?',
 'Co-leaders':'Colíderes','Co-leader':'Colíder',Leader:'Líder',Volunteer:'Voluntário',volunteer:'ser voluntário','lead this topic':'liderar este tema','Lead this topic':'Liderar este tema','all places are taken':'todos os lugares estão ocupados','All places are taken.':'Todos os lugares estão ocupados.',
 'Lead the hub with me: plan its sessions and support its spoke leaders.':'Lidere o polo comigo: planear as sessões e apoiar os líderes dos núcleos locais.',

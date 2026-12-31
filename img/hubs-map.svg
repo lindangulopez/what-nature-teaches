@@ -70,7 +70,7 @@
 <path d="M264.3,391.4L269.3,396.4L264.3,401.4L259.3,396.4Z" fill="#b8860b" stroke="#fff" stroke-width="1"/>
 <text x="256.3" y="400.4" text-anchor="end" font-size="13.5" fill="#1f2a1f">Luanda <tspan font-weight="700" fill="#8a6408">2037</tspan></text>
 <path d="M387.7,445.3L392.7,450.3L387.7,455.3L382.7,450.3Z" fill="#b8860b" stroke="#fff" stroke-width="1"/>
-<text x="395.7" y="454.3" text-anchor="start" font-size="13.5" fill="#1f2a1f">Lusaka <tspan font-weight="700" fill="#8a6408">2032</tspan></text>
+<text x="395.7" y="454.3" text-anchor="start" font-size="13.5" fill="#1f2a1f">Lusaka <tspan font-weight="700" fill="#8a6408">2028</tspan></text>
 <path d="M385.8,533.7L390.8,538.7L385.8,543.7L380.8,538.7Z" fill="#b8860b" stroke="#fff" stroke-width="1"/>
 <text x="393.8" y="562" text-anchor="start" font-size="13.5" fill="#1f2a1f">Johannesburg <tspan font-weight="700" fill="#8a6408">2027</tspan></text>
 <path d="M422.9,531.9L427.9,536.9L422.9,541.9L417.9,536.9Z" fill="#b8860b" stroke="#fff" stroke-width="1"/>
@@ -111,6 +111,6 @@
 </g>
 <rect x="10" y="452" width="170" height="112" rx="4" fill="none" stroke="#b9c4ab"/>
 <path d="M58.7,508.3L63.7,513.3L58.7,518.3L53.7,513.3Z" fill="#b8860b" stroke="#fff" stroke-width="1"/>
-<text x="26.7" y="535.3" font-size="13.5" fill="#1f2a1f">Kingston <tspan font-weight="700" fill="#8a6408">2029</tspan></text>
+<text x="26.7" y="535.3" font-size="13.5" fill="#1f2a1f">Kingston <tspan font-weight="700" fill="#8a6408">2028</tspan></text>
 </g>
 </svg>

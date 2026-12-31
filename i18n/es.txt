@@ -28,8 +28,8 @@ La minería es más que el día en que se cierra una mina. Incluye la prospecci�
 De 1997 a 2002 supervisé la parte ambiental de minas de cobre y de platino en Sudáfrica, incluida la restauración de la tierra después de la minería. Ayudo a empresas mineras, consultoras, organismos públicos y comunidades a rehabilitar terrenos mineros con la naturaleza y con las personas que viven en ellos.
 #54f3d0be
 Los 21 polos previstos y el año en que abre cada uno. Los años son válidos si dirijo yo los polos; un polo puede abrir antes si otra persona se compromete a dirigirlo. Para hacer voluntariado, elija un polo en el mapa y después un tema en la página siguiente. Mapa de la autora; fronteras: Natural Earth.
-#70470d4a
-Novedad: un 21.º polo, en el Caribe, <1>Kingston, Jamaica</1>, previsto para 2029.
+#e198c16c
+Novedad: un 21.º polo, en el Caribe, <1>Kingston, Jamaica</1>, previsto para 2028.
 #f31369c5
 <1>Elegir un lugar y hacer voluntariado</1>
 #6d2ae2ad
@@ -1102,8 +1102,8 @@ Las lecciones gratuitas de cada polo se pueden descargar en PDF, en los idiomas 
 <1>Ya estoy en:</1> participo a distancia, desde Francia, en los 21 polos. Reviso los textos en inglés, francés y español; en Adís Abeba, Luanda y Maputo trabajo en inglés y francés. Hasta que se sumen personas del lugar, imparto las sesiones en línea.
 #4353deea
 <1>Qué se recibe a cambio:</1> correcciones de idioma, ejemplos de licitaciones locales e historias compartidas con consentimiento.
-#84398db1
-<1>Orden:</1> Johannesburgo y Accra en 2027; Kinshasa y Nairobi en 2028; Gaborone y Kingston en 2029; Dakar y Adís Abeba en 2030; Antananarivo y Abuya en 2031; Lusaka y Windhoek en 2032; Harare y Kigali en 2033; Abiyán y Conakry en 2034; Rabat y Argel en 2035; El Cairo y Maputo en 2036; Luanda en 2037. Estas fechas son válidas si dirijo yo los polos; un polo puede abrir antes si otra persona se compromete a dirigirlo. Un polo abre cuando se ha revisado su idioma.
+#f20767ba
+<1>Orden:</1> Johannesburgo y Accra en 2027; Kinshasa, Nairobi, Kingston y Lusaka en 2028; Gaborone en 2029; Dakar y Adís Abeba en 2030; Antananarivo y Abuya en 2031; Windhoek en 2032; Harare y Kigali en 2033; Abiyán y Conakry en 2034; Rabat y Argel en 2035; El Cairo y Maputo en 2036; Luanda en 2037. Estas fechas son válidas si dirijo yo los polos; un polo puede abrir antes si otra persona se compromete a dirigirlo. Un polo abre cuando se ha revisado su idioma.
 #1c8e5ef4
 <1>Primeros núcleos locales, 2027, en los países de los dos polos:</1> con Accra: Nkroful, Kenyasi, Keta, Tarkwa y Obuasi (Ghana); con Johannesburgo: Richards Bay, Phalaborwa, Krugersdorp, eMalahleni y Rustenburg (Sudáfrica). Estos lugares están previstos: todavía no se ha sumado ningún socio en ellos.
 #9794df78

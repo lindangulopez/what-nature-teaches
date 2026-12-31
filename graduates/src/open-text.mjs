@@ -24,7 +24,7 @@ export function translate(html,L,{hubs,people}){
     if(t==='.'&&L.stop)return L.stop;if(!/\p{L}/u.test(t))return t;if(t[0]==='§')return t.slice(1);
     let r=extra[t]??TEXT[t]??hub[t]??(spots.has(t)?spot(t):towns.has(t)?town(t):COUNTRY[t]??(names.has(t)?t:null));
     for(const [re,f] of RULES){if(r!=null)break;const m=t.match(re);if(m)r=f(...m)||null}
-    if(r==null&&/2029/.test(t)){const u=t.replace('2029','2027');r=(extra[u]??TEXT[u])?.replace('2027','2029')}// the sentences about the places of 2027 serve for 2029 too
+    const y=t.match(/20(?:28)/)?.[0];if(r==null&&y){const u=t.replace(y,'2027');r=(extra[u]??TEXT[u])?.replace('2027',y)}// the sentences about the places of 2027 serve for 2028 too
     if(r==null){lost.add(t);return t}
     return spaced(r)};
   const chosen=p=>{const m=p.match(/^([^:]+): (?:([a-z ]+) \(([^)]+)\), )?(.*)$/),h=Object.keys(hub).find(n=>m[4].startsWith(n)),rest=m[4].slice(h.length).replace(/^, /,'');
