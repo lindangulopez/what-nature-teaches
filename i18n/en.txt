@@ -1129,8 +1129,8 @@ The free lessons of each hub can be downloaded as PDF, in the languages shown ne
 <1>Order:</1> Johannesburg and Accra in 2027; Kingston and Lusaka in 2028; Kinshasa and Nairobi in 2029; Gaborone and Dakar in 2030; Addis Ababa and Antananarivo in 2031; Abuja and Windhoek in 2032; Harare and Kigali in 2033; Abidjan and Conakry in 2034; Rabat and Algiers in 2035; Cairo and Maputo in 2036; Luanda in 2037. These dates are if I lead the hubs; a hub can open earlier if someone else commits to leading it. A hub opens once its language has been checked.
 #40ad54d1
 <1>Growth:</1> each new year adds 20 places, except 2028, which adds 40, because more people have shown interest. Each new place is linked back to a place already in the network. That makes 20 places in 2027, 60 in 2028, 80 in 2029, and 240 in 2037. The network is Pan-African, and open to the African diaspora everywhere. The aim is to cover 70 countries: 54 in Africa and 16 in the Caribbean (the 14 independent CARICOM states, the Dominican Republic and Cuba). Territories such as Martinique and Puerto Rico are part of it too. In Haiti and Cuba, we would start online only.
-#1c8e5ef4
-<1>First spokes, 2027, in the countries of the two hubs:</1> with Accra: Nkroful, Kenyasi, Keta, Tarkwa and Obuasi (Ghana); with Johannesburg: Richards Bay, Phalaborwa, Krugersdorp, eMalahleni and Rustenburg (South Africa). These places are planned: no partner has joined there yet.
+#34a97e35
+<1>First spokes, 2027, in the countries of the two hubs:</1> with Accra: Nkroful, Kenyasi, Keta, Tarkwa and Obuasi (Ghana); with Johannesburg: Richards Bay, Phalaborwa, Krugersdorp, eMalahleni and Rustenburg (South Africa). The first volunteers have joined, and we need full participation.
 #9794df78
 <1>In the Caribbean and elsewhere in Africa, with a second co-leader in each hub:</1> with Accra: Guaico (Trinidad and Tobago), Linden (Guyana), Moyamba (Sierra Leone), Yekepa (Liberia) and Kasese (Uganda); with Johannesburg: Saint Ann (Jamaica), Saint Andrew (Barbados), Saint-Laurent-du-Maroni (French Guiana), Nioumachioi (Comoros) and Karonga (Malawi). These places are planned too.
 #6f77a287

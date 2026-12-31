@@ -1102,8 +1102,8 @@ Las lecciones gratuitas de cada polo se pueden descargar en PDF, en los idiomas 
 <1>Qué se recibe a cambio:</1> correcciones de idioma, ejemplos de licitaciones locales e historias compartidas con consentimiento.
 #38dab4b6
 <1>Orden:</1> Johannesburgo y Accra en 2027; Kingston y Lusaka en 2028; Kinshasa y Nairobi en 2029; Gaborone y Dakar en 2030; Adís Abeba y Antananarivo en 2031; Abuya y Windhoek en 2032; Harare y Kigali en 2033; Abiyán y Conakry en 2034; Rabat y Argel en 2035; El Cairo y Maputo en 2036; Luanda en 2037. Estas fechas son válidas si dirijo yo los polos; un polo puede abrir antes si otra persona se compromete a dirigirlo. Un polo abre cuando se ha revisado su idioma.
-#1c8e5ef4
-<1>Primeros núcleos locales, 2027, en los países de los dos polos:</1> con Accra: Nkroful, Kenyasi, Keta, Tarkwa y Obuasi (Ghana); con Johannesburgo: Richards Bay, Phalaborwa, Krugersdorp, eMalahleni y Rustenburg (Sudáfrica). Estos lugares están previstos: todavía no se ha sumado ningún socio en ellos.
+#34a97e35
+<1>Primeros núcleos locales, 2027, en los países de los dos polos:</1> con Accra: Nkroful, Kenyasi, Keta, Tarkwa y Obuasi (Ghana); con Johannesburgo: Richards Bay, Phalaborwa, Krugersdorp, eMalahleni y Rustenburg (Sudáfrica). Ya se han unido las primeras personas voluntarias, y necesitamos la participación de todos.
 #9794df78
 <1>En el Caribe y en otros países de África, con una segunda persona corresponsable en cada polo:</1> con Accra: Guaico (Trinidad y Tobago), Linden (Guyana), Moyamba (Sierra Leona), Yekepa (Liberia) y Kasese (Uganda); con Johannesburgo: Saint Ann (Jamaica), Saint Andrew (Barbados), Saint-Laurent-du-Maroni (Guayana Francesa), Nioumachioi (Comoras) y Karonga (Malaui). Estos lugares también están previstos.
 #6f77a287

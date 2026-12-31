@@ -42,11 +42,11 @@ const ONLINE={en:'Take the test and make your certificate online',fr:'Faites le 
 const pdf=(h,l)=>`training-${h.slug}-${l}.pdf`;
 const OPEN={en:'Open positions in this hub',fr:'Places à prendre dans ce pôle',es:'Puestos abiertos en este polo',pt:'Lugares abertos neste polo',sw:'Nafasi zilizo wazi katika kitovu hiki',zu:'Izikhundla ezivulekile kulesi sizinda',ar:'الأماكن المتاحة في هذا المحور',am:'በዚህ ማዕከል ክፍት ቦታዎች'};
 // Where the spokes of a hub start: [intro, the five topics, note]
-const PLACES={en:['Where the spokes start:',['Community trust','Land health','Clean water','Shared knowledge','Local wealth'],'These places are planned. No partner has joined there yet: would you like to be the first?','And in the Caribbean and elsewhere in Africa, with the second co-leader:'],
-zu:['Lapho amagatsha aqala khona:',['Ukwethenjwa ngumphakathi','Impilo yomhlaba','Amanzi ahlanzekile','Ulwazi okwabelwana ngalo','Umnotho wendawo'],'Lezi zindawo zihleliwe. Akukabikho mlingani osejoyinile lapho: ungathanda ukuba ngowokuqala?','NaseCaribbean nakwezinye izindawo zase-Afrika, nomholi ongumlekeleli wesibili:']};
+const PLACES={en:['Where the spokes start:',['Community trust','Land health','Clean water','Shared knowledge','Local wealth'],'These places are planned, and we need full participation. Would you like to join?','And in the Caribbean and elsewhere in Africa, with the second co-leader:'],
+zu:['Lapho amagatsha aqala khona:',['Ukwethenjwa ngumphakathi','Impilo yomhlaba','Amanzi ahlanzekile','Ulwazi okwabelwana ngalo','Umnotho wendawo'],'Lezi zindawo zihleliwe, futhi sidinga ukuba wonke umuntu abambe iqhaza, kuqala abantu abahlala khona. Ungathanda ukujoyina?','NaseCaribbean nakwezinye izindawo zase-Afrika, nomholi ongumlekeleli wesibili:']};
 // The same for Kingston, which has one set of places: [intro, the five topics, note, link to the summary]
 const REGION={en:['Where the spokes start, with the co-leader who speaks English and Spanish:',PLACES.en[1],PLACES.en[2],'Why these five places? (PDF, in English and Spanish)','See the map of the 20 places'],
-es:['Dónde empiezan los núcleos locales, con la persona corresponsable que habla inglés y español:',['Confianza de la comunidad','Salud de la tierra','Agua limpia','Conocimiento compartido','Riqueza local'],'Estos lugares están previstos. Todavía no se ha unido ninguna organización allí: ¿le gustaría ser la primera?','¿Por qué estos cinco lugares? (PDF, en inglés y en español)','Ver el mapa de los 20 lugares (en inglés)']};
+es:['Dónde empiezan los núcleos locales, con la persona corresponsable que habla inglés y español:',['Confianza de la comunidad','Salud de la tierra','Agua limpia','Conocimiento compartido','Riqueza local'],'Estos lugares están previstos y necesitamos la participación de todos, en primer lugar de quienes viven allí. ¿Le gustaría unirse?','¿Por qué estos cinco lugares? (PDF, en inglés y en español)','Ver el mapa de los 20 lugares (en inglés)']};
 const five=(h,l)=>{const [a,t,b,c,d]=REGION[l];return `        <p>${e(a)}</p>
         <ul>
 ${h.region[l].map((p,i)=>`          <li><strong>${e(t[i])}:</strong> ${e(p)}</li>`).join('\n')}
@@ -129,7 +129,7 @@ ${hubs.map(k=>`            <option value="${k.code||k.slug.slice(0,3).toUpperCas
 }
 // The fact sheet about bauxite land in Saint Ann, on the pages of the hubs it concerns
 const SHEET={en:['Fact sheet: restoring bauxite land in Saint Ann, Jamaica','by Angela Wallace, checked on 28 December 2026 (PDF, 1 page)'],es:['Ficha: restaurar los terrenos de bauxita en Saint Ann, Jamaica','de Angela Wallace, comprobada el 28 de diciembre de 2026 (PDF, 1 página, en inglés)'],zu:['Ikhasi lamaqiniso: ukuvuselela umhlaba we-bauxite e-Saint Ann, eJamaica','nguAngela Wallace, lihlolwe ngo-28 Disemba 2026 (PDF, ngesiNgisi)']};
-const sheet=(h,l)=>['johannesburg','kingston'].includes(h.slug)?`        <p><a href="../johannesburg/saint-ann-fact-sheet.pdf">${e(SHEET[l][0])}</a>, ${e(SHEET[l][1])}.</p>\n`:'';
+const sheet=(h,l)=>['johannesburg','kingston'].includes(h.slug)?`        <p><a href="../johannesburg/saint-ann-fact-sheet.pdf">${e(SHEET[l][0])}</a>, ${e(SHEET[l][1])}.</p>\n`:h.slug==='accra'&&l==='en'?`        <p><a href="guaico-fact-sheet.pdf">Fact sheet: 27 people trained to heal a quarry in Guaico, Trinidad</a> (PDF, 1 page).</p>\n`:'';
 function body(h,l){
   const d=L[l],u=d.ui;
   return `<div class="hub-lang" id="${l}" lang="${l}" dir="${d.dir}">

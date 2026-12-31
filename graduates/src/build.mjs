@@ -280,10 +280,10 @@ ${near(h)}${people.flatMap(p=>p.roles.filter(r=>r.role==='language'&&(r.hubs==='
           <p>Lead the hub with me: plan its sessions and support its spoke leaders.${h.abroad?' The two co-leaders share the work: one for the places in this country, one for the places in the Caribbean and elsewhere in Africa.':h.region?' One of the two co-leaders looks after five of the places, in Puerto Rico, Jamaica and the Dominican Republic, and speaks English and Spanish fluently.':''}</p>
           ${row('co-leader',h,'','Co-leader')}
           <p>${h.abroad?`${btn('co-leader',h,'','Co-leader','Co-lead the places in this country','places in this country')} ${btn('co-leader',h,'','Co-leader','Co-lead the places in the Caribbean and elsewhere in Africa','places in the Caribbean and elsewhere in Africa')}`:`${btn('co-leader',h,'','Co-leader','Co-lead this hub')}${h.region?` ${btn('co-leader',h,'','Co-leader','Co-lead the five places','the five places, in English and Spanish')}`:''}`}</p>${h.region?`
-          <p>This hub has 20 planned places, four for each topic. No partner has joined there yet.</p>
+          <p>This hub has 20 planned places, four for each topic. We need full participation, first of all from the people who live there.</p>
           <p>Some of them are linked to places in Africa: Cape Coast, Conakry and Mossel Bay, in the list below, and Obuasi and Tarkwa, with the Accra hub.</p>
           <p><a href="../../news/#${h.slug}-twenty-places">See the map of the 20 places</a> · <a href="../../hubs/${h.slug}/five-places.pdf">Why these five places? (PDF, in English and Spanish)</a></p>`:''}${h.sets&&!h.region?`
-          <p>This hub has 20 planned places, four for each topic. No partner has joined there yet.</p>`:''}${WHY[h.slug]?`
+          <p>This hub has 20 planned places, four for each topic. We need full participation, first of all from the people who live there.</p>`:''}${WHY[h.slug]?`
           <p><!--why-${h.slug}--></p>`:''}
           <p class="small">Other tasks for the whole hub: <a href="${e(ask('Language checker','',h))}">check a language</a> · <a href="${e(ask('Co-facilitator','',h))}">run sessions</a></p>
         </div>
