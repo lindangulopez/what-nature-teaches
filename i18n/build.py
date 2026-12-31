@@ -153,7 +153,7 @@ def main():
             fixed = set(ids_in(HEAD.sub("", s)))  # anchors of sections, the same in every language
             s = convert(s, lambda t: d.get(ident(t), t)).replace('<html lang="en">', f'<html lang="{l}"' + (' dir="rtl"' if l in RTL else '') + '>'); s = anchor(s, mine.setdefault(p, {}), fixed); pages[l, p] = s
         for p in src:
-            s = relink(cross(pages[l, p], p, mine, heads_en), p, l).replace("hubs/accra/training-accra-en.pdf", f"hubs/{PDF[l]}/training-{PDF[l]}-{l}.pdf"); s = menus(s, p, l)
+            s = relink(cross(pages[l, p], p, mine, heads_en), p, l).replace("hubs/accra/training-accra-en.pdf", f"hubs/{PDF[l]}/training-{PDF[l]}-{l}.pdf").replace("hubs/accra/#en-test", f"hubs/{PDF[l]}/#{l}-test"); s = menus(s, p, l)
             s = s.replace("</header>", "</header>\n  <p class=\"tr-note\">" + NOTE[l].format("../" + depth(p) + p.replace("index.html", "")) + "</p>", 1)
             s = s.replace('img/ground-truth-game.jpg"', f'img/ground-truth-game.{l}.jpg"')  # the game board as the game shows it in that language
             s = s.replace('<script src="../../game/game.js">', '<script src="../../game/text.js"></script>\n<script src="../../game/game.js">')

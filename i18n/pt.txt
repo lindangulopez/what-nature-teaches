@@ -1737,31 +1737,13 @@ Español
 <1>Crescimento:</1> cada novo ano acrescenta 20 lugares, exceto 2028, que acrescenta 40, porque mais pessoas mostraram interesse. Cada novo lugar é ligado a um lugar que já está na rede. São 20 lugares em 2027, 60 em 2028, 80 em 2029 e 240 em 2037. A rede é pan-africana e está aberta à diáspora africana em todo o mundo. O objetivo é chegar a 70 países: 54 em África e 16 nas Caraíbas (os 14 Estados independentes da CARICOM, a República Dominicana e Cuba). Territórios como a Martinica e Porto Rico também fazem parte. No Haiti e em Cuba, começaríamos apenas em linha.
 #410ab407
 Páginas principais
-#1c636833
-<1>Jogo</1>
-#cc16edfa
-<1>Formação profissional</1>
-#56494cb9
-<1>Ser voluntário</1>
-#96b70dd7
-<1>App de concursos</1>
 #5232dd35
 <1>Começar as aulas gratuitas</1>
-#d320b058
-<1>PGA</1>
-#83067632
-<1>Cadeias de valor justas</1>
-#8d97b996
-<1>Descolonizar a tecnologia</1>
-#ef878231
-<1>Eventos</1>
-#8ed5e59d
-<1>Notícias e blogue</1>
-#a1b7d15b
-<1>Campo de verão</1>
-#70d0d0b1
-<1>Apoiar</1>
-#102abe70
-<1>Pessoas</1>
-#8609889a
-<1>Sobre</1>
+#d45916fd
+<1>Veja como funciona o jogo (vídeo de 10 minutos)</1>
+#87e44ee2
+<1>Teste os seus conhecimentos</1>
+#193dd0e2
+<1>Ser voluntário, passo a passo</1>
+#3bfd454e
+<1>Experimente a app de concursos com um exemplo</1>

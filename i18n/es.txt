@@ -1394,31 +1394,13 @@ Español
 <1>Crecimiento:</1> cada nuevo año añade 20 lugares, excepto 2028, que añade 40, porque más personas han mostrado interés. Cada nuevo lugar se vincula con un lugar que ya está en la red. Son 20 lugares en 2027, 60 en 2028, 80 en 2029 y 240 en 2037. La red es panafricana y está abierta a la diáspora africana, viva donde viva. El objetivo es llegar a 70 países: 54 en África y 16 en el Caribe (los 14 Estados independientes de la CARICOM, la República Dominicana y Cuba). También forman parte territorios como Martinica y Puerto Rico. En Haití y en Cuba, empezaríamos solo en línea.
 #410ab407
 Páginas principales
-#1c636833
-<1>Juego</1>
-#cc16edfa
-<1>Formación profesional</1>
-#56494cb9
-<1>Voluntariado</1>
-#96b70dd7
-<1>App de licitaciones</1>
 #5232dd35
 <1>Empezar las lecciones gratuitas</1>
-#d320b058
-<1>PGA</1>
-#83067632
-<1>Cadenas de valor justas</1>
-#8d97b996
-<1>Descolonizar la tecnología</1>
-#ef878231
-<1>Eventos</1>
-#8ed5e59d
-<1>Noticias y blog</1>
-#a1b7d15b
-<1>Campamento de verano</1>
-#70d0d0b1
-<1>Apoyar</1>
-#102abe70
-<1>Personas</1>
-#8609889a
-<1>Sobre mí</1>
+#d45916fd
+<1>Vea cómo funciona el juego (vídeo de 10 minutos)</1>
+#87e44ee2
+<1>Ponga a prueba sus conocimientos</1>
+#193dd0e2
+<1>Voluntariado, paso a paso</1>
+#3bfd454e
+<1>Pruebe la app de licitaciones con un ejemplo</1>
