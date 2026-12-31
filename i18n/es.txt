@@ -34,10 +34,8 @@ Novedad: un 21.º polo, en el Caribe, <1>Kingston, Jamaica</1>, previsto para 20
 <1>Elegir un lugar y hacer voluntariado</1>
 #6d2ae2ad
 Consulte <1>las tareas abiertas en el tablero del proyecto</1> y <2>las etapas hasta 2037</2>, en GitHub.
-#711f4075
-También en YouTube: <1>ver el vídeo en YouTube</1>.
-#580512bd
-Hay 134 plazas de voluntariado abiertas en Accra, Johannesburgo y el Caribe: un vídeo de 110 segundos en inglés, con subtítulos (27 de diciembre de 2026). Narración con la voz de Linda, generada en parte con IA. Foto: cebras en el Parque Nacional de Pilanesberg, South African Tourism, CC BY 2.0. <1>Valorar y comentar</1>. <2>Ver la charla de 15 minutos del 23 de diciembre de 2026</2>.
+#c14cf74e
+Hay 134 plazas de voluntariado abiertas en Accra, Johannesburgo y el Caribe: un vídeo de 15 minutos en inglés, con subtítulos (31 de diciembre de 2026). Narración con la voz de Linda, generada en parte con IA. <1>Valorar y comentar</1>. <2>Leer la entrada: los lugares, las herramientas y los créditos de las fotos</2>.
 #78f2c215
 Reserve una sesión con Linda Angulo Lopez, ecóloga funcional: Planes de Gestión Ambiental con GeoAI, restauración con las comunidades, cadenas de valor justas, charlas, talleres y formación profesional. En línea o presencial, en inglés, francés o español.
 #01d1815f

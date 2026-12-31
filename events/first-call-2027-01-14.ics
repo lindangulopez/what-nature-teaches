@@ -3,12 +3,14 @@ VERSION:2.0
 PRODID:-//What Nature Teaches//Events//EN
 BEGIN:VEVENT
 UID:first-call-2027-01-14@what-nature-teaches
-DTSTAMP:20261228T200000Z
+DTSTAMP:20261231T150000Z
+SEQUENCE:1
 DTSTART:20270114T153000Z
 DTEND:20270114T161500Z
 SUMMARY:What Nature Teaches: first volunteer call
 DESCRIPTION:The plan for 2027\, the places and the roles. Join: https://m
- eet.google.com/hid-mxcv-ujy
+ eet.google.com/hid-mxcv-ujy\nWatch the video first: 
+ https://lindangulopez.github.io/what-nature-teaches/news/#join-2027
 LOCATION:https://meet.google.com/hid-mxcv-ujy
 URL:https://lindangulopez.github.io/what-nature-teaches/events/
 END:VEVENT

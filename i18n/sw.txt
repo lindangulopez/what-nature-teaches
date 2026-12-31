@@ -1696,8 +1696,8 @@ Fanya kazi kwa usalama, na usimamishe kazi ya hatari
 Panga bei ya utunzaji baada ya kupanda
 #29134d66
 Masomo yanatoa mazoezi ya kwanza, kwenye eneo la mafunzo. Hayachukui nafasi ya afisa wa mazingira wa mgodi, wahandisi wake wala maabara. Bado hayahusu mashimo ya utafiti, vumbi, kelele, mabwawa ya mabaki ya mgodi wala fedha zilizotengwa kwa ajili ya kufunga mgodi.
-#580512bd
-Nafasi 134 za kujitolea ziko wazi Accra, Johannesburg na Karibi: video ya sekunde 110 kwa Kiingereza, yenye manukuu ya Kiingereza (27 Desemba 2026). Usimulizi kwa sauti ya Linda, sehemu yake imetengenezwa kwa AI. Picha: pundamilia katika Hifadhi ya Taifa ya Pilanesberg, South African Tourism, CC BY 2.0. <1>Toa alama na maoni</1>. <2>Tazama hotuba ya dakika 15 ya 23 Desemba 2026</2>.
+#c14cf74e
+Nafasi 134 za kujitolea ziko wazi Accra, Johannesburg na Karibi: video ya dakika 15 kwa Kiingereza, yenye manukuu ya Kiingereza (31 Desemba 2026). Usimulizi kwa sauti ya Linda, sehemu yake imetengenezwa kwa AI. <1>Toa alama na maoni</1>. <2>Soma makala: maeneo, zana na majina ya wapiga picha</2>.
 #f31369c5
 <1>Chagua mahali na ujitolee</1>
 
@@ -1709,8 +1709,6 @@ Je, ungependa kusaidia? Unaweza kujitolea sasa, na huhitaji diploma.
 
 #cbf217d4
 Jitolee
-#711f4075
-Pia kwenye YouTube: <1>tazama video kwenye YouTube</1>.
 #ee81f301
 Mwanaikolojia wa utendaji
 #4891ec15
