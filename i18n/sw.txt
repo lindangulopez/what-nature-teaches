@@ -1735,3 +1735,33 @@ Tafuta
 Español
 #40ad54d1
 <1>Ukuaji:</1> kila mwaka mpya unaongeza maeneo 20, isipokuwa mwaka 2028, unaoongeza 40, kwa sababu watu wengi zaidi wameonyesha nia. Kila eneo jipya linaunganishwa na eneo ambalo tayari liko kwenye mtandao. Hivyo kuna maeneo 20 mwaka 2027, 60 mwaka 2028, 80 mwaka 2029, na 240 mwaka 2037. Mtandao huu ni wa Afrika nzima, na uko wazi kwa Waafrika walio ughaibuni popote walipo. Lengo ni kufikia nchi 70: 54 barani Afrika na 16 katika Karibi (nchi 14 huru za CARICOM, Jamhuri ya Dominika na Kuba). Maeneo kama Martinique na Puerto Rico pia ni sehemu yake. Nchini Haiti na Kuba, tungeanza mtandaoni tu.
+#410ab407
+Kurasa muhimu
+#1c636833
+<1>Mchezo</1>
+#cc16edfa
+<1>Mafunzo ya ufundi</1>
+#56494cb9
+<1>Jitolee</1>
+#96b70dd7
+<1>Programu ya zabuni</1>
+#5232dd35
+<1>Anza masomo ya bure</1>
+#d320b058
+<1>Mipango</1>
+#83067632
+<1>Minyororo ya thamani yenye haki</1>
+#8d97b996
+<1>Kuondoa ukoloni katika teknolojia</1>
+#ef878231
+<1>Matukio</1>
+#8ed5e59d
+<1>Habari na blogu</1>
+#a1b7d15b
+<1>Kambi ya kiangazi</1>
+#70d0d0b1
+<1>Saidia</1>
+#102abe70
+<1>Watu</1>
+#8609889a
+<1>Kuhusu mimi</1>

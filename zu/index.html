@@ -22,7 +22,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini</title>
   <meta name="description" content="Ukuvuselelwa kwezimayini nemvelo nabantu abahlala emhlabeni: Izinhlelo Zokuphathwa Kwemvelo, izinkulumo, ukuqeqeshwa nosizo lwababili noLinda Angulo Lopez, isazi se-ikholoji yokusebenza.">
-  <link rel="stylesheet" href="../style.css?v=20261226">
+  <link rel="stylesheet" href="../style.css?v=20261231">
   <link rel="stylesheet" href="../search/search.css">
 </head>
 <body id="top">
@@ -71,21 +71,42 @@
   <p class="tr-note">Leli khasi lihunyushwe nge-AI futhi alikahlolwa umuntu okhuluma kahle isiZulu. Amavidiyo angesiNgisi. Uma kukhona umehluko, kusebenza <a href="../" hreflang="en">ikhasi lesiNgisi</a>.</p>
   <script>document.addEventListener("click", e => document.querySelectorAll("details.menu").forEach(m => { if (!m.contains(e.target)) m.open = false; })); document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll("details.menu[open]").forEach(m => { m.open = false; m.firstElementChild.focus(); }); });</script>
 
-  <main>
+  <main class="home">
     <section class="hero">
       <h1>Ukuvuselela umhlaba ngemva kokumbiwa kwezimayini</h1>
       <p class="question">Uma imayini ivalwa, ubani owelapha umhlaba? Futhi ubani onqumayo?</p>
+      <p class="lead">Ungathanda ukusiza? Ungavolontiya manje, futhi awudingi idiploma.</p>
+      <p class="cta"><a class="button big" href="open-positions/">Khetha indawo bese uyavolontiya</a> <a class="button ghost" href="#book">Sebenza nami</a></p>
+      <p>Ukumbiwa kwezimbiwa kungaphezu kosuku okuvalwa ngalo imayini. Kuhlanganisa ukuhlola izimbiwa, ukuhlela nomsebenzi wansuku zonke, futhi isigaba ngasinye singalimaza umhlaba namanzi, noma sikuvikele. Ukuvuselelwa komhlaba kumele kube yingxenye yazo zonke lezi zigaba. <a href="emp/#ungaqala-nini-ngaphambi-kwembobo-yokuqala">Okumele kwenziwe esigabeni ngasinye</a></p>
+    </section>
+
+    <aside class="posts-panel" aria-labelledby="key-pages">
       <form class="site-search" action="../search/" role="search">
         <label for="q">Sesha kuyo yonke isayithi</label>
         <input type="search" id="q" name="q" required>
         <input type="hidden" name="lang" value="zu">
         <button class="button">Sesha</button>
       </form>
-      <p>Ukumbiwa kwezimbiwa kungaphezu kosuku okuvalwa ngalo imayini. Kuhlanganisa ukuhlola izimbiwa, ukuhlela nomsebenzi wansuku zonke, futhi isigaba ngasinye singalimaza umhlaba namanzi, noma sikuvikele. Ukuvuselelwa komhlaba kumele kube yingxenye yazo zonke lezi zigaba. <a href="emp/#ungaqala-nini-ngaphambi-kwembobo-yokuqala">Okumele kwenziwe esigabeni ngasinye</a></p>
-      <p class="lead">Ungathanda ukusiza? Ungavolontiya manje, futhi awudingi idiploma.</p>
-      <p class="cta"><a class="button big" href="open-positions/">Khetha indawo bese uyavolontiya</a> <a class="button ghost" href="#book">Sebenza nami</a></p>
-    </section>
+      <h2 id="key-pages">Amakhasi abalulekile</h2>
+      <ul class="posts-list">
+        <li><a href="game/">Umdlalo</a></li>
+        <li><a href="vocational-training/">Ukuqeqeshelwa umsebenzi</a></li>
+        <li><a href="open-positions/">Volontiya</a></li>
+        <li><a href="../tender-desk/?lang=zu">Uhlelo lwamathenda</a></li>
+        <li><a href="../hubs/">Qala izifundo zamahhala</a></li>
+        <li><a href="emp/">Izinhlelo</a></li>
+        <li><a href="value-chains/">Uchungechunge lwenani olunobulungiswa</a></li>
+        <li><a href="decolonising-technology/">Ukususa ubukoloni kubuchwepheshe</a></li>
+        <li><a href="../events/">Imicimbi</a></li>
+        <li><a href="../news/">Izindaba nebhulogi</a></li>
+        <li><a href="summer-camp/">Ikamu yasehlobo</a></li>
+        <li><a href="support/">Sekela</a></li>
+        <li><a href="../graduates/">Abantu</a></li>
+        <li><a href="about/">Mayelana nami</a></li>
+      </ul>
+    </aside>
 
+    <div class="posts">
     <section id="book">
       <h2 id="sebenza-nami"><a class="headerlink" href="#sebenza-nami" title="Isixhumanisi esihlala njalo">¶</a>Sebenza nami</h2>
       <p>Kusukela ngo-1997 kuya ku-2002 ngengamele ezemvelo ezimayini zethusi neplatinamu eNingizimu Afrika, okuhlanganisa ukuvuselelwa komhlaba ngemva kokumbiwa. Ngisiza izinkampani zezimayini, abeluleki, izikhungo zomphakathi nemiphakathi ukuvuselela umhlaba owambiwa, ngokusebenzisana nemvelo nabantu abahlala kuwo.</p>
@@ -191,6 +212,7 @@
         <p class="small">Ifomu isingathwa yi-Esri ArcGIS Survey123. Funda indlela engisebenzisa ngayo imininingwane yakho <a href="privacy.html">esazisweni sobumfihlo</a>.</p>
       </div>
     </section>
+    </div>
   </main>
 
   <footer>

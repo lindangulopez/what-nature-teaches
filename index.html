@@ -22,7 +22,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Restoring land after mining</title>
   <meta name="description" content="Mine rehabilitation with nature and with the people who live on the land: Environmental Management Plans, talks, trainings and one-to-one support by Linda Angulo Lopez, functional ecologist.">
-  <link rel="stylesheet" href="style.css?v=20261226">
+  <link rel="stylesheet" href="style.css?v=20261231">
   <link rel="stylesheet" href="search/search.css">
 </head>
 <body id="top">
@@ -70,21 +70,42 @@
   </header>
   <script>document.addEventListener("click", e => document.querySelectorAll("details.menu").forEach(m => { if (!m.contains(e.target)) m.open = false; })); document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll("details.menu[open]").forEach(m => { m.open = false; m.firstElementChild.focus(); }); });</script>
 
-  <main>
+  <main class="home">
     <section class="hero">
       <h1>Restoring land after mining</h1>
       <p class="question">When a mine closes, who heals the land? And who decides?</p>
+      <p class="lead">Would you like to help? You can volunteer now, and you don't need a diploma.</p>
+      <p class="cta"><a class="button big" href="graduates/open/">Choose a place and volunteer</a> <a class="button ghost" href="#book">Work with me</a></p>
+      <p>Mining is more than the day a mine closes. It includes prospecting, planning and daily work, and each stage can harm the land and the water, or protect them. Rehabilitation has to be part of all of them. <a href="emp/#when-to-start">What to do at each stage</a></p>
+    </section>
+
+    <aside class="posts-panel" aria-labelledby="key-pages">
       <form class="site-search" action="search/" role="search">
         <label for="q">Search the whole site</label>
         <input type="search" id="q" name="q" required>
         <input type="hidden" name="lang" value="en">
         <button class="button">Search</button>
       </form>
-      <p>Mining is more than the day a mine closes. It includes prospecting, planning and daily work, and each stage can harm the land and the water, or protect them. Rehabilitation has to be part of all of them. <a href="emp/#when-to-start">What to do at each stage</a></p>
-      <p class="lead">Would you like to help? You can volunteer now, and you don't need a diploma.</p>
-      <p class="cta"><a class="button big" href="graduates/open/">Choose a place and volunteer</a> <a class="button ghost" href="#book">Work with me</a></p>
-    </section>
+      <h2 id="key-pages">Key pages</h2>
+      <ul class="posts-list">
+        <li><a href="game/">Game</a></li>
+        <li><a href="vocational-training/">Vocational training</a></li>
+        <li><a href="graduates/open/">Volunteer</a></li>
+        <li><a href="tender-desk/">Tender app</a></li>
+        <li><a href="hubs/">Start the free lessons</a></li>
+        <li><a href="emp/">EMPs</a></li>
+        <li><a href="value-chains/">Fair value chains</a></li>
+        <li><a href="decolonising-technology/">Decolonising technology</a></li>
+        <li><a href="events/">Events</a></li>
+        <li><a href="news/">News and blog</a></li>
+        <li><a href="summer-camp/">Summer camp</a></li>
+        <li><a href="support/">Support</a></li>
+        <li><a href="graduates/">People</a></li>
+        <li><a href="about/">About</a></li>
+      </ul>
+    </aside>
 
+    <div class="posts">
     <section id="book">
       <h2 id="work-with-me"><a class="headerlink" href="#work-with-me" title="Permanent link">¶</a>Work with me</h2>
       <p>From 1997 to 2002 I oversaw the environmental side of copper and platinum mines in South Africa, including post-mining land restoration. I help mining companies, consultancies, public bodies and communities rehabilitate mined land with nature and with the people who live on it.</p>
@@ -190,6 +211,7 @@
         <p class="small">The form is hosted by Esri ArcGIS Survey123. Read how I use your details in the <a href="privacy.html">privacy note</a>.</p>
       </div>
     </section>
+    </div>
   </main>
 
   <footer>

@@ -325,6 +325,15 @@ details.langs a[aria-current] { font-weight: 700; }
   main.news .posts > section:first-child > h2 { margin-top: 1rem; }
 }
 
+/* Home page: the search and the key pages in a column on the right, below the introduction on small screens */
+.home .site-search { margin: 0 0 1rem; }
+.home .posts-list li { padding: 0.4rem 0; }
+@media (min-width: 64rem) {
+  main.home { max-width: 68rem; display: grid; grid-template-columns: minmax(0, 1fr) 17rem; column-gap: 3rem; align-items: start; }
+  main.home > .hero, main.home > .posts { grid-column: 1; }
+  main.home > .posts-panel { grid-row: 1 / span 2; margin-top: 0.5rem; }
+}
+
 /* About page: the site icon beside its explanation */
 img.sprout { float: inline-start; margin-block: 0.3rem 0.75rem; margin-inline: 0 1.25rem; }
 

@@ -22,7 +22,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Restaurer les terres après la mine</title>
   <meta name="description" content="Réhabilitation minière avec la nature et avec les habitants : plans de gestion environnementale, conférences, formations et accompagnement individuel, par Linda Angulo Lopez, écologue fonctionnelle.">
-  <link rel="stylesheet" href="../style.css?v=20261226">
+  <link rel="stylesheet" href="../style.css?v=20261231">
   <link rel="stylesheet" href="../search/search.css">
 </head>
 <body id="top">
@@ -70,21 +70,42 @@
   </header>
   <script>document.addEventListener("click", e => { const m = document.querySelector("details.menu"); if (m && !m.contains(e.target)) m.open = false; }); document.addEventListener("keydown", e => { const m = document.querySelector("details.menu"); if (e.key === "Escape" && m && m.open) { m.open = false; m.firstElementChild.focus(); } });</script>
 
-  <main>
+  <main class="home">
     <section class="hero">
       <h1>Restaurer les terres après la mine</h1>
       <p class="question">Quand une mine ferme, qui soigne la terre ? Et qui décide ?</p>
+      <p class="lead">Vous aimeriez aider ? Vous pouvez être bénévole dès maintenant, sans diplôme.</p>
+      <p class="cta"><a class="button big" href="places-a-prendre/">Choisir un lieu et être bénévole</a> <a class="button ghost" href="#book">Travailler avec moi</a></p>
+      <p>L'activité minière ne se résume pas au jour où une mine ferme. Elle comprend la prospection, la planification et le travail de chaque jour, et chaque étape peut abîmer la terre et l'eau, ou les protéger. La réhabilitation doit faire partie de toutes ces étapes. <a href="pge/#quand-commencer">Que faire à chaque étape</a></p>
+    </section>
+
+    <aside class="posts-panel" aria-labelledby="key-pages">
       <form class="site-search" action="../search/" role="search">
         <label for="q">Chercher dans tout le site</label>
         <input type="search" id="q" name="q" required>
         <input type="hidden" name="lang" value="fr">
         <button class="button">Chercher</button>
       </form>
-      <p>L'activité minière ne se résume pas au jour où une mine ferme. Elle comprend la prospection, la planification et le travail de chaque jour, et chaque étape peut abîmer la terre et l'eau, ou les protéger. La réhabilitation doit faire partie de toutes ces étapes. <a href="pge/#quand-commencer">Que faire à chaque étape</a></p>
-      <p class="lead">Vous aimeriez aider ? Vous pouvez être bénévole dès maintenant, sans diplôme.</p>
-      <p class="cta"><a class="button big" href="places-a-prendre/">Choisir un lieu et être bénévole</a> <a class="button ghost" href="#book">Travailler avec moi</a></p>
-    </section>
+      <h2 id="key-pages">Pages principales</h2>
+      <ul class="posts-list">
+        <li><a href="jeu/">Jeu</a></li>
+        <li><a href="formation-professionnelle/">Formation professionnelle</a></li>
+        <li><a href="places-a-prendre/">Être bénévole</a></li>
+        <li><a href="../tender-desk/?lang=fr">Appli offres</a></li>
+        <li><a href="../hubs/">Commencer les leçons gratuites</a></li>
+        <li><a href="pge/">PGE</a></li>
+        <li><a href="chaines-de-valeur/">Chaînes de valeur équitables</a></li>
+        <li><a href="decoloniser-la-technologie/">Décoloniser la technologie</a></li>
+        <li><a href="evenements/">Événements</a></li>
+        <li><a href="actualites/">Actualités et blog</a></li>
+        <li><a href="stage-ete/">Stage d'été</a></li>
+        <li><a href="soutenir/">Soutenir</a></li>
+        <li><a href="../graduates/">Personnes</a></li>
+        <li><a href="a-propos/">À propos</a></li>
+      </ul>
+    </aside>
 
+    <div class="posts">
     <section id="book">
       <h2 id="travailler-avec-moi"><a class="headerlink" href="#travailler-avec-moi" title="Lien permanent">¶</a>Travailler avec moi</h2>
       <p>De 1997 à 2002, j'ai assuré le suivi environnemental de mines de cuivre et de platine en Afrique du Sud, y compris la restauration des terres après exploitation. J'aide les entreprises minières, les bureaux d'études, les organismes publics et les communautés à réhabiliter les terres minières avec la nature et avec les personnes qui y vivent.</p>
@@ -190,6 +211,7 @@
         <p class="small">Le formulaire est hébergé par Esri ArcGIS Survey123. Découvrez comment j'utilise vos données dans la <a href="confidentialite.html">note de confidentialité</a>.</p>
       </div>
     </section>
+    </div>
   </main>
 
   <footer>

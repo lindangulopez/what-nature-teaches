@@ -22,7 +22,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ከማዕድን ቁፋሮ በኋላ መሬትን መመለስ</title>
   <meta name="description" content="በተፈጥሮና በመሬቱ ላይ ከሚኖሩ ሰዎች ጋር የማዕድን ማውጫ መልሶ ማቋቋም፦ የአካባቢ አስተዳደር ዕቅዶች፣ ንግግሮች፣ ሥልጠናዎችና የግል ድጋፍ በተግባራዊ ሥነ-ምህዳር ባለሙያዋ ሊንዳ አንጉሎ ሎፔዝ።">
-  <link rel="stylesheet" href="../style.css?v=20261226">
+  <link rel="stylesheet" href="../style.css?v=20261231">
   <link rel="stylesheet" href="../search/search.css">
 </head>
 <body id="top">
@@ -71,21 +71,42 @@
   <p class="tr-note">ይህ ገጽ በAI የተተረጎመ ሲሆን ገና አማርኛን አቀላጥፎ በሚናገር ሰው አልተፈተሸም። ቪዲዮዎቹ በእንግሊዝኛ ናቸው። ልዩነት ካለ <a href="../" hreflang="en">የእንግሊዝኛው ገጽ</a> ተቀባይነት አለው።</p>
   <script>document.addEventListener("click", e => document.querySelectorAll("details.menu").forEach(m => { if (!m.contains(e.target)) m.open = false; })); document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll("details.menu[open]").forEach(m => { m.open = false; m.firstElementChild.focus(); }); });</script>
 
-  <main>
+  <main class="home">
     <section class="hero">
       <h1>ከማዕድን ቁፋሮ በኋላ መሬትን መመለስ</h1>
       <p class="question">ማዕድን ማውጫ ሲዘጋ መሬቱን ማን ያክመዋል? ማንስ ይወስናል?</p>
+      <p class="lead">መርዳት ይፈልጋሉ? አሁኑኑ በበጎ ፈቃደኝነት መሳተፍ ይችላሉ፤ ዲፕሎማ አያስፈልግዎትም።</p>
+      <p class="cta"><a class="button big" href="open-positions/">ቦታ ይምረጡና በጎ ፈቃደኛ ይሁኑ</a> <a class="button ghost" href="#book">ከእኔ ጋር ይሥሩ</a></p>
+      <p>የማዕድን ሥራ ማዕድን ማውጫ ከሚዘጋበት ቀን በላይ ነው። የማዕድን ፍለጋን፣ ዕቅድንና የዕለት ተዕለት ሥራን ያካትታል፤ እያንዳንዱ ደረጃ መሬቱንና ውሃውን ሊጎዳ ወይም ሊጠብቅ ይችላል። መሬቱን መልሶ ማቋቋም የሁሉም ደረጃዎች አካል መሆን አለበት። <a href="emp/#መቼ-መጀመር-ከመጀመሪያው-የፍለጋ-ቁፋሮ-በፊት">በእያንዳንዱ ደረጃ ምን ማድረግ እንደሚገባ</a></p>
+    </section>
+
+    <aside class="posts-panel" aria-labelledby="key-pages">
       <form class="site-search" action="../search/" role="search">
         <label for="q">በድረ ገጹ ሁሉ ይፈልጉ</label>
         <input type="search" id="q" name="q" required>
         <input type="hidden" name="lang" value="am">
         <button class="button">ፈልግ</button>
       </form>
-      <p>የማዕድን ሥራ ማዕድን ማውጫ ከሚዘጋበት ቀን በላይ ነው። የማዕድን ፍለጋን፣ ዕቅድንና የዕለት ተዕለት ሥራን ያካትታል፤ እያንዳንዱ ደረጃ መሬቱንና ውሃውን ሊጎዳ ወይም ሊጠብቅ ይችላል። መሬቱን መልሶ ማቋቋም የሁሉም ደረጃዎች አካል መሆን አለበት። <a href="emp/#መቼ-መጀመር-ከመጀመሪያው-የፍለጋ-ቁፋሮ-በፊት">በእያንዳንዱ ደረጃ ምን ማድረግ እንደሚገባ</a></p>
-      <p class="lead">መርዳት ይፈልጋሉ? አሁኑኑ በበጎ ፈቃደኝነት መሳተፍ ይችላሉ፤ ዲፕሎማ አያስፈልግዎትም።</p>
-      <p class="cta"><a class="button big" href="open-positions/">ቦታ ይምረጡና በጎ ፈቃደኛ ይሁኑ</a> <a class="button ghost" href="#book">ከእኔ ጋር ይሥሩ</a></p>
-    </section>
+      <h2 id="key-pages">ዋና ዋና ገጾች</h2>
+      <ul class="posts-list">
+        <li><a href="game/">ጨዋታ</a></li>
+        <li><a href="vocational-training/">የሙያ ሥልጠና</a></li>
+        <li><a href="open-positions/">በጎ ፈቃደኛ ይሁኑ</a></li>
+        <li><a href="../tender-desk/?lang=am">የጨረታ መተግበሪያ</a></li>
+        <li><a href="../hubs/">ነፃ ትምህርቶቹን ይጀምሩ</a></li>
+        <li><a href="emp/">የአካባቢ አስተዳደር ዕቅዶች</a></li>
+        <li><a href="value-chains/">ፍትሐዊ የእሴት ሰንሰለቶች</a></li>
+        <li><a href="decolonising-technology/">ቴክኖሎጂን ከቅኝ አገዛዝ ማላቀቅ</a></li>
+        <li><a href="../events/">ዝግጅቶች</a></li>
+        <li><a href="../news/">ዜና እና ብሎግ</a></li>
+        <li><a href="summer-camp/">የበጋ ካምፕ</a></li>
+        <li><a href="support/">ድጋፍ</a></li>
+        <li><a href="../graduates/">ሰዎች</a></li>
+        <li><a href="about/">ስለ እኔ</a></li>
+      </ul>
+    </aside>
 
+    <div class="posts">
     <section id="book">
       <h2 id="ከእኔ-ጋር-ይሥሩ"><a class="headerlink" href="#ከእኔ-ጋር-ይሥሩ" title="ቋሚ አገናኝ">¶</a>ከእኔ ጋር ይሥሩ</h2>
       <p>ከ1997 እስከ 2002 በደቡብ አፍሪካ የመዳብና የፕላቲኒየም ማዕድን ማውጫዎችን የአካባቢ ጉዳይ በበላይነት ተቆጣጥሬያለሁ፣ ከማዕድን ቁፋሮ በኋላ መሬትን መመለስንም ጨምሮ። የማዕድን ኩባንያዎች፣ አማካሪ ድርጅቶች፣ የመንግሥት ተቋማትና ማኅበረሰቦች የተቆፈረን መሬት በተፈጥሮና በላዩ ላይ ከሚኖሩ ሰዎች ጋር እንዲያገግሙ እረዳለሁ።</p>
@@ -191,6 +212,7 @@
         <p class="small">ቅጹ በEsri ArcGIS Survey123 ላይ ነው። መረጃዎን እንዴት እንደምጠቀም በ<a href="privacy.html">የግላዊነት ማስታወሻው</a> ውስጥ ያንብቡ።</p>
       </div>
     </section>
+    </div>
   </main>
 
   <footer>

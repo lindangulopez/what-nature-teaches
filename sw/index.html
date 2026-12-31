@@ -22,7 +22,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kurejesha ardhi baada ya uchimbaji madini</title>
   <meta name="description" content="Urejeshaji wa migodi kwa njia za asili na pamoja na watu wanaoishi kwenye ardhi: Mipango ya Usimamizi wa Mazingira, mihadhara, mafunzo na msaada wa ana kwa ana kutoka kwa Linda Angulo Lopez, mwanaikolojia wa utendaji.">
-  <link rel="stylesheet" href="../style.css?v=20261226">
+  <link rel="stylesheet" href="../style.css?v=20261231">
   <link rel="stylesheet" href="../search/search.css">
 </head>
 <body id="top">
@@ -71,21 +71,42 @@
   <p class="tr-note">Ukurasa huu ulitafsiriwa kwa AI na bado haujakaguliwa na mzungumzaji fasaha. Video ni za Kiingereza. Ikiwa kuna tofauti, <a href="../" hreflang="en">ukurasa wa Kiingereza</a> ndio unaotumika.</p>
   <script>document.addEventListener("click", e => document.querySelectorAll("details.menu").forEach(m => { if (!m.contains(e.target)) m.open = false; })); document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll("details.menu[open]").forEach(m => { m.open = false; m.firstElementChild.focus(); }); });</script>
 
-  <main>
+  <main class="home">
     <section class="hero">
       <h1>Kurejesha ardhi baada ya uchimbaji madini</h1>
       <p class="question">Mgodi unapofungwa, nani anaiponya ardhi? Na nani anaamua?</p>
+      <p class="lead">Je, ungependa kusaidia? Unaweza kujitolea sasa, na huhitaji diploma.</p>
+      <p class="cta"><a class="button big" href="open-positions/">Chagua mahali na ujitolee</a> <a class="button ghost" href="#book">Fanya kazi nami</a></p>
+      <p>Uchimbaji wa madini ni zaidi ya siku ya kufunga mgodi. Unajumuisha utafutaji wa madini, upangaji na kazi ya kila siku, na kila hatua inaweza kudhuru ardhi na maji, au kuvilinda. Ukarabati wa ardhi lazima uwe sehemu ya hatua zote. <a href="emp/#wakati-wa-kuanza-kabla-ya-shimo-la-kwanza-kuchimbwa">Nini cha kufanya katika kila hatua</a></p>
+    </section>
+
+    <aside class="posts-panel" aria-labelledby="key-pages">
       <form class="site-search" action="../search/" role="search">
         <label for="q">Tafuta katika tovuti nzima</label>
         <input type="search" id="q" name="q" required>
         <input type="hidden" name="lang" value="sw">
         <button class="button">Tafuta</button>
       </form>
-      <p>Uchimbaji wa madini ni zaidi ya siku ya kufunga mgodi. Unajumuisha utafutaji wa madini, upangaji na kazi ya kila siku, na kila hatua inaweza kudhuru ardhi na maji, au kuvilinda. Ukarabati wa ardhi lazima uwe sehemu ya hatua zote. <a href="emp/#wakati-wa-kuanza-kabla-ya-shimo-la-kwanza-kuchimbwa">Nini cha kufanya katika kila hatua</a></p>
-      <p class="lead">Je, ungependa kusaidia? Unaweza kujitolea sasa, na huhitaji diploma.</p>
-      <p class="cta"><a class="button big" href="open-positions/">Chagua mahali na ujitolee</a> <a class="button ghost" href="#book">Fanya kazi nami</a></p>
-    </section>
+      <h2 id="key-pages">Kurasa muhimu</h2>
+      <ul class="posts-list">
+        <li><a href="game/">Mchezo</a></li>
+        <li><a href="vocational-training/">Mafunzo ya ufundi</a></li>
+        <li><a href="open-positions/">Jitolee</a></li>
+        <li><a href="../tender-desk/?lang=sw">Programu ya zabuni</a></li>
+        <li><a href="../hubs/">Anza masomo ya bure</a></li>
+        <li><a href="emp/">Mipango</a></li>
+        <li><a href="value-chains/">Minyororo ya thamani yenye haki</a></li>
+        <li><a href="decolonising-technology/">Kuondoa ukoloni katika teknolojia</a></li>
+        <li><a href="../events/">Matukio</a></li>
+        <li><a href="../news/">Habari na blogu</a></li>
+        <li><a href="summer-camp/">Kambi ya kiangazi</a></li>
+        <li><a href="support/">Saidia</a></li>
+        <li><a href="../graduates/">Watu</a></li>
+        <li><a href="about/">Kuhusu mimi</a></li>
+      </ul>
+    </aside>
 
+    <div class="posts">
     <section id="book">
       <h2 id="fanya-kazi-nami"><a class="headerlink" href="#fanya-kazi-nami" title="Kiungo cha kudumu">¶</a>Fanya kazi nami</h2>
       <p>Kuanzia 1997 hadi 2002 nilisimamia masuala ya mazingira ya migodi ya shaba na platinamu nchini Afrika Kusini, ikiwemo urejeshaji wa ardhi baada ya uchimbaji. Ninasaidia kampuni za madini, washauri, taasisi za umma na jamii kurejesha ardhi iliyochimbwa, kwa kutumia njia za asili na pamoja na watu wanaoishi hapo.</p>
@@ -191,6 +212,7 @@
         <p class="small">Fomu inahifadhiwa na Esri ArcGIS Survey123. Soma jinsi ninavyotumia taarifa zako katika <a href="privacy.html">taarifa ya faragha</a>.</p>
       </div>
     </section>
+    </div>
   </main>
 
   <footer>

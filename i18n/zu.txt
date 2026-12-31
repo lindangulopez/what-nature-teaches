@@ -1736,3 +1736,33 @@ Sesha
 Español
 #40ad54d1
 <1>Ukukhula:</1> unyaka ngamunye omusha wengeza izindawo ezingu-20, ngaphandle kuka-2028, owengeza ezingu-40, ngoba abantu abaningi babonise intshisekelo. Indawo ngayinye entsha ixhunyaniswa nendawo esivele ikhona kunethiwekhi. Lokho kwenza izindawo ezingu-20 ngo-2027, ezingu-60 ngo-2028, ezingu-80 ngo-2029, nezingu-240 ngo-2037. Le nethiwekhi ingeyase-Afrika yonkana, futhi ivulekele abantu bomdabu wase-Afrika noma ngabe bahlala kuphi emhlabeni. Inhloso ukufinyelela emazweni angu-70: angu-54 e-Afrika nangu-16 eCaribbean (amazwe azimele angu-14 e-CARICOM, iDominican Republic neCuba). Izindawo ezifana neMartinique nePuerto Rico nazo ziyingxenye. EHaiti naseCuba, besingaqala ku-inthanethi kuphela.
+#410ab407
+Amakhasi abalulekile
+#1c636833
+<1>Umdlalo</1>
+#cc16edfa
+<1>Ukuqeqeshelwa umsebenzi</1>
+#56494cb9
+<1>Volontiya</1>
+#96b70dd7
+<1>Uhlelo lwamathenda</1>
+#5232dd35
+<1>Qala izifundo zamahhala</1>
+#d320b058
+<1>Izinhlelo</1>
+#83067632
+<1>Uchungechunge lwenani olunobulungiswa</1>
+#8d97b996
+<1>Ukususa ubukoloni kubuchwepheshe</1>
+#ef878231
+<1>Imicimbi</1>
+#8ed5e59d
+<1>Izindaba nebhulogi</1>
+#a1b7d15b
+<1>Ikamu yasehlobo</1>
+#70d0d0b1
+<1>Sekela</1>
+#102abe70
+<1>Abantu</1>
+#8609889a
+<1>Mayelana nami</1>
